@@ -1,0 +1,286 @@
+[
+  {
+    "type": "logic",
+    "author": "the internet slop warehouse",
+    "license": "MIT",
+    "id": "midwest-house-weathering",
+    "file": "midwest-town/house-weathering.js",
+    "kind": "effect",
+    "title": "Midwest house finishes and runoff",
+    "description": "PBR lap siding, block, brick, asphalt shingles, plywood and trim. Generates runoff decals and soft foundation contact shadows.",
+    "tags": [
+      "three.js",
+      "midwest-town",
+      "realism",
+      "procedural"
+    ],
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, options) → { finishes, contact, update, dispose }",
+        "does": "Owns and disposes finish textures and materials."
+      },
+      {
+        "name": "houseFinishes",
+        "signature": "houseFinishes(wrap?) → object",
+        "does": "Makes a role-based collection of finishes."
+      },
+      {
+        "name": "contactShadow",
+        "signature": "contactShadow(wrap?) → THREE.Material",
+        "does": "Creates a baked contact-shadow decal for slabs and foundations."
+      }
+    ],
+    "options": [
+      {
+        "name": "wrap",
+        "type": "function",
+        "default": null,
+        "does": "Optionally decorate each material and its world-space weathering shader."
+      }
+    ],
+    "uses": []
+  },
+  {
+    "type": "logic",
+    "author": "the internet slop warehouse",
+    "license": "MIT",
+    "id": "midwest-residential-kit",
+    "file": "midwest-town/residential-kit.js",
+    "kind": "effect",
+    "title": "Midwest residential kit",
+    "description": "Seeded exterior shell kit for a 1920s house with enclosed porch and four postwar Midwest typologies. Recessed window bays, selective boarded and broken glass, gutters, optional garages and matching footprints. Dimensions are in metres.",
+    "tags": [
+      "three.js",
+      "midwest-town",
+      "realism",
+      "procedural"
+    ],
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(group, { finishes, ...layout }) → { root, footprints, world, update, dispose }",
+        "does": "Builds a stand-alone exterior."
+      },
+      {
+        "name": "buildHouse",
+        "signature": "buildHouse(parts, finishes, layout) → { footprints, world }",
+        "does": "Emits geometry into the caller’s batching adapter."
+      },
+      {
+        "name": "houseTypes",
+        "signature": "houseTypes → object",
+        "does": "Lists module proportions by residential type."
+      }
+    ],
+    "options": [
+      {
+        "name": "type",
+        "type": "string",
+        "default": null,
+        "does": "Select century, ranch, cape, split or box."
+      },
+      {
+        "name": "width",
+        "type": "number",
+        "default": null,
+        "does": "Override the type width in metres."
+      },
+      {
+        "name": "depth",
+        "type": "number",
+        "default": null,
+        "does": "Override the type depth in metres."
+      },
+      {
+        "name": "seed",
+        "type": "number",
+        "default": 1,
+        "does": "Select repeatable condition details."
+      },
+      {
+        "name": "garage",
+        "type": "boolean",
+        "default": true,
+        "does": "Enable auxiliary garages where applicable."
+      }
+    ],
+    "uses": [
+      "midwest-house-weathering"
+    ]
+  },
+  {
+    "type": "logic",
+    "author": "the internet slop warehouse",
+    "license": "MIT",
+    "id": "midwest-road-decals",
+    "file": "midwest-town/road-decals.js",
+    "kind": "effect",
+    "title": "World-space asphalt repairs",
+    "description": "Rasterize scene-defined tar seams, patches and pictorial potholes into a road-space decal atlas. Load properly tagged CC0 asphalt samples as standard material inputs.",
+    "tags": [
+      "three.js",
+      "midwest-town",
+      "realism",
+      "procedural"
+    ],
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, { bounds, ...options }) → { map, update, dispose }",
+        "does": "Owns a decal texture for a supplied road extent."
+      },
+      {
+        "name": "roadDecals",
+        "signature": "roadDecals(bounds, options?) → THREE.CanvasTexture",
+        "does": "Rasterizes nonrepeating seams and patches in world coordinates."
+      },
+      {
+        "name": "loadAsphalt",
+        "signature": "loadAsphalt(urls) → Promise<object>",
+        "does": "Loads ordered albedo, OpenGL normal and roughness maps at a two-metre tile scale."
+      }
+    ],
+    "options": [
+      {
+        "name": "seams",
+        "type": "array",
+        "default": [],
+        "does": "Each seam is x, z, delta X, delta Z and width in metres."
+      },
+      {
+        "name": "patches",
+        "type": "array",
+        "default": [],
+        "does": "Each patch is x, z, half-width, half-depth and a pothole flag."
+      },
+      {
+        "name": "seed",
+        "type": "number",
+        "default": 314,
+        "does": "Controls shape variation."
+      }
+    ],
+    "uses": [
+      "ph-store-asphalt-color",
+      "ph-store-asphalt-normal",
+      "ph-store-asphalt-roughness"
+    ]
+  },
+  {
+    "type": "logic",
+    "author": "the internet slop warehouse",
+    "license": "MIT",
+    "id": "midwest-dusty-daylight",
+    "file": "midwest-town/dusty-daylight.js",
+    "kind": "effect",
+    "title": "Dusty overcast daylight",
+    "description": "HDRI image-based lighting, ACES with sRGB output, soft directional shadows, height-dependent fog and drifting particles.",
+    "tags": [
+      "three.js",
+      "midwest-town",
+      "realism",
+      "procedural"
+    ],
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(scene, options) → { ready, update, dispose }",
+        "does": "Owns async lighting and dust setup."
+      },
+      {
+        "name": "daylight",
+        "signature": "daylight(scene, options) → Promise<{ configure, update, dispose }>",
+        "does": "Creates daylight with explicit camera position and time controls."
+      },
+      {
+        "name": "hazeMaterial",
+        "signature": "hazeMaterial(material, surface?, options?) → THREE.Material",
+        "does": "Adds height-dependent colored haze with an optional lower-density corridor."
+      },
+      {
+        "name": "hazeGLSL",
+        "signature": "hazeGLSL → string",
+        "does": "Shares the haze transmission equation with custom shaders such as water."
+      }
+    ],
+    "options": [
+      {
+        "name": "hdri",
+        "type": "string",
+        "default": null,
+        "does": "URL of an equirectangular Radiance HDRI."
+      },
+      {
+        "name": "color",
+        "type": "color",
+        "default": 12105646,
+        "does": "Horizon and haze tint."
+      },
+      {
+        "name": "environmentIntensity",
+        "type": "number",
+        "default": 0.75,
+        "does": "Scale HDRI lighting."
+      },
+      {
+        "name": "seed",
+        "type": "number",
+        "default": 22,
+        "does": "Controls dust distribution."
+      },
+      {
+        "name": "smoke",
+        "type": "number",
+        "default": 0,
+        "does": "Controls the strength of the rotating distant smoke bank. The HDRI is used for image-based lighting."
+      }
+    ],
+    "uses": [
+      "ph-misty-pines"
+    ]
+  },
+  {
+    "type": "logic",
+    "author": "the internet slop warehouse",
+    "license": "MIT",
+    "id": "midwest-verge",
+    "file": "midwest-town/verge.js",
+    "kind": "effect",
+    "title": "Seeded weathered verge grass",
+    "description": "Terrain-conforming dry grass clumps along house foundations, paths and curb lines, with placement callbacks for collision and masking.",
+    "tags": [
+      "three.js",
+      "midwest-town",
+      "realism",
+      "procedural"
+    ],
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(group, options) → { root, update, dispose }",
+        "does": "Owns batched vegetation geometry."
+      },
+      {
+        "name": "verge",
+        "signature": "verge(routes, terrain, parts, materials, seed?) → void",
+        "does": "Emits geometry into an existing batch."
+      }
+    ],
+    "options": [
+      {
+        "name": "seed",
+        "type": "number",
+        "default": 916,
+        "does": "Controls points and blade shapes."
+      },
+      {
+        "name": "routes",
+        "type": "array",
+        "default": null,
+        "does": "Supply line, radius, density and optional accept callback per route."
+      }
+    ],
+    "uses": []
+  }
+]

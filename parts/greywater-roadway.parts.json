@@ -1,0 +1,214 @@
+[
+  {
+    "id": "midwest-roadway-luminaire",
+    "file": "midwest-town/fixtures/roadway-luminaire.glb",
+    "type": "asset",
+    "title": "Unpowered galvanized roadway luminaire",
+    "description": "Blender-built 8.31 m tapered pole, cast footing, access cover, sweep arm, die-cast housing, gasket and unpowered drop lens. Y up with the arm extending toward +Z.",
+    "license": "MIT",
+    "mime": "model/gltf-binary",
+    "author": "the internet slop warehouse",
+    "uses": [],
+    "tags": [
+      "greywater",
+      "realism",
+      "outdoor"
+    ]
+  },
+  {
+    "id": "midwest-roadway-debris",
+    "file": "midwest-town/fixtures/roadway-debris.glb",
+    "type": "asset",
+    "title": "Roadway spall, asphalt and curb debris",
+    "description": "Three Blender meshes on separate roots. Each origin is at ground level. Includes a fractured curb piece with exposed rebar.",
+    "license": "MIT",
+    "mime": "model/gltf-binary",
+    "author": "the internet slop warehouse",
+    "uses": [],
+    "tags": [
+      "greywater",
+      "realism",
+      "outdoor"
+    ]
+  },
+  {
+    "id": "midwest-dead-log-lod",
+    "file": "midwest-town/fixtures/dead-log-lod.glb",
+    "type": "asset",
+    "title": "Poly Haven dead log · walking-distance LOD",
+    "description": "Blender-decimated derivative of Dead Tree Trunk, with its bark PBR textures. Original by Rob Tuytel, https://polyhaven.com/a/dead_tree_trunk.",
+    "license": "CC0-1.0",
+    "mime": "model/gltf-binary",
+    "author": "Rob Tuytel · Poly Haven",
+    "uses": [
+      "ph-dead-tree-trunk"
+    ],
+    "tags": [
+      "greywater",
+      "realism",
+      "outdoor"
+    ]
+  },
+  {
+    "id": "ph-dry-ground-rocks-albedo",
+    "file": "midwest-town/dry-ground/diff.jpg",
+    "type": "asset",
+    "title": "Dry Ground Rocks · albedo",
+    "description": "sRGB color map. Measured tile width 4 m. Rob Tuytel, https://polyhaven.com/a/dry_ground_rocks.",
+    "license": "CC0-1.0",
+    "mime": "image/jpeg",
+    "author": "Rob Tuytel · Poly Haven",
+    "uses": [],
+    "tags": [
+      "greywater",
+      "realism",
+      "outdoor"
+    ]
+  },
+  {
+    "id": "ph-dry-ground-rocks-normal",
+    "file": "midwest-town/dry-ground/nor_gl.jpg",
+    "type": "asset",
+    "title": "Dry Ground Rocks · normal",
+    "description": "OpenGL tangent-space normal map. Measured tile width 4 m. Rob Tuytel, https://polyhaven.com/a/dry_ground_rocks.",
+    "license": "CC0-1.0",
+    "mime": "image/jpeg",
+    "author": "Rob Tuytel · Poly Haven",
+    "uses": [],
+    "tags": [
+      "greywater",
+      "realism",
+      "outdoor"
+    ]
+  },
+  {
+    "id": "ph-dry-ground-rocks-roughness",
+    "file": "midwest-town/dry-ground/rough.jpg",
+    "type": "asset",
+    "title": "Dry Ground Rocks · roughness",
+    "description": "Linear roughness map. Measured tile width 4 m. Rob Tuytel, https://polyhaven.com/a/dry_ground_rocks.",
+    "license": "CC0-1.0",
+    "mime": "image/jpeg",
+    "author": "Rob Tuytel · Poly Haven",
+    "uses": [],
+    "tags": [
+      "greywater",
+      "realism",
+      "outdoor"
+    ]
+  },
+  {
+    "id": "midwest-street-infrastructure",
+    "file": "midwest-town/fixtures/street-infrastructure.glb",
+    "type": "asset",
+    "title": "Midwest street infrastructure and park hardware",
+    "description": "Blender-authored signal masts and arms, visor-equipped lamp heads, pedestrian assemblies, controller cabinets, drains, wayfinding, benches, picnic furnishings and bridge railing hardware. Separate ground-relative roots.",
+    "license": "MIT",
+    "mime": "model/gltf-binary",
+    "author": "the internet slop warehouse",
+    "uses": [],
+    "tags": [
+      "greywater",
+      "realism",
+      "blender",
+      "outdoor"
+    ]
+  },
+  {
+    "id": "midwest-dead-hardwoods",
+    "file": "midwest-town/fixtures/dead-hardwoods.glb",
+    "type": "asset",
+    "title": "Dead hardwood silhouettes",
+    "description": "Four Blender-built hardwoods with joined branch crotches, open crowns, curved limbs, and bark UVs aligned along local grain. The trunk origins sit at ground level.",
+    "license": "MIT",
+    "mime": "model/gltf-binary",
+    "author": "the internet slop warehouse",
+    "uses": [
+      "ph-willow-bark-02-albedo",
+      "ph-willow-bark-02-normal",
+      "ph-willow-bark-02-roughness"
+    ],
+    "tags": [
+      "greywater",
+      "realism",
+      "blender",
+      "outdoor"
+    ]
+  },
+  {
+    "id": "ph-willow-bark-02-albedo",
+    "file": "midwest-town/bark/diff.jpg",
+    "type": "asset",
+    "title": "Bark Willow 02 · albedo",
+    "description": "Scanned bark PBR map from Bark Willow 02, https://polyhaven.com/a/bark_willow_02.",
+    "license": "CC0-1.0",
+    "mime": "image/jpeg",
+    "author": "Charlotte Baglioni · Poly Haven",
+    "uses": [],
+    "tags": [
+      "bark",
+      "pbr",
+      "tree",
+      "greywater",
+      "polyhaven"
+    ]
+  },
+  {
+    "id": "ph-willow-bark-02-normal",
+    "file": "midwest-town/bark/nor_gl.jpg",
+    "type": "asset",
+    "title": "Bark Willow 02 · normal",
+    "description": "Scanned bark PBR map from Bark Willow 02, https://polyhaven.com/a/bark_willow_02.",
+    "license": "CC0-1.0",
+    "mime": "image/jpeg",
+    "author": "Charlotte Baglioni · Poly Haven",
+    "uses": [],
+    "tags": [
+      "bark",
+      "pbr",
+      "tree",
+      "greywater",
+      "polyhaven"
+    ]
+  },
+  {
+    "id": "ph-willow-bark-02-roughness",
+    "file": "midwest-town/bark/rough.jpg",
+    "type": "asset",
+    "title": "Bark Willow 02 · roughness",
+    "description": "Scanned bark PBR map from Bark Willow 02, https://polyhaven.com/a/bark_willow_02.",
+    "license": "CC0-1.0",
+    "mime": "image/jpeg",
+    "author": "Charlotte Baglioni · Poly Haven",
+    "uses": [],
+    "tags": [
+      "bark",
+      "pbr",
+      "tree",
+      "greywater",
+      "polyhaven"
+    ]
+  },
+  {
+    "id": "midwest-dead-hardwoods-far",
+    "file": "midwest-town/fixtures/dead-hardwoods-far.glb",
+    "type": "asset",
+    "title": "Dead hardwoods · distant silhouette LOD",
+    "description": "Reduced geometry derived from the four continuous-fork hardwoods.",
+    "license": "MIT",
+    "mime": "model/gltf-binary",
+    "author": "the internet slop warehouse",
+    "uses": [
+      "midwest-dead-hardwoods",
+      "ph-willow-bark-02-albedo",
+      "ph-willow-bark-02-normal",
+      "ph-willow-bark-02-roughness"
+    ],
+    "tags": [
+      "greywater",
+      "realism",
+      "blender",
+      "outdoor"
+    ]
+  }
+]

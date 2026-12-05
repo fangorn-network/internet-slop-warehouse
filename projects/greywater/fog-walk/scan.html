@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Greywater · Capture scans</title>
+<style>
+  :root { color-scheme: dark; font: 15px system-ui, sans-serif; background: #272b2b; color: #efeeea; }
+  body { display: grid; grid-template-columns: minmax(200px, 260px) 1fr; margin: 0; height: 100dvh; }
+  section { padding: 20px; }
+  h1 { font: 24px Georgia, serif; margin: 16px 0 13px; }
+  a { color: inherit; }
+  label, output { display: block; margin-top: 9px; }
+  input { width: 100%; }
+  output { line-height: 1.45; }
+  #stage { display: grid; place-items: center; min-height: 0; min-width: 0; overflow: hidden; }
+  canvas { display: block; max-width: 100%; max-height: 100%; touch-action: none; }
+  @media (max-width: 600px) {
+    body { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+    section { padding: 12px 17px; }
+    h1 { margin: 6px 0; }
+    #stage { min-height: 65vh; }
+  }
+</style>
+<script type="importmap">
+{"imports":{"three":"./capture/viewer/three.module.min.js","three/addons/":"./capture/viewer/addons/","@sparkjsdev/spark":"./capture/viewer/spark.module.min.js"}}
+</script>
+</head>
+<body>
+  <section>
+    <a href="./">Back to the walk</a>
+    <h1>Capture scans</h1>
+    <label for="site">Location</label>
+    <select id="site" disabled>
+      <option value="river">Riverside path</option>
+      <option value="bridge" disabled>Bridge and island</option>
+      <option value="house" disabled>Neighborhood street and house</option>
+      <option value="walk" disabled>Connected neighborhood</option>
+      <option value="porch" disabled>Front porch</option>
+    </select>
+    <label for="camera">Camera position</label>
+    <input id="camera" type="range" min="0" max="0" value="0" disabled>
+    <output id="message" role="status">Loading Gaussian splat…</output>
+  </section>
+  <main id="stage" aria-label="Gaussian splat viewer"></main>
+  <script type="module">
+    import('./scan.js').then(({ start }) => start()).catch(error => {
+      document.querySelector('#message').textContent = 'Scan unavailable. ' + error.message;
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

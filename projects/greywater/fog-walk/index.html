@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Greywater · River walk</title>
+<style>
+  :root { color-scheme: dark; font: 15px system-ui, sans-serif; background: #aab2b4; }
+  body { margin: 0; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100dvh; touch-action: none; }
+  section { position: fixed; left: 24px; bottom: 24px; max-width: min(440px, calc(100vw - 88px)); padding: 17px 20px; color: #f4f1e8; background: #222726df; }
+  h1 { font: 26px Georgia, serif; margin: 0 0 7px; }
+  p { margin: 0 0 13px; line-height: 1.5; }
+  button { cursor: pointer; font: inherit; color: inherit; padding: 7px 13px; background: #525855; border: 0; }
+  button:disabled { cursor: wait; color: #d0d3ce; }
+  #bridge-start, #intersection-start, #show-map { margin-left: 6px; margin-top: 5px; }
+  #survey { position: fixed; inset: 5vh auto auto 50%; transform: translateX(-50%); width: min(850px, 94vw); background: #242927; color: #eeefe5; padding: 12px; box-sizing: border-box; }
+  #survey canvas { width: 100%; height: auto; display: block; max-height: 75vh; object-fit: contain; }
+  #survey header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  #sources { position: fixed; right: 8px; bottom: 6px; padding: 2px 4px; font-size: 10px; background: #242927c9; color: #edeee9; }
+  #sources a { color: inherit; }
+  #shore { position: fixed; left: 50%; bottom: 32px; transform: translateX(-50%); color: #f5f4ed; background: #222726df; padding: 7px 11px; pointer-events: none; }
+</style>
+<script type="importmap">
+{"imports":{"three":"../../../node_modules/three/build/three.module.js","three/addons/":"../../../node_modules/three/examples/jsm/"}}
+</script>
+</head>
+<body>
+<section id="walk-controls">
+  <h1>Greywater · River walk</h1>
+  <p id="status" role="status">Loading the riverbank…</p>
+  <button id="enter" disabled>Walk</button>
+  <button id="intersection-start" disabled>Start at the intersection</button>
+  <button id="bridge-start" disabled>Start at the bridge entrance</button>
+  <button id="show-map" disabled>Map</button>
+</section>
+<aside id="survey" hidden aria-label="Crossing map">
+  <header><strong id="survey-title">Crossing map</strong><button id="close-map" type="button">Close</button></header>
+  <canvas id="plan" width="900" height="440" aria-label="Surveyed terrain and bridge route"></canvas>
+</aside>
+<div id="sources"><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · USGS 3DEP</div>
+<div id="shore" role="status" hidden>Deep water</div>
+<script type="module">
+  try {
+    const { start } = await import('./walk.js');
+    await start();
+  } catch (error) {
+    console.error(error);
+    document.querySelector('#status').textContent = error.message;
+  }
+</script>
+</body>
+</html>
