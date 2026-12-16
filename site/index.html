@@ -36,35 +36,30 @@ svg [data-k].lit{stroke:#fff;stroke-width:2.5}
 </style>
 </head>
 <body>
-<div class="utility"><span>Public access / digital salvage department</span><span>Take what you need. Make something weird.</span></div>
+<header class="topbar">
+  <a class="wordmark" href="./" aria-label="Slop warehouse home"><span class="logo" aria-hidden="true">S/W</span><span class="wordmark-text">Slop warehouse</span></a>
+  <label class="top-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="game-q" type="search" placeholder="Search games" aria-label="Search games" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>
+  <nav class="topnav" aria-label="Main navigation">
+    <a id="nav-saved" href="#saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2Z"/></svg><span>Saved</span></a>
+    <a id="nav-builders" href="#builders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8 12 4l8 4v8l-8 4-8-4Zm0 0 8 4 8-4m-8 4v8"/></svg><span>Builders</span></a>
+    <a id="browse-publishers" href="#publishers"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19.5c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.4c1.6.8 2.6 2.6 3 5.1"/></svg><span>Publishers</span></a>
+  </nav>
+</header>
+<p class="notice" id="status" role="status"></p>
 <main>
-  <header class="masthead">
-    <a class="wordmark" href="./" aria-label="The internet slop warehouse home"><span class="logo" aria-hidden="true">S/W</span><span>SLOP WAREHOUSE<small>INTERNET DIVISION</small></span></a>
-    <nav aria-label="Main navigation"><a id="browse-games" href="#inventory">Play games ↘</a><a id="browse-publishers" href="#publishers">Publishers</a><a id="loading-dock-link" href="#loading-dock">Bring your agent ↗</a></nav>
-    <span class="stock-status" id="status" role="status">Receiving inventory…</span>
-  </header>
-  <section class="hero" aria-labelledby="warehouse-title">
-    <div><div class="eyebrow">Est. whenever / open for questionable business</div>
-      <h1 id="warehouse-title">The internet<br><span class="slop">slop</span> warehouse.</h1>
-      <p class="hero-copy"><strong>Games. Loose parts. Unreasonable potential.</strong><br>Play something strange. Strip it for parts. Let your agent build the next thing. Everything here is somebody else's starting point.</p>
-      <a class="play-cta" href="#inventory">▶ Play a game</a>
-    </div>
-    <div class="cargo" aria-hidden="true">
-      <div class="crate crate-a"><span class="crate-icon">↗</span><span>PLAYABLE SLOP<small>GAMES / HANDLE WITH CURIOSITY</small></span></div>
-      <div class="crate crate-b"><span class="crate-icon">▧</span><span>LOOSE PARTS<small>MODELS · TEXTURES · SOUNDS</small></span></div>
-      <div class="crate crate-c"><span class="crate-icon">{ }</span><span>GOOD MECHANICS<small>REUSABLE LOGIC / SOME ASSEMBLY REQUIRED</small></span></div>
-      <div class="shipping-stamp">INSPECTED BY<br>ABSOLUTELY NOBODY</div>
-    </div>
+  <section id="arcade" class="arcade" aria-label="Games"></section>
+  <section id="builders-intro" class="builders-intro" hidden aria-labelledby="builders-title">
+    <h1 id="builders-title">Parts for building games</h1>
+    <p>Every game here is made from shared parts: models, textures, sounds, game logic and agent skills. Browse what's in stock, see what gets reused most, and let your agent build something new from them.</p>
+    <details class="loading-dock" id="loading-dock">
+      <summary><span class="dock-heading"><span>Connect your agent</span></span><span class="dock-action">Show how</span></summary>
+      <div class="dock-content">
+        <p class="lede"><a href="./skills/warehouse-getting-started/SKILL.md">Getting started with publishing</a>: the agent skill for HTML games, remixes, and Unity Web exports.</p>
+        <div class="install"><code id="install"></code><button id="copy">Copy</button></div>
+        <p class="lede">Paste this into a terminal to connect Claude Code, then ask it to remix a game or build with the parts here. To publish back to the warehouse, <a id="connect" href="https://fangorn.network/#/connect">connect once</a> with email sign-in. Your work stays signed by your wallet; the parts it uses keep their credit.</p>
+      </div>
+    </details>
   </section>
-  <div class="hazard" aria-hidden="true"></div>
-  <details class="loading-dock" id="loading-dock">
-    <summary><span class="dock-heading"><b>LOADING DOCK 01</b><span>Your agent has a forklift. Give it the keys.</span></span><span class="dock-action">Get connected</span></summary>
-    <div class="dock-content">
-      <p class="lede"><a href="./skills/warehouse-getting-started/SKILL.md">Getting started with publishing</a> · Agent skill for HTML games, remixes, and Unity Web exports.</p>
-      <div class="install"><code id="install"></code><button id="copy">Copy</button></div>
-      <p class="lede">Paste this into a terminal to connect Claude Code, then ask it to remix a game or build with the parts here. To publish back to the warehouse, <a id="connect" href="https://fangorn.network/#/connect">connect once</a> with email sign-in. Your work stays signed by your wallet; the parts it uses keep their credit.</p>
-    </div>
-  </details>
   <section id="publishers" class="publisher-directory" hidden aria-labelledby="publishers-title">
     <header class="directory-heading">
       <h1 id="publishers-title">Publishers</h1>
@@ -107,35 +102,52 @@ svg [data-k].lit{stroke:#fff;stroke-width:2.5}
       <span id="inventory-range" role="status"></span><button id="inventory-prev" type="button">Previous</button><button id="inventory-next" type="button">Next</button>
     </div>
   </section>
-    <section id="play-next" class="play-next" aria-labelledby="play-next-title" hidden>
-      <h3 id="play-next-title">Play next</h3>
-      <div id="play-next-list"></div>
-    </section>
   <footer class="footer"><span><strong>Internet slop warehouse</strong> / built from shared parts / made by <a href="https://fangorn.network">Fangorn</a></span><span>One person's slop is another person's game. · <a href="./privacy.html">Privacy</a></span></footer>
 </main>
+<div id="screen-wait" class="screen-wait" hidden>
+  <p class="screen-eyebrow">Internet slop warehouse · TV</p>
+  <p class="screen-label">Cast code</p>
+  <p id="screen-code" class="screen-code">—</p>
+  <p class="screen-how">On your phone, open a game on <strong class="cast-tv-host"></strong>, tap <strong>Cast to TV</strong> and enter this code.</p>
+  <p id="screen-status" class="screen-status" role="status"></p>
+</div>
 <dialog id="player" aria-labelledby="title">
  <div id="player-shell">
   <div class="bar">
+    <button id="close" class="bar-icon" autofocus aria-label="Close game" title="Close (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
     <div class="player-heading"><strong id="title"></strong><span class="meta" id="by"></span></div>
     <div class="player-actions">
-      <button id="up" class="vote" data-v="1" aria-pressed="false" title="Like this">▲ <span>0</span></button>
-      <button id="down" class="vote" data-v="-1" aria-pressed="false" title="Dislike this">▼ <span>0</span></button>
-      <button id="share" title="Copy a link to this part">Copy link</button>
-      <button id="next-game" hidden>Play next</button>
-      <button id="restart" hidden title="Start this game again">Restart</button>
-      <button id="expand" hidden aria-pressed="false" title="Fill the browser window">Expand</button>
-      <button id="fullscreen" hidden aria-pressed="false" title="Enter fullscreen">Fullscreen</button>
-      <button id="close" autofocus>Close</button>
+      <span class="bar-votes" id="bar-votes"><button id="up" class="vote" data-v="1" aria-pressed="false" title="Like this">▲ <span>0</span></button><button id="down" class="vote" data-v="-1" aria-pressed="false" title="Dislike this">▼ <span>0</span></button></span>
+      <button id="player-save" class="bar-icon save" hidden aria-pressed="false" aria-label="Save game" title="Save"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2Z"/></svg></button>
+      <button id="fullscreen" class="bar-icon" hidden aria-pressed="false" title="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fs-enter" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="fs-exit" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg><span class="label">Fullscreen</span></button>
+      <button id="player-more" class="bar-icon" aria-haspopup="true" aria-expanded="false" aria-controls="player-menu" title="More"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span class="label">More</span></button>
+      <div id="player-menu" class="player-menu" hidden>
+        <div id="menu-votes" class="menu-votes"></div>
+        <button id="restart" hidden>Restart</button>
+        <button id="next-game" hidden>Play next</button>
+        <button id="cast" hidden>Cast to TV</button>
+        <button id="expand" hidden aria-pressed="false">Expand</button>
+        <button id="share">Copy link</button>
+        <button id="show-credits" hidden>Parts &amp; credits</button>
+      </div>
     </div>
   </div>
-  <p class="player-hint" id="player-hint" hidden>Click the game for keyboard controls. Fullscreen keeps these controls within reach.</p>
   <p class="player-hint" id="player-message" role="status" hidden></p>
   <p class="player-hint" id="share-status" role="status" hidden></p>
   <input id="share-link" aria-label="Link to this part" readonly hidden>
   <!-- The game is someone else's HTML: an opaque origin, scripts only. It can't reach this page, its storage or cookies. -->
   <iframe id="frame" sandbox="allow-scripts allow-pointer-lock" allow="fullscreen; clipboard-write" allowfullscreen title="game"></iframe>
   <div id="view" hidden></div>
-  <details class="credits" id="credits"><summary>Parts &amp; credits</summary><div class="lineage" id="lineage"></div><div class="lineage" id="game-links"></div></details>
+  <section id="cast-panel" class="cast-panel" aria-labelledby="cast-heading" hidden>
+    <h3 id="cast-heading">Play on a TV</h3>
+    <p id="cast-present-row" hidden><button id="cast-present" type="button">Choose a TV</button> <span class="cast-note">Chromecast and other cast screens</span></p>
+    <p>Or open <strong class="cast-tv-url"></strong> in the TV's browser, then type the code it shows:</p>
+    <form id="cast-join" class="cast-join"><input id="cast-code" aria-label="Code shown on the TV" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="7" placeholder="BCDFG" inputmode="text"><button type="submit">Connect</button></form>
+    <p class="cast-note" id="cast-status" role="status"></p>
+    <p><button id="cast-cancel" type="button" class="cast-secondary">Back to the game</button></p>
+  </section>
+  <section id="pad-shell" class="pad-shell" aria-label="Controller" hidden><div id="pad" class="pad"></div></section>
+  <details class="credits" id="credits" hidden><summary>Parts &amp; credits</summary><div class="lineage" id="lineage"></div><div class="lineage" id="game-links"></div></details>
  </div>
 </dialog>
 <script type="module">
@@ -152,6 +164,9 @@ import { resolveDependencies } from "./dependencies.js";
 import { gameDocument, gameLinks, resolveGameLink } from "./game-runtime.js";
 import { gameSaves } from "./game-saves.js";
 import { gameHistory, playNext } from "./game-discovery.js";
+import { renderArcade } from "./arcade.js";
+import { searchGames } from "./search.js";
+import { PAD_MESSAGE, canPresent, castSocket, enterFullscreen, exitFullscreen, inputRelay, installPad, mountController, newCode, normalizeCode, parseLayout, presentScreen } from "./cast.js";
 
 const saves = gameSaves();
 
@@ -207,16 +222,23 @@ function pageOf(items, requestedPage, prefix, noun) {
     return { page, start, rows: items.slice(start, end) };
 }
 
+// Which page this is: the games (arcade, the default), the builders' shelves, the publisher directory, or one publisher.
+const buildersPage = () => location.hash === "#builders" && !publisher && !directory;
+const arcadePage = () => !publisher && !directory && !buildersPage();
 function renderPublishers() {
     $("storefront").hidden = !publisher;
     $("publishers").hidden = !directory;
-    $("inventory").hidden = directory;
-    for (const section of document.querySelectorAll(".hero, .hazard, .loading-dock")) section.hidden = Boolean(publisher) || directory;
+    $("arcade").hidden = !arcadePage();
+    $("builders-intro").hidden = !buildersPage();
+    $("inventory").hidden = directory || arcadePage();
+    document.querySelector(".top-search").hidden = !arcadePage();
+    $("nav-saved").setAttribute("aria-current", String(arcadePage() && arcade.view === "saved"));
+    $("nav-builders").setAttribute("aria-current", String(buildersPage()));
+    $("browse-publishers").setAttribute("aria-current", String(directory || Boolean(publisher)));
+    const home = new URL(storefrontURL(null));
+    home.hash = "";
+    for (const [id, hash] of [["nav-saved", "saved"], ["nav-builders", "builders"]]) { home.hash = hash; $(id).href = home.href; }
     $("browse-publishers").href = storefrontURL(null);
-    const gamesURL = new URL(storefrontURL(null));
-    gamesURL.hash = "inventory";
-    $("browse-games").href = gamesURL.href;
-    $("loading-dock-link").hidden = Boolean(publisher) || directory;
     if (publisher) {
         $("all-publishers").href = storefrontURL(null);
         $("explorer-link").href = explorerURL(publisher);
@@ -302,12 +324,13 @@ for (const b of document.querySelectorAll(".vote")) b.onclick = () => {
     if (currentPart) vote(currentPart, myVote(currentPart) === v ? 0 : v); // pressing it again takes it back
 };
 const by = (r) => short(r.publisher.toLowerCase());
+// A mirror is someone else's work: credit its author first, and the publisher only as who brought it in.
+const credit = (r) => r.payload.origin && r.payload.author ? `${r.payload.author} · via ${by(r)}` : by(r);
 $("install").textContent = `claude mcp add --transport http internet-slop-warehouse ${api.base}/mcp`;
 api.manifest().then((m) => {
     $("install").textContent = `claude mcp add --transport http internet-slop-warehouse ${m.mcp}`;
     if (m.connect) $("connect").href = m.connect; // the grant names the API's origin, not this page's
 }).catch(() => {});
-document.querySelector('a[href="#loading-dock"]').onclick = () => { $("loading-dock").open = true; };
 $("copy").onclick = async () => {
     try { await navigator.clipboard.writeText($("install").textContent); $("copy").textContent = "Copied ✓"; }
     catch { getSelection()?.selectAllChildren($("install")); $("copy").textContent = "Select & copy"; }
@@ -353,7 +376,9 @@ function renderCategories() {
 
 function rank(q) {
     const games = kind === "reused" ? reused()
-        : browsing().filter((r) => r.type === kind && (category === "all" || categoriesFor(r).includes(category)));
+        : browsing().filter((r) => r.type === kind && (category === "all" || categoriesFor(r).includes(category))
+            // a skill folder's files belong to the skill's card; they show up only when searched for
+            && (q.trim() || !r.payload.tags?.includes("skill-file")));
     if (kind === "game") {
         const sort = $("game-sort").value;
         if (sort === "unplayed") {
@@ -426,28 +451,13 @@ function stockGlyph(r) {
         : '<path d="M19 28h62l13 43-8 9H70L59 66H41L30 80H14l-8-9Z" fill="currentColor" opacity=".18" stroke="currentColor" stroke-width="3"/><path d="M24 42v21m-10-10h21" stroke="currentColor" stroke-width="5"/><circle cx="72" cy="45" r="5" fill="currentColor"/><circle cx="82" cy="58" r="5" fill="currentColor"/>';
     return `<svg viewBox="0 0 100 100" aria-hidden="true">${shapes}</svg>`;
 }
-function renderPlayNext() {
-    const show = !publisher && kind === "game" && category === "all" && !$("q").value.trim();
-    const picks = show ? playNext(view.records.filter(row => row.type === "game"), discoveryHistory, tally) : [];
-    $("play-next").hidden = picks.length === 0;
-    $("play-next-list").replaceChildren(...picks.map(({ game, reason }) => {
-        const button = document.createElement("button");
-        const title = document.createElement("strong");
-        const details = document.createElement("span");
-        title.textContent = game.payload.title;
-        details.textContent = reason;
-        button.append(title, details);
-        button.onclick = () => play(game);
-        return button;
-    }));
-}
 $("game-sort").onchange = () => { inventoryPage = 0; render(); };
 function render() {
-    if (directory) return;
+    drawArcade();
+    if (directory || arcadePage()) return;
     delete document.body.dataset.tracing; // whatever was traced is about to be replaced
     renderCategories();
     $("game-sort-label").hidden = kind !== "game";
-    renderPlayNext();
     const top = kind === "game" && $("game-sort").value === "top";
     $("vote-status").hidden = !top || voteStatus === "ready";
     $("vote-status").textContent = voteStatus === "loading"
@@ -469,15 +479,14 @@ function render() {
         const hash = [...r.id].reduce((n, c) => n + c.charCodeAt(0), 0);
         b.style.setProperty("--stock-color", palette[hash % palette.length]);
         b.querySelector(".stock-number").textContent = `STOCK / ${number}`;
-        const runtime = r.payload.runtime === "unity-web" ? "Unity Web" : "Browser game";
-        b.querySelector(".stock-type").textContent = r.type === "game" ? runtime : LABELS[r.type]?.[0] ?? "Raw material";
+        b.querySelector(".stock-type").textContent = r.type === "game" ? "Browser game" : LABELS[r.type]?.[0] ?? "Raw material";
         b.querySelector(".preview-label").textContent = LABELS[r.type]?.[1] ?? r.payload.mime?.split("/")[1]?.toUpperCase() ?? "ASSET";
         b.querySelector(".preview-code").textContent = `SW—${number}`;
         b.querySelector("h2").textContent = r.payload.title;
         b.querySelector(".d").textContent = r.payload.description;
         b.querySelector(".tags").textContent = r.payload.tags.slice(0, 5).map(t => "#" + t).join(" ");
         const carriedBy = G.hosts.get(key(r))?.size;
-        b.querySelector(".meta").textContent = by(r) + (r.payload.parent ? " · remix" : "") + (carriedBy ? ` · in ${carriedBy} game${carriedBy === 1 ? "" : "s"}` : "")
+        b.querySelector(".meta").textContent = credit(r) + (r.payload.parent ? " · remix" : "") + (carriedBy ? ` · in ${carriedBy} game${carriedBy === 1 ? "" : "s"}` : "")
             + (votes.tally[vkey(r)] ? ` · ▲${tally(r)[0]} ▼${tally(r)[1]}` : "");
         if (r.type === "game") specimens.observe(b), b.game = r; // not b.part: Element.part is the built-in ::part token list
         if (r.payload.mime === "model/gltf-binary") { const g = r.payload.measured?.glb ?? weighed.get(r.cid); if (g) showWeight(b, r, g); else b.model = r, weigher.observe(b); }
@@ -632,7 +641,8 @@ function showFrame(html, focus = false, dependencies = null) {
         : currentPart;
     const storage = focus && saveRecord?.type === "game" ? saves.connect(frame, api.base, saveRecord, escapeScript) : "";
     const slots = dependencies ? `window.WAREHOUSE_PARTS=${escapeScript(dependencies)};` : "";
-    const here = `<script>window.WAREHOUSE_URL=${escapeScript(location.href)};${storage}${slots}<\/script>`;
+    const pad = screen && focus ? `(${installPad})(${escapeScript(PAD_MESSAGE)});` : "";
+    const here = `<script>window.WAREHOUSE_URL=${escapeScript(location.href)};${storage}${slots}${pad}<\/script>`;
     frame.srcdoc = /<head(\s[^>]*)?>/i.test(html) ? html.replace(/<head(\s[^>]*)?>/i, (m) => m + here) : here + html;
     if (focus) frame.addEventListener("load", () => { if ($("player").open && currentPart?.type === "game") frame.focus(); }, { once: true });
     $("frame").replaceWith(frame);
@@ -659,14 +669,28 @@ async function play(r, link = null) {
     author.href = storefrontURL(r.publisher);
     author.textContent = by(r);
     if (r.linkedSnapshot) $("by").textContent = "Linked snapshot";
-    else $("by").replaceChildren("by ", author);
+    else if (r.payload.origin && r.payload.author) {
+        // Records can be written without part.js, so only link a repo that is plainly an https URL.
+        const upstream = document.createElement(/^https:\/\/[^\s"<>]+$/.test(r.payload.origin.repo ?? "") ? "a" : "span");
+        if (upstream.tagName === "A") { upstream.href = r.payload.origin.repo; upstream.target = "_blank"; upstream.rel = "noopener"; }
+        upstream.textContent = r.payload.author;
+        $("by").replaceChildren("by ", upstream, ` · ${r.payload.license ?? "licence unlisted"} · mirrored by `, author);
+    } else $("by").replaceChildren("by ", author);
     $("up").hidden = $("down").hidden = Boolean(r.linkedSnapshot);
     showVotes();
     if (!$("player").open) $("player").showModal(); // open now: the source can take a moment to come from storage
     const url = fileURL(view.gateway, r), game = r.type === "game";
     document.body.classList.add("player-open");
     $("player").classList.toggle("playing", game);
-    for (const id of ["restart", "expand", "fullscreen", "player-hint"]) $(id).hidden = !game;
+    for (const id of ["restart", "expand", "fullscreen"]) $(id).hidden = !game;
+    $("player-save").hidden = !game || Boolean(r.linkedSnapshot);
+    syncPlayerSave();
+    $("credits").hidden = true;
+    closePlayerMenu();
+    $("cast").hidden = !game || Boolean(screen) || Boolean(r.linkedSnapshot);
+    // While casting, picking another game (Play next, a credit link) sends it to the TV instead.
+    const casting = Boolean(castLink) && game && !r.linkedSnapshot;
+    if (!casting) leaveCast();
     $("restart").disabled = true;
     $("next-game").hidden = true;
     $("frame").title = r.payload.title;
@@ -676,17 +700,24 @@ async function play(r, link = null) {
         setImmersive(false); setExpanded(false);
     }
     $("frame").hidden = !game; $("view").hidden = game;
-    if (game) {
+    if (casting) {
+        castView("pad");
+        castLink.send({ t: "play", part: key(r) });
+        padStatus("Starting on the TV…");
+        $("restart").disabled = false;
+        $("next-game").hidden = !nextGame();
+    } else if (game) {
         showFrame(`<body style="margin:0;display:grid;place-items:center;height:100vh;background:#000;color:#888;font:14px system-ui">loading…</body>`);
         try {
             const response = await fetch(url);
             if (!response.ok) throw new Error("Game download failed");
-            const html = gameDocument(await response.json(), view.gateway);
+            const html = gameDocument(await response.json());
             if (request !== playerRequest || !$("player").open) return;
             const dependencies = await resolveDependencies(r.payload.modelSlots, view.records, view.gateway);
             if (request !== playerRequest || !$("player").open) return;
             gameDependencies = dependencies;
             gameHTML = html; showFrame(html, true, gameDependencies);
+            if (screen) screen.playing(r, html);
             if (!r.linkedSnapshot) historyOfGames.played(r);
             render();
             $("next-game").hidden = !nextGame();
@@ -741,12 +772,12 @@ async function play(r, link = null) {
         row.append(button, link.mode === "follow" ? " · Latest game version" : " · Pinned game version");
         return row;
     }));
-    $("credits").hidden = !links.length && !portals.length;
+    $("show-credits").hidden = !links.length && !portals.length;
 }
 function setImmersive(active) {
     $("player-shell").classList.toggle("is-immersive", active);
     const native = !!document.fullscreenElement;
-    $("fullscreen").textContent = active ? (native ? "Exit fullscreen" : "Exit full window") : "Fullscreen";
+    $("fullscreen").querySelector(".label").textContent = active ? (native ? "Exit fullscreen" : "Exit full window") : "Fullscreen";
     $("fullscreen").title = active ? "Restore player controls" : "Fill the screen with the game";
     $("fullscreen").setAttribute("aria-pressed", String(active));
     $("player-message").hidden = true;
@@ -787,7 +818,8 @@ $("next-game").onclick = () => {
     if (game) play(game);
 };
 $("restart").onclick = () => {
-    if (gameHTML) { showFrame(gameHTML, true, gameDependencies); }
+    if (castLink) castLink.send({ t: "restart" });
+    else if (gameHTML) { showFrame(gameHTML, true, gameDependencies); }
     else if (currentPart) play(currentPart, activeLink);
 };
 $("close").onclick = () => { setPartURL(null); $("player").close(); };
@@ -796,8 +828,289 @@ $("player").addEventListener("close", () => {
     ++playerRequest; currentPart = null; gameHTML = null; gameDependencies = null; activeLink = null;
     showFrame(""); $("view").replaceChildren();
     document.body.classList.remove("player-open"); setImmersive(false); setExpanded(false);
+    leaveCast(); screen?.idle();
+    drawArcade();
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
 });
+// --- Games (the arcade) -------------------------------------------------------------------------
+// What the arcade shows: home rows, all games (with a genre and sort), saved, or search results.
+let thumbs = {}, arcadeSemantic = null, arcadeParts = 0;
+const arcade = { view: "home", category: "all", sort: "top", query: "" };
+function readArcadeHash() {
+    const [view, category] = location.hash.slice(1).split(":");
+    arcade.view = ["saved", "all"].includes(view) ? view : "home";
+    if (arcade.view === "all") arcade.category = category || "all";
+}
+readArcadeHash();
+if (buildersPage()) {
+    kind = "reused";
+    for (const b of document.querySelectorAll(".kinds button")) b.setAttribute("aria-pressed", String(b.dataset.kind === kind));
+}
+fetch("./thumbs/index.json").then(res => res.ok ? res.json() : {}).then(index => { thumbs = index ?? {}; drawArcade(); }).catch(() => {});
+function drawArcade() {
+    if (!arcadePage() || !view.records.length) return;
+    const games = view.records.filter(r => r.type === "game");
+    // Keep each row where it was scrolled to when the arcade redraws (votes arriving, a game closing).
+    const scrolled = new Map([...$("arcade").querySelectorAll(".shelf")].map(shelf =>
+        [shelf.querySelector("h2").textContent, shelf.querySelector(".shelf-track").scrollLeft]));
+    renderArcade($("arcade"), {
+        games, thumbs, gateway: view.gateway, history: historyOfGames, tally,
+        picks: playNext(games, discoveryHistory, tally, 12),
+        view: arcade.view, category: arcade.category, sort: arcade.sort, query: arcade.query,
+        semanticIds: arcadeSemantic?.q === arcade.query ? arcadeSemantic.ids : null,
+        partsFound: arcade.query.trim() ? arcadeParts : 0,
+        linkTo: game => partURL(game, null).href,
+        buildersLink: () => "#builders",
+        onPlay: game => play(game),
+        onSave: (game, saved) => historyOfGames.save(game, saved),
+        onNavigate({ view: next, category: nextCategory, sort, clear }) {
+            if (clear || arcade.query) { arcade.query = ""; $("game-q").value = ""; }
+            if (sort) arcade.sort = sort;
+            if (nextCategory) arcade.category = nextCategory;
+            const hash = next === "home" ? "" : next === "all" ? `#all${arcade.category !== "all" ? ":" + arcade.category : ""}` : `#${next}`;
+            const url = new URL(location.href);
+            url.hash = hash;
+            if (url.href !== location.href) history.pushState(null, "", url);
+            readArcadeHash();
+            renderPublishers();
+            drawArcade();
+            scrollTo({ top: 0 });
+        },
+    });
+    for (const shelf of $("arcade").querySelectorAll(".shelf")) {
+        const left = scrolled.get(shelf.querySelector("h2").textContent);
+        if (left) shelf.querySelector(".shelf-track").scrollLeft = left;
+    }
+}
+let arcadeTyping;
+$("game-q").addEventListener("input", () => {
+    arcade.query = $("game-q").value;
+    drawArcade();
+    clearTimeout(arcadeTyping);
+    const q = arcade.query.trim();
+    if (!q) return;
+    arcadeTyping = setTimeout(async () => {
+        arcadeParts = searchGames(view.records.filter(r => r.type !== "game" && !r.payload.tags?.includes("skill-file")), q).length;
+        drawArcade();
+        try {
+            const ids = (await api.search(q, { k: 12, type: "game" })).filter(r => (r.score ?? 1) > 0.3).map(key);
+            arcadeSemantic = { q: arcade.query, ids };
+            if (arcade.query === q || arcade.query.trim() === q) drawArcade();
+        } catch { /* words alone */ }
+    }, 300);
+});
+// "/" jumps to search, as on most sites with one.
+document.addEventListener("keydown", event => {
+    if (event.key !== "/" || event.target.closest?.("input, textarea, select, [contenteditable]") || $("player").open || !arcadePage()) return;
+    event.preventDefault();
+    $("game-q").focus();
+});
+window.addEventListener("hashchange", () => {
+    readArcadeHash();
+    if (buildersPage()) {
+        // The builders' shelves open on what games reuse most; a search carried over from the games keeps going.
+        if (kind === "game") document.querySelector('.kinds button[data-kind="reused"]').click();
+        if (arcade.query.trim()) { $("q").value = arcade.query; $("q").oninput(); }
+    }
+    renderPublishers();
+    render();
+    scrollTo({ top: 0 });
+});
+
+// The player's own controls: save, and a menu for everything used less often.
+function syncPlayerSave() {
+    const saved = Boolean(currentPart && historyOfGames.entry(currentPart).saved);
+    $("player-save").setAttribute("aria-pressed", String(saved));
+    $("player-save").setAttribute("aria-label", saved ? "Remove from saved" : "Save game");
+    $("player-save").title = saved ? "Saved" : "Save";
+}
+$("player-save").onclick = () => {
+    if (!currentPart) return;
+    historyOfGames.save(currentPart, !historyOfGames.entry(currentPart).saved);
+    syncPlayerSave();
+};
+function closePlayerMenu() {
+    $("player-menu").hidden = true;
+    $("player-more").setAttribute("aria-expanded", "false");
+}
+$("player-more").onclick = event => {
+    event.stopPropagation();
+    const open = $("player-menu").hidden;
+    $("player-menu").hidden = !open;
+    $("player-more").setAttribute("aria-expanded", String(open));
+    if (open) $("player-menu").querySelector("button:not([hidden])")?.focus();
+};
+$("player-menu").addEventListener("click", event => {
+    if (event.target.closest("button") && !event.target.closest(".vote")) closePlayerMenu();
+});
+$("player-menu").addEventListener("keydown", event => {
+    if (event.key === "Escape") { event.preventDefault(); event.stopPropagation(); closePlayerMenu(); $("player-more").focus(); }
+});
+$("player").addEventListener("pointerdown", event => {
+    if (!$("player-menu").hidden && !event.target.closest("#player-menu, #player-more")) closePlayerMenu();
+});
+$("show-credits").onclick = () => {
+    $("credits").hidden = false;
+    $("credits").open = true;
+    $("credits").scrollIntoView({ block: "nearest" });
+};
+// Likes sit in the bar where there's room, and in the menu on a phone.
+const narrow = matchMedia("(max-width: 650px)");
+const placeVotes = () => (narrow.matches ? $("menu-votes") : $("bar-votes")).append($("up"), $("down"));
+narrow.addEventListener("change", placeVotes);
+placeVotes();
+
+// --- Cast to TV ---------------------------------------------------------------------------------
+// The phone picks a game and becomes its controller; the TV (this page with ?screen=CODE) plays it.
+// The TV only plays games already in its own view: the phone names a part, never sends HTML.
+for (const node of document.querySelectorAll(".cast-tv-url")) node.textContent = `${location.host}/tv`;
+for (const node of document.querySelectorAll(".cast-tv-host")) node.textContent = location.host;
+let castLink = null, controller = null;
+const padStatus = text => controller?.setStatus(text);
+function castView(mode) {
+    // mode: null (playing here), "panel" (choosing a TV), "pad" (controlling the TV)
+    $("cast-panel").hidden = mode !== "panel";
+    $("pad-shell").hidden = mode !== "pad";
+    $("player").classList.toggle("casting", mode === "pad");
+    if (currentPart?.type === "game") $("frame").hidden = mode !== null;
+}
+function leaveCast() {
+    if (controller && document.fullscreenElement === $("pad-shell")) exitFullscreen();
+    controller?.destroy(); controller = null;
+    castLink?.send({ t: "stop" }); castLink?.close(); castLink = null;
+    castView(null);
+}
+$("cast").onclick = () => {
+    if (!$("pad-shell").hidden) return;
+    $("cast-status").textContent = "";
+    $("cast-present-row").hidden = !canPresent();
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    setImmersive(false); setExpanded(false);
+    castView("panel");
+    $("cast-code").focus();
+};
+$("cast-cancel").onclick = () => castView(null);
+$("cast-join").onsubmit = event => {
+    event.preventDefault();
+    const code = normalizeCode($("cast-code").value);
+    if (!code) { $("cast-status").textContent = "Codes are five letters, like BCDFG."; return; }
+    joinScreen(code);
+};
+$("cast-present").onclick = async () => {
+    const code = newCode();
+    try {
+        await presentScreen(code);
+        joinScreen(code);
+    } catch (error) {
+        $("cast-status").textContent = error?.name === "NotAllowedError" || error?.name === "AbortError"
+            ? "No TV chosen." : "Couldn't reach a cast screen. Use the code instead.";
+    }
+};
+function joinScreen(code) {
+    if (!currentPart) return;
+    enterFullscreen($("pad-shell")); // still inside the tap that connected, which fullscreen needs
+    showFrame(""); // stop the game here: it moves to the TV
+    $("restart").disabled = false;
+    castView("pad");
+    let sent = false;
+    castLink = castSocket(code, "pad", {
+        onStatus(status) {
+            if (status === "reconnecting") padStatus("Reconnecting…");
+        },
+        onMessage(message) {
+            if (message.t === "screen") {
+                if (!message.on) { padStatus(`Waiting for the TV (${code})…`); return; }
+                if (!sent && currentPart) { castLink.send({ t: "play", part: key(currentPart) }); sent = true; }
+                padStatus(`Starting on the TV…`);
+            } else if (message.t === "playing" && currentPart && message.part === key(currentPart)) {
+                padStatus(`On the TV · ${currentPart.payload.title}`);
+                historyOfGames.played(currentPart);
+                controller?.setLayout(message.layout ?? undefined);
+            } else if (message.t === "missing") {
+                padStatus("The TV doesn't have this game yet. Try again in a minute.");
+                sent = false;
+            }
+        },
+    });
+    controller = mountController($("pad"), message => castLink?.send(message), {
+        actions: [
+            { label: "Restart on TV", run: () => castLink?.send({ t: "restart" }) },
+            { label: "Play next on TV", run: () => { const game = nextGame(); if (game) play(game); } },
+            { label: "Stop casting", run: stopCasting },
+        ],
+    });
+    padStatus(`Connecting to ${code}…`);
+}
+function stopCasting() {
+    leaveCast();
+    if (currentPart) play(currentPart, activeLink);
+}
+
+// The TV side. /tv lands here with ?screen and no code, and gets one.
+const screen = (() => {
+    const params = new URLSearchParams(location.search);
+    if (!params.has("screen")) return null;
+    let code = normalizeCode(params.get("screen"));
+    if (!code) {
+        code = newCode();
+        const url = new URL(location.href);
+        url.searchParams.set("screen", code);
+        history.replaceState(null, "", url);
+    }
+    document.body.classList.add("screen-mode");
+    $("screen-code").textContent = code;
+    $("screen-wait").hidden = false;
+    let wanted = null, current = null, layout = null;
+    const post = data => $("frame").contentWindow?.postMessage({ type: PAD_MESSAGE, ...data }, "*");
+    const relay = inputRelay(post);
+    const link = castSocket(code, "screen", {
+        onStatus(status) {
+            if (status === "replaced") $("screen-status").textContent = "This code is now showing on another screen.";
+            else if (status === "reconnecting") $("screen-status").textContent = "Reconnecting…";
+            else if (status === "open") $("screen-status").textContent = "";
+        },
+        onMessage(message) {
+            if (message.t === "pads") {
+                const slots = Array.isArray(message.slots) ? message.slots : [];
+                relay.keep(slots);
+                if (!$("player").open) $("screen-status").textContent = slots.length ? "Phone connected. Starting…" : "";
+            } else if (message.t === "play" && typeof message.part === "string") {
+                wanted = message.part;
+                start();
+            } else if (message.t === "restart") {
+                relay.releaseAll();
+                if ($("player").open && gameHTML) showFrame(gameHTML, true, gameDependencies);
+            } else if (message.t === "stop") {
+                wanted = null;
+                relay.releaseAll();
+                if ($("player").open) { setPartURL(null); $("player").close(); }
+            } else if ($("player").open) relay.handle(message);
+        },
+    });
+    function start() {
+        if (!wanted) return;
+        const r = view.records.find(row => row.type === "game" && key(row) === wanted);
+        if (!r) {
+            // The view may still be loading; load() calls start again when it arrives.
+            if (view.records.length) link.send({ t: "missing", part: wanted });
+            return;
+        }
+        if (current === r && $("player").open) { link.send({ t: "playing", part: wanted, title: r.payload.title, layout }); return; }
+        relay.releaseAll();
+        play(r);
+        setExpanded(true); setImmersive(true);
+    }
+    return {
+        start,
+        playing(r, html) {
+            current = r;
+            layout = parseLayout(html);
+            link.send({ t: "playing", part: key(r), title: r.payload.title, layout });
+        },
+        idle() { current = null; relay.releaseAll(); $("screen-status").textContent = ""; },
+    };
+})();
+
 // Safari's visual viewport follows browser chrome, rotation and the on-screen keyboard.
 function syncPlayerViewport() {
     const viewport = window.visualViewport;
@@ -848,9 +1161,10 @@ async function load() {
         const next = await api.view();
         if (next.root != null && next.root === view.root) return;
         view = next; indexPublishers(view.records); G = graph(view); renderPublishers(); render();
-        $("status").textContent = `${view.records.length} parts in stock`;
+        $("status").textContent = "";
         followPartURL();
-    } catch (e) { $("status").textContent = `couldn't read the view: ${e.message}`; }
+        screen?.start();
+    } catch (e) { console.error(e); $("status").textContent = `couldn't read the view: ${e.message}`; }
 }
 renderPublishers(); loadPublisher(); load(); setInterval(load, 10000);
 </script>

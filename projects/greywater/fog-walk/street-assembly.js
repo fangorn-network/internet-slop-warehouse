@@ -17,7 +17,8 @@ export function assembleSignals(parts, kit, ground) {
     const aim=Math.atan2(mast.from[0]-hx,mast.from[1]-hz);
     const floor=ground(x,z);
     setFixture(parts,kit.mast,x,floor,z,yaw);
-    setFixture(parts,kit.arm,x,floor+5.49,z,yaw,length,1,1);
+    // The Blender arm is authored 11 m long (build-street-kit.py ARM); stretch it to the surveyed reach.
+    setFixture(parts,kit.arm,x,floor+5.49,z,yaw,length/11,1,1);
     setFixture(parts,kit.head,hx,floor+5.06,hz,aim);
     setFixture(parts,kit.head,x+dx/length*.19,floor+3.10,z+dz/length*.19,aim,0.78,0.78,0.78);
     anchors.push({x,z,radius:0.33});

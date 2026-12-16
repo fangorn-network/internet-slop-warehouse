@@ -1,0 +1,56 @@
+[
+  {
+    "file": "strata-cliff.js",
+    "type": "logic",
+    "id": "strata-cliff",
+    "kind": "effect",
+    "title": "Strata cliff: a cliff face grown from geology and erosion",
+    "description": "Stop hand-dressing cliffs. Stacks rock beds of different hardness (sandstone, limestone, red beds over siltstone and shale, hard caprock on top), tilts and warps them, and cuts each bed into blocks along Voronoi joints that follow the bedding. An erosion sim then wears the soft beds back into notches until the hard blocks above are undercut past what their rock can cantilever, and they fall: each rockfall retreats the block by a slab and piles its rock as talus at the foot, rolling outward off piles it can't top. Edges round off as blocks weather; fresh scars stay sharp and pale; desert-varnish streaks run down old faces. attach() builds a vertex-coloured face mesh with a soil cap and an instanced talus pile whose new rocks tumble down, with erode(steps), knock(worldPoint) for player-made rockfalls, onFall events for sound and shake, and regenerate(). The core (generate, erode, knock, surface) is pure data and deterministic per seed. Original code dedicated to CC0.",
+    "tags": ["procedural", "procgen", "terrain", "cliff", "rock", "geology", "strata", "erosion", "simulation", "rockfall", "talus", "canyon", "environment", "destructible", "seeded", "deterministic", "three.js", "cc0"],
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": { "method": "hand", "ai": "code", "tool": "Claude Code" },
+    "exports": [
+      { "name": "attach", "signature": "attach(parent, opts) → { group, mesh, talus, state, erode(steps), knock(point), regenerate(opts), update(dt), refresh(), dispose() }", "does": "builds the cliff (facing +z, foot at y=0, centred on x=0), pre-erodes it and animates new rockfalls" },
+      { "name": "generate", "signature": "generate(opts) → state", "does": "beds, joints and blocks for a seed; pure data" },
+      { "name": "erode", "signature": "erode(state, steps, onFall) → events", "does": "weathers every block by its softness and drops the undercut ones" },
+      { "name": "knock", "signature": "knock(state, x, y, onFall) → event | null", "does": "drops the block at face point (x, y)" },
+      { "name": "fall", "signature": "fall(state, block, onFall) → event", "does": "one rockfall: retreat the block a slab, pile its rock at the foot" },
+      { "name": "blockAt", "signature": "blockAt(state, x, y) → block | null", "does": "the block at a face point" },
+      { "name": "surface", "signature": "surface(state, { positions, colors, cap, soil }) → { positions, colors }", "does": "face and cap vertices with weathered colours, into flat arrays" },
+      { "name": "indices", "signature": "indices(nx, ny) → Uint32Array", "does": "triangles for surface()" },
+      { "name": "stack", "signature": "stack(height, rand, rocks) → beds", "does": "an alternating hard/soft bed sequence capped with hard rock" },
+      { "name": "ROCKS", "signature": "{ [name]: { hardness, color, joint, thick } }", "does": "the rock types; pass your own as rocks" },
+      { "name": "rng", "signature": "rng(seed) → random()", "does": "seeded PRNG" },
+      { "name": "noise2", "signature": "noise2(x, y, seed) → [0,1]", "does": "smooth value noise" }
+    ],
+    "options": [
+      { "name": "width", "type": "number", "default": 40, "does": "face width, metres" },
+      { "name": "height", "type": "number", "default": 18, "does": "face height, metres" },
+      { "name": "cell", "type": "number", "default": 0.25, "does": "grid resolution, metres (one vertex per cell)" },
+      { "name": "seed", "type": "uint32", "default": 1, "does": "same seed, same cliff and same rockfalls" },
+      { "name": "layers", "type": "[{ name, hardness, color, joint, thickness }]", "default": "stack()", "does": "your own bed sequence, bottom first" },
+      { "name": "dip", "type": "number", "default": 0.05, "does": "bed tilt, metres of rise per metre along the face" },
+      { "name": "warp", "type": "number", "default": 0.5, "does": "how far beds wander from flat, metres" },
+      { "name": "rate", "type": "number", "default": 0.03, "does": "weathering per tick for the softest rock, metres" },
+      { "name": "cantilever", "type": "number", "default": 1, "does": "scales how far hard rock may overhang before falling" },
+      { "name": "round", "type": "number", "default": 0.4, "does": "edge rounding radius on weathered blocks, metres" },
+      { "name": "groove", "type": "number", "default": 0.1, "does": "depth of joint and bedding cracks, metres" },
+      { "name": "erode", "type": "integer", "default": 120, "does": "ticks of erosion run before the cliff is first shown (attach)" },
+      { "name": "onFall", "type": "(event) → void", "default": "none", "does": "each rockfall: { block, rock, x, y, volume, pieces }" },
+      { "name": "maxTalus", "type": "integer", "default": 1500, "does": "talus instance budget" }
+    ]
+  },
+  {
+    "file": "strata.html",
+    "type": "game",
+    "id": "strata",
+    "title": "Strata",
+    "description": "A canyon wall grown from geology. Press Erode and watch centuries pass: soft shale wears back, the sandstone above it is undercut, and blocks break off and tumble into talus at the foot. Tap any block to knock it loose yourself and set off the collapse above it. Every wall has a different bed sequence; share ?seed= for the same one. Drag to orbit, pinch or scroll to zoom. The demo for the strata-cliff part.",
+    "tags": ["toy", "sandbox", "procedural", "geology", "erosion", "cliff", "canyon", "destructible", "3d", "mobile", "seeded", "demo", "three.js"],
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": { "method": "hand", "ai": "code", "tool": "Claude Code" },
+    "uses": ["strata-cliff"]
+  }
+]

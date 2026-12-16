@@ -1,0 +1,4526 @@
+[
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-license",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/LICENSE",
+    "title": "three-gpu-pathtracer: LICENSE",
+    "description": "The licence that goes with every copy of gkjohnson/three-gpu-pathtracer files. Mirrored unchanged at 9932cd8.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-readme-md",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/README.md",
+    "title": "three-gpu-pathtracer: README.md",
+    "description": "README.md from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "README.md"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-arealight-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/areaLight.html",
+    "title": "three-gpu-pathtracer: example/areaLight.html",
+    "description": "example/areaLight.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/areaLight.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-arealight-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/areaLight.js",
+    "title": "three-gpu-pathtracer: example/areaLight.js",
+    "description": "example/areaLight.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/areaLight.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-basic-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/basic.html",
+    "title": "three-gpu-pathtracer: example/basic.html",
+    "description": "example/basic.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/basic.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-basic-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/basic.js",
+    "title": "three-gpu-pathtracer: example/basic.js",
+    "description": "example/basic.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/basic.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-denoise-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/denoise.html",
+    "title": "three-gpu-pathtracer: example/denoise.html",
+    "description": "example/denoise.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/denoise.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-denoise-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/denoise.js",
+    "title": "three-gpu-pathtracer: example/denoise.js",
+    "description": "example/denoise.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/denoise.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-depthoffield-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/depthOfField.html",
+    "title": "three-gpu-pathtracer: example/depthOfField.html",
+    "description": "example/depthOfField.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/depthOfField.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-depthoffield-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/depthOfField.js",
+    "title": "three-gpu-pathtracer: example/depthOfField.js",
+    "description": "example/depthOfField.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/depthOfField.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-dynamicscene-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/dynamicScene.html",
+    "title": "three-gpu-pathtracer: example/dynamicScene.html",
+    "description": "example/dynamicScene.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/dynamicScene.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-dynamicscene-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/dynamicScene.js",
+    "title": "three-gpu-pathtracer: example/dynamicScene.js",
+    "description": "example/dynamicScene.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/dynamicScene.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-equirect-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/equirect.html",
+    "title": "three-gpu-pathtracer: example/equirect.html",
+    "description": "example/equirect.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/equirect.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-equirect-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/equirect.js",
+    "title": "three-gpu-pathtracer: example/equirect.js",
+    "description": "example/equirect.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/equirect.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-extrascenarios-json",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/extraScenarios.json",
+    "title": "three-gpu-pathtracer: example/extraScenarios.json",
+    "description": "example/extraScenarios.json from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/extraScenarios.json"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-furnace-test-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/furnace_test.html",
+    "title": "three-gpu-pathtracer: example/furnace_test.html",
+    "description": "example/furnace_test.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/furnace_test.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-furnace-test-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/furnace_test.js",
+    "title": "three-gpu-pathtracer: example/furnace_test.js",
+    "description": "example/furnace_test.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/furnace_test.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-graphing-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/graphing.html",
+    "title": "three-gpu-pathtracer: example/graphing.html",
+    "description": "example/graphing.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/graphing.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-graphing-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/graphing.js",
+    "title": "three-gpu-pathtracer: example/graphing.js",
+    "description": "example/graphing.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/graphing.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-hdr-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/hdr.html",
+    "title": "three-gpu-pathtracer: example/hdr.html",
+    "description": "example/hdr.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/hdr.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-hdr-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/hdr.js",
+    "title": "three-gpu-pathtracer: example/hdr.js",
+    "description": "example/hdr.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/hdr.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-index-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/index.html",
+    "title": "three-gpu-pathtracer: example/index.html",
+    "description": "example/index.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/index.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-index-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/index.js",
+    "title": "three-gpu-pathtracer: example/index.js",
+    "description": "example/index.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/index.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-lkg-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/lkg.html",
+    "title": "three-gpu-pathtracer: example/lkg.html",
+    "description": "example/lkg.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/lkg.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-lkg-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/lkg.js",
+    "title": "three-gpu-pathtracer: example/lkg.js",
+    "description": "example/lkg.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/lkg.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-materialorb-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/materialOrb.html",
+    "title": "three-gpu-pathtracer: example/materialOrb.html",
+    "description": "example/materialOrb.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/materialOrb.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-materialorb-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/materialOrb.js",
+    "title": "three-gpu-pathtracer: example/materialOrb.js",
+    "description": "example/materialOrb.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/materialOrb.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-modellist-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/modelList.js",
+    "title": "three-gpu-pathtracer: example/modelList.js",
+    "description": "example/modelList.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/modelList.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-overlay-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/overlay.html",
+    "title": "three-gpu-pathtracer: example/overlay.html",
+    "description": "example/overlay.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/overlay.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-overlay-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/overlay.js",
+    "title": "three-gpu-pathtracer: example/overlay.js",
+    "description": "example/overlay.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/overlay.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-primitives-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/primitives.html",
+    "title": "three-gpu-pathtracer: example/primitives.html",
+    "description": "example/primitives.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/primitives.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-primitives-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/primitives.js",
+    "title": "three-gpu-pathtracer: example/primitives.js",
+    "description": "example/primitives.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/primitives.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-rendervideo-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/renderVideo.html",
+    "title": "three-gpu-pathtracer: example/renderVideo.html",
+    "description": "example/renderVideo.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/renderVideo.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-rendervideo-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/renderVideo.js",
+    "title": "three-gpu-pathtracer: example/renderVideo.js",
+    "description": "example/renderVideo.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/renderVideo.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-screenshotlist-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/screenshotList.html",
+    "title": "three-gpu-pathtracer: example/screenshotList.html",
+    "description": "example/screenshotList.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/screenshotList.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-screenshotlist-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/screenshotList.js",
+    "title": "three-gpu-pathtracer: example/screenshotList.js",
+    "description": "example/screenshotList.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/screenshotList.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-skinnedmesh-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/skinnedMesh.html",
+    "title": "three-gpu-pathtracer: example/skinnedMesh.html",
+    "description": "example/skinnedMesh.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/skinnedMesh.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-skinnedmesh-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/skinnedMesh.js",
+    "title": "three-gpu-pathtracer: example/skinnedMesh.js",
+    "description": "example/skinnedMesh.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/skinnedMesh.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-spotlights-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/spotLights.html",
+    "title": "three-gpu-pathtracer: example/spotLights.html",
+    "description": "example/spotLights.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/spotLights.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-spotlights-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/spotLights.js",
+    "title": "three-gpu-pathtracer: example/spotLights.js",
+    "description": "example/spotLights.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/spotLights.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-src-backdrop-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/src/Backdrop.js",
+    "title": "three-gpu-pathtracer: example/src/Backdrop.js",
+    "description": "example/src/Backdrop.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/src/Backdrop.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-src-hdrimagegenerator-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/src/HDRImageGenerator.js",
+    "title": "three-gpu-pathtracer: example/src/HDRImageGenerator.js",
+    "description": "example/src/HDRImageGenerator.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/src/HDRImageGenerator.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-src-loaderelement-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/src/LoaderElement.js",
+    "title": "three-gpu-pathtracer: example/src/LoaderElement.js",
+    "description": "example/src/LoaderElement.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/src/LoaderElement.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-src-materialorbsceneloader-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/src/MaterialOrbSceneLoader.js",
+    "title": "three-gpu-pathtracer: example/src/MaterialOrbSceneLoader.js",
+    "description": "example/src/MaterialOrbSceneLoader.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/src/MaterialOrbSceneLoader.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-src-generateradialfloortexture-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/src/generateRadialFloorTexture.js",
+    "title": "three-gpu-pathtracer: example/src/generateRadialFloorTexture.js",
+    "description": "example/src/generateRadialFloorTexture.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/src/generateRadialFloorTexture.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-src-getscaledsettings-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/src/getScaledSettings.js",
+    "title": "three-gpu-pathtracer: example/src/getScaledSettings.js",
+    "description": "example/src/getScaledSettings.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/src/getScaledSettings.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-src-materials-quiltpreviewno-f38526",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/src/materials/QuiltPreviewNodeMaterial.js",
+    "title": "three-gpu-pathtracer: example/src/materials/QuiltPreviewNodeMaterial.js",
+    "description": "example/src/materials/QuiltPreviewNodeMaterial.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/src/materials/QuiltPreviewNodeMaterial.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-viewertest-html",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/viewerTest.html",
+    "title": "three-gpu-pathtracer: example/viewerTest.html",
+    "description": "example/viewerTest.html from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/viewerTest.html"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-example-viewertest-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/example/viewerTest.js",
+    "title": "three-gpu-pathtracer: example/viewerTest.js",
+    "description": "example/viewerTest.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "example/viewerTest.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-llms-txt",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/llms.txt",
+    "title": "three-gpu-pathtracer: llms.txt",
+    "description": "llms.txt from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "llms.txt"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-package-json",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/package.json",
+    "title": "three-gpu-pathtracer: package.json",
+    "description": "package.json from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "package.json"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-core-utils-geometrypreparationutils-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/core/utils/GeometryPreparationUtils.js",
+    "title": "three-gpu-pathtracer: src/core/utils/GeometryPreparationUtils.js",
+    "description": "src/core/utils/GeometryPreparationUtils.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/core/utils/GeometryPreparationUtils.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-core-utils-sceneupdateutils-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/core/utils/sceneUpdateUtils.js",
+    "title": "three-gpu-pathtracer: src/core/utils/sceneUpdateUtils.js",
+    "description": "src/core/utils/sceneUpdateUtils.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/core/utils/sceneUpdateUtils.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-index-d-ts",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/index.d.ts",
+    "title": "three-gpu-pathtracer: src/index.d.ts",
+    "description": "src/index.d.ts from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/index.d.ts"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-index-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/index.js",
+    "title": "three-gpu-pathtracer: src/index.js",
+    "description": "src/index.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/index.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-materials-surface-fogvolumematerial-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/materials/surface/FogVolumeMaterial.js",
+    "title": "three-gpu-pathtracer: src/materials/surface/FogVolumeMaterial.js",
+    "description": "src/materials/surface/FogVolumeMaterial.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/materials/surface/FogVolumeMaterial.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-objects-equirectcamera-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/objects/EquirectCamera.js",
+    "title": "three-gpu-pathtracer: src/objects/EquirectCamera.js",
+    "description": "src/objects/EquirectCamera.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/objects/EquirectCamera.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-objects-physicalcamera-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/objects/PhysicalCamera.js",
+    "title": "three-gpu-pathtracer: src/objects/PhysicalCamera.js",
+    "description": "src/objects/PhysicalCamera.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/objects/PhysicalCamera.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-objects-physicalspotlight-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/objects/PhysicalSpotLight.js",
+    "title": "three-gpu-pathtracer: src/objects/PhysicalSpotLight.js",
+    "description": "src/objects/PhysicalSpotLight.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/objects/PhysicalSpotLight.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-objects-shapedarealight-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/objects/ShapedAreaLight.js",
+    "title": "three-gpu-pathtracer: src/objects/ShapedAreaLight.js",
+    "description": "src/objects/ShapedAreaLight.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/objects/ShapedAreaLight.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-shader-common-fresnel-functions-glsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/shader/common/fresnel_functions.glsl.js",
+    "title": "three-gpu-pathtracer: src/shader/common/fresnel_functions.glsl.js",
+    "description": "src/shader/common/fresnel_functions.glsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/shader/common/fresnel_functions.glsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-shader-common-index-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/shader/common/index.js",
+    "title": "three-gpu-pathtracer: src/shader/common/index.js",
+    "description": "src/shader/common/index.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/shader/common/index.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-shader-common-math-functions-glsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/shader/common/math_functions.glsl.js",
+    "title": "three-gpu-pathtracer: src/shader/common/math_functions.glsl.js",
+    "description": "src/shader/common/math_functions.glsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/shader/common/math_functions.glsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-shader-common-shape-intersection-b47f28",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/shader/common/shape_intersection_functions.glsl.js",
+    "title": "three-gpu-pathtracer: src/shader/common/shape_intersection_functions.glsl.js",
+    "description": "src/shader/common/shape_intersection_functions.glsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/shader/common/shape_intersection_functions.glsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-shader-common-texture-sample-fun-683463",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/shader/common/texture_sample_functions.glsl.js",
+    "title": "three-gpu-pathtracer: src/shader/common/texture_sample_functions.glsl.js",
+    "description": "src/shader/common/texture_sample_functions.glsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/shader/common/texture_sample_functions.glsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-shader-common-util-functions-glsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/shader/common/util_functions.glsl.js",
+    "title": "three-gpu-pathtracer: src/shader/common/util_functions.glsl.js",
+    "description": "src/shader/common/util_functions.glsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/shader/common/util_functions.glsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-textures-bluenoisetexture-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/textures/BlueNoiseTexture.js",
+    "title": "three-gpu-pathtracer: src/textures/BlueNoiseTexture.js",
+    "description": "src/textures/BlueNoiseTexture.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/textures/BlueNoiseTexture.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-textures-gradientequirecttexture-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/textures/GradientEquirectTexture.js",
+    "title": "three-gpu-pathtracer: src/textures/GradientEquirectTexture.js",
+    "description": "src/textures/GradientEquirectTexture.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/textures/GradientEquirectTexture.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-textures-proceduralequirecttexture-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/textures/ProceduralEquirectTexture.js",
+    "title": "three-gpu-pathtracer: src/textures/ProceduralEquirectTexture.js",
+    "description": "src/textures/ProceduralEquirectTexture.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/textures/ProceduralEquirectTexture.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-textures-bluenoise-bluenoisegene-be13df",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/textures/blueNoise/BlueNoiseGenerator.js",
+    "title": "three-gpu-pathtracer: src/textures/blueNoise/BlueNoiseGenerator.js",
+    "description": "src/textures/blueNoise/BlueNoiseGenerator.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/textures/blueNoise/BlueNoiseGenerator.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-textures-bluenoise-bluenoisesamples-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/textures/blueNoise/BlueNoiseSamples.js",
+    "title": "three-gpu-pathtracer: src/textures/blueNoise/BlueNoiseSamples.js",
+    "description": "src/textures/blueNoise/BlueNoiseSamples.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/textures/blueNoise/BlueNoiseSamples.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-textures-bluenoise-utils-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/textures/blueNoise/utils.js",
+    "title": "three-gpu-pathtracer: src/textures/blueNoise/utils.js",
+    "description": "src/textures/blueNoise/utils.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/textures/blueNoise/utils.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "asset",
+    "id": "three-gpu-pathtracer-src-textures-turquinmetal-png",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/textures/turquinMetal.png",
+    "title": "three-gpu-pathtracer: src/textures/turquinMetal.png",
+    "description": "src/textures/turquinMetal.png from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/textures/turquinMetal.png"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-uniforms-lightsinfouniformstruct-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/uniforms/LightsInfoUniformStruct.js",
+    "title": "three-gpu-pathtracer: src/uniforms/LightsInfoUniformStruct.js",
+    "description": "src/uniforms/LightsInfoUniformStruct.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/uniforms/LightsInfoUniformStruct.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-uniforms-materialstexture-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/uniforms/MaterialsTexture.js",
+    "title": "three-gpu-pathtracer: src/uniforms/MaterialsTexture.js",
+    "description": "src/uniforms/MaterialsTexture.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/uniforms/MaterialsTexture.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-utils-cubetoequirectgenerator-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/utils/CubeToEquirectGenerator.js",
+    "title": "three-gpu-pathtracer: src/utils/CubeToEquirectGenerator.js",
+    "description": "src/utils/CubeToEquirectGenerator.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/utils/CubeToEquirectGenerator.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-utils-framewatchdog-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/utils/FrameWatchdog.js",
+    "title": "three-gpu-pathtracer: src/utils/FrameWatchdog.js",
+    "description": "src/utils/FrameWatchdog.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/utils/FrameWatchdog.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-utils-textureutils-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/utils/TextureUtils.js",
+    "title": "three-gpu-pathtracer: src/utils/TextureUtils.js",
+    "description": "src/utils/TextureUtils.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/utils/TextureUtils.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-utils-buffertohash-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/utils/bufferToHash.js",
+    "title": "three-gpu-pathtracer: src/utils/bufferToHash.js",
+    "description": "src/utils/bufferToHash.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/utils/bufferToHash.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-api-md",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/API.md",
+    "title": "three-gpu-pathtracer: src/webgpu/API.md",
+    "description": "src/webgpu/API.md from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/API.md"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-atlastexture-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/AtlasTexture.js",
+    "title": "three-gpu-pathtracer: src/webgpu/AtlasTexture.js",
+    "description": "src/webgpu/AtlasTexture.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/AtlasTexture.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-blurredenvmapgenerator-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/BlurredEnvMapGenerator.js",
+    "title": "three-gpu-pathtracer: src/webgpu/BlurredEnvMapGenerator.js",
+    "description": "src/webgpu/BlurredEnvMapGenerator.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/BlurredEnvMapGenerator.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-emissivetrianglesinfo-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/EmissiveTrianglesInfo.js",
+    "title": "three-gpu-pathtracer: src/webgpu/EmissiveTrianglesInfo.js",
+    "description": "src/webgpu/EmissiveTrianglesInfo.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/EmissiveTrianglesInfo.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-environmentcdftexture-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/EnvironmentCdfTexture.js",
+    "title": "three-gpu-pathtracer: src/webgpu/EnvironmentCdfTexture.js",
+    "description": "src/webgpu/EnvironmentCdfTexture.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/EnvironmentCdfTexture.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-equirectbackgroundinfo-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/EquirectBackgroundInfo.js",
+    "title": "three-gpu-pathtracer: src/webgpu/EquirectBackgroundInfo.js",
+    "description": "src/webgpu/EquirectBackgroundInfo.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/EquirectBackgroundInfo.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-equirecthdrinfonode-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/EquirectHdrInfoNode.js",
+    "title": "three-gpu-pathtracer: src/webgpu/EquirectHdrInfoNode.js",
+    "description": "src/webgpu/EquirectHdrInfoNode.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/EquirectHdrInfoNode.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-lighttreebvh-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/LightTreeBVH.js",
+    "title": "three-gpu-pathtracer: src/webgpu/LightTreeBVH.js",
+    "description": "src/webgpu/LightTreeBVH.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/LightTreeBVH.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-lightsinfonode-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/LightsInfoNode.js",
+    "title": "three-gpu-pathtracer: src/webgpu/LightsInfoNode.js",
+    "description": "src/webgpu/LightsInfoNode.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/LightsInfoNode.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-lineardatatexture-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/LinearDataTexture.js",
+    "title": "three-gpu-pathtracer: src/webgpu/LinearDataTexture.js",
+    "description": "src/webgpu/LinearDataTexture.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/LinearDataTexture.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-megakernelpathtracer-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/MegaKernelPathTracer.js",
+    "title": "three-gpu-pathtracer: src/webgpu/MegaKernelPathTracer.js",
+    "description": "src/webgpu/MegaKernelPathTracer.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/MegaKernelPathTracer.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-pathtracerbackend-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/PathTracerBackend.js",
+    "title": "three-gpu-pathtracer: src/webgpu/PathTracerBackend.js",
+    "description": "src/webgpu/PathTracerBackend.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/PathTracerBackend.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-turquintexture-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/TurquinTexture.js",
+    "title": "three-gpu-pathtracer: src/webgpu/TurquinTexture.js",
+    "description": "src/webgpu/TurquinTexture.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/TurquinTexture.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-wavefrontpathtracer-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/WaveFrontPathTracer.js",
+    "title": "three-gpu-pathtracer: src/webgpu/WaveFrontPathTracer.js",
+    "description": "src/webgpu/WaveFrontPathTracer.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/WaveFrontPathTracer.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-webgpupathtracer-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/WebGPUPathTracer.js",
+    "title": "three-gpu-pathtracer: src/webgpu/WebGPUPathTracer.js",
+    "description": "src/webgpu/WebGPUPathTracer.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/WebGPUPathTracer.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-computekernel-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/ComputeKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/ComputeKernel.js",
+    "description": "src/webgpu/compute/ComputeKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/ComputeKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-copybufferkernel-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/CopyBufferKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/CopyBufferKernel.js",
+    "description": "src/webgpu/compute/CopyBufferKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/CopyBufferKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-pathtracermegakernel-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/PathTracerMegaKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/PathTracerMegaKernel.js",
+    "description": "src/webgpu/compute/PathTracerMegaKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/PathTracerMegaKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-sampledebugkernel-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/SampleDebugKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/SampleDebugKernel.js",
+    "description": "src/webgpu/compute/SampleDebugKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/SampleDebugKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-tallysamplecounts-22d94e",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/TallySampleCountsKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/TallySampleCountsKernel.js",
+    "description": "src/webgpu/compute/TallySampleCountsKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/TallySampleCountsKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-unpackauxkernel-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/UnpackAuxKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/UnpackAuxKernel.js",
+    "description": "src/webgpu/compute/UnpackAuxKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/UnpackAuxKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-zerooutbufferkernel-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/ZeroOutBufferKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/ZeroOutBufferKernel.js",
+    "description": "src/webgpu/compute/ZeroOutBufferKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/ZeroOutBufferKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-zerooutkernel-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/ZeroOutKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/ZeroOutKernel.js",
+    "description": "src/webgpu/compute/ZeroOutKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/ZeroOutKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-targets-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/targets.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/targets.js",
+    "description": "src/webgpu/compute/targets.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/targets.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-cameram-2b0259",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/CameraMediumKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/CameraMediumKernel.js",
+    "description": "src/webgpu/compute/wavefront/CameraMediumKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/CameraMediumKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-camerar-51697f",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/CameraRayKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/CameraRayKernel.js",
+    "description": "src/webgpu/compute/wavefront/CameraRayKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/CameraRayKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-logickernel-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/LogicKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/LogicKernel.js",
+    "description": "src/webgpu/compute/wavefront/LogicKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/LogicKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-materia-2b3106",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/MaterialKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/MaterialKernel.js",
+    "description": "src/webgpu/compute/wavefront/MaterialKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/MaterialKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-pixelqu-737db6",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/PixelQueueRebuildDispatchKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/PixelQueueRebuildDispatchKernel.js",
+    "description": "src/webgpu/compute/wavefront/PixelQueueRebuildDispatchKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/PixelQueueRebuildDispatchKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-populat-db535d",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/PopulatePixelIndicesKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/PopulatePixelIndicesKernel.js",
+    "description": "src/webgpu/compute/wavefront/PopulatePixelIndicesKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/PopulatePixelIndicesKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-queuele-87714e",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/QueueLengthToDispatchKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/QueueLengthToDispatchKernel.js",
+    "description": "src/webgpu/compute/wavefront/QueueLengthToDispatchKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/QueueLengthToDispatchKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-queueme-557660",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/QueueMediumWalksKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/QueueMediumWalksKernel.js",
+    "description": "src/webgpu/compute/wavefront/QueueMediumWalksKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/QueueMediumWalksKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-rebuild-233693",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/RebuildPixelQueueKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/RebuildPixelQueueKernel.js",
+    "description": "src/webgpu/compute/wavefront/RebuildPixelQueueKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/RebuildPixelQueueKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-resetsl-1328c2",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/ResetSlotsKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/ResetSlotsKernel.js",
+    "description": "src/webgpu/compute/wavefront/ResetSlotsKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/ResetSlotsKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-subsurf-60c56a",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/SubsurfaceKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/SubsurfaceKernel.js",
+    "description": "src/webgpu/compute/wavefront/SubsurfaceKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/SubsurfaceKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-tracera-a6b450",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/TraceRayKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/TraceRayKernel.js",
+    "description": "src/webgpu/compute/wavefront/TraceRayKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/TraceRayKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-tracesh-a61106",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/TraceShadowRayKernel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/TraceShadowRayKernel.js",
+    "description": "src/webgpu/compute/wavefront/TraceShadowRayKernel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/TraceShadowRayKernel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-compute-wavefront-structs-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/compute/wavefront/structs.js",
+    "title": "three-gpu-pathtracer: src/webgpu/compute/wavefront/structs.js",
+    "description": "src/webgpu/compute/wavefront/structs.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/compute/wavefront/structs.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-constants-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/constants.js",
+    "title": "three-gpu-pathtracer: src/webgpu/constants.js",
+    "description": "src/webgpu/constants.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/constants.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-denoise-oidndenoiser-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/denoise/OIDNDenoiser.js",
+    "title": "three-gpu-pathtracer: src/webgpu/denoise/OIDNDenoiser.js",
+    "description": "src/webgpu/denoise/OIDNDenoiser.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/denoise/OIDNDenoiser.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-index-d-ts",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/index.d.ts",
+    "title": "three-gpu-pathtracer: src/webgpu/index.d.ts",
+    "description": "src/webgpu/index.d.ts from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/index.d.ts"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-index-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/index.js",
+    "title": "three-gpu-pathtracer: src/webgpu/index.js",
+    "description": "src/webgpu/index.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/index.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-materials-fogvolumenodema-3668e3",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/materials/FogVolumeNodeMaterial.js",
+    "title": "three-gpu-pathtracer: src/webgpu/materials/FogVolumeNodeMaterial.js",
+    "description": "src/webgpu/materials/FogVolumeNodeMaterial.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/materials/FogVolumeNodeMaterial.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-materials-graphmaterial-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/materials/GraphMaterial.js",
+    "title": "three-gpu-pathtracer: src/webgpu/materials/GraphMaterial.js",
+    "description": "src/webgpu/materials/GraphMaterial.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/materials/GraphMaterial.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-materials-rendertoscreenm-c3629a",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/materials/RenderToScreenMaterial.js",
+    "title": "three-gpu-pathtracer: src/webgpu/materials/RenderToScreenMaterial.js",
+    "description": "src/webgpu/materials/RenderToScreenMaterial.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/materials/RenderToScreenMaterial.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-materials-debug-atlasdebu-a4e3a7",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/materials/debug/AtlasDebugMaterial.js",
+    "title": "three-gpu-pathtracer: src/webgpu/materials/debug/AtlasDebugMaterial.js",
+    "description": "src/webgpu/materials/debug/AtlasDebugMaterial.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/materials/debug/AtlasDebugMaterial.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-materials-debug-auxdebugm-519d80",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/materials/debug/AuxDebugMaterial.js",
+    "title": "three-gpu-pathtracer: src/webgpu/materials/debug/AuxDebugMaterial.js",
+    "description": "src/webgpu/materials/debug/AuxDebugMaterial.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/materials/debug/AuxDebugMaterial.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-materials-debug-sampleden-1d37b7",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/materials/debug/SampleDensityMaterial.js",
+    "title": "three-gpu-pathtracer: src/webgpu/materials/debug/SampleDensityMaterial.js",
+    "description": "src/webgpu/materials/debug/SampleDensityMaterial.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/materials/debug/SampleDensityMaterial.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-dependentstructtypenode-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/DependentStructTypeNode.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/DependentStructTypeNode.js",
+    "description": "src/webgpu/nodes/DependentStructTypeNode.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/DependentStructTypeNode.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-nodeproxyobject-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/NodeProxyObject.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/NodeProxyObject.js",
+    "description": "src/webgpu/nodes/NodeProxyObject.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/NodeProxyObject.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-pathtracerbvhcomput-1fbbd9",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/PathtracerBVHComputeData.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/PathtracerBVHComputeData.js",
+    "description": "src/webgpu/nodes/PathtracerBVHComputeData.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/PathtracerBVHComputeData.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-auxiliary-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/auxiliary.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/auxiliary.wgsl.js",
+    "description": "src/webgpu/nodes/auxiliary.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/auxiliary.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-cdf-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/cdf.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/cdf.wgsl.js",
+    "description": "src/webgpu/nodes/cdf.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/cdf.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-debugbounds-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/debugBounds.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/debugBounds.wgsl.js",
+    "description": "src/webgpu/nodes/debugBounds.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/debugBounds.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-eon-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/eon.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/eon.wgsl.js",
+    "description": "src/webgpu/nodes/eon.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/eon.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-features-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/features.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/features.js",
+    "description": "src/webgpu/nodes/features.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/features.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-ggx-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/ggx.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/ggx.wgsl.js",
+    "description": "src/webgpu/nodes/ggx.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/ggx.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-lights-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/lights.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/lights.wgsl.js",
+    "description": "src/webgpu/nodes/lights.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/lights.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-material-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/material.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/material.wgsl.js",
+    "description": "src/webgpu/nodes/material.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/material.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-medium-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/medium.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/medium.wgsl.js",
+    "description": "src/webgpu/nodes/medium.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/medium.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-output-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/output.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/output.wgsl.js",
+    "description": "src/webgpu/nodes/output.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/output.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-rand-bluedither-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/rand/bluedither.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/rand/bluedither.wgsl.js",
+    "description": "src/webgpu/nodes/rand/bluedither.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson; sampling after hoverinc/ray-tracing-renderer (MIT).",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson; sampling after hoverinc/ray-tracing-renderer (MIT)",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/rand/bluedither.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-rand-pcg-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/rand/pcg.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/rand/pcg.wgsl.js",
+    "description": "src/webgpu/nodes/rand/pcg.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/rand/pcg.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-rand-sobol-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/rand/sobol.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/rand/sobol.wgsl.js",
+    "description": "src/webgpu/nodes/rand/sobol.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT AND CC-BY-NC-SA-3.0, © Garrett Johnson; Owen-scrambled Sobol after Andrew Helmer, shadertoy.com/view/WtGyDm (no licence stated: Shadertoy default CC BY-NC-SA 3.0), from Burley 2020 supplemental.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT AND CC-BY-NC-SA-3.0",
+    "author": "Garrett Johnson; Owen-scrambled Sobol after Andrew Helmer, shadertoy.com/view/WtGyDm (no licence stated: Shadertoy default CC BY-NC-SA 3.0), from Burley 2020 supplemental",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/rand/sobol.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-random-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/random.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/random.wgsl.js",
+    "description": "src/webgpu/nodes/random.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/random.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-reset-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/reset.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/reset.wgsl.js",
+    "description": "src/webgpu/nodes/reset.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/reset.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-sampling-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/sampling.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/sampling.wgsl.js",
+    "description": "src/webgpu/nodes/sampling.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/sampling.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-sheen-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/sheen.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/sheen.wgsl.js",
+    "description": "src/webgpu/nodes/sheen.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/sheen.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-structs-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/structs.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/structs.wgsl.js",
+    "description": "src/webgpu/nodes/structs.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/structs.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-nodes-utils-wgsl-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/nodes/utils.wgsl.js",
+    "title": "three-gpu-pathtracer: src/webgpu/nodes/utils.wgsl.js",
+    "description": "src/webgpu/nodes/utils.wgsl.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/nodes/utils.wgsl.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-shadingmodels-gltfshading-529dc3",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/shadingModels/GLTFShadingModel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/shadingModels/GLTFShadingModel.js",
+    "description": "src/webgpu/shadingModels/GLTFShadingModel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/shadingModels/GLTFShadingModel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-shadingmodels-shadingmodel-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/shadingModels/ShadingModel.js",
+    "title": "three-gpu-pathtracer: src/webgpu/shadingModels/ShadingModel.js",
+    "description": "src/webgpu/shadingModels/ShadingModel.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/shadingModels/ShadingModel.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-shims-arraycamerashim-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/shims/ArrayCameraShim.js",
+    "title": "three-gpu-pathtracer: src/webgpu/shims/ArrayCameraShim.js",
+    "description": "src/webgpu/shims/ArrayCameraShim.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/shims/ArrayCameraShim.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-shims-equirectcamerashim-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/shims/EquirectCameraShim.js",
+    "title": "three-gpu-pathtracer: src/webgpu/shims/EquirectCameraShim.js",
+    "description": "src/webgpu/shims/EquirectCameraShim.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/shims/EquirectCameraShim.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-shims-physicalcamerashim-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/shims/PhysicalCameraShim.js",
+    "title": "three-gpu-pathtracer: src/webgpu/shims/PhysicalCameraShim.js",
+    "description": "src/webgpu/shims/PhysicalCameraShim.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/shims/PhysicalCameraShim.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-shims-nearplanebounds-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/shims/nearPlaneBounds.js",
+    "title": "three-gpu-pathtracer: src/webgpu/shims/nearPlaneBounds.js",
+    "description": "src/webgpu/shims/nearPlaneBounds.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/shims/nearPlaneBounds.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-gpu-pathtracer-src-webgpu-upscale-fsrupscaler-js",
+    "file": "upstream/gkjohnson-three-gpu-pathtracer/src/webgpu/upscale/FSRUpscaler.js",
+    "title": "three-gpu-pathtracer: src/webgpu/upscale/FSRUpscaler.js",
+    "description": "src/webgpu/upscale/FSRUpscaler.js from gkjohnson/three-gpu-pathtracer at 9932cd8, unchanged. MIT, © Garrett Johnson.",
+    "tags": [
+      "mirror",
+      "three-gpu-pathtracer",
+      "threejs",
+      "webgpu",
+      "path-tracing",
+      "raytracing",
+      "bvh",
+      "rendering",
+      "pbr",
+      "wgsl"
+    ],
+    "license": "MIT",
+    "author": "Garrett Johnson",
+    "origin": {
+      "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+      "path": "src/webgpu/upscale/FSRUpscaler.js"
+    },
+    "notices": [
+      "three-gpu-pathtracer-license"
+    ]
+  }
+]

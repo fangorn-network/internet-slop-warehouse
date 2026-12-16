@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Hollow Run</title>
+<style>
+html,body{margin:0;height:100%;background:#0b0f14;color:#e8eef5;font:15px/1.4 system-ui,sans-serif;overflow:hidden;touch-action:none;user-select:none}
+canvas{display:block}
+#hud{position:fixed;top:0;left:0;right:0;display:flex;gap:18px;justify-content:center;padding:10px 16px;font-variant-numeric:tabular-nums;pointer-events:none;text-shadow:0 1px 2px #000}
+#hud b{color:#ffd166}
+#msg{position:fixed;inset:0;display:grid;place-items:center;text-align:center;background:#0b0f14d9;padding:16px}
+#msg.hidden{display:none}#msg h1{margin:0 0 8px;font-size:30px;letter-spacing:.05em}#msg p{color:#9fb0c2;margin:6px auto;max-width:34em}
+button{font:inherit;background:#ffd166;color:#0b0f14;border:0;border-radius:8px;padding:10px 20px;margin-top:14px;cursor:pointer}
+</style></head><body>
+<div id="hud"><span>Floor <b id="floor">1</b></span><span>Lights <b id="lights">0</b></span><span>Lives <b id="lives">3</b></span></div>
+<div id="msg"><div><h1>Hollow Run</h1><p>Tap or click where to go: you'll find your own way round the walls. WASD or arrows work too.</p><p>Gather every light to open the green exit. The hollows drift about until they sense you, then they hunt.</p><p id="seedline"></p><button id="go">Start</button></div></div>
+<script type="importmap">{"imports":{
+  "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+  "three-pathfinding": "https://cdn.jsdelivr.net/npm/three-pathfinding@1.3.0/dist/three-pathfinding.module.js"
+}}</script>
+<script type="module">
+import * as THREE from "three";
+import { Pathfinding } from "three-pathfinding";
+const PARTS={/*PARTS*/};
+async function load(id){const res=await fetch(PARTS[id]);if(!res.ok)throw Error('Could not load '+id);const {js}=await res.json();return import('data:text/javascript;charset=utf-8,'+encodeURIComponent(js));}
+const [navkit, dungeon] = await Promise.all([load('navmesh-agent'), load('lock-key-dungeon')]);
+
+const $ = (id) => document.getElementById(id), CELL = 2;
+const seed = Number(new URLSearchParams(location.search).get('seed')) || Math.floor(Math.random() * 1e6);
+$('seedline').textContent = `Seed ${seed}: share ?seed=${seed} for the same floors.`;
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0b0f14);
+scene.fog = new THREE.Fog(0x0b0f14, 18, 40);
+const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 100);
+scene.add(new THREE.HemisphereLight(0x9fb8d6, 0x1a1410, 1.4));
+const sun = new THREE.DirectionalLight(0xffe2b8, 1.6); sun.position.set(6, 14, 4); scene.add(sun);
+function resize() { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+
+const mats = {
+  floor: new THREE.MeshStandardMaterial({ color: 0x3a4250, roughness: .9 }),
+  wall: new THREE.MeshStandardMaterial({ color: 0x1d232c, roughness: .8 }),
+  you: new THREE.MeshStandardMaterial({ color: 0x7fb2ff, emissive: 0x1d3a66 }),
+  hollow: new THREE.MeshStandardMaterial({ color: 0xd8e3f0, emissive: 0x6b7fa0, transparent: true, opacity: .82 }),
+  hunt: new THREE.MeshStandardMaterial({ color: 0xffb3b3, emissive: 0xb02a2a, transparent: true, opacity: .9 }),
+  light: new THREE.MeshStandardMaterial({ color: 0xffd166, emissive: 0xffb000, emissiveIntensity: 1.5 }),
+  exit: new THREE.MeshStandardMaterial({ color: 0x2b4a3c, emissive: 0x000000 }),
+  mark: new THREE.MeshBasicMaterial({ color: 0x7fb2ff, transparent: true, opacity: .7 }),
+  path: new THREE.LineDashedMaterial({ color: 0x9cc6ff, dashSize: .35, gapSize: .25, depthTest: false }),
+};
+const body = (mat, r = .45) => { const g = new THREE.Group(); const m = new THREE.Mesh(new THREE.CapsuleGeometry(r, r * 1.2, 4, 12), mat); m.position.y = r * 1.6; g.add(m); const eye = new THREE.Mesh(new THREE.SphereGeometry(r * .28, 8, 8), new THREE.MeshBasicMaterial({ color: 0x0b0f14 })); eye.position.set(0, r * 2.1, r * .85); g.add(eye); return g; };
+
+let level = 0, lives = 3, grace = 0, world, player, you, hollows = [], lights = [], exit, playing = false, open = false;
+const marker = new THREE.Mesh(new THREE.RingGeometry(.3, .45, 24).rotateX(-Math.PI / 2), mats.mark); marker.visible = false; scene.add(marker);
+const pathLine = new THREE.Line(new THREE.BufferGeometry(), mats.path); pathLine.renderOrder = 1; pathLine.frustumCulled = false; scene.add(pathLine);
+
+function build() {
+  if (world) scene.remove(world);
+  world = new THREE.Group(); scene.add(world);
+  const size = Math.min(3 + (level >> 1), 6);
+  const d = dungeon.generate({ seed: seed + level * 7919, width: size, height: size, rooms: Math.min(5 + level * 2, size * size), keys: 0, loops: .4 });
+  const rows = dungeon.toRows(d, { room: 3 });
+  const geometry = navkit.navmeshFromGrid(rows, { cell: CELL });
+  const nav = navkit.createNavmesh({ Pathfinding, geometry });
+  world.add(new THREE.Mesh(geometry, mats.floor)); // the floor you see is the navmesh
+
+  // Walls: only the solid cells touching floor.
+  const cells = [], free = [], near = (x, z) => [[1,0],[-1,0],[0,1],[0,-1],[1,1],[-1,-1],[1,-1],[-1,1]].some(([a, b]) => (rows[z + b]?.[x + a] ?? '#') !== '#');
+  rows.forEach((r, z) => [...r].forEach((ch, x) => { if (ch === '#') { if (near(x, z)) cells.push([x, z]); } else free.push({ x, z, ch }); }));
+  const walls = new THREE.InstancedMesh(new THREE.BoxGeometry(CELL, .9, CELL), mats.wall, cells.length), m = new THREE.Matrix4();
+  cells.forEach(([x, z], i) => walls.setMatrixAt(i, m.makeTranslation((x + .5) * CELL, .45, (z + .5) * CELL)));
+  world.add(walls);
+
+  const centre = (c) => new THREE.Vector3((c.x + .5) * CELL, 0, (c.z + .5) * CELL);
+  const start = free.find((c) => c.ch === 'S'), goal = free.find((c) => c.ch === 'G');
+  exit = new THREE.Mesh(new THREE.CylinderGeometry(.8, .8, .08, 24), mats.exit); exit.position.copy(centre(goal)).setY(.04); world.add(exit);
+  mats.exit.emissive.setHex(0); open = false;
+
+  you = body(mats.you, .4); you.position.copy(centre(start)); world.add(you);
+  player = navkit.attach(you, { nav, speed: 5.5, onArrive: () => { marker.visible = false; } });
+
+  // Lights on floor cells away from the start; hollows far from it.
+  let r = seed + level * 31; const rand = () => ((r = (r * 1664525 + 1013904223) >>> 0) / 2 ** 32);
+  const far = free.filter((c) => c.ch === '.' && centre(c).distanceTo(you.position) > 8).sort(() => rand() - .5);
+  lights = far.slice(0, 4 + level).map((c) => { const o = new THREE.Mesh(new THREE.OctahedronGeometry(.28), mats.light); o.position.copy(centre(c)).setY(.7); world.add(o); return o; });
+  const bodies = [];
+  hollows = far.slice(4 + level, 4 + level + Math.min(1 + level, 6)).map((c) => {
+    const g = body(mats.hollow, .42); g.position.copy(centre(c)); world.add(g); bodies.push(g);
+    const a = navkit.attach(g, { nav, speed: 2.4 + level * .2, crowd: bodies, separation: 1.1 });
+    a.wander(10); return { g, a, hunting: false };
+  });
+  grace = 2;
+  $('floor').textContent = level + 1; $('lights').textContent = lights.length; $('lives').textContent = lives;
+}
+
+// Input: tap/click to walk there; WASD/arrows walk a short way ahead, again and again.
+const ray = new THREE.Raycaster(), ground = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), hit = new THREE.Vector3(), keys = new Set();
+renderer.domElement.addEventListener('pointerdown', (e) => {
+  if (!playing) return;
+  ray.setFromCamera({ x: e.clientX / innerWidth * 2 - 1, y: -(e.clientY / innerHeight) * 2 + 1 }, camera);
+  if (!ray.ray.intersectPlane(ground, hit)) return;
+  player.goTo(hit); marker.visible = true; marker.position.copy(player.path.at(-1) ?? hit).setY(.03);
+});
+addEventListener('keydown', (e) => keys.add(e.key.toLowerCase())); addEventListener('keyup', (e) => keys.delete(e.key.toLowerCase()));
+const k = (...n) => n.some((x) => keys.has(x)) ? 1 : 0;
+
+function lose() {
+  lives--; $('lives').textContent = lives;
+  if (lives <= 0) { playing = false; show('Caught', `The hollows took you on floor ${level + 1}.`, 'Again'); level = 0; lives = 3; return; }
+  build();
+}
+function show(t, p, b) { $('msg').querySelector('h1').textContent = t; $('msg').querySelector('p').textContent = p; $('go').textContent = b; $('msg').classList.remove('hidden'); }
+$('go').onclick = () => { $('msg').classList.add('hidden'); build(); playing = true; };
+
+const clock = new THREE.Clock(), cam = new THREE.Vector3();
+build();
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(clock.getDelta(), .05), t = clock.elapsedTime;
+  if (playing) {
+    const dx = k('d', 'arrowright') - k('a', 'arrowleft'), dz = k('s', 'arrowdown') - k('w', 'arrowup');
+    if (dx || dz) { player.goTo(hit.set(dx, 0, dz).normalize().multiplyScalar(1.2).add(player.feet)); marker.visible = false; }
+    player.update(dt);
+    grace -= dt;
+    for (const h of hollows) {
+      const d = h.g.position.distanceTo(you.position);
+      if (!h.hunting && d < 7 && grace <= 0) { h.hunting = true; h.a.follow(you); h.g.children[0].material = mats.hunt; }
+      else if (h.hunting && d > 11) { h.hunting = false; h.a.wander(10); h.g.children[0].material = mats.hollow; }
+      h.a.update(dt);
+      h.g.children[0].position.y = .67 + Math.sin(t * 3 + h.g.id) * .08;
+      if (d < .75 && grace <= 0) { lose(); break; }
+    }
+    lights = lights.filter((o) => { o.rotation.y += dt * 2; if (o.position.distanceTo(you.position) < .9) { world.remove(o); return false; } return true; });
+    $('lights').textContent = lights.length;
+    if (!lights.length && !open) { open = true; mats.exit.emissive.setHex(0x2fd38a); }
+    if (open && you.position.distanceTo(exit.position) < .9) { level++; build(); }
+    const pts = player.path.length ? [player.feet, ...player.path].map((p) => p.clone().setY(.1)) : [];
+    pathLine.geometry.dispose(); pathLine.geometry = new THREE.BufferGeometry().setFromPoints(pts); pathLine.computeLineDistances();
+  }
+  cam.set(you.position.x, 17, you.position.z + 7);
+  camera.position.lerp(cam, 1 - Math.exp(-dt * 6)); camera.lookAt(you.position.x, 0, you.position.z + .5);
+  renderer.render(scene, camera);
+});
+</script></body></html>

@@ -1,0 +1,95 @@
+{
+  "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+  "commit": "8286774b22a2566bf894dbc825825c16921866af",
+  "prefix": "tjs-game-skills",
+  "license": "MIT",
+  "author": "Majid Manzarpour",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "role": "license"
+    }
+  ],
+  "include": [
+    "skills",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "skills": [
+    {
+      "root": "skills/threejs-3d-generator",
+      "id": "threejs-3d-generator-mm",
+      "title": "Three.js 3D Generator (majidmanzarpour)",
+      "assemble": [
+        {
+          "from": "skills/threejs-game-director/references/asset-recovery.md",
+          "to": "references/asset-recovery.md"
+        }
+      ]
+    },
+    {
+      "root": "skills/threejs-aaa-graphics-builder",
+      "id": "threejs-aaa-graphics-builder-mm",
+      "title": "Three.js AAA Graphics Builder (majidmanzarpour)",
+      "assemble": [
+        {
+          "from": "skills/threejs-game-director/references/asset-recovery.md",
+          "to": "references/asset-recovery.md"
+        }
+      ]
+    },
+    {
+      "root": "skills/threejs-audio-generator",
+      "id": "threejs-audio-generator-mm",
+      "title": "Three.js Audio Generator (majidmanzarpour)",
+      "assemble": [
+        {
+          "from": "skills/threejs-game-director/references/asset-recovery.md",
+          "to": "references/asset-recovery.md"
+        }
+      ]
+    },
+    {
+      "root": "skills/threejs-debug-profiler",
+      "id": "threejs-debug-profiler-mm",
+      "title": "Three.js Debug Profiler (majidmanzarpour)"
+    },
+    {
+      "root": "skills/threejs-game-director",
+      "id": "threejs-game-director-mm",
+      "title": "Three.js Game Director (majidmanzarpour)"
+    },
+    {
+      "root": "skills/threejs-game-ui-designer",
+      "id": "threejs-game-ui-designer-mm",
+      "title": "Three.js Game UI Designer (majidmanzarpour)"
+    },
+    {
+      "root": "skills/threejs-gameplay-systems",
+      "id": "threejs-gameplay-systems-mm",
+      "title": "Three.js Gameplay Systems (majidmanzarpour)"
+    },
+    {
+      "root": "skills/threejs-image-generator",
+      "id": "threejs-image-generator-mm",
+      "title": "Three.js Image Generator (majidmanzarpour)"
+    },
+    {
+      "root": "skills/threejs-qa-release",
+      "id": "threejs-qa-release-mm",
+      "title": "Three.js QA Release (majidmanzarpour)",
+      "assemble": [
+        {
+          "from": "skills/threejs-game-director/references/evidence-manifest.md",
+          "to": "references/evidence-manifest.md"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "threejs",
+    "gamedev",
+    "agent-skill",
+    "browser-game"
+  ]
+}

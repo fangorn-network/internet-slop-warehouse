@@ -1,0 +1,15 @@
+<title>Paper Flock</title>
+<meta name="description" content="Herd paper sheep into the fold before sundown. Built on the papercraft kit by xikhar (MIT).">
+<style>
+  :root { color-scheme: light; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #c9b27e; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  .hint { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); font: italic 13px/1.3 Georgia, 'Times New Roman', serif;
+          color: #fff6e4; opacity: .85; letter-spacing: .03em; pointer-events: none; text-shadow: 0 1px 3px #5a3a20; white-space: nowrap; }
+  #loading { position: fixed; inset: 0; display: grid; place-items: center; font: italic 20px Georgia, serif; color: #5a3a20; pointer-events: none; }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js", "papercraft/": "./" } }</script>
+<div id="loading">folding the meadow…</div>
+<div class="hint" id="credit" style="opacity:.6">papercraft kit by xikhar (MIT) · Paper Flock</div>
+<script type="module" src="./scene.js"></script>
+<script>addEventListener('load', () => { const t = setInterval(() => { if (window.__flock) { document.getElementById('loading').remove(); clearInterval(t); } }, 300); });</script>

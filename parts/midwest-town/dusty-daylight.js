@@ -5,24 +5,46 @@ import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
 export const hazeGLSL = `
   uniform vec2 hazeDensity;
   uniform vec4 clearBand;
+  uniform vec2 hazeShape;
+  uniform float hazeDatum;
+  uniform float surfaceDamp;
   float transmission(vec3 world) {
     vec3 ray = world - cameraPosition;
     float distanceToEye = length(ray);
-    float meanHeight = (world.y + cameraPosition.y) * 0.5;
+    // hazeShape.x: a soft clear zone around the eye. Past it the fog is as dense as before, but
+    // the first few metres keep their own darks instead of a uniform grey veil.
+    float clear = max(hazeShape.x, 0.001);
+    float travelled = distanceToEye - clear * (1.0 - exp(-distanceToEye / clear));
+    float meanHeight = (world.y + cameraPosition.y) * 0.5 - hazeDatum;
     float belt = exp(-max(meanHeight + 0.6, 0.0) * 0.23);
     float layer = 1.0 + 0.15 * sin(world.z * 0.09 + world.x * 0.07);
     float street = smoothstep(clearBand.z, clearBand.w, dot(clearBand.xy,world.xz));
-    return exp(-distanceToEye * (hazeDensity.x + hazeDensity.y * belt * layer) * mix(1.0, 0.68, street));
+    return exp(-travelled * (hazeDensity.x + hazeDensity.y * belt * layer) * mix(1.0, 0.68, street) * hazeShape.y);
   }
 `;
 
-export function hazeMaterial(material, surface = '', { color=0xb6b7ae, density=0.009, groundDensity=0.034,
-  clearBand=[0,0,1,2] } = {}) {
+// One set of haze uniforms can be shared by every material, so a look-dev panel tunes them all at once.
+export function hazeUniforms({ color=0xb6b7ae, density=0.009, groundDensity=0.034, clearBand=[0,0,1,2],
+  clear=0.001, scale=1, damp=0 } = {}) {
+  return {
+    mistColor: { value: new THREE.Color(color) },
+    hazeDensity: { value: new THREE.Vector2(density,groundDensity) },
+    clearBand: { value: new THREE.Vector4(...clearBand) },
+    hazeShape: { value: new THREE.Vector2(clear,scale) },
+    hazeDatum: { value: 0 },
+    // Not part of the fog: how damp the hazed surfaces read (0 dry, 1 soaked). Surface snippets may use it.
+    surfaceDamp: { value: damp },
+  };
+}
+
+export function hazeMaterial(material, surface = '', { uniforms, roughness = '', ...options } = {}) {
+  const haze = uniforms ?? hazeUniforms(options);
   material.fog = false;
   material.onBeforeCompile = shader => {
-    shader.uniforms.mistColor = { value: new THREE.Color(color) };
-    shader.uniforms.hazeDensity = { value: new THREE.Vector2(density,groundDensity) };
-    shader.uniforms.clearBand = { value: new THREE.Vector4(...clearBand) };
+    Object.assign(shader.uniforms, haze);
+    // three ignores material.envMapIntensity when the light comes from scene.environment (it uses
+    // scene.environmentIntensity alone). Honour it as a per-material scale on top of the scene value.
+    shader.uniforms.envScale = { get value() { return material.envMapIntensity ?? 1; } };
     shader.vertexShader = 'varying vec3 vMistWorld;\n' + shader.vertexShader.replace('#include <project_vertex>', `
       vec4 world = vec4(transformed, 1.0);
       #ifdef USE_INSTANCING
@@ -31,18 +53,26 @@ export function hazeMaterial(material, surface = '', { color=0xb6b7ae, density=0
       vMistWorld = (modelMatrix * world).xyz;
       #include <project_vertex>
     `);
-    shader.fragmentShader = `varying vec3 vMistWorld; uniform vec3 mistColor; ${hazeGLSL}\n` + shader.fragmentShader
+    shader.fragmentShader = `varying vec3 vMistWorld; uniform vec3 mistColor; uniform float envScale; ${hazeGLSL}\n` + shader.fragmentShader
       .replace('#include <color_fragment>', `#include <color_fragment>\n${surface}`)
+      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>\n${roughness}`)
+      .replace('#include <lights_fragment_maps>', `#include <lights_fragment_maps>
+        #if defined( USE_ENVMAP ) && defined( RE_IndirectSpecular )
+          iblIrradiance *= envScale;
+          radiance *= envScale;
+        #endif`)
       .replace('#include <opaque_fragment>', `
         outgoingLight = mix(mistColor, outgoingLight, transmission(vMistWorld));
         #include <opaque_fragment>
       `);
   };
-  material.customProgramCacheKey = () => surface;
+  material.customProgramCacheKey = () => surface + roughness;
   return material;
 }
 
-export async function daylight(scene, { hdri, color = 0xb8b7ae, seed = 22, environmentIntensity = 0.75, smoke = 0 } = {}) {
+export async function daylight(scene, { hdri, color = 0xb8b7ae, seed = 22, environmentIntensity = 0.75, smoke = 0,
+  sunIntensity = 1.12, sunColor = 0xffeed4, sunElevation = 59, sunAzimuth = 143, shadowRadius = 3.4,
+  fillIntensity = 0.70, toneMapping = THREE.ACESFilmicToneMapping, exposure = 1.02 } = {}) {
   const previousEnvironment = scene.environment;
   const previousIntensity = scene.environmentIntensity;
   const previousBackground = scene.background;
@@ -103,7 +133,7 @@ export async function daylight(scene, { hdri, color = 0xb8b7ae, seed = 22, envir
   const background = new THREE.Color(color);
   scene.background = background;
 
-  const sun = new THREE.DirectionalLight(0xffeed4, 1.12);
+  const sun = new THREE.DirectionalLight(sunColor, sunIntensity);
   sun.castShadow = true;
   sun.shadow.mapSize.set(1536, 1536);
   sun.shadow.camera.left = sun.shadow.camera.bottom = -39;
@@ -112,9 +142,10 @@ export async function daylight(scene, { hdri, color = 0xb8b7ae, seed = 22, envir
   sun.shadow.camera.far = 125;
   sun.shadow.normalBias = 0.03;
   sun.shadow.bias = -0.00015;
-  sun.shadow.radius = 3.4;
+  sun.shadow.radius = shadowRadius;
+  sun.shadow.blurSamples = 12;
   sun.shadow.autoUpdate = false;
-  const fill = new THREE.HemisphereLight(0xd1d7dc, 0x565045, 0.70);
+  const fill = new THREE.HemisphereLight(0xd1d7dc, 0x565045, fillIntensity);
   scene.add(sun, sun.target, fill);
 
   const random = () => ((seed = Math.imul(seed, 1664525) + 1013904223 >>> 0) / 4294967296);
@@ -139,11 +170,30 @@ export async function daylight(scene, { hdri, color = 0xb8b7ae, seed = 22, envir
   scene.add(dust);
 
   const shadowCenter = new THREE.Vector3(Infinity, 0, Infinity);
+  // Sun direction from elevation/azimuth in degrees; the default reproduces the old (-23, 57, 30) offset.
+  const sunOffset = new THREE.Vector3();
+  const aim = { elevation: sunElevation, azimuth: sunAzimuth };
+  const placeSun = () => {
+    sunOffset.setFromSphericalCoords(68, THREE.MathUtils.degToRad(90 - aim.elevation), THREE.MathUtils.degToRad(aim.azimuth - 180));
+    sun.target.position.copy(shadowCenter);
+    sun.position.copy(shadowCenter).add(sunOffset);
+    sun.shadow.needsUpdate = true;
+  };
   return {
+    sun, fill, sky, dust, environment, aim,
+    sunDirection() {
+      return new THREE.Vector3().setFromSphericalCoords(1, THREE.MathUtils.degToRad(90 - aim.elevation),
+        THREE.MathUtils.degToRad(aim.azimuth - 180));
+    },
+    aimSun(elevation = aim.elevation, azimuth = aim.azimuth) {
+      aim.elevation = elevation;
+      aim.azimuth = azimuth;
+      if (Number.isFinite(shadowCenter.x)) placeSun();
+    },
     configure(renderer) {
       renderer.outputColorSpace = THREE.SRGBColorSpace;
-      renderer.toneMapping = THREE.ACESFilmicToneMapping;
-      renderer.toneMappingExposure = 1.02;
+      renderer.toneMapping = toneMapping;
+      renderer.toneMappingExposure = exposure;
       renderer.shadowMap.enabled = true;
       renderer.shadowMap.type = THREE.PCFShadowMap;
     },
@@ -154,9 +204,7 @@ export async function daylight(scene, { hdri, color = 0xb8b7ae, seed = 22, envir
       dust.material.uniforms.time.value = time;
       if (Math.abs(eye.x - shadowCenter.x) > 13 || Math.abs(eye.z - shadowCenter.z) > 13) {
         shadowCenter.set(Math.round(eye.x / 12) * 12, 2, Math.round(eye.z / 12) * 12);
-        sun.target.position.copy(shadowCenter);
-        sun.position.copy(shadowCenter).add(new THREE.Vector3(-23, 57, 30));
-        sun.shadow.needsUpdate = true;
+        placeSun();
       }
     },
     dispose() {

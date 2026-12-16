@@ -1,0 +1,11 @@
+{
+  "repo": "https://github.com/donmccurdy/three-pathfinding",
+  "commit": "b55cd7e825c5bd01965083f2543b13048a7d4127",
+  "prefix": "three-pathfinding",
+  "license": "MIT",
+  "author": "Don McCurdy; after PatrolJS by Nick Janssen (MIT)",
+  "notices": [{ "path": "LICENSE", "role": "license" }],
+  "include": ["README.md", "package.json", "src", "demo"],
+  "skip": ["\\.blend$", "\\.obj$"],
+  "tags": ["threejs", "pathfinding", "navmesh", "ai", "a-star"]
+}

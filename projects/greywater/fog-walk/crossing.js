@@ -4,7 +4,9 @@ import { makeWater, mist, mistMaterial, textureLoader } from './river.js';
 
 import { buildHouse } from '../../../parts/midwest-town/residential-kit.js';
 import { contactShadow, houseFinishes } from '../../../parts/midwest-town/house-weathering.js';
-import { loadAsphalt } from '../../../parts/midwest-town/road-decals.js';
+import { roadAsphalt,trailAsphalt,brushedConcrete } from '../paving-textures.js';
+import { joinedPaving } from './joined-paving.js';
+import { facadeScans } from '../facade-textures.js';
 import { daylight } from '../../../parts/midwest-town/dusty-daylight.js';
 import { createRoadSurface } from './road-surface.js';
 import { verge } from '../../../parts/midwest-town/verge.js';
@@ -15,6 +17,10 @@ import { loadRoadFixtures, scatterRoadDebris, setFallenLog, setRoadLamp, setFixt
 import { addDrain, assembleSignals, railSection } from './street-assembly.js';
 import { makePathBed, slabEdges } from './paving-support.js';
 import { deckMesh, wornDeck } from './deck-condition.js';
+import { microDetail } from './micro-detail.js';
+import { look } from './look.js';
+import { furnishSurveyHouse } from './house-interior.js';
+import { weatheredPaving } from '../weathered-paving.js';
 
 const clamp = THREE.MathUtils.clamp;
 const lerp = THREE.MathUtils.lerp;
@@ -74,10 +80,12 @@ function polygonContains(x, z, ring) {
   return inside;
 }
 
-export function buildCrossingSurfaces(site) {
+export function buildCrossingSurfaces(site, join) {
   const raw = (x, z) => sampleTerrain(site.elevation, x, z);
   const bridge = x => lerp(5.76, 7.34, clamp(x / site.bridgeSpan, 0, 1)) + 0.22 * Math.sin(Math.PI * clamp(x / site.bridgeSpan, 0, 1));
-  const roadEnd=524;
+  // The surveyed DEM stops at x≈506; the terrain mesh is padded past it, so the road carries on into the fog.
+  const roadStart=join?.bounds.x0 ?? -199;
+  const roadEnd=join?.bounds.x1 ?? 590;
   const ramp = x => 4.08 + 1.68 * clamp((x + 103) / 103, 0, 1);
   const bankLine = subdivide(site.shoreTrail, raw, 2.25);
   const bridgeZ = x => {
@@ -114,6 +122,52 @@ export function buildCrossingSurfaces(site) {
     if (index === 0 || index === 5) continue;
     paths.push({ line: subdivide(line, (x, z) => raw(x, z) + 0.065), width: 1.8, style: 'walk' });
   }
+  const junctions=[];
+  const asphaltPaths=new Set([0,5,7,9,10,11]);
+  for (const index of asphaltPaths) paths[index].style='trail';
+  function splice(branch,endpoint,through) {
+    const {line,width}=paths[branch], target=paths[through];
+    const [x,z]=line.at(endpoint);
+    const hit=nearest(x,z,target.line);
+    const a=target.line[hit.i-1], b=target.line[hit.i];
+    const node=[lerp(a[0],b[0],hit.t),lerp(a[1],b[1],hit.t),hit.y];
+    if (Math.hypot(node[0]-x,node[1]-z)>.05) {
+      const first=line.at(endpoint);
+      const link=subdivide([first,node],(xx,zz)=>{
+        const d=Math.hypot(xx-x,zz-z)/Math.hypot(node[0]-x,node[1]-z);
+        return lerp(first[2],node[2],d)+Math.sin(d*Math.PI)*(raw(xx,zz)-lerp(raw(x,z),raw(node[0],node[1]),d));
+      },.45);
+      if (endpoint===0) line.unshift(...link.slice(1).reverse());
+      else line.push(...link.slice(1));
+    } else line[endpoint<0?line.length-1:endpoint]=node;
+    junctions.push({point:node,radius:Math.max(width,target.width)*.56,
+      style:target.style==='trail'?'trail':'walk'});
+  }
+  splice(5,0,0);       // Picnic shelter and riverside
+  splice(9,0,0);       // Park cross-path and riverside
+  splice(7,0,9);       // Park fork
+  splice(7,-1,10);     // Loop back north along the park paths
+  splice(10,-1,9);    // Inland leg of the park loop
+  splice(11,-1,1);    // North footpath and ramp
+  splice(1,-1,0);     // Ramp foot and riverside
+  splice(1,0,2);      // Ramp head and north sidewalk
+  splice(8,0,2);      // North sidewalk turn
+  const fork=paths[6].line.at(-1);
+  fork[2]=nearest(fork[0],fork[1],paths[9].line).y;
+  // Under the deck the trail runs over a cast concrete platform that widens toward the river; the fence
+  // stands on its water edge (buildStructure). It is the last path so the indices above stay put.
+  const platformShift = 0.85, platformWidth = 2.35 + platformShift * 2;
+  const underDeck = bankLine.filter(([, z]) => z < 19.5 && z > -17.5);
+  const towardWater = (line, i, offset) => {
+    const a = line[Math.max(0, i - 1)], b = line[Math.min(line.length - 1, i + 1)];
+    const length = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+    let nx = (b[1] - a[1]) / length, nz = -(b[0] - a[0]) / length;
+    if (nx < 0) { nx = -nx; nz = -nz; }
+    return [line[i][0] + nx * offset, line[i][1] + nz * offset];
+  };
+  const platform = underDeck.map((point, i) => [...towardWater(underDeck, i, platformShift), point[2] + 0.07]);
+  paths.push({ line: platform, width: platformWidth, style: 'platform' });
+  const underpassFence = underDeck.map((point, i) => [...towardWater(underDeck, i, platformShift + platformWidth / 2 - 0.16), point[2] + 0.07]);
   const roads = site.roads.map((line, i) => ({
     line: subdivide(line, (x, z) => i <= 3 ? ramp(x) + 0.02 : raw(x, z) + 0.035),
     width: i >= 6 && i <= 9 ? 9.6 : 7.5,
@@ -141,27 +195,43 @@ export function buildCrossingSurfaces(site) {
     const a=line[end-1],b=line[end];
     return lerp(a[1],b[1],(x-a[0])/(b[0]-a[0]));
   }
-  const roadEdges=x=>{
+  const surveyedEdges=x=>{
     if(x<0) return [lerp(roadNorth(x),-9.95,THREE.MathUtils.smoothstep(x,-2,0)),
       x< -32 ? roadSouth(x) : 9.95];
     if(x<=site.bridgeSpan) return [-9.95,9.95];
     const blend=THREE.MathUtils.smoothstep(x,site.bridgeSpan,site.bridgeSpan+24);
     return [lerp(-9.95,zAt(east,x)+1.21,blend),lerp(9.95,zAt(eastRight,x)+4.2,blend)];
   };
-  const grade=x=>{
+  const seamWeight=x=>join ? 1-THREE.MathUtils.smoothstep(Math.min(x-roadStart,roadEnd-x),0,36) : 0;
+  const roadEdges=x=>{
+    const [a,b]=surveyedEdges(x);
+    const blend=seamWeight(x);
+    return [lerp(a,-5.1,blend),lerp(b,5.1,blend)];
+  };
+  const surveyedGrade=x=>{
     if(x<0) return ramp(x);
     if(x<=site.bridgeSpan) return bridge(x);
     const [north,south]=roadEdges(x);
     return lerp(bridge(site.bridgeSpan),raw(x,(north+south)/2),
       THREE.MathUtils.smoothstep(x,site.bridgeSpan,site.bridgeSpan+24));
   };
+  const grade=x=>lerp(surveyedGrade(x),join?.grade(x<0 ? roadStart : roadEnd) ?? 0,seamWeight(x));
   const deckAt=(x,z)=>wornDeck(grade,x,z,(roadEdges(x)[0]+roadEdges(x)[1])/2);
   const onCorridor=(x,z,margin=0)=>{
-    if(x< -199-margin || x>roadEnd+margin) return false;
+    if(x<roadStart-margin || x>roadEnd+margin) return false;
     const [north,south]=roadEdges(x);
     return z>=north-margin && z<=south+margin;
   };
   const pathBed=makePathBed(paths,site.bridgeSpan);
+  // East abutment: the bank is built up under the end of the deck as a 1:1.8 spill-through slope, the
+  // same construction as the paved slope behind the west underpass.
+  const deckNorth=x=>bridgeZ(clamp(x,0.5,site.bridgeSpan))-1.95;
+  const deckSouth=9.75;
+  const eastSpill=(x,z)=>{
+    if(x<site.bridgeSpan-16 || x>site.bridgeSpan+2) return -Infinity;
+    const beyond=Math.max(deckNorth(x)-z,z-deckSouth,0);
+    return bridge(site.bridgeSpan)-1.2-Math.max(0,site.bridgeSpan-x)*0.55-beyond*0.5;
+  };
 
   const terrain = (x, z) => {
     let natural = raw(x, z);
@@ -169,6 +239,14 @@ export function buildCrossingSurfaces(site) {
       const outside=Math.max(roadNorth(x)-z,z-roadSouth(x));
       const verge=THREE.MathUtils.smoothstep(outside,0.07,1.95);
       natural=lerp(Math.min(natural,ramp(x)-0.11),natural,verge);
+    }
+    // Approach embankments: where the ground falls away from a raised road, fill to the road edge and
+    // let it fall off at 2:1, so no road or sidewalk slab is left standing on an exposed concrete edge.
+    if (x>=-199 && x<-17 && z>-34 && z<30) {
+      const [north,south]=roadEdges(x);
+      const outside=Math.max(north-z,z-south,0);
+      const fill=ramp(x)-0.13-Math.max(0,outside-0.4)*0.5;
+      natural=Math.max(natural,lerp(fill,natural,THREE.MathUtils.smoothstep(x,-23,-17)));
     }
     if (x >= -35 && x <= site.bridgeSpan + 3 && Math.abs(z) < 14) {
       const top = x < 0 ? ramp(x) : bridge(x);
@@ -180,14 +258,23 @@ export function buildCrossingSurfaces(site) {
       const [north,south]=roadEdges(x);
       const outside=Math.max(north-z,z-south);
       natural=lerp(Math.min(natural,grade(x)-0.15),natural,THREE.MathUtils.smoothstep(outside,.08,2.0));
+      natural=Math.max(natural,grade(x)-0.17-Math.max(0,outside-0.4)*0.5);
     }
-    return pathBed(x,z,natural);
+    natural=Math.max(natural,eastSpill(x,z));
+    natural=pathBed(x,z,natural);
+    if (!join) return natural;
+    const {x0,x1,z0,z1}=join.bounds;
+    const edge=Math.min(x-x0,x1-x,z-z0,z1-z);
+    return edge<32 ? lerp(join.ground(x,z),natural,THREE.MathUtils.smoothstep(edge,0,32)) : natural;
   };
   const groundFoot = (x,z) => {
     const g=site.elevation;
-    const u=clamp((x-g.x)/g.step,0,g.columns-1.001), v=clamp((z-g.z)/g.step,0,g.rows-1.001);
+    const x0=join?.bounds.x0 ?? g.x, z0=join?.bounds.z0 ?? g.z;
+    const columns=join ? (join.bounds.x1-x0)/g.step+1 : g.columns;
+    const rows=join ? (join.bounds.z1-z0)/g.step+1 : g.rows;
+    const u=clamp((x-x0)/g.step,0,columns-1.001), v=clamp((z-z0)/g.step,0,rows-1.001);
     const c=Math.floor(u), r=Math.floor(v), a=u-c, b=v-r;
-    const sx=g.x+c*g.step, sz=g.z+r*g.step;
+    const sx=x0+c*g.step, sz=z0+r*g.step;
     if (a+b<=1) {
       const y=terrain(sx,sz);
       return y+a*(terrain(sx+g.step,sz)-y)+b*(terrain(sx,sz+g.step)-y)-0.022;
@@ -196,13 +283,16 @@ export function buildCrossingSurfaces(site) {
     return y+(1-a)*(terrain(sx,sz+g.step)-y)+(1-b)*(terrain(sx+g.step,sz)-y)-0.022;
   };
   const level = (x, z, previous) => {
-    const base = terrain(x, z);
+    const base = join ? groundFoot(x,z) : terrain(x, z);
     let best = Math.min(base, previous + 0.24);
     for (const path of paths) {
       const near = nearest(x, z, path.line);
       if (near.d < (path.width * 0.5 + 0.11) ** 2 && Math.abs(previous - near.y) < 0.46) {
         best = Math.max(best, near.y);
       }
+    }
+    for (const {point:[jx,jz,jy],radius} of junctions) {
+      if (Math.abs(jy-previous)<.46 && (x-jx)**2+(z-jz)**2<radius**2) best=Math.max(best,jy);
     }
     for (const [i,road] of roads.entries()) {
       if(i<=5 || onCorridor(x,z)) continue;
@@ -216,70 +306,103 @@ export function buildCrossingSurfaces(site) {
     }
     return best;
   };
-  return { terrain, groundFoot, bridge, bridgeZ, ramp, deckAt, paths, roads, roadNorth, roadSouth, roadEdges, roadEnd, onCorridor, level };
+  return { terrain, groundFoot, bridge, bridgeZ, ramp, grade, deckAt, underpassFence, paths, junctions, roads, roadNorth, roadSouth, roadEdges, roadStart, roadEnd, onCorridor, level, deckNorth, deckSouth };
 }
 
 const haven = name => new URL(`../../../parts/haven/${name}`, import.meta.url);
+// Fog means damp ground: darker albedo and lower roughness in broad world-space patches (strength: look.surface.damp).
+const dampColor = `
+  float dampMask = surfaceDamp * (0.62 + 0.38*sin(vMistWorld.x*0.31 + sin(vMistWorld.z*0.23)*2.1)*sin(vMistWorld.z*0.27));
+  diffuseColor.rgb *= 1.0 - 0.26*dampMask;
+`;
+const dampRoughness = 'roughnessFactor *= 1.0 - 0.42*dampMask;';
+
 const createMaterials = async () => {
   const load = textureLoader();
   const groundLoader = new THREE.TextureLoader();
-  const [pavement, concrete, wood, asphalt, dirt, dirtNormal, dirtRoughness, bark, barkNormal, barkRoughness] = await Promise.all([
+  const [pavement, concrete, wood, asphalt, wornAsphalt, dirt, dirtNormal, dirtRoughness, bark, barkNormal, barkRoughness,
+    slab] = await Promise.all([
     ...['wet-walk', 'bridge-parapet', 'trail-fence'].map(load),
-    loadAsphalt(['color','normal','roughness'].map(channel => haven(`ph-store-asphalt-${channel}.jpg`))),
+    roadAsphalt(),trailAsphalt(),
     ...['diff','nor_gl','rough'].map(channel=>groundLoader.loadAsync(new URL(
       `../../../parts/midwest-town/dry-ground/${channel}.jpg`,import.meta.url))),
     ...['diff','nor_gl','rough'].map(channel=>groundLoader.loadAsync(new URL(
       `../../../parts/midwest-town/bark/${channel}.jpg`,import.meta.url))),
+    // Brushed concrete supplies matched color, relief, and roughness.
+    brushedConcrete(),
   ]);
+  const {normalMap:slabNormal,roughnessMap:slabRoughness}=slab;
   dirt.colorSpace = bark.colorSpace = THREE.SRGBColorSpace;
-  for (const texture of [dirt,dirtNormal,dirtRoughness,bark,barkNormal,barkRoughness]) {
+  for (const texture of [dirt,dirtNormal,dirtRoughness,bark,barkNormal,barkRoughness,slabNormal,slabRoughness]) {
     texture.wrapS = texture.wrapT = THREE.RepeatWrapping;
     texture.anisotropy = 8;
   }
-  const material = (color, map, surface, options) =>
-    mistMaterial(new THREE.MeshStandardMaterial({ color, map, roughness: 0.86, ...options }), surface);
+  const micro = microDetail();
+  // Scalar-roughness materials get the shared micro-roughness map (mean ≈ 0.81 at roughness 1) so no surface
+  // has one uniform sheen. A material with its own roughnessMap keeps it, at roughness 1.
+  const material = (color, map, surface = '', options = {}, { damp = false, roughness = 1, roughen = '' } = {}) => {
+    const params = { color, roughness, roughnessMap: micro, ...options };
+    if (map) params.map = map;
+    return mistMaterial(new THREE.MeshStandardMaterial(params), surface + (damp ? dampColor : ''), roughen || (damp ? dampRoughness : ''));
+  };
   return {
-    dirt: material(0x746b63, dirt, `
+    dirt: material(0x524c42, dirt, `
       vec2 ground = vMistWorld.xz;
       float patches = 0.54 + 0.22*sin(ground.y*0.37+ground.x*0.14) + 0.20*sin(ground.x*0.18-ground.y*0.17);
       vec3 second = texture2D(map,mat2(0.84,-0.54,0.54,0.84)*ground*0.69).rgb;
       vec3 earth = mix(diffuseColor.rgb, second*vec3(0.18,0.16,0.14), 0.23+patches*0.32);
       float gray = dot(earth,vec3(0.213,0.715,0.072));
-      earth = mix(earth, vec3(gray)*vec3(1.09,1.01,0.94),0.64);
+      earth = mix(earth, vec3(gray)*vec3(1.04,0.99,0.88),0.5);
       float cinder = smoothstep(0.53,0.82,patches+sin(ground.x*0.87-ground.y*0.73)*0.08);
-      diffuseColor.rgb = mix(earth*(1.04-patches*0.20),earth*vec3(1.34,1.31,1.27), cinder*0.61);
-    `, { normalMap:dirtNormal, roughnessMap:dirtRoughness, normalScale:new THREE.Vector2(0.36,0.36), envMapIntensity:0.17 }),
+      diffuseColor.rgb = mix(earth*(1.04-patches*0.20),earth*vec3(1.16,1.15,1.08), cinder*0.45);
+      // The dry-ground scan leans violet under grey light; pull it toward olive-brown soil.
+      diffuseColor.rgb *= vec3(0.97,1.0,0.86);
+    `, { normalMap:dirtNormal, roughnessMap:dirtRoughness, normalScale:new THREE.Vector2(0.5,0.5), envMapIntensity:0.8 },
+      // Damp soil darkens but stays matte; a glossy floor of dirt reads as plastic at grazing angles.
+      { damp: true, roughen: 'roughnessFactor = max(roughnessFactor * (1.0 - 0.15*dampMask), 0.82);' }),
     asphalt,
-    bark: material(0xb5aca0,bark,`
+    bark: material(0xa79e92,bark,`
       float grey=dot(diffuseColor.rgb,vec3(.2126,.7152,.0722));
-      diffuseColor.rgb=mix(diffuseColor.rgb,vec3(grey)*vec3(1.09,1.025,.95),.49);
-    `,{normalMap:barkNormal,roughnessMap:barkRoughness,normalScale:new THREE.Vector2(.87,.87),envMapIntensity:.16}),
-    walk: material(0xb8b2a0, pavement, undefined, {envMapIntensity:0.25}),
-    trail: material(0xa8a397, asphalt.map, undefined, {...asphalt, envMapIntensity:0.15}),
-    wall: material(0xb0aaa0, concrete, `
+      diffuseColor.rgb=mix(diffuseColor.rgb,vec3(grey)*vec3(1.06,1.0,.93),.45);
+    `,{normalMap:barkNormal,roughnessMap:barkRoughness,normalScale:new THREE.Vector2(.95,.95),envMapIntensity:.75}),
+    walk: material(0xb6b0a5,slab.map,undefined,
+      {...slab,normalScale:new THREE.Vector2(.88,.88),envMapIntensity:.60},
+      {roughen:'roughnessFactor = max(roughnessFactor, .89);'}),
+    trail: material(0xc6c0b3,wornAsphalt.map,undefined,{
+      ...wornAsphalt,normalScale:new THREE.Vector2(.93,.93),envMapIntensity:.34,
+    },{roughen:'roughnessFactor = max(roughnessFactor, .85);'}),
+    wall: material(0x8f8a81, concrete, `
       vec3 p=vMistWorld;
       float weather=0.72+0.15*sin(p.x*0.28-p.z*0.45)*sin(p.y*0.85+p.z*1.17);
       float runoff=sin(p.x*22.1+p.z*24.8)*sin(p.x*9.4-p.z*7.8);
       diffuseColor.rgb*=weather+0.12*runoff;
-    `, {bumpMap:concrete,bumpScale:0.036,envMapIntensity:0.14}),
-    castWarning: material(0x9c8d70,pavement, `
+    `, {bumpMap:concrete,bumpScale:0.036,roughnessMap:slabRoughness,envMapIntensity:0.85}),
+    castWarning: weatheredPaving(material(0x7d725c,pavement, `
       vec3 p=vMistWorld;
       diffuseColor.rgb *= 0.89+0.10*sin(p.x*18.2+p.z*14.7)*cos(p.z*9.7);
-    `, {bumpMap:pavement,bumpScale:0.012,envMapIntensity:0.14}),
-    dark: material(0x5a5a54, concrete),
-    wood: material(0x827b6d, wood),
-    iron: material(0x575c5b),
-    black: material(0x252a28),
-    white: material(0xc4c5bd),
-    tactile: material(0x9c5b42),
-    tactileHighlight: material(0xa5664c),
-    sign: material(0x476c59),
-    grass: material(0x4e4436, undefined, undefined, {side:THREE.DoubleSide}),
-    straw: material(0x797060, undefined, undefined, {side:THREE.DoubleSide}),
+    `, {bumpMap:pavement,bumpScale:0.018,envMapIntensity:0.73}, {damp:true,roughen:'roughnessFactor = 0.98;'})),
+    dark: material(0x55554f, concrete),
+    // The privacy fence is one slab; give it boards: per-board tone, dark gaps, and rougher, greyer weathered wood.
+    wood: material(0xb3ab98, wood, `
+      vec3 q = vMistWorld;
+      float along = (q.x*0.998 + q.z*0.062) / 0.142;
+      float board = floor(along), f = fract(along);
+      float gap = smoothstep(0.0,0.06,f) * smoothstep(1.0,0.94,f);
+      float tone = fract(sin(board*12.9898)*43758.5453);
+      diffuseColor.rgb *= (0.82 + 0.26*tone) * mix(0.38, 1.0, gap);
+    `, { envMapIntensity:0.7 }),
+    iron: material(0x505554, undefined, undefined, { envMapIntensity:1 }, { roughness: 0.8 }),
+    black: material(0x222624, undefined, undefined, { envMapIntensity:1 }, { roughness: 0.78 }),
+    white: material(0xa9aaa2),
+    tactile: material(0x8f5440),
+    tactileHighlight: material(0x985c46),
+    sign: material(0x416350, undefined, undefined, { envMapIntensity:0.9 }, { roughness: 0.85 }),
+    grass: material(0x4a4134, undefined, undefined, {side:THREE.DoubleSide, envMapIntensity:0.6}),
+    straw: material(0x6f685a, undefined, undefined, {side:THREE.DoubleSide, envMapIntensity:0.6}),
   };
 };
 
-function ribbon(line, width, softEdge = false) {
+function ribbon(line, width, softEdge = false, chipped=false,uvScale=.31) {
   const p = [], uv = [], indices = [], verge = [];
   const half=width/2;
   const across=softEdge ? [-half,-half+0.18,half-0.18,half] : [-half,half];
@@ -288,10 +411,13 @@ function ribbon(line, width, softEdge = false) {
     const b = line[Math.min(line.length - 1, i + 1)];
     const span = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
     for (const offset of across) {
-      const wx = x + (b[1] - a[1]) / span * offset;
-      const wz = z - (b[0] - a[0]) / span * offset;
-      p.push(wx, y, wz);
-      uv.push(wx * 0.31, wz * 0.31);
+      const outer=chipped && softEdge && Math.abs(offset)===half;
+      const chip=outer?.075*Math.max(0,Math.sin(x*2.9+z*4.7+offset*2.3))**2:0;
+      const inset=offset-Math.sign(offset)*chip;
+      const wx = x + (b[1] - a[1]) / span * inset;
+      const wz = z - (b[0] - a[0]) / span * inset;
+      p.push(wx,y-chip*.19,wz);
+      uv.push(wx*uvScale,wz*uvScale);
       if (softEdge) verge.push(half-Math.abs(offset));
     }
     if (!i) continue;
@@ -318,14 +444,15 @@ function featherPaving(material) {
       '#include <begin_vertex>','#include <begin_vertex>\nedgeDistance = pavingInset;');
     shader.fragmentShader='varying float edgeDistance;\n'+shader.fragmentShader.replace('#include <map_fragment>',`
       #include <map_fragment>
-      float edgeNoise = sin(vMistWorld.x*26.0)*sin(vMistWorld.z*24.0)*0.024;
-      float silt = 1.0-smoothstep(0.012,0.14,edgeDistance+edgeNoise);
-      diffuseColor.rgb = mix(diffuseColor.rgb,vec3(0.15,0.132,0.087),silt*0.48);
+      float edgeNoise = sin(vMistWorld.x*18.0+sin(vMistWorld.z*23.0))*sin(vMistWorld.z*19.0)*0.041;
+      float crumble = smoothstep(.33,.80,.5+.5*sin(vMistWorld.x*3.4+vMistWorld.z*4.9))*.065;
+      float silt = 1.0-smoothstep(0.015,0.125,edgeDistance+edgeNoise-crumble);
+      diffuseColor.rgb = mix(diffuseColor.rgb,vec3(0.13,0.114,0.083),silt*0.29);
     `);
   };
 }
 
-function sceneBuilder(scene, materials) {
+function sceneBuilder(scene, materials, stream=false) {
   const instances = new Map();
   const sparse=new Map();
   function instance(geometry,material,transform) {
@@ -338,14 +465,21 @@ function sceneBuilder(scene, materials) {
     group.poses.push(transform.clone());
   }
   const queue = (geometry, material, matrix = new THREE.Matrix4()) => {
-    const list = instances.get(material) ?? [];
-    instances.set(material, list);
     const mesh = (geometry.index ? geometry.toNonIndexed() : geometry).applyMatrix4(matrix);
     if ((material===materials.walk || material===materials.trail) && !mesh.hasAttribute('pavingInset')) {
       mesh.setAttribute('pavingInset',new THREE.Float32BufferAttribute(
         new Float32Array(mesh.getAttribute('position').count).fill(1),1));
     }
-    list.push(mesh);
+    let cell='';
+    if (stream) {
+      mesh.computeBoundingBox();
+      const {min,max}=mesh.boundingBox;
+      cell=`${Math.floor((min.x+max.x)/160)},${Math.floor((min.z+max.z)/160)}`;
+    }
+    if (!instances.has(cell)) instances.set(cell,new Map());
+    const byMaterial=instances.get(cell);
+    if (!byMaterial.has(material)) byMaterial.set(material,[]);
+    byMaterial.get(material).push(mesh);
   };
   const orient = new THREE.Quaternion();
   const size = new THREE.Vector3();
@@ -376,7 +510,7 @@ function sceneBuilder(scene, materials) {
       mesh.castShadow=mesh.receiveShadow=true;
       scene.add(mesh);
     }
-    for (const [mat, list] of instances) {
+    for (const byMaterial of instances.values()) for (const [mat,list] of byMaterial) {
       const mesh = new THREE.Mesh(mergeGeometries(list), mat);
       mesh.castShadow = mat.isMeshStandardMaterial && mat !== materials.road && mat !== materials.trail &&
         mat !== materials.grass && mat !== materials.straw;
@@ -387,11 +521,15 @@ function sceneBuilder(scene, materials) {
   return { box, beam, queue, instance, flush };
 }
 
-function buildTerrain(scene, site, model, mat) {
+function buildTerrain(scene, site, model, mat, bounds) {
   const g = site.elevation;
-  const terrain = new THREE.PlaneGeometry((g.columns - 1) * g.step, (g.rows - 1) * g.step, g.columns - 1, g.rows - 1);
+  // Pad the surveyed grid so the land runs on into the fog; samples beyond it hold the edge heights.
+  const pad = 45;
+  const {x0,x1,z0,z1}=bounds ?? {x0:g.x-pad*g.step,x1:g.x+(g.columns-1+pad)*g.step,
+    z0:g.z-pad*g.step,z1:g.z+(g.rows-1+pad)*g.step};
+  const terrain = new THREE.PlaneGeometry(x1-x0,z1-z0,(x1-x0)/g.step,(z1-z0)/g.step);
   terrain.rotateX(-Math.PI / 2);
-  terrain.translate(g.x + (g.columns - 1) * g.step / 2, 0, g.z + (g.rows - 1) * g.step / 2);
+  terrain.translate((x0+x1)/2,0,(z0+z1)/2);
   const p = terrain.getAttribute('position');
   const uv = terrain.getAttribute('uv');
   for (let i = 0; i < p.count; i++) {
@@ -401,12 +539,39 @@ function buildTerrain(scene, site, model, mat) {
     uv.setXY(i, x * 0.26, z * 0.26);
   }
   terrain.computeVertexNormals();
+  if (bounds) {
+    // Keep a shared vertex grid and its continuous normals. Individual tiles
+    // own only their index lists and culling bounds.
+    const cols=(x1-x0)/g.step, rows=(z1-z0)/g.step, tileSize=40;
+    const [position,normal,uv]=['position','normal','uv'].map(name=>terrain.getAttribute(name));
+    for(let row=0;row<rows;row+=tileSize) for(let col=0;col<cols;col+=tileSize) {
+      const lastRow=Math.min(rows,row+tileSize), lastCol=Math.min(cols,col+tileSize);
+      const indices=[], box=new THREE.Box3();
+      const vertex=new THREE.Vector3();
+      for(let v=row;v<=lastRow;v++) for(let u=col;u<=lastCol;u++) {
+        const i=v*(cols+1)+u;
+        box.expandByPoint(vertex.fromBufferAttribute(position,i));
+        if(v===lastRow || u===lastCol) continue;
+        const below=i+cols+1;
+        indices.push(i,below,i+1,below,below+1,i+1);
+      }
+      const geometry=new THREE.BufferGeometry();
+      geometry.setAttribute('position',position).setAttribute('normal',normal).setAttribute('uv',uv);
+      geometry.setIndex(indices);
+      geometry.boundingBox=box;
+      geometry.boundingSphere=box.getBoundingSphere(new THREE.Sphere());
+      const mesh=new THREE.Mesh(geometry,mat.dirt);
+      mesh.receiveShadow=true;
+      scene.add(mesh);
+    }
+    return;
+  }
   const mesh = new THREE.Mesh(terrain, mat.dirt);
   mesh.receiveShadow = true;
   scene.add(mesh);
 }
 
-function buildStructure(site, model, parts, m, fixtures) {
+function buildStructure(site, model, parts, m, fixtures, stream=false) {
   const { box, beam, queue } = parts;
   const { bridge, bridgeZ, ramp } = model;
   const span = site.bridgeSpan;
@@ -419,23 +584,54 @@ function buildStructure(site, model, parts, m, fixtures) {
     }
   }
   const upper = subdivide([[0, 0], [span, 0]], x => bridge(x), 6);
+  const structuralStations=subdivide([[-17,0],[span,0]],x=>x<0?ramp(x):bridge(x),5);
+  const top=x=>x<0?ramp(x):bridge(x);
   const nearEdge=x=>model.roadEdges(x)[0];
   const farEdge=x=>model.roadEdges(x)[1];
-  queue(deckMesh(-199,model.roadEnd,nearEdge,farEdge,model.deckAt),m.road);
-  const slabBottom = [...upper].reverse().map(([x, z, y]) => [x, z - 1.95, y - 0.55]);
-  queue(ribbon(upper.map(([x, z, y]) => [x, z - 1.6, y - 0.19]), 23.7), m.wall);
-  const underside = ribbon(slabBottom, 22.2);
-  underside.setIndex(Array.from(underside.index.array).reduce((out, a, i, all) => {
-    if (i % 3 === 0) out.push(a, all[i + 2], all[i + 1]);
-    return out;
-  }, []));
-  queue(underside, m.dark);
+  const length=stream?80:model.roadEnd-model.roadStart;
+  for(let x=model.roadStart;x<model.roadEnd;x+=length) {
+    queue(deckMesh(x,Math.min(x+length,model.roadEnd),nearEdge,farEdge,model.deckAt),m.road);
+  }
+  // The deck slab ends at the parapets on both sides (it used to be a fixed-width sheet that left a ledge
+  // outside the north rail), with a fascia down each edge hiding the girder ends.
+  const band = (north, south, y, down) => {
+    const p = [], uv = [], index = [];
+    for (const [i, [x]] of structuralStations.entries()) {
+      for (const z of [north(x), south(x)]) { p.push(x, y(x), z); uv.push(x * 0.31, z * 0.31); }
+      if (!i) continue;
+      const a = (i - 1) * 2;
+      if (down) index.push(a, a + 1, a + 2, a + 1, a + 3, a + 2);
+      else index.push(a, a + 2, a + 1, a + 1, a + 2, a + 3);
+    }
+    const geometry = new THREE.BufferGeometry();
+    geometry.setAttribute('position', new THREE.Float32BufferAttribute(p, 3));
+    geometry.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+    geometry.setIndex(index);
+    geometry.computeVertexNormals();
+    return geometry;
+  };
+  queue(band(model.deckNorth, () => model.deckSouth, x => top(x) - 0.19, false), m.wall);
+  queue(band(x => model.deckNorth(x) + 0.3, () => model.deckSouth - 0.3, x => top(x) - 0.55, true), m.dark);
+  lineBeam(structuralStations.map(([x]) => [x, model.deckNorth(x) + 0.1, top(x) - 0.62]), 0.86, 0.2, m.wall);
+  lineBeam(structuralStations.map(([x]) => [x, model.deckSouth - 0.1, top(x) - 0.62]), 0.86, 0.2, m.wall);
 
   for (let offset = -10; offset <= 8; offset += 1.8) {
     const girders = upper.map(([x, , y]) => [x, offset, y - 0.70]);
     lineBeam(girders, 0.70, 0.28, m.dark);
   }
 
+  // Exposed approach bearings and the first pier are visible from the river path.
+  for (const x of [-8.7,3]) {
+    const soffit=top(x)-.94;
+    box(x,soffit-.27,-1.4,1.55,.56,21.3,m.wall);
+    for(const z of [-9.05,-3.9,2.6,8.15]) {
+      const footing=model.terrain(x,z)-.44, cap=soffit-.31;
+      if (cap<=footing) continue;
+      box(x,(cap+footing)/2,z,1.00,cap-footing,1.26,m.wall);
+      box(x,cap-.12,z,1.17,.23,1.46,m.wall);
+      blockers.push({line:[[x,z-.63,footing],[x,z+.63,footing]],radius:.53,lowest:-.2,highest:cap-footing});
+    }
+  }
   for (const x of [17, 72, 127, 184, 242, 299, 355, 401]) {
     const height = bridge(x) - 1.52;
     box(x, height, -1.65, 2.5, 0.75, 21.6, m.wall);
@@ -474,6 +670,45 @@ function buildStructure(site, model, parts, m, fixtures) {
     setRoadLamp(parts, fixtures.lamp, x, bridge(x)+(side<0?0.132:0.020), z, -side, 8.2);
   }
 
+  // Wing walls carry each parapet a few metres onto the approach fill, flaring outward, so the barriers
+  // end into the embankment instead of stopping in the air.
+  for (const [start, direction] of [[0, -1], [span, 1]]) {
+    for (const side of [-1, 1]) {
+      const wing = [];
+      for (let k = 0; k <= 7; k++) {
+        const x = start + direction * k;
+        const z = (side < 0 ? bridgeZ(clamp(start, 0.5, span)) - 1.58 : 9.39) + side * k * 0.13;
+        wing.push([x, z, model.grade(x) + 0.25]);
+      }
+      for (let k = 1; k < wing.length; k++) {
+        const [a, b] = [wing[k - 1], wing[k]];
+        const top = Math.max(a[2], b[2]) + 0.57;
+        const foot = Math.min(model.terrain(a[0], a[1]), model.terrain(b[0], b[1])) - 0.35;
+        const drop = top - foot;
+        beam([a[0], foot + drop / 2, a[1]], [b[0], foot + drop / 2, b[1]], drop, 0.42, m.wall);
+      }
+      setFixture(parts, fixtures.street.railPost, wing.at(-1)[0], wing.at(-1)[2] + 0.535, wing.at(-1)[1]);
+      blockers.push({ line: wing, radius: 0.36, lowest: -0.6, highest: 1.2 });
+    }
+  }
+  // East abutment: a cap beam carries the deck end, and the spill-through slope below it is paved like the west one.
+  box(span - 0.7, bridge(span) - 1.42, (model.deckNorth(span) + model.deckSouth) / 2, 1.5, 0.82,
+    model.deckSouth - model.deckNorth(span) - 0.4, m.wall);
+  const spill = new THREE.PlaneGeometry(19, 26, 24, 30);
+  spill.rotateX(-Math.PI / 2);
+  spill.translate(span - 7.5, 0, -1.6);
+  const spillPoints = spill.getAttribute('position');
+  const spillUv = spill.getAttribute('uv');
+  for (let i = 0; i < spillPoints.count; i++) {
+    const x = spillPoints.getX(i);
+    const z = spillPoints.getZ(i);
+    const under = z > model.deckNorth(x) + 0.4 && z < model.deckSouth - 0.4;
+    spillPoints.setY(i, under ? Math.min(model.terrain(x, z) + 0.017, model.grade(x) - 1.12) : model.terrain(x, z) - 0.3);
+    spillUv.setXY(i, x * 0.36, z * 0.36);
+  }
+  spill.computeVertexNormals();
+  queue(spill, m.wall);
+
   // Land-side concrete slope behind the underpass and a real opening where the park path meets the sidewalk.
   const incline = new THREE.PlaneGeometry(17.8, 20.6, 24, 28);
   incline.rotateX(-Math.PI / 2);
@@ -489,10 +724,10 @@ function buildStructure(site, model, parts, m, fixtures) {
   incline.computeVertexNormals();
   queue(incline, m.wall);
 
-  const fence = [[2.2, 17.8], [3.4, 11.2], [4.25, 2], [4.7, -6.2], [3.8, -14.8]]
-    .map(([x, z]) => [x, z, model.terrain(x, z)]);
+  // The underpass fence guards the river side of the concrete platform.
+  const fence = model.underpassFence.filter((_, i, all) => i % 4 === 0 || i === all.length - 1);
   blockers.push({ line: fence, radius: 0.22, lowest: -0.22, highest: 1.38 });
-  const splitFence = subdivide(fence, model.terrain, 2.0);
+  const splitFence = subdivide(fence, (x, z) => nearest(x, z, model.underpassFence).y + 0.03, 2.0);
   for (let i = 1; i < splitFence.length; i++) {
     const [a, b] = [splitFence[i - 1], splitFence[i]];
     box(a[0], a[2] + 0.61, a[1], 0.05, 1.22, 0.05, m.iron);
@@ -564,12 +799,12 @@ function junction(model, parts, m, fixtures) {
   return obstacles;
 }
 
-function buildings(site, model, parts, materials) {
-  const detailed = houseFinishes(mistMaterial);
+function buildings(site, model, parts, materials, root, furnish, scans) {
+  const detailed = houseFinishes(mistMaterial,scans);
   const ao = contactShadow(mistMaterial);
   const houseTypes = ['ranch', 'cape', 'split', 'box'];
   const preset = { 7:'century', 8:'ranch', 9:'cape', 17:'split', 19:'box' };
-  const footprints = [], lots = [];
+  const footprints = [], lots = [], homes = [];
   for (const [id, ring] of site.buildings.entries()) {
     const x0 = Math.min(...ring.map(point => point[0])), x1 = Math.max(...ring.map(point => point[0]));
     const z0 = Math.min(...ring.map(point => point[1])), z1 = Math.max(...ring.map(point => point[1]));
@@ -587,11 +822,20 @@ function buildings(site, model, parts, materials) {
     const span = Math.max(x1-x0,z1-z0);
     const width = id === 7 ? 10.4 : clamp(span * 0.94, 5.7, 14.6);
     const depth = id === 7 ? 9.8 : clamp(Math.min(x1-x0,z1-z0)*0.86, 4.9, 11.0);
-    const y = model.terrain(x,z);
+    let y = model.terrain(x,z);
     const garage = id === 7 || ((type === 'ranch' || type === 'box') && width >= 9);
-    const house = buildHouse(parts,detailed,{ type, x,y,z,yaw,width,depth, seed:id*73+38,terrain:model.terrain,garage });
+    if (furnish) {
+      const c=Math.cos(yaw), s=Math.sin(yaw);
+      for (const dx of [-width*.49,0,width*.49]) for (const dz of [-depth*.49,depth*.49]) {
+        y=Math.max(y,model.groundFoot(x+dx*c+dz*s,z-dx*s+dz*c)-.10);
+      }
+    }
+    const layout={type,x,y,z,yaw,width,depth,seed:id*73+38,
+      terrain:furnish?model.groundFoot:model.terrain,garage,walkable:Boolean(furnish)};
+    const house=buildHouse(parts,detailed,layout);
+    if (furnish) homes.push(furnishSurveyHouse(root,house,layout,detailed,furnish));
     footprints.push(...house.footprints);
-    for (const ring of house.footprints) {
+    for (const ring of furnish?[]:house.footprints) {
       const shade = new THREE.PlaneGeometry(1,1,10,10);
       const vertices = shade.getAttribute('position');
       const uv = shade.getAttribute('uv');
@@ -606,7 +850,7 @@ function buildings(site, model, parts, materials) {
     }
     if (id===7) {
       const {world} = house;
-      const path = (line,width,material) => parts.queue(ribbon(subdivide(line,(x,z)=>model.terrain(x,z)+0.04,0.54),width,true),material);
+      const path = (line,width,material) => parts.queue(ribbon(subdivide(line,(x,z)=>model.terrain(x,z)+0.04,0.54),width,true,false,.4),material);
       path([world(-0.1,8.2),world(-0.17,9.7),world(0.15,11.35),world(0.50,13.1)],1.10,materials.walk);
       for (const offset of [-0.77,0.77]) {
         path([world(7.75+offset,1.08),world(7.75+offset,3.9),world(8.0+offset,7.22),world(8.44+offset,11.15)],0.51,materials.walk);
@@ -614,7 +858,7 @@ function buildings(site, model, parts, materials) {
     }
     lots.push({x,z,width,depth,type,world:house.world});
   }
-  return { footprints,lots };
+  return { footprints,lots,homes };
 }
 
 function winterTrees(site, model, parts, materials, park, houses, kit) {
@@ -652,25 +896,45 @@ function winterTrees(site, model, parts, materials, park, houses, kit) {
   return obstacles;
 }
 
-export async function createCrossing(scene) {
+export async function createCrossing(scene, {root=scene,join,offset=new THREE.Vector3(),furnish}={}) {
   const response = await fetch(new URL('./crossing-map.json', import.meta.url));
   if (!response.ok) throw new Error('Missing surveyed crossing map.');
   const site = await response.json();
   site.crosswalks[1][0] = parkMouth;
-  const model = buildCrossingSurfaces(site);
-  const [materials,fixtures] = await Promise.all([createMaterials(),loadRoadFixtures()]);
-  const roadSurface = createRoadSurface(scene, site.crosswalks.filter((_,i)=>i !== 4), materials.asphalt, model);
+  const model = buildCrossingSurfaces(site,join);
+  const [materials,fixtures,scans] = await Promise.all([createMaterials(),loadRoadFixtures(),facadeScans()]);
+  const roadSurface = createRoadSurface(scene, site.crosswalks.filter((_,i)=>i !== 4), materials.asphalt, model, offset);
   materials.road = roadSurface.material;
-  const parts = sceneBuilder(scene, materials);
+  const parts = sceneBuilder(root, materials, Boolean(join));
   featherPaving(materials.walk);
   featherPaving(materials.trail);
-  const lighting = await daylight(scene, { hdri: haven('ph-misty-pines.hdr'), color: mist, smoke: 0.88 });
-  buildTerrain(scene, site, model, materials);
+  const lighting = !join && await daylight(scene, { hdri: haven(look.environment.hdri), color: mist, smoke: 0.88,
+    environmentIntensity: look.environment.intensity, sunIntensity: look.sun.intensity, sunColor: look.sun.color,
+    sunElevation: look.sun.elevation, sunAzimuth: look.sun.azimuth, shadowRadius: look.sun.shadowRadius,
+    fillIntensity: look.fill.intensity, toneMapping: THREE[look.renderer.toneMapping + 'ToneMapping'],
+    exposure: look.renderer.exposure });
+  buildTerrain(root, site, model, materials, join?.bounds);
+  parts.queue(joinedPaving(model.paths.filter(path=>path.style==='trail'),model.groundFoot),materials.trail);
+  for (const {point:[x,z,y],radius,style} of model.junctions) {
+    if (style==='trail') continue;
+    const surface=new THREE.CircleGeometry(radius,24).rotateX(-Math.PI/2).translate(x,y+.018,z);
+    const positions=surface.getAttribute('position'), uv=surface.getAttribute('uv');
+    const inset=new Float32Array(positions.count).fill(.20,0,1);
+    for (let i=0;i<positions.count;i++) uv.setXY(i,positions.getX(i)*.4,positions.getZ(i)*.4);
+    surface.setAttribute('pavingInset',new THREE.BufferAttribute(inset,1));
+    parts.queue(surface,materials.walk);
+  }
   for (const path of model.paths) {
-    const texture = path.style === 'trail' ? materials.trail : materials.walk;
+    if (path.style==='trail') continue;
+    if (path.style === 'platform') {
+      const slab = ribbon(path.line.map(([x,z,y])=>[x,z,y+0.028]), path.width,false,false,.4);
+      parts.queue(slab, materials.walk);
+      parts.queue(slabEdges(slab, model.groundFoot), materials.wall);
+      continue;
+    }
     const line = path.line.map(([x,z,y])=>[x,z,y+0.028]);
     const lay=(section,mat,soft=true)=>{
-      const surface=ribbon(section,path.width,soft);
+      const surface=ribbon(section,path.width,soft,Boolean(join),mat===materials.walk?.4:.31);
       parts.queue(surface,mat);
       const support = path===model.paths[3] ? (x,z)=>model.bridge(x)-0.19 : model.groundFoot;
       parts.queue(slabEdges(surface,support),materials.wall);
@@ -681,15 +945,15 @@ export async function createCrossing(scene) {
       lay(line.slice(seam),materials.walk);
       parkCurbDomes(parts,materials.castWarning,line.slice(0,seam+1),path.width);
     } else {
-      lay(line,texture);
+      lay(line,materials.walk);
     }
-    if (path !== model.paths[2] && path !== model.paths[3]) continue;
+    if (join || path !== model.paths[2] && path !== model.paths[3]) continue;
     for (let i = 2; i < path.line.length - 1; i++) {
       const [x, z, y] = path.line[i];
       const a = path.line[i - 1];
       const b = path.line[i + 1];
       const yaw = Math.atan2(b[0] - a[0], b[1] - a[1]);
-      parts.box(x, y + 0.029, z, path.width - 0.01, 0.003, 0.018, materials.dark, yaw);
+      parts.box(x, y + 0.036, z, path.width - 0.09, 0.004, 0.019, materials.dark, yaw);
     }
   }
   for (const [i,road] of model.roads.entries()) {
@@ -704,13 +968,13 @@ export async function createCrossing(scene) {
       parts.queue(ribbon(road.line,road.width),materials.road);
     }
   }
-  const blockers = buildStructure(site, model, parts, materials, fixtures);
+  const blockers = buildStructure(site, model, parts, materials, fixtures, Boolean(join));
   const streetObstacles=junction(model, parts, materials, fixtures);
   streetObstacles.push(...pedestrianCorners(site, model, parts, materials, fixtures.street));
   scatterRoadDebris(parts,fixtures.rubble,model,site.bridgeSpan);
   const park = parkFurniture(model, parts, materials, fixtures.street);
   park.obstacles.push(...parkPortal(model, parts, materials, fixtures),...streetObstacles);
-  const houses = buildings(site, model, parts, materials);
+  const houses = buildings(site, model, parts, materials, root, furnish, scans);
   const yardEdges = houses.lots.flatMap(({width,depth,type,world}) => {
     const front = depth/2 + (type==='century' ? 2.22 : 0.10);
     const a = width/2;
@@ -733,17 +997,27 @@ export async function createCrossing(scene) {
     if (!tooClose) park.obstacles.push(...setFallenLog(parts,fixtures.log,model,x,z,yaw));
   }
   parts.flush();
-  const water = makeWater(scene, { width: 712, depth: 385, x: 150, z: 7, y: riverLevel });
+  const bounds=join?.bounds;
+  const water = makeWater(root, bounds ? {
+    width:bounds.x1-bounds.x0,depth:bounds.z1-bounds.z0,x:(bounds.x0+bounds.x1)/2,z:(bounds.z0+bounds.z1)/2,y:riverLevel,
+    reflectionInterval:.12,
+  } : { width: 712, depth: 385, x: 150, z: 7, y: riverLevel });
 
   function move(x, z, feet) {
-    if (x < -192 || x > 495 || z < -174 || z > 184) return null;
-    const height = model.level(x, z, feet);
+    if (bounds ? x<bounds.x0 || x>bounds.x1 || z<bounds.z0 || z>bounds.z1 : x < -192 || x > 495 || z < -174 || z > 184) return null;
+    let height = model.level(x, z, feet);
     if (height <= riverLevel + 0.16) return null;
     if (blockers.some(piece => {
       const hit = nearest(x, z, piece.line);
       return hit.d < piece.radius ** 2 && feet - hit.y > piece.lowest && feet - hit.y < piece.highest;
     })) return null;
-    if (houses.footprints.some(ring => polygonContains(x, z, ring))) return null;
+    if (furnish) {
+      for (const house of houses.homes) {
+        if (Math.abs(x-house.x)>house.radius || Math.abs(z-house.z)>house.radius) continue;
+        height=house.support(x,feet,z,height);
+        if (height===null) return null;
+      }
+    } else if (houses.footprints.some(ring => polygonContains(x, z, ring))) return null;
     if (trees.some(tree => (x - tree.x) ** 2 + (z - tree.z) ** 2 < tree.radius ** 2)) return null;
     if (park.obstacles.some(prop => (x - prop.x) ** 2 + (z - prop.z) ** 2 < prop.radius ** 2)) return null;
     return height;
@@ -751,7 +1025,7 @@ export async function createCrossing(scene) {
 
   const position = (line, index) => line[index];
   return {
-    site, model, move, water, roadSurface, lighting,
+    site, model, move, water, roadSurface, lighting, homes:houses.homes,
     spawn: position(model.paths[0].line, model.paths[0].line.findIndex(point => point[1] < 71.5)),
     junction: [-77.3, -16.38, model.ramp(-77.3) + 0.105],
     overlook: [-18.0, -12.3, model.ramp(-18) + 0.105],

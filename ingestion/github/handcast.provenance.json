@@ -1,0 +1,678 @@
+{
+  "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+  "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+  "fetched": "2026-11-26T01:53:19.231Z",
+  "license": "MIT",
+  "author": "Mohamed Achref Elouafi (achrefelouafi)",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "fa655f413edefb7d5416d743714e4cdd7899134b2fb4003732b2ef9eecac4fd4"
+  },
+  "files": [
+    {
+      "path": "docs/screenshots/editor.jpg",
+      "sha256": "b69025b5e584a8ffa332708c9aa83cbf4a2635dcd57fbae1124ae094170f2ce7",
+      "bytes": 339253
+    },
+    {
+      "path": "docs/screenshots/flux.jpg",
+      "sha256": "b4c73e2bb58766d77396bf279d2b587c0d7461e1ecc863166f86d62ee96027ec",
+      "bytes": 256330
+    },
+    {
+      "path": "docs/screenshots/glacial-prison.jpg",
+      "sha256": "a9377fe2d75ba5c4fb73942f978d168400a3ed74129e5ec580d7814ff6b2c3f8",
+      "bytes": 248878
+    },
+    {
+      "path": "docs/screenshots/glacial-shard-storm.jpg",
+      "sha256": "97ab4a118f133ef12e74ad754097cd357bd5b3f7de3fdc366a783947a4630af1",
+      "bytes": 218737
+    },
+    {
+      "path": "docs/screenshots/shard.jpg",
+      "sha256": "768e9e171a0084e15a0c600c1828f970a507ba1ab18ca440d602491b1e9ae372",
+      "bytes": 274662
+    },
+    {
+      "path": "docs/screenshots/toxic-shield-shatter.jpg",
+      "sha256": "6c0882161b769648a19b209bb13ab1c828a949701d6e4fe692201cd8eac6e87a",
+      "bytes": 311242
+    },
+    {
+      "path": "docs/screenshots/toxic-shield.jpg",
+      "sha256": "0c557040f04156b3b07ac7f80b75a12fe69f410d169672db5ad58208464524ba",
+      "bytes": 277969
+    },
+    {
+      "path": "docs/screenshots/void-slash.jpg",
+      "sha256": "de7cbb3abc469a5be64a813446e98332adf163253170835dd15b192333ee5f9f",
+      "bytes": 235640
+    },
+    {
+      "path": "index.html",
+      "sha256": "630e400c66b062d0527746347b1f300bcd41c00ae8cca3a9957b840e5b74b4c9",
+      "bytes": 1604
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "fa655f413edefb7d5416d743714e4cdd7899134b2fb4003732b2ef9eecac4fd4",
+      "bytes": 1077
+    },
+    {
+      "path": "package.json",
+      "sha256": "5e7f2c8c90424e80a1f6a69b1709797cbbf52624b0d69f8168cf2f702ce961e6",
+      "bytes": 621
+    },
+    {
+      "path": "phone.html",
+      "sha256": "b143d71f4118068ed97bd3fc4e14a961eb105a998105041ad22c53a7455c1e02",
+      "bytes": 2056
+    },
+    {
+      "path": "README.md",
+      "sha256": "1411c539f7731f3bf4da13252b754e0b4d972ee7c2c680c7d2a0bd1bd90d8ba6",
+      "bytes": 52732
+    },
+    {
+      "path": "src/abilities/Ability.js",
+      "sha256": "bff246ffb307d412c634f91f5928df4fb9a72eb7cd780b08f45eb6ee0bdf2f13",
+      "bytes": 9149
+    },
+    {
+      "path": "src/abilities/AbilityManager.js",
+      "sha256": "eb243345df7441fcb07794778d8905efcb0bb8f45414af9088f393058fafe4e0",
+      "bytes": 5170
+    },
+    {
+      "path": "src/abilities/CorruptedShardAbility.js",
+      "sha256": "5af6e80346e5c791deca36932682c22d813feb5535d7c4d2528a702d0efc2b0c",
+      "bytes": 56099
+    },
+    {
+      "path": "src/abilities/DroneAbility.js",
+      "sha256": "8a9520de1fcfab70deae79a1c7f5cf99bfd2b12fba9026d8ceb329ce264c5658",
+      "bytes": 44477
+    },
+    {
+      "path": "src/abilities/GlacialPrisonAbility.js",
+      "sha256": "e948a04eae6e2621ae8fd489df146952cdeab6800a45e1dbdba4c3a300bbbcb5",
+      "bytes": 39996
+    },
+    {
+      "path": "src/abilities/GlacialShardStormAbility.js",
+      "sha256": "dcaf0880c914c554988d3f132e56999312470c69d818f987439a6933c00cbc6f",
+      "bytes": 22188
+    },
+    {
+      "path": "src/abilities/MonowheelAbility.js",
+      "sha256": "314bc7c92e43d8fb5a100911e0e1c4fa00330562abef97b45d5a6db3500ff7d9",
+      "bytes": 44316
+    },
+    {
+      "path": "src/abilities/PhoenixAbility.js",
+      "sha256": "7937c056810d991e34585add649e06c0d65974409755d0626ff5eac6368dec99",
+      "bytes": 61379
+    },
+    {
+      "path": "src/abilities/ShimmeringFluxAbility.js",
+      "sha256": "a4a76bc5b19fc044e76a3f3aeb52558bfd3ab1920ffbb133fb87a47137fd61e3",
+      "bytes": 28316
+    },
+    {
+      "path": "src/abilities/ToxicShieldAbility.js",
+      "sha256": "616f03c4d547f5e68497422384befdd54ebb5b36d6a560e758e34679b96955f9",
+      "bytes": 38737
+    },
+    {
+      "path": "src/abilities/VoidSlashAbility.js",
+      "sha256": "5cbb8222139ce0255a0ccd98afaeb447ac34955a66d72e1aba649d2f63d99a7d",
+      "bytes": 19490
+    },
+    {
+      "path": "src/animation/CharacterController.js",
+      "sha256": "f3c02d33e3991c4d2772d5338b74744585b075aaee8b8d2e53fd0cbc0c12eafe",
+      "bytes": 14359
+    },
+    {
+      "path": "src/archive/abilities/Ability.js",
+      "sha256": "2912915668927be1a10e77a0f0eaaa758673ceec7193b92946ea66aedfd4295d",
+      "bytes": 10572
+    },
+    {
+      "path": "src/archive/abilities/EarthAbility.js",
+      "sha256": "7af066be0e4cfc682b205d07da9d34979efac29b05a77716098e53187139967e",
+      "bytes": 34051
+    },
+    {
+      "path": "src/archive/abilities/FireAbility.js",
+      "sha256": "3d956f509bd5b5dd0a3852f08b4956de48b2680a1e2106039deb641af7936adc",
+      "bytes": 19306
+    },
+    {
+      "path": "src/archive/abilities/WaterAbility.js",
+      "sha256": "3730fe0fe77323688051f225ab248639649f452cc13be3c38c43a54d03012005",
+      "bytes": 21241
+    },
+    {
+      "path": "src/archive/abilities/WindAbility.js",
+      "sha256": "9519858ad961fe259b697a7ae1f50edafed4616bfd8708ddee4647f2d9e1e081",
+      "bytes": 22730
+    },
+    {
+      "path": "src/archive/animation/WalkController.js",
+      "sha256": "3b8aea444bfa2633bbeb49ad9e1e66c934bf391d6ebcab828c58307ea11b3976",
+      "bytes": 12483
+    },
+    {
+      "path": "src/archive/assets/ProceduralGeometry.js",
+      "sha256": "45c00db98acc1ac5675ed3f7702631094b9de81c6ede6d535ac0a40443a16336",
+      "bytes": 6319
+    },
+    {
+      "path": "src/archive/config/legacySettings.js",
+      "sha256": "fdb2f10c848fc00c09b7198dd08492c8750768ab5a1e7b94d53311549d760f95",
+      "bytes": 7504
+    },
+    {
+      "path": "src/archive/effects/AirScooter.js",
+      "sha256": "112e1f1ef4062d871d2ede392c9cd1827c42656a3040c03d17306c7d1613d3d6",
+      "bytes": 9711
+    },
+    {
+      "path": "src/archive/effects/PathTrail.js",
+      "sha256": "abd10a3cf00d6671ed64033104ed6be34d6c1ba1bfc9c1ede17d5dad13a1d38a",
+      "bytes": 2623
+    },
+    {
+      "path": "src/archive/input/PathDrawer.js",
+      "sha256": "52d3e33d1c4c2dbdcadd9cc54638fe4b1094a27eea0b318d7646a8e877af2522",
+      "bytes": 4242
+    },
+    {
+      "path": "src/archive/materials/AirScooterMaterial.js",
+      "sha256": "b24bd6b6cca21591b4019646c8b5f1f62dc3b975fb316221749340f6127b2bcf",
+      "bytes": 7661
+    },
+    {
+      "path": "src/archive/materials/DistortionMaterial.js",
+      "sha256": "25143fcdd8e7d4fe5f272cccbee5b1d25fd0b61db05aa2da489c595fb87fd293",
+      "bytes": 3400
+    },
+    {
+      "path": "src/archive/materials/OceanWaterMaterial.js",
+      "sha256": "03f191b7f94faab8640127327fb82d7c3de2ce0f39c318efd8667e745a5f6265",
+      "bytes": 30781
+    },
+    {
+      "path": "src/archive/materials/RockMaterial.js",
+      "sha256": "bbd62ba40d82ba6033aebcffec62814abb42d878a6d0670dd87a7537fc73b172",
+      "bytes": 4103
+    },
+    {
+      "path": "src/archive/materials/TrailMaterial.js",
+      "sha256": "0f59f1cd90290bb1fecb5c66c2810a8f0c877f514ad692df31184d3d4bb4d8e9",
+      "bytes": 5783
+    },
+    {
+      "path": "src/archive/materials/VolumetricFireMaterial.js",
+      "sha256": "cc364beab78a4edc4e550baa901b03793b4c868f4b4ed3277f29b688b5d64dba",
+      "bytes": 38872
+    },
+    {
+      "path": "src/archive/materials/WindMaterial.js",
+      "sha256": "a1a9c0976b1d49dab03c2c1eb96d0cf48a391eb896a642f8d8663c2eae2238ee",
+      "bytes": 24336
+    },
+    {
+      "path": "src/archive/README.md",
+      "sha256": "79522d95175a676b6ca3d3f4362687aa99263d4b9ecde749aca2f1c3baf096a6",
+      "bytes": 3168
+    },
+    {
+      "path": "src/assets/DroneRig.js",
+      "sha256": "18753f02f868eec86e530e2b729258d2b7aeb36da4fcf2e72c21f70bc42ba9c2",
+      "bytes": 4848
+    },
+    {
+      "path": "src/assets/FluxGeometry.js",
+      "sha256": "24a0e15f2cb3ef29c0baf8e06d7874b7c92f68e2589d5ebfe4c7e73f6de0f17d",
+      "bytes": 2905
+    },
+    {
+      "path": "src/assets/GlacialGeometry.js",
+      "sha256": "b473a8ab0cebe8a8b17948d9e9702e883e0e015a1195038c596dc3af4669a592",
+      "bytes": 9710
+    },
+    {
+      "path": "src/assets/GrowthGeometry.js",
+      "sha256": "e28ba5d53370898bd022ec49248aee5e0fa6d4acae0b00f7dfd47e632432dfb2",
+      "bytes": 8333
+    },
+    {
+      "path": "src/assets/MonowheelRig.js",
+      "sha256": "7d8c06acece2a558e4bfbd8f0a7dfd9c5a66c4d9c5f03e42f1558f58debdbe03",
+      "bytes": 5262
+    },
+    {
+      "path": "src/assets/PhoenixRig.js",
+      "sha256": "a1f03790ccf41cb0c2c1b3dc5e6fa24506e20e6a3b2770884cc76aade5633b02",
+      "bytes": 7371
+    },
+    {
+      "path": "src/assets/ProceduralGeometry.js",
+      "sha256": "37dc99e1fe30ecea0d0673930d71dc75b5a6975ad9cb6de95afa69c90d1bb6ca",
+      "bytes": 15308
+    },
+    {
+      "path": "src/assets/ShatterGeometry.js",
+      "sha256": "b0ba30d52083dfdf998d4125ddf52266ceb42740e6d035015060f9ab1c7d5062",
+      "bytes": 7787
+    },
+    {
+      "path": "src/assets/TwilightGeometry.js",
+      "sha256": "cb4d0e95a8a160cf91fedb68c1a811c40e7a0209bb7ec66a3d5bf308764254ee",
+      "bytes": 6978
+    },
+    {
+      "path": "src/assets/VoidGeometry.js",
+      "sha256": "e8338cc5a15fb249a605827eff14a65c8ef5c06b775e308acc0d65a7faa4406a",
+      "bytes": 7454
+    },
+    {
+      "path": "src/combat/Dummy.js",
+      "sha256": "010d969553a6a27e94c9d9e21575056399cdbcb7413db00f13cb527ae6b3e9dc",
+      "bytes": 51591
+    },
+    {
+      "path": "src/combat/DummyField.js",
+      "sha256": "89ff6ddc5d084dd5feb0fa3814d898d281ef18a9d56b83a19fcad942be5d9f71",
+      "bytes": 15604
+    },
+    {
+      "path": "src/combat/Ragdoll.js",
+      "sha256": "c395f7ce535e257dd6e700c0ccc92878c412ee5cffb8a9c61653a78d8961f564",
+      "bytes": 37948
+    },
+    {
+      "path": "src/config/settings.js",
+      "sha256": "7f96c12b9aed092aba8422c16c0b8a684f366becc333885f267d4452ab1232ab",
+      "bytes": 119780
+    },
+    {
+      "path": "src/core/App.js",
+      "sha256": "48105fce7d0eb986bdf7dfe60c74f9dfbabab045063d37d6cbb515637fae0714",
+      "bytes": 40625
+    },
+    {
+      "path": "src/core/CameraRig.js",
+      "sha256": "e9ce503b0b932235e3741c6cdc40c1b19a53d571a845241d1e018589c3d332c3",
+      "bytes": 7503
+    },
+    {
+      "path": "src/core/FrameUniforms.js",
+      "sha256": "2966eff10179e526b03fb33a7cfc737ae2b620674e40f0950d20377fadadb99b",
+      "bytes": 1653
+    },
+    {
+      "path": "src/core/Layers.js",
+      "sha256": "1dded977f158a0ea3dcc6f8d4420685a34952329a32c86a0bb1f62084884204c",
+      "bytes": 1454
+    },
+    {
+      "path": "src/core/Renderer.js",
+      "sha256": "507e02aa6ab9201837b879aaaa09c01f1314e0e15fcda49b1be26a9dd6f902be",
+      "bytes": 2986
+    },
+    {
+      "path": "src/core/Time.js",
+      "sha256": "fd0198cd07e66e75b095c6bbee11641e86dbc81c18a8d9553bd6e2872f005451",
+      "bytes": 828
+    },
+    {
+      "path": "src/effects/AimIndicator.js",
+      "sha256": "092a522b1e74aa51df2587ad4b6f32598b6d9641feed1378eeecba0cf1c95e67",
+      "bytes": 12402
+    },
+    {
+      "path": "src/effects/BurstSphere.js",
+      "sha256": "aae0cd8ca96ac787ca0b472a291c39fa45f9075a8e841940ee12156fdc6735e8",
+      "bytes": 10430
+    },
+    {
+      "path": "src/effects/CameraShake.js",
+      "sha256": "f49b9edd182e743ef0555bf17fdcad10a1fe491986e234cc63ad331d48658dbf",
+      "bytes": 2129
+    },
+    {
+      "path": "src/effects/GroundDecals.js",
+      "sha256": "c8f5c251d045ce3c79c94fd187175e37e480e0697e162542a46838e7ed8566b4",
+      "bytes": 16182
+    },
+    {
+      "path": "src/effects/IceStatue.js",
+      "sha256": "1e407ac8becbbd229ae2a918d00be2786c551510a077170b1281f949732ec6f9",
+      "bytes": 21916
+    },
+    {
+      "path": "src/effects/LightPool.js",
+      "sha256": "5bc6ecdf052cb63fe0ce421ea32cd2fd0b3e2a8c215b5ee1dc5b3f5f5a02d516",
+      "bytes": 2322
+    },
+    {
+      "path": "src/effects/ScreenFlash.js",
+      "sha256": "6f63b7d09d3f68ffd67db86788d1b0c603009137dd94bccf115f81041b91853d",
+      "bytes": 1034
+    },
+    {
+      "path": "src/effects/ZoneIndicator.js",
+      "sha256": "79cafbd2bc4e720bf71c92dd658bde8fcca1f555a4a815da8504f84b9dea485b",
+      "bytes": 18086
+    },
+    {
+      "path": "src/input/AimController.js",
+      "sha256": "0e78a216865a10147ed705499e550662719c0ab3338e63f0c0454893c96b1392",
+      "bytes": 7511
+    },
+    {
+      "path": "src/input/HandInput.js",
+      "sha256": "b3fd4f1c087573fa4c1e286943d7fb35fa3bd9f895b02ea89739b8ead4455e25",
+      "bytes": 26077
+    },
+    {
+      "path": "src/input/InputManager.js",
+      "sha256": "95e6f195f4c821e3faa6e7e54617d6df862a8cd22917b0a8e86d666bcea53f29",
+      "bytes": 5229
+    },
+    {
+      "path": "src/input/PhoneCamera.js",
+      "sha256": "fc282b5c80678bd007b944a83b108056ef20399b3e0188447a03ae3828e67e56",
+      "bytes": 11965
+    },
+    {
+      "path": "src/input/PhoneSignal.js",
+      "sha256": "b7272e1d0f3cf7fa8efd42c7306ac3793fb1124388f78c5cd9043b558a4d196c",
+      "bytes": 3106
+    },
+    {
+      "path": "src/loaders/AssetLoader.js",
+      "sha256": "3738f97b803d3c088c48fa3e9fb5f50212f6f61cda653b2b02cf48873aa3222c",
+      "bytes": 3750
+    },
+    {
+      "path": "src/loaders/StoneTextures.js",
+      "sha256": "84716b8cdd025c2a183204f6b5ddd4bd395406f52b5a1cdabd466309c4d36f7f",
+      "bytes": 3354
+    },
+    {
+      "path": "src/main.js",
+      "sha256": "327e7eebbc38bf454a30d5c311e8a51a9a7e3473e78d4930eb46725467cfaa44",
+      "bytes": 709
+    },
+    {
+      "path": "src/materials/BloodLigamentMaterial.js",
+      "sha256": "f70620fa61ab9ef626bde146a7b0f3ad74244e2f996dd41a84f0d7976b4c3409",
+      "bytes": 12391
+    },
+    {
+      "path": "src/materials/ChaosRibbonMaterial.js",
+      "sha256": "8e6068bb7506cd9c32dbb4ff6f9df271e413f6c40251ce09eb7f3729ec0ec1e2",
+      "bytes": 15711
+    },
+    {
+      "path": "src/materials/DroneMaterials.js",
+      "sha256": "fda91260fc42aa8818f074d5a98e525964fb185ef201ff2ff5ef32413d6b293d",
+      "bytes": 21229
+    },
+    {
+      "path": "src/materials/FluxConeMaterial.js",
+      "sha256": "5981bd1276c21140367e45826df078b953d3abbcb31bec537a162177a431a1f6",
+      "bytes": 15158
+    },
+    {
+      "path": "src/materials/FluxSpine.js",
+      "sha256": "1f98cee66b5aa4dcc6f75a432e7d14c31cacd2eef335ca31781917a2c048a335",
+      "bytes": 7559
+    },
+    {
+      "path": "src/materials/FluxWarpMaterial.js",
+      "sha256": "fb3ac994eb84576eb364f804830816e13e085aa54565511d8062b2c5435bf7ae",
+      "bytes": 6604
+    },
+    {
+      "path": "src/materials/GlacialMaterials.js",
+      "sha256": "b82c3a56a0f1784473039125b39973983d6b9f2c51f5d4dfc27ebf768930dc38",
+      "bytes": 37889
+    },
+    {
+      "path": "src/materials/GlacialShardStormMaterials.js",
+      "sha256": "dccd30404c626d956d221ce19ee07312fb7381aebce6dd59408344e730dc6cad",
+      "bytes": 81512
+    },
+    {
+      "path": "src/materials/GlacialSpine.js",
+      "sha256": "79f3528bc903be5770cf27caf00345c1b327ce9c2a8f480f1ee80ad51a9ee410",
+      "bytes": 6727
+    },
+    {
+      "path": "src/materials/MonolithStoneMaterial.js",
+      "sha256": "666bb9f019fe35807dc84cd96e9c6a1db718b2885ef64bdb1a0d7dce2ecc8ce1",
+      "bytes": 10196
+    },
+    {
+      "path": "src/materials/PhoenixMaterials.js",
+      "sha256": "3f845bdc27f9b35faa0b0aa42ce47b8e6d311e48f5cec10995f0b7373f21a4a0",
+      "bytes": 54075
+    },
+    {
+      "path": "src/materials/PuffCloudMaterial.js",
+      "sha256": "745ec20a727f3b1cc626b92847d10cee7ffdf5a1aa555ab7a4610295785ab41d",
+      "bytes": 10118
+    },
+    {
+      "path": "src/materials/ShardBeamMaterial.js",
+      "sha256": "389dfe35e92183a3c3d9778e473592e6e7270bb23852e674da25684502392ce7",
+      "bytes": 10730
+    },
+    {
+      "path": "src/materials/ShardCrystalMaterial.js",
+      "sha256": "9541742baa578e4279e6204dbd0b7988435b4cbd1b4cc6caebe932750ef898ef",
+      "bytes": 14161
+    },
+    {
+      "path": "src/materials/ShardFlareMaterial.js",
+      "sha256": "e3c2a59753db2c5f3db14a280302d6c5182fc904ba2e8f28c27f939aa2e9975a",
+      "bytes": 7561
+    },
+    {
+      "path": "src/materials/ShardRuneMaterial.js",
+      "sha256": "cdb993dc18d39cbacc558cf58dfee1c438c07e69a0f5dc5552827f32c3070a77",
+      "bytes": 16539
+    },
+    {
+      "path": "src/materials/ShardSplashMaterial.js",
+      "sha256": "01e8630e41656c5ba870b2a691eb3e76df967a1764140cb03b6a5ff89bea896f",
+      "bytes": 9714
+    },
+    {
+      "path": "src/materials/ToxicShieldMaterials.js",
+      "sha256": "c1271e00d337eadde8ee76d137eea6473e96c6da5a3b4acd6116f921d1260437",
+      "bytes": 46443
+    },
+    {
+      "path": "src/materials/VoidSlashMaterials.js",
+      "sha256": "ec61892d808629c20399f295bc17fc4e26ddf9a3e7e60756d8eb57c27d374e28",
+      "bytes": 69576
+    },
+    {
+      "path": "src/materials/VoidSpine.js",
+      "sha256": "4d1ce32e64102363f159ce4cf16606af6efffedca7284669b0eba00bd11f8b26",
+      "bytes": 6612
+    },
+    {
+      "path": "src/particles/ParticleEngine.js",
+      "sha256": "dc7166c10465a4faa6e48b1281a257f741d13f1245e840db60fbd14f605105f3",
+      "bytes": 2810
+    },
+    {
+      "path": "src/particles/ParticleSystem.js",
+      "sha256": "f334cb82e352e7d963c994557f58bc4c0f81fff5988a81c2462d0dd190fa0915",
+      "bytes": 25417
+    },
+    {
+      "path": "src/phone/main.js",
+      "sha256": "6c692c211de73ac51cfa0c56330650909d858f27d36320027fd5009e285b39bd",
+      "bytes": 14365
+    },
+    {
+      "path": "src/phone/phone.css",
+      "sha256": "171a8187e670e7258c8d2a06d58f9cbc2dc17edf300f39c716c92c88f9a7b713",
+      "bytes": 3746
+    },
+    {
+      "path": "src/postprocessing/DistortionShader.js",
+      "sha256": "aaed0648dd6cefd20b0d639e29d781c93e214f6d6821a61e8ceb939d832119f7",
+      "bytes": 1100
+    },
+    {
+      "path": "src/postprocessing/GradeShader.js",
+      "sha256": "5f90407166d33bfd71593f6849cd0b030017a027de24eaff64d6c6ca62aa8a68",
+      "bytes": 3305
+    },
+    {
+      "path": "src/postprocessing/PostProcessing.js",
+      "sha256": "097162ed226b39f40b965ac693d4bf824b9dad3eb278e2ec13f320978e9dfd42",
+      "bytes": 9792
+    },
+    {
+      "path": "src/shaders/lib/common.glsl.js",
+      "sha256": "21dfd8ba599787bebedd856bc9dff368c493e71a7ad3b1ec23ad258d432c418b",
+      "bytes": 2226
+    },
+    {
+      "path": "src/shaders/lib/noise.glsl.js",
+      "sha256": "5c2c7c2f25f05b9a3d877efd12a39e7ab8a0f59dab54e22f09323a811989f3c2",
+      "bytes": 5040
+    },
+    {
+      "path": "src/ui/CameraPanel.js",
+      "sha256": "9320c9d5efacd6ec4adfb8754f8b95a471a2fd848d2a9eb5011e69c58d3add9a",
+      "bytes": 17036
+    },
+    {
+      "path": "src/ui/contact.js",
+      "sha256": "9efa6f0f389f01961b4bae7a515acf54feadadbdaaf1b22a752734d2afead54a",
+      "bytes": 5805
+    },
+    {
+      "path": "src/ui/DroneControls.js",
+      "sha256": "010bf853ad925435ff99e689e7c3dde8c92c24742aa9859c5c0d6ae6c9ec367b",
+      "bytes": 6473
+    },
+    {
+      "path": "src/ui/Editor.js",
+      "sha256": "7055e21403c5abacf8e2b7893c267fb6777b8a0e7ea94c485ee0a784e909703b",
+      "bytes": 131286
+    },
+    {
+      "path": "src/ui/gestures.js",
+      "sha256": "15e4deb59de6cc64f02cee7ebf367a6b8730c607c4ad29ad75f146385f6f0eb6",
+      "bytes": 10204
+    },
+    {
+      "path": "src/ui/glyphs.js",
+      "sha256": "cdb6fe2f111b204db6c587dcb3270ed3c49aaf6764ff0b4fb255012cdafad89d",
+      "bytes": 8240
+    },
+    {
+      "path": "src/ui/HUD.js",
+      "sha256": "b492b08ae24319f64889add28bf1996c31b90b1b2fb38a530cabc825ddd075da",
+      "bytes": 10440
+    },
+    {
+      "path": "src/ui/PhonePairing.js",
+      "sha256": "710ee76f44a4faf63a42ac171ab11d676859d096aebdf8cbd1bf6fd5f2a0d116",
+      "bytes": 6956
+    },
+    {
+      "path": "src/ui/PresetManager.js",
+      "sha256": "5c5ebee2955d15a15318f7322b426493453a6299fbefe0dd378639f7a97af910",
+      "bytes": 4653
+    },
+    {
+      "path": "src/ui/styles.css",
+      "sha256": "0ff4a6446b5d6d641be6c0a203b6173804a9b468a17a4a77599ed9d804e07416",
+      "bytes": 43646
+    },
+    {
+      "path": "src/ui/TargetBoxes.js",
+      "sha256": "dbb27c10c61c78cf7159574cc7b97a265a4fe860e159b4ce6a0b92ed175b1cf4",
+      "bytes": 10362
+    },
+    {
+      "path": "src/utils/color.js",
+      "sha256": "6e1a5c9d33d69259caa7486a59dc6155a52d4b37b5f4ba3fd60df856e8bebc4c",
+      "bytes": 1011
+    },
+    {
+      "path": "src/utils/dispose.js",
+      "sha256": "c4604728a9076f804261e64157da2e22937d6bc46a5595356e24b3e118bf15cc",
+      "bytes": 1320
+    },
+    {
+      "path": "src/utils/EventEmitter.js",
+      "sha256": "7dafe1e2c993608d9eda5cabb7d0c7a07d7ba60de7c3845cf82a100e82afdb0c",
+      "bytes": 637
+    },
+    {
+      "path": "src/utils/math.js",
+      "sha256": "4e2ef77bc88f9adcfbf96eddcff1c892bc592216462b95da11fa4acb0490415d",
+      "bytes": 2181
+    },
+    {
+      "path": "src/utils/ObjectPool.js",
+      "sha256": "ab2d5bd02f05e02a40de5fbf5eb336a39702a8ab289f5bb89729eeaadd1ba791",
+      "bytes": 1070
+    },
+    {
+      "path": "src/utils/OneEuro.js",
+      "sha256": "3c95f00329f113b94f0e15a114062fc2cb4bc37a885850b53d751ebde907638d",
+      "bytes": 3325
+    },
+    {
+      "path": "src/utils/shaderPatch.js",
+      "sha256": "c2f91c3a515f3c43d00b386c5906c122ac8b960a828c9d6ac66fb7604c8850ec",
+      "bytes": 2477
+    },
+    {
+      "path": "src/world/ContactShadows.js",
+      "sha256": "4ef8b648c51aff396e845e61967553e1147712d46a23e1cc64c364e6223a7e2e",
+      "bytes": 6480
+    },
+    {
+      "path": "src/world/DustMotes.js",
+      "sha256": "fc854d7da6b72018bbcbd6eb18c59a9e6882e4fa58539b4458f6c0076883d5a2",
+      "bytes": 4055
+    },
+    {
+      "path": "src/world/Environment.js",
+      "sha256": "6ec908462d023a605b4fdad12c0fc6107ba09242eeba8488edf904a58cd23e52",
+      "bytes": 8366
+    },
+    {
+      "path": "src/world/Ground.js",
+      "sha256": "5089a32d783b47a99e54a729533191b273445597f3d65db72b581d2eea0bdc93",
+      "bytes": 9224
+    },
+    {
+      "path": "tools/vite-plugin-phone-camera.js",
+      "sha256": "5c78845cf72cbf52dcbf39d3a028085073a362826d58c1fc4dca3d0616f1e4b2",
+      "bytes": 7810
+    },
+    {
+      "path": "vite.config.js",
+      "sha256": "aea4da78cf7c69cf360c34b79556700295f547e9a3bcf8345cb0951a9eca53d7",
+      "bytes": 1672
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "repo": "https://github.com/trinity-works/frostwind",
+  "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+  "prefix": "frostwind",
+  "license": "MIT",
+  "author": "Trinity Labs Pte. Ltd.",
+  "notices": [{ "path": "LICENSE", "role": "license" }],
+  "include": [
+    "README.md", "AGENTS.md", "CLAUDE.md", "ARCHITECTURE.md", "LIFE.md", "PIXEL-ART.md", "PROJECTION.md", "ROADMAP.md", "VISION.md",
+    "package.json", "build.mjs", "src", "lab", "tools", "docs", "reference", "assets/title", ".claude"
+  ],
+  "exclude": ["tools/preview.mjs"],
+  "skills": [
+    { "root": ".claude/skills/add-character", "id": "frostwind-add-character", "title": "Frostwind: add a character" },
+    { "root": ".claude/skills/add-world", "id": "frostwind-add-world", "title": "Frostwind: add a world" },
+    { "root": ".claude/skills/frame-check", "id": "frostwind-frame-check", "title": "Frostwind: frame check" }
+  ],
+  "tags": ["threejs", "pixel-art", "procedural", "world-generation", "deterministic", "2d"]
+}

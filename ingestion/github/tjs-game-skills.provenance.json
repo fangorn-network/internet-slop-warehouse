@@ -1,0 +1,398 @@
+{
+  "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+  "commit": "8286774b22a2566bf894dbc825825c16921866af",
+  "fetched": "2026-11-26T02:22:30.426Z",
+  "license": "MIT",
+  "author": "Majid Manzarpour",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "306512561953da83863404efe11ba8845c6a7cf47a8744321c7cbd67f9944304"
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "15c25c64926628c4d32774c8d2e8262b124a3130dcec1df23d25d4e555e0fa65",
+      "bytes": 4279
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "306512561953da83863404efe11ba8845c6a7cf47a8744321c7cbd67f9944304",
+      "bytes": 1073
+    },
+    {
+      "path": "README.md",
+      "sha256": "65ca2b40332f1eabf75004ff8f616372f3be5f39624b35af41a296d026a167ce",
+      "bytes": 18819
+    },
+    {
+      "path": "skills/threejs-3d-generator/agents/openai.yaml",
+      "sha256": "48e125ea24cdbaaaf269951285cc9dae9ce3bc8e76891c3776bdafba42af0d28",
+      "bytes": 277
+    },
+    {
+      "path": "skills/threejs-3d-generator/references/api-notes.md",
+      "sha256": "50aff1fbd2ff4a8f0d58c44afa800c22bfd6ebf3248e0b572a6388b1863d9457",
+      "bytes": 14204
+    },
+    {
+      "path": "skills/threejs-3d-generator/references/image-generator-workflows.md",
+      "sha256": "055fdc50d999d50f087873212d1c245d3c37ab43b13ffee0f7d3d378459615c1",
+      "bytes": 2199
+    },
+    {
+      "path": "skills/threejs-3d-generator/references/threejs-integration.md",
+      "sha256": "fbd9bf2326e3d3722fce499c3fe59e280546f4eda4f123f3c33fa746ff4808f3",
+      "bytes": 5974
+    },
+    {
+      "path": "skills/threejs-3d-generator/scripts/threejs_3d_asset.py",
+      "sha256": "6091f84de9ee720037aa54ffa64fecf4e22c4ff1c3849c60787e606b7aee682b",
+      "bytes": 72710
+    },
+    {
+      "path": "skills/threejs-3d-generator/SKILL.md",
+      "sha256": "f0ace24708a44297183d1763534c0f21cc00b12ffa59ff8882f7ffff60e1c1a7",
+      "bytes": 10441
+    },
+    {
+      "path": "skills/threejs-aaa-graphics-builder/agents/openai.yaml",
+      "sha256": "f6a86bb25e222e66e82c40652c720c172084334e814ab5cb6d9a44d63b2829df",
+      "bytes": 268
+    },
+    {
+      "path": "skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-1.jpg",
+      "sha256": "bfca5ae29fe4675a435eeb6bb75eedd96370376528c1801b6fa6edebfcdf2b18",
+      "bytes": 30465
+    },
+    {
+      "path": "skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-2.jpg",
+      "sha256": "27d363f0feb8bff85f704ebf7b850365e387d67bbfc0de4affb9d7275fb110e8",
+      "bytes": 62757
+    },
+    {
+      "path": "skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-3.jpg",
+      "sha256": "5fc81e5d20a9e3b281e02fed068b6de489f87f05f77dcdbf915f3be450515f2a",
+      "bytes": 67905
+    },
+    {
+      "path": "skills/threejs-aaa-graphics-builder/references/authoring-recipes.md",
+      "sha256": "40a0ffc0324a2f90c8fb261837cba72581ea151fe87b2be2fb899df4de27e68f",
+      "bytes": 10889
+    },
+    {
+      "path": "skills/threejs-aaa-graphics-builder/references/shader-cookbook.md",
+      "sha256": "7884909330d1d2863c3cacf987d5b691cafeae716849183d5aaf68b70ffc982e",
+      "bytes": 15881
+    },
+    {
+      "path": "skills/threejs-aaa-graphics-builder/references/technical-art.md",
+      "sha256": "8da9799dc229557ac4e489e7e2a9048c5b401c444f3c26c67810e2bb5da89bda",
+      "bytes": 5445
+    },
+    {
+      "path": "skills/threejs-aaa-graphics-builder/references/visual-scorecard.md",
+      "sha256": "97b27303a978e68294d9cbf2e6951f4b98e72765c306d13ea1884b0441c65391",
+      "bytes": 5972
+    },
+    {
+      "path": "skills/threejs-aaa-graphics-builder/SKILL.md",
+      "sha256": "6656c3a0c3553cf78e0e64665bd6e697e06eeebbe2276b10538483820688f7b6",
+      "bytes": 4468
+    },
+    {
+      "path": "skills/threejs-audio-generator/agents/openai.yaml",
+      "sha256": "a619523745a4a3246b4efdba51a2d90c3d6ff482ad6c4c85ff98a1f2a9843a32",
+      "bytes": 267
+    },
+    {
+      "path": "skills/threejs-audio-generator/references/audio-workflows.md",
+      "sha256": "50fb2ff273cd4c94d0a492c4cb8e1a96124c872fd9f92aa3f7c3b49e4603ae08",
+      "bytes": 6102
+    },
+    {
+      "path": "skills/threejs-audio-generator/scripts/threejs_audio_asset.py",
+      "sha256": "dbcd6ce456f2cf80062f3c352f62c10b4d2dd9631d3f95d67af9e23e7a63f42d",
+      "bytes": 12721
+    },
+    {
+      "path": "skills/threejs-audio-generator/SKILL.md",
+      "sha256": "6510cdece14c9652f24930d1281f2d1c2aa56d80ea0f18390028a2de9ac3d3bd",
+      "bytes": 5917
+    },
+    {
+      "path": "skills/threejs-debug-profiler/agents/openai.yaml",
+      "sha256": "5cce9559ecd917d440064c9898a776b5a94c897b3c9556e9a12c911e9eff24ff",
+      "bytes": 240
+    },
+    {
+      "path": "skills/threejs-debug-profiler/references/debug-playbook.md",
+      "sha256": "be1ad722648aa56ee9c4a93cd1dd58836b1133f0a063026537395b3bc49955ae",
+      "bytes": 6362
+    },
+    {
+      "path": "skills/threejs-debug-profiler/SKILL.md",
+      "sha256": "1cf28e596eec23a88d310cb9ca3b652aebb3e70f889202ddd5988f591ff243bf",
+      "bytes": 2050
+    },
+    {
+      "path": "skills/threejs-game-director/agents/openai.yaml",
+      "sha256": "ef61c70346d36b64efc724ee71ad36e842bc2c2c4ff2ae7ce10f403d8ecb771f",
+      "bytes": 258
+    },
+    {
+      "path": "skills/threejs-game-director/references/asset-recovery.md",
+      "sha256": "76be7b0ddc9ca967b898c0f9b864942474fe5e4b2f3e1a4c3e393c62d6952818",
+      "bytes": 5229
+    },
+    {
+      "path": "skills/threejs-game-director/references/evidence-manifest.md",
+      "sha256": "07c721d02d3822929c828e614caa03c848102572fc4ab5465182bdade17bc27f",
+      "bytes": 4314
+    },
+    {
+      "path": "skills/threejs-game-director/references/workflow-evaluations.md",
+      "sha256": "c63e45547cc1130b84da652e8ef594b0f1dd5c300be025ec692def3e0c2c589f",
+      "bytes": 3198
+    },
+    {
+      "path": "skills/threejs-game-director/scripts/check_evidence.py",
+      "sha256": "067daef52ad81cb2c080532cd7be710e47b8186d4f3360c73317db9a9aa680d8",
+      "bytes": 15507
+    },
+    {
+      "path": "skills/threejs-game-director/scripts/probe_asset_credentials.sh",
+      "sha256": "4c133c2e984dbb4921d27d9257965125650b760670bb80b489a52ec899e899af",
+      "bytes": 894
+    },
+    {
+      "path": "skills/threejs-game-director/SKILL.md",
+      "sha256": "1c7a19cc1af9208bc63913e9b09fd9dbf95511fdb69d5212154aed960bca27e6",
+      "bytes": 8968
+    },
+    {
+      "path": "skills/threejs-game-ui-designer/agents/openai.yaml",
+      "sha256": "f785cd1bd4dad5e9b2a803f434842cf8c0bca9ef278e8f7f7b5d098fb00acefe",
+      "bytes": 248
+    },
+    {
+      "path": "skills/threejs-game-ui-designer/references/ui-patterns.md",
+      "sha256": "a5f3d2350e91ef21a610c68a878a9feb42f1e53aa01f78a05655e7bf158f2b0b",
+      "bytes": 5230
+    },
+    {
+      "path": "skills/threejs-game-ui-designer/SKILL.md",
+      "sha256": "f68b6a0ad4347ed30fb416d3e5d9ee21e63af6c43dc05a3784f3e333f21e4f85",
+      "bytes": 2368
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/agents/openai.yaml",
+      "sha256": "d717f7e749c34800a52a3bd533e972efc264c14cf749319b4791d1dd3a12241d",
+      "bytes": 244
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/.gitignore",
+      "sha256": "ec5d4ea237df7aa5ecfc89aa34ceb63dc84af91162b7ab34ce46cb488e609307",
+      "bytes": 61
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/index.html",
+      "sha256": "899cbec0053f042e4bb4eb2dd280e352827736117b014b2b4495a0f6c2076917",
+      "bytes": 1119
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/package-lock.json",
+      "sha256": "367ad3811be72ffc76b3a21ac070305b6a0eb0df494ae0e7eabafac0285225f4",
+      "bytes": 34006
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/package.json",
+      "sha256": "ee143f28346b78476aa2bef38ef10c5ceb0e080510bfaed48d920374c92b948b",
+      "bytes": 692
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/playwright.config.ts",
+      "sha256": "2db3f6464b342d5f2185cbd3096d3606075580a0d5d58f5eb4f001b1c19568e4",
+      "bytes": 1723
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/scripts/inspect-threejs-canvas.mjs",
+      "sha256": "a906affed3ad8f1efb5ab3df87f7e673745d59579e2a46b39997f719ff9a97d9",
+      "bytes": 24769
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/InputController.ts",
+      "sha256": "c23fb263d0963032c8486f6bac377c5c310f1f1d3af46c84fb80c86cb05c5261",
+      "bytes": 4944
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/Loop.ts",
+      "sha256": "cc972c7d26d5a615d7714e32aff0bf6ec672bb659126d70b7e36ea0b5a8f16c8",
+      "bytes": 800
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/Renderer.ts",
+      "sha256": "96a3db41838a199ad4123989f59c488ae1f91c019a6e316022d5f9cbf08aa90c",
+      "bytes": 1243
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/entities/Pickup.ts",
+      "sha256": "4218e9055da0cde29df650084587d97516f0541cfae514bcc6f9553e01d357b4",
+      "bytes": 1842
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/entities/Player.ts",
+      "sha256": "6e372066eedff080f4a722d1fbb82bc963ad598770be41eb292c5eb5f0e072e8",
+      "bytes": 2803
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/game/Game.ts",
+      "sha256": "5975f37662ea387242533cfa9a0df85318951c7b724438af498222a8832b4893",
+      "bytes": 11504
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/main.ts",
+      "sha256": "407a905519f8fd83b4137f7edc23f6911d3ef60c2d71fcf9cfadb0487bfcd26b",
+      "bytes": 336
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/styles.css",
+      "sha256": "37948526bd43ac0f687461b4ff969364c551f3547d8b702c8157e511b6455398",
+      "bytes": 2904
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/AudioSystem.ts",
+      "sha256": "2654396fa910c8b24bf9d9c1839168d1ca528abe759a72f2b21415a867e3103e",
+      "bytes": 1595
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/CameraRig.ts",
+      "sha256": "e317169d9ede0de5e546a8566971f3fb9d0f8c71dac865c783b44766563b37c6",
+      "bytes": 940
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/CollisionSystem.ts",
+      "sha256": "5fe288d8a151a10cc75af5a96fafa1c94111a95821228323adb6f0fd3b4874dd",
+      "bytes": 669
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/DebugTools.ts",
+      "sha256": "578ba2c84c84bf5127f49b1ae7edde8f6087457574f2c4724f84293a672be350",
+      "bytes": 1023
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/Hud.ts",
+      "sha256": "6dc7f8718a4e469f965fa4854b61c6e5e04c8eff076ef7e896e6bb911df69331",
+      "bytes": 1407
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/utils/dispose.ts",
+      "sha256": "6d587f166ba48fc66610b0cb27210d322cb971552e52843ce4b3add913cd2ba7",
+      "bytes": 870
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/utils/random.ts",
+      "sha256": "061bd7dea7c152d7aff3d7e8c6c49e88d0b91911673003b0e70b499f551439fe",
+      "bytes": 549
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/vite-env.d.ts",
+      "sha256": "4199089e352863e33ff06bcd58bd670cf88bc7b85678c06689a3d6b779cbae84",
+      "bytes": 1342
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/bot-playtest.template.ts",
+      "sha256": "d67a381a86eb45b7cce0c6d2ef085cfe9e445b1f60a6f61d3ba5d6763a25d043",
+      "bytes": 5149
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/visual-regression.template.ts",
+      "sha256": "f512e6c4999833140f818b1fbd4680a5f5b0a4252961ba083ec82edf62c6b6ce",
+      "bytes": 2816
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/visual.spec.ts",
+      "sha256": "b0b9a43128a3c4016e10b35ee5f58b826d05b0361430eabc0106dc8438d5025c",
+      "bytes": 3081
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tsconfig.json",
+      "sha256": "29c488c81a6dca2975d82516fabc65cc25c93521fc8723fd184d3a4efd774aaa",
+      "bytes": 479
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/vite.config.ts",
+      "sha256": "f3f33b9a256a37ac68d26f11a323acc21a0e061e7ae7e30eb1c3c37e26a53fbd",
+      "bytes": 298
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/references/game-feel.md",
+      "sha256": "d328c7bb64ece26841c3119d5820097aee9d4719c6355fbfe6a7c65e5518c9ef",
+      "bytes": 12909
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/references/genre-design.md",
+      "sha256": "08ee8fe4e7920db1853a49b5f9f8765dac4988ff678cc616fcea46c91b5fe684",
+      "bytes": 3975
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/references/physics-engine-selection.md",
+      "sha256": "8eb53e2f04af048fd25cba42aa908be4062ffe28be0f320e751167be9bce5d79",
+      "bytes": 4555
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/scripts/create_threejs_game.py",
+      "sha256": "c59c18fde5c4b234e8ccfe01c5afeb8948947f4897fd38c17d2a37da1d8573c4",
+      "bytes": 2576
+    },
+    {
+      "path": "skills/threejs-gameplay-systems/SKILL.md",
+      "sha256": "4d3501c0356673ca99d7559e6b8804bdd8ef79175f546bfdc43bd0ebd4ece245",
+      "bytes": 5525
+    },
+    {
+      "path": "skills/threejs-image-generator/agents/openai.yaml",
+      "sha256": "5c8ce4a63ca7f9cfc4ab4363958beca46785c3836e5b652d82a16c88dda013d6",
+      "bytes": 272
+    },
+    {
+      "path": "skills/threejs-image-generator/scripts/generate_image.py",
+      "sha256": "6b55afe0e942f4c91751d7235c2d3a49a9320cd141ee3e36b59f62f118b15d24",
+      "bytes": 6843
+    },
+    {
+      "path": "skills/threejs-image-generator/SKILL.md",
+      "sha256": "3abbf9e964133d11bb347ea703ede931ac356f16da29b21499e02f4911117159",
+      "bytes": 5412
+    },
+    {
+      "path": "skills/threejs-qa-release/agents/openai.yaml",
+      "sha256": "f84fbc43475eac4019ed23606c2f751b6e3f1a2cf670758655d9852ce2e64004",
+      "bytes": 247
+    },
+    {
+      "path": "skills/threejs-qa-release/references/playtest-bot.md",
+      "sha256": "5a158154c1735934f9f2124e259439246917f32164297745c46eafa13976d926",
+      "bytes": 3957
+    },
+    {
+      "path": "skills/threejs-qa-release/references/release-checks.md",
+      "sha256": "78142b3b6eeb19be436ee1564ab923b0cdd3c2702e906e37a3a802c96166f236",
+      "bytes": 2658
+    },
+    {
+      "path": "skills/threejs-qa-release/references/visual-test-harness.md",
+      "sha256": "5d0c00fe0c47c5d49e522f2eaa7763589f95a9c522e2f0039db137c654c85f5b",
+      "bytes": 5197
+    },
+    {
+      "path": "skills/threejs-qa-release/scripts/inspect-threejs-canvas.mjs",
+      "sha256": "a906affed3ad8f1efb5ab3df87f7e673745d59579e2a46b39997f719ff9a97d9",
+      "bytes": 24769
+    },
+    {
+      "path": "skills/threejs-qa-release/SKILL.md",
+      "sha256": "21042d59f3983e487c436f77ce3be0cba6ac4c183e49b40ed495de3a1cdd2d61",
+      "bytes": 4610
+    }
+  ]
+}

@@ -1,0 +1,4313 @@
+{
+  "repo": "https://github.com/vibe-stack/three-roads",
+  "commit": "d0d21b82b68564bf6c1e4675eeb45e7a8ade274d",
+  "fetched": "2026-11-26T01:53:45.787Z",
+  "license": "MIT",
+  "author": "@alightinastorm (vibe-stack)",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "aff6c54aef3c746d91c6b66d7de5524998605d96c9bc33c18af51f13db34ac82"
+  },
+  "files": [
+    {
+      "path": "apps/mesher-preview/index.html",
+      "sha256": "c603aef08fbef1d528f854cb9bc06e8ca71a7c32af7a43c2320963f99bd12c4c",
+      "bytes": 1625
+    },
+    {
+      "path": "apps/mesher-preview/package.json",
+      "sha256": "88422e180e1b82ea070b84e26b9c9c864eb4b24d5374a433b393e323af995538",
+      "bytes": 492
+    },
+    {
+      "path": "apps/mesher-preview/screenshots/t059-superelevated-junction.png",
+      "sha256": "850e72d062e898243cbb4945371e6732727ed1f6644d7d951d776229c8ee85cc",
+      "bytes": 25441
+    },
+    {
+      "path": "apps/mesher-preview/screenshots/t063-mobile-check.png",
+      "sha256": "1423fc9210fdbf644845d56953e05679dc948a6fa3b472e4da3bd9c501064387",
+      "bytes": 9377
+    },
+    {
+      "path": "apps/mesher-preview/screenshots/t063-turbo-roundabout.png",
+      "sha256": "965062d6588fd173a14115b33bad1c3588c4da1e8b067922a64e66145eac22b5",
+      "bytes": 29858
+    },
+    {
+      "path": "apps/mesher-preview/screenshots/t073-diamond-corrected-oblique.png",
+      "sha256": "83994db4ecbc50408e6253387836762cc85342eb8ec23b6d7a88cc7c1169ba62",
+      "bytes": 21189
+    },
+    {
+      "path": "apps/mesher-preview/screenshots/t073-diamond-corrected-plan.png",
+      "sha256": "a34931f47f57d95022693078e293a886c34e9fa8cbae4c920c367a10fa3c570c",
+      "bytes": 24159
+    },
+    {
+      "path": "apps/mesher-preview/screenshots/t073-diamond-corrected.png",
+      "sha256": "df1048dcb8466d7dab0ced1e202f732bfadd5bdc9e493afc3301da6b6d8079ee",
+      "bytes": 24517
+    },
+    {
+      "path": "apps/mesher-preview/screenshots/t073-diamond-interchange.png",
+      "sha256": "ed203b060c61411531642025ad90b51f7a778312a512cb2f00691008a975373b",
+      "bytes": 18093
+    },
+    {
+      "path": "apps/mesher-preview/screenshots/t073-shoulder-partition-fixed.png",
+      "sha256": "342ee9f899eafd75208f1522a7b37da5da039aae0304c7b09b600d9f46e74279",
+      "bytes": 50724
+    },
+    {
+      "path": "apps/mesher-preview/screenshots/t090-mountain-hairpin.png",
+      "sha256": "f9a95ce86e86a5fd07b256bebef0be8606a1953e6e9c9bb7773c6f2b8a243b02",
+      "bytes": 27908
+    },
+    {
+      "path": "apps/mesher-preview/src/camera.ts",
+      "sha256": "3435b516ecdc3f35bbd5c18cbedc7ee4786004352cd1e6d37790bc110335946f",
+      "bytes": 1586
+    },
+    {
+      "path": "apps/mesher-preview/src/case-navigation.ts",
+      "sha256": "9954a469f3656301a65a9390e28dd707f0b815176a9493f0a6ce4caf7c304434",
+      "bytes": 1636
+    },
+    {
+      "path": "apps/mesher-preview/src/compile-case-model.ts",
+      "sha256": "e56aed07f91b53f8b1c47c9aa8e83ffeb0270ac5c635d8eb15c4eb5ffe0d6de0",
+      "bytes": 1114
+    },
+    {
+      "path": "apps/mesher-preview/src/coordinate-system.ts",
+      "sha256": "47feb6202dc39fcf981b5ee30e661f245272ef51d539661fe578793f631d3dec",
+      "bytes": 1417
+    },
+    {
+      "path": "apps/mesher-preview/src/dispose-object.ts",
+      "sha256": "0be7f62866d18004492fcb55bd7cff0e7916a329ce7d5b5967141d4245036ba4",
+      "bytes": 615
+    },
+    {
+      "path": "apps/mesher-preview/src/fly-camera-controller.ts",
+      "sha256": "d64647c7b3ad7c814ee5855af7c1bb61fac262d917054be5b6d7a08bae0017f7",
+      "bytes": 3693
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-instances.ts",
+      "sha256": "b446fda4e2bc3abf5c434451dda4c2fdc9996dbd642b79e655e20519bf72b43e",
+      "bytes": 968
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-materials.ts",
+      "sha256": "1bd7db1c14c47fee9fac6bd12f7852ed18854048cefad8816a9faf69ad597734",
+      "bytes": 1876
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-mesh.ts",
+      "sha256": "3a2fd841d691e0b626462d3728762670b612f081063a4907c5cbca4c23316f48",
+      "bytes": 978
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-prototypes.ts",
+      "sha256": "12a4526f8744debe3e17788bf404e8c2d80f8c7b563ae174c820fd2441d7d926",
+      "bytes": 1357
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-prototypes/barrier-prototypes.ts",
+      "sha256": "b570c67a0a212d082d3a771b3c944079265793b42f191c9afc2d846ed2c651f8",
+      "bytes": 2307
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-prototypes/drainage-prototypes.ts",
+      "sha256": "000d938d450f4e21cf5b675207e8a682cda562212d4740753d115c2b4b511ba2",
+      "bytes": 1231
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-prototypes/geometry-utils.ts",
+      "sha256": "bc2e3f0a4f4ba52aad680f49bd229d321d30fdbd4607814c70da8fddacde6680",
+      "bytes": 2352
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-prototypes/pole-prototypes.ts",
+      "sha256": "f2e4ca8dae0e5c075ec79283220d0d45271a571e1eb994cb36aa881db930642a",
+      "bytes": 1323
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-prototypes/roadside-prototypes.ts",
+      "sha256": "5f952bd458b48e9abdb4b775c6db10d6013fbece10161515d4f33bd4585ab065",
+      "bytes": 1645
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-prototypes/sign-prototypes.ts",
+      "sha256": "bbae754d878073f9139fcd35284d92e85b11cd8f184aeb8b915f55f23fc62b2b",
+      "bytes": 3008
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-structure.ts",
+      "sha256": "ba5b7e4155256a8f4aa10a5cfc98a094e29227d93b32cc8f8ddf45c86ad5f5a9",
+      "bytes": 1013
+    },
+    {
+      "path": "apps/mesher-preview/src/infrastructure-types.ts",
+      "sha256": "6b9a755e9618e75b2da90f405b09d5944e055c847a6231d28e0a4d14beb8d626",
+      "bytes": 881
+    },
+    {
+      "path": "apps/mesher-preview/src/main.ts",
+      "sha256": "14c6e89e021adb913188c058a2026de40019eb4c7d5ff6a279daa56e4ae5decc",
+      "bytes": 1344
+    },
+    {
+      "path": "apps/mesher-preview/src/materials.ts",
+      "sha256": "7ec88d5b7b29ceba34d43d77c938286861740c14877e80b8273ce6739fa5b845",
+      "bytes": 875
+    },
+    {
+      "path": "apps/mesher-preview/src/preview.css",
+      "sha256": "8e32b316f56664a2a45345b04f5acd0d5019fae4b363b14154f3a6b2d77dcd38",
+      "bytes": 3334
+    },
+    {
+      "path": "apps/mesher-preview/src/road-mesh.ts",
+      "sha256": "79dc45dabdbd2e3059bd0cb6b69ca8d4bba5cb659c9875213e39479d0fc0f2fa",
+      "bytes": 1451
+    },
+    {
+      "path": "apps/mesher-preview/src/road-preview-viewer.ts",
+      "sha256": "c931afd45a2e1565fa75026123542b17d5146c2a50ff3548fdae2d0f919b325f",
+      "bytes": 4701
+    },
+    {
+      "path": "apps/mesher-preview/src/viewer-ui.ts",
+      "sha256": "6e2d603e6823a700a4e44a81dc74e614d6de8404d7ce6944048ac3651f5583ef",
+      "bytes": 3208
+    },
+    {
+      "path": "apps/mesher-preview/vite.config.ts",
+      "sha256": "c4f6d9786eea3c94fef371f940558dd068bad2030ee6dbe50284c142fde5a09e",
+      "bytes": 555
+    },
+    {
+      "path": "docs/architecture.md",
+      "sha256": "0ea48241c3f6e7468cfacfed247c9bbb80106dd6a3f1ac2eca9534904a50b107",
+      "bytes": 37983
+    },
+    {
+      "path": "docs/build-a-network.md",
+      "sha256": "ddd22e34f993a2bce2b4418e82d233816d2f441d305a0f88619b39e4c806bc12",
+      "bytes": 8516
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "aff6c54aef3c746d91c6b66d7de5524998605d96c9bc33c18af51f13db34ac82",
+      "bytes": 1072
+    },
+    {
+      "path": "packages/cdt/API.md",
+      "sha256": "85b10b88f61116a6a689bd8bea62d6a7775e8b9a6a9fb5736323343bad32f29c",
+      "bytes": 2260
+    },
+    {
+      "path": "packages/cdt/benchmark/bench.ts",
+      "sha256": "6af9d7dd31bfde96cdaf2a42d18b4befa5c5720d3ec5e4b18489119fec66dd4d",
+      "bytes": 2445
+    },
+    {
+      "path": "packages/cdt/NOTICE",
+      "sha256": "579b4c393e513b7cef3ca4d11b8a7d3999b07394edd0b3ac8907ef2d9c97d8b9",
+      "bytes": 418
+    },
+    {
+      "path": "packages/cdt/package.json",
+      "sha256": "0304dd53b9c04d0afc559ee049915dcf4a9af3264ee811e6494f226c72a3e830",
+      "bytes": 948
+    },
+    {
+      "path": "packages/cdt/README.md",
+      "sha256": "eadb5e3978e725e7b03a0605c959be0f9eecec6108026c185c91e56bc29d36ad",
+      "bytes": 4792
+    },
+    {
+      "path": "packages/cdt/src/cdt.ts",
+      "sha256": "e3db8ddd76151984b9c4f3b385e4b33d0011c2fc0f3b3473c03515beb8acce7c",
+      "bytes": 4307
+    },
+    {
+      "path": "packages/cdt/src/delaunator_backend.ts",
+      "sha256": "477fef69ac16f3f52bdb2289c13f516aecb8c77867a3fba166d6502a77e2b13f",
+      "bytes": 12903
+    },
+    {
+      "path": "packages/cdt/src/delaunay.ts",
+      "sha256": "9708c27ec7c368040d84f2690957275ae4aad759c6d81bf4ab412d739603057d",
+      "bytes": 2206
+    },
+    {
+      "path": "packages/cdt/src/geometry.ts",
+      "sha256": "2c0d670b621d067f220bbfb814962d791660ca3e7a5e5c32dfc0a6b5d73772b3",
+      "bytes": 4876
+    },
+    {
+      "path": "packages/cdt/src/index.ts",
+      "sha256": "1f3ff2917671012d11380a8f10a870dcf601e19ccde8e18206bcdda3543e99ce",
+      "bytes": 454
+    },
+    {
+      "path": "packages/cdt/src/mesh.ts",
+      "sha256": "93333e8f7d62e6123658fe7cbc4c4f4ac091e54f9eb1a3a8487d6532396a7ef1",
+      "bytes": 7874
+    },
+    {
+      "path": "packages/cdt/src/noding.ts",
+      "sha256": "e5fc7adb8e66c61e84951e4d67c619fc511e5a5594907dbc46bad55fe5ee4c43",
+      "bytes": 8669
+    },
+    {
+      "path": "packages/cdt/src/predicates.ts",
+      "sha256": "b9cfd94c73d90b1feafde5e1f4df223bfcd9ed1bd343a91d95f7d4263f92bc18",
+      "bytes": 8044
+    },
+    {
+      "path": "packages/cdt/src/types.ts",
+      "sha256": "7dc8090d17c5d5c02e2ba3ef1c2c9b8b576b7a063459ffc663dc6624eb7a075d",
+      "bytes": 3404
+    },
+    {
+      "path": "packages/core/ARCHITECTURE.md",
+      "sha256": "0ea48241c3f6e7468cfacfed247c9bbb80106dd6a3f1ac2eca9534904a50b107",
+      "bytes": 37983
+    },
+    {
+      "path": "packages/core/package.json",
+      "sha256": "df28c5be8bf0f2de8fd7f2923cd116f839fdd5bc938591a85f303b852071b25d",
+      "bytes": 2911
+    },
+    {
+      "path": "packages/core/README.md",
+      "sha256": "1037cd6ea6ca5a04f082922c2cad195bf65a31b79375c1e678c3feb7c3025733",
+      "bytes": 753
+    },
+    {
+      "path": "packages/core/scripts/render-canonical-preview.ts",
+      "sha256": "2efc12e684c748162fad516eee360badde2b57fffba6ea8d8002dd1ccd15b707",
+      "bytes": 4958
+    },
+    {
+      "path": "packages/core/scripts/render-preview.ts",
+      "sha256": "2851eca6ad50407c077a5f4622f37f081e25deb2c689275333ee78f1f42727a9",
+      "bytes": 5955
+    },
+    {
+      "path": "packages/core/scripts/zoom-preview.ts",
+      "sha256": "72d43674c8592dea7ca348e8cd9a5b31089d52db191686030a5fa7c1d0f06ff8",
+      "bytes": 1003
+    },
+    {
+      "path": "packages/core/src/authoring-constraints/constraint-diagnostics.ts",
+      "sha256": "8ddccbd098fbfaebb49da7b451857fc362f63f4a8458ac3d9288add8d695f101",
+      "bytes": 5750
+    },
+    {
+      "path": "packages/core/src/authoring-document/arrow-maneuver-validation.ts",
+      "sha256": "59c4a6638ee674f69f47deb33e947c9338858f8ea6564997b16169c07d88ce97",
+      "bytes": 4399
+    },
+    {
+      "path": "packages/core/src/authoring-document/automatic-split-attachment-fit.ts",
+      "sha256": "7dc39c74878aa5517dfff36cc7f724c7159deadf8cf0e6109ea7e6d24423aafa",
+      "bytes": 7775
+    },
+    {
+      "path": "packages/core/src/authoring-document/connector-geometry-validation.ts",
+      "sha256": "a596cfd57c93c5f89fd5aca00e5fbea2dfb8c2b52e13fadffedb29bc861c1f01",
+      "bytes": 3565
+    },
+    {
+      "path": "packages/core/src/authoring-document/crossing-junction-builder.ts",
+      "sha256": "e1f1a1d4f8605aa8538ba76aa06a8edf0d40501cbb9500dd60bbac5caa6ff58a",
+      "bytes": 2152
+    },
+    {
+      "path": "packages/core/src/authoring-document/direct-lane-fork-builder.ts",
+      "sha256": "ac4dede7f3f07ae13114cad8e6ecfed4002a9120559a15dbe80e51ded8017e5c",
+      "bytes": 4448
+    },
+    {
+      "path": "packages/core/src/authoring-document/direct-ramp-terminal-builder.ts",
+      "sha256": "00e8ec96090efea291a4061574fa19fca58f7e9ea84a4895d9df8ea2668fbbb4",
+      "bytes": 10930
+    },
+    {
+      "path": "packages/core/src/authoring-document/document-builder.ts",
+      "sha256": "125b0c3da703e57ba4f8fcc0f6c2454a92209fdb4dbf72ce36caff65997e3185",
+      "bytes": 815
+    },
+    {
+      "path": "packages/core/src/authoring-document/document-commands.ts",
+      "sha256": "98afb78c866ffca6b2e3ed3dda3a87775e9881eac88ffe856e7b03827584d8b7",
+      "bytes": 8366
+    },
+    {
+      "path": "packages/core/src/authoring-document/document.ts",
+      "sha256": "accbd8e8b164e33a65151a0af0fc5a0e0bfab6111e809eba84a63eee9eb721f5",
+      "bytes": 15798
+    },
+    {
+      "path": "packages/core/src/authoring-document/fit-automatic-split-attachments.ts",
+      "sha256": "f6bd2e02d6cdd2958affc8f9acff1d8db13f35dd87c769c61d2cf2857aa0ae46",
+      "bytes": 7108
+    },
+    {
+      "path": "packages/core/src/authoring-document/generated-facility-fit.ts",
+      "sha256": "48c431d20b4f9482411bde87635a06da8d9a4e60252620526193e8bc6b73a3c4",
+      "bytes": 3149
+    },
+    {
+      "path": "packages/core/src/authoring-document/grade-separation-validation.ts",
+      "sha256": "2b7595843a769992cf1b9dcb8a5968969e7144309ebee120dac07def212483e1",
+      "bytes": 5600
+    },
+    {
+      "path": "packages/core/src/authoring-document/junction-intent-builders.ts",
+      "sha256": "2be582762fb508f96e47f5068b6900d8405480ac3d86b45c22607ede78c48501",
+      "bytes": 9488
+    },
+    {
+      "path": "packages/core/src/authoring-document/junction-lane-continuations.ts",
+      "sha256": "4db44f67e6c15d7a73433ef14cdf2f12aebbf50d8cc69175768df869ec860103",
+      "bytes": 2232
+    },
+    {
+      "path": "packages/core/src/authoring-document/junction-ports.ts",
+      "sha256": "86f205ccf2e54ca73bd4155d6799779d6cdf661773d4e8445edc796a6505616a",
+      "bytes": 657
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-continuation-flow.ts",
+      "sha256": "7321caffb0779b6524d0f750fa74460b1cad092c1e296388149e384aaa74a5da",
+      "bytes": 2293
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-junction-builder.ts",
+      "sha256": "c7822ab084218cd79cadab657d2b53e346082a310d00aa9323df5f9a7f273400",
+      "bytes": 4971
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-angles.ts",
+      "sha256": "d3addaeb8a3b7e9b8780454fa9d81e20a46da83de2cf102f3a8cbc04e06c9e5e",
+      "bytes": 404
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-builder.ts",
+      "sha256": "5118f8209e1f4892648fc2c870d38f0f32205cb31b7a177f86184483aa014182",
+      "bytes": 286
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-design.ts",
+      "sha256": "2e291b7b2994599ed1439dc066c5874f4d0366e30f3bc5399b4e90e85179e29d",
+      "bytes": 2661
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-junctions.ts",
+      "sha256": "e0b78423e485eeb4dd6c64e6b49e85c91a7ab3b3028505ffb031820c8d95ba82",
+      "bytes": 4190
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-maneuvers.ts",
+      "sha256": "b72d24f590e091241d47826df27a1263dad2c2a070ea3a80954ffe3423e4e163",
+      "bytes": 3578
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-orchestration.ts",
+      "sha256": "59ee9ad821c1a35e24f408f43e779f6153ae2b12fd40629186e5478078dcfc36",
+      "bytes": 1474
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-roads.ts",
+      "sha256": "f3e188f7cec63a4f9d3469bc93c7af42a66fa9c80f6e3e61a5cd4b0f2883e202",
+      "bytes": 2759
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-source-objects.ts",
+      "sha256": "81a289f58baee696e4442007836a4d72ed5711898de81664f698036f5e6eee10",
+      "bytes": 1332
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-throat.ts",
+      "sha256": "84aedf2ed307983237d49e55e6b734ceed11912d4aac8645dcad13a67cedab36",
+      "bytes": 2636
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-types.ts",
+      "sha256": "1bd3c8adeafdc546674a4ff87c463199cb9dc1257fb2513b0f107ed6370d26c5",
+      "bytes": 1317
+    },
+    {
+      "path": "packages/core/src/authoring-document/lane-mapped-roundabout-validation.ts",
+      "sha256": "00c5aea612895adb994e981acaf9322c08d161769925b17369104968aa1c44bf",
+      "bytes": 5350
+    },
+    {
+      "path": "packages/core/src/authoring-document/ordinary-node-intent.ts",
+      "sha256": "1a6f210cccde953928616e11dfcac8c85cba092e36af53e91430c49e3dc6e18f",
+      "bytes": 1895
+    },
+    {
+      "path": "packages/core/src/authoring-document/ordinary-node-validation.ts",
+      "sha256": "0cbac77b06b20905647c18d5aa25723475ec680918a8d678848b7eb05401c4f0",
+      "bytes": 3867
+    },
+    {
+      "path": "packages/core/src/authoring-document/plan-crossing-audit.ts",
+      "sha256": "85116d8b615be894c22c3ab02f10e66c55ddac6552ee43f35f1ccd79c72ab0cf",
+      "bytes": 10522
+    },
+    {
+      "path": "packages/core/src/authoring-document/road-station-remap.ts",
+      "sha256": "59e4d0bc651ae27d81a8f0c9f15ae6fd7ec62ca834e5fb574d8314b1909b124a",
+      "bytes": 4979
+    },
+    {
+      "path": "packages/core/src/authoring-document/road-structure-validation.ts",
+      "sha256": "4bd2f929a277804018b709000052c83ecbb8719afeedf04b7c3344573c665d82",
+      "bytes": 2830
+    },
+    {
+      "path": "packages/core/src/authoring-document/road-surface-elevation-validation.ts",
+      "sha256": "18998e38c175ba0cf92957a40a5c6ee258b8b5e1588c65e0ab3953b71f125674",
+      "bytes": 2280
+    },
+    {
+      "path": "packages/core/src/authoring-document/road-template-compatibility.ts",
+      "sha256": "be8c0385e7f0f6930644888d510f3a5253bafabc9ce33eab1cae03548d7feb78",
+      "bytes": 2141
+    },
+    {
+      "path": "packages/core/src/authoring-document/roadside-feature-validation.ts",
+      "sha256": "d89f2687671fe795e81b47111e24d354cbc847d1fde351e00a99a1c3b33925dc",
+      "bytes": 4059
+    },
+    {
+      "path": "packages/core/src/authoring-document/roundabout-builder.ts",
+      "sha256": "6654e9c9a13046c625a500e1697b44a6c00a3d2535ad2453baeee3a15438fd9f",
+      "bytes": 14549
+    },
+    {
+      "path": "packages/core/src/authoring-document/roundabout-lane-geometry.ts",
+      "sha256": "d68756edbabdda86de6769b1a61f223cb2d49b9cd9e3cd5e0b464db1f0617845",
+      "bytes": 5599
+    },
+    {
+      "path": "packages/core/src/authoring-document/roundabout-throat.ts",
+      "sha256": "f726bd6cc96c7213958a5910c2c9960d563b89ad8847b84d259528241916a0b3",
+      "bytes": 8450
+    },
+    {
+      "path": "packages/core/src/authoring-document/signal-control-builder.ts",
+      "sha256": "612e9c95ef7d821faf78a74b3f46d1df81d46ec687d3e4354c10d7a4e0f5966b",
+      "bytes": 2744
+    },
+    {
+      "path": "packages/core/src/authoring-document/split-road-attachments.ts",
+      "sha256": "2aa0759adfaa6b404e70a176c7fa5dabed9f7a57d39f3727dba6b3fb594a6a70",
+      "bytes": 9708
+    },
+    {
+      "path": "packages/core/src/authoring-document/split-road-stroke.ts",
+      "sha256": "da2571fd7d40d2e7279e7d1446782e8802f97276751d8e4aee1e5669942189d8",
+      "bytes": 6369
+    },
+    {
+      "path": "packages/core/src/authoring-document/streetscape-validation.ts",
+      "sha256": "e27d430d0619c6a3af0015cf1d63225e576b23f8fabc8b16dd78492b73b11be0",
+      "bytes": 5771
+    },
+    {
+      "path": "packages/core/src/authoring-document/traffic-management-validation.ts",
+      "sha256": "c3011b7907a9ff11fb70c50914b742d696e6669885afbcec856466ecfcf669c8",
+      "bytes": 10401
+    },
+    {
+      "path": "packages/core/src/authoring-document/turbo-roundabout-builder.ts",
+      "sha256": "764174f6515689198e6f8c974b51f21ef8f209787a11d7059048e1666d2c5e64",
+      "bytes": 5370
+    },
+    {
+      "path": "packages/core/src/authoring-document/turbo-roundabout-plan.ts",
+      "sha256": "51fcf62eaeff5862db00e741e727bee95b6ac2c8b99772f2f084a93513ebb8c1",
+      "bytes": 17861
+    },
+    {
+      "path": "packages/core/src/authoring-document/turbo-roundabout-types.ts",
+      "sha256": "39200e25507719f3e96c76d28c713bc289d82f4e876bcf7459b2fb91200a0675",
+      "bytes": 1090
+    },
+    {
+      "path": "packages/core/src/authoring-document/validation.ts",
+      "sha256": "a19d849556778fa005b3896e41687ac81825b415ef4bb6701e25ec852535a4ae",
+      "bytes": 60493
+    },
+    {
+      "path": "packages/core/src/authoring-document/virtual-access-junction-builder.ts",
+      "sha256": "e9e9ed50a197a8d361d1e49d01b28b69fb8c6409575fbb2508388d6b8a82486f",
+      "bytes": 7531
+    },
+    {
+      "path": "packages/core/src/authoring-document/weaving-section-validation.ts",
+      "sha256": "5e1f9cb7b9b4f55afbdb7b5c0f1f2c3eb110d02110c2a254001fb525653683f3",
+      "bytes": 9058
+    },
+    {
+      "path": "packages/core/src/authoring-session/change-set.ts",
+      "sha256": "e8ee1ddc66c113471059bd364232839ab17b21adc773bad571e04f116e383a3f",
+      "bytes": 1788
+    },
+    {
+      "path": "packages/core/src/authoring-session/command-reducer.ts",
+      "sha256": "8b406753e6f6e387553821583b097566fef5c0a4b1d0ec0ee179ee49780db94d",
+      "bytes": 77132
+    },
+    {
+      "path": "packages/core/src/authoring-session/document-transforms.ts",
+      "sha256": "95e18dcd44b60a4a55d5d0e50686f26b2a913d7e299a1c8e6f49878cd0ffbf94",
+      "bytes": 21965
+    },
+    {
+      "path": "packages/core/src/authoring-session/index.ts",
+      "sha256": "2d772d27e6044a46834c5cd706919b418994efbb942547cfdfb1e8f22a1329cb",
+      "bytes": 1837
+    },
+    {
+      "path": "packages/core/src/authoring-session/road-authoring-session.ts",
+      "sha256": "23e9a5b98a60b15e763d16a2aa3895b317ffc3908036fcce61ea200803e20443",
+      "bytes": 19897
+    },
+    {
+      "path": "packages/core/src/authoring-session/session-types.ts",
+      "sha256": "22ec70ce5677d6546226e3fc6111a9123d39daac3e86afc68084e733d17d4f87",
+      "bytes": 14905
+    },
+    {
+      "path": "packages/core/src/authoring-session/source-index.ts",
+      "sha256": "a47dfb87700b548cf0fe9e09177cc42ac29d8c72e4e0cffbfa7459ba55ecc574",
+      "bytes": 6779
+    },
+    {
+      "path": "packages/core/src/authoring-worker/execute-worker-request.ts",
+      "sha256": "c30c91bee53356cb23ddd53d67d6d6501ed2d288a7141c8b3dcc108867683216",
+      "bytes": 1319
+    },
+    {
+      "path": "packages/core/src/authoring-worker/index.ts",
+      "sha256": "0240ff29ead4cf2f8a7437b428f472f0dd89186b8b1d0849c6d68791c64ab626",
+      "bytes": 180
+    },
+    {
+      "path": "packages/core/src/authoring-worker/worker-protocol.ts",
+      "sha256": "05a66f0508a130880b66b16b2a6e094b9cbff1e64c817a470053f5d5ca084340",
+      "bytes": 1132
+    },
+    {
+      "path": "packages/core/src/authoring/continuation-connector-markings.ts",
+      "sha256": "436083f7a4932d7bf0a07724084ccb1ef969e183e48428c368541da916f59852",
+      "bytes": 4285
+    },
+    {
+      "path": "packages/core/src/authoring/intersection-builder.ts",
+      "sha256": "be6ddc5cb7e39994e9b90f3dece2aa0429c32097591613ac93a1867515343818",
+      "bytes": 3984
+    },
+    {
+      "path": "packages/core/src/authoring/junction-connector-builder.ts",
+      "sha256": "05abd8cd75340d9a48c75007d6bd533e2a92f010267042944aba988ddf0c6255",
+      "bytes": 24427
+    },
+    {
+      "path": "packages/core/src/authoring/junction-connector-corridor-builder.ts",
+      "sha256": "f49185c7051d69248b751b03018a8e24bbf7a6f50f8384b2c029228c3090d2e8",
+      "bytes": 15181
+    },
+    {
+      "path": "packages/core/src/authoring/network-builder.ts",
+      "sha256": "74cff3d8e6b5017a4abbe7b5a2529d0d4af27ccdb49b51342b3e2759db633ff0",
+      "bytes": 14761
+    },
+    {
+      "path": "packages/core/src/authoring/roundabout-builder.ts",
+      "sha256": "4fed1d69d876403d87a6e5f2cb495873e0eaf159bc21c887f91e1f96ecc4c76b",
+      "bytes": 12087
+    },
+    {
+      "path": "packages/core/src/automatic-network/apply-ordinary-node-intents.ts",
+      "sha256": "20267d648eeecd72a336dd30ee6060d64a1c15c79508632b135fd6d603565957",
+      "bytes": 8248
+    },
+    {
+      "path": "packages/core/src/automatic-network/automatic-node-types.ts",
+      "sha256": "16d3f47003bb26690b960fe7fe09b3fae083148080186794aa2fa1efc4313e6a",
+      "bytes": 1237
+    },
+    {
+      "path": "packages/core/src/automatic-network/fit-automatic-bridge-clearance.ts",
+      "sha256": "0b3449aae1aef23fe47b23c206520bd2443f9fbabfbced358b4fb1ebf49640ac",
+      "bytes": 4373
+    },
+    {
+      "path": "packages/core/src/automatic-network/infer-automatic-grade-separations.ts",
+      "sha256": "5bdca0487968d4d03e5757ef5663b13859a53b30b64063bf97aa48b704c65c86",
+      "bytes": 6476
+    },
+    {
+      "path": "packages/core/src/automatic-network/reserve-junction-footprint.ts",
+      "sha256": "a9977fe4d7e3f66c0189d0204dcd0a25cd12947aafb834c2a32a2531a46dc57d",
+      "bytes": 8811
+    },
+    {
+      "path": "packages/core/src/automatic-network/resolve-automatic-network.ts",
+      "sha256": "5be667084cf9e951de0361e64589470fcaa13964633b436c59481e331d2e45d7",
+      "bytes": 46469
+    },
+    {
+      "path": "packages/core/src/automatic-network/resolve-disconnected-road-change.ts",
+      "sha256": "95701a86f22b94d02404f1f11eb9d5877b84fae231eea63b83d9a115c255fa69",
+      "bytes": 4701
+    },
+    {
+      "path": "packages/core/src/automatic-network/resolve-local-road-component.ts",
+      "sha256": "0aede1440abdb29b1e4ef69c7fe098f3c3f544fbbe14e9685c12793ccee2d92c",
+      "bytes": 8811
+    },
+    {
+      "path": "packages/core/src/compiler/clip-direct-junction-edge-markings.ts",
+      "sha256": "d44cabc6f9e2adc594dc96a7c6f0ce568f396868bb7492738c6dcd6b1c0fd7ec",
+      "bytes": 11864
+    },
+    {
+      "path": "packages/core/src/compiler/compile-conflicts.ts",
+      "sha256": "6d7b9ead6d246ee59b82e22ca4ff50f5a0a59d64f81cb6359f9df2508e6daf74",
+      "bytes": 6898
+    },
+    {
+      "path": "packages/core/src/compiler/compile-grade-separations.ts",
+      "sha256": "1d1ebcd644d5490ad05f0c0d1930281fb68d8540e8e1024096eb454c0960dacf",
+      "bytes": 1933
+    },
+    {
+      "path": "packages/core/src/compiler/compile-junction-corner-markings.ts",
+      "sha256": "261ad6cc123f74bc80f59dd990aa11e2acd95e3c58f53a90550a891652765ece",
+      "bytes": 11197
+    },
+    {
+      "path": "packages/core/src/compiler/compile-junction-flow-markings.ts",
+      "sha256": "4b8d2c36912cc8b85dd68de18c93a048103f38d9dd2668e1d7717c944008cfe6",
+      "bytes": 12723
+    },
+    {
+      "path": "packages/core/src/compiler/compile-junction-markings.ts",
+      "sha256": "3ad57c5cebb2239b29cb84a01f45701dd6ff59f51a9e0bdca388d3bfb3e0d3f3",
+      "bytes": 14469
+    },
+    {
+      "path": "packages/core/src/compiler/compile-junction.ts",
+      "sha256": "c4c78c4c5d3a4ad9e8b9a6a4d99065e48c137ed2910a1074e6bfc18697462d6b",
+      "bytes": 9154
+    },
+    {
+      "path": "packages/core/src/compiler/compile-markings.ts",
+      "sha256": "5a844d3fabad199ab5435812a6e4b4a8d5a713f8d1dc20c5aee7af2ff5e026d3",
+      "bytes": 8120
+    },
+    {
+      "path": "packages/core/src/compiler/compile-objects.ts",
+      "sha256": "2965d643d33d0a3730170b4f4fe5c180ac52b428a0337bc117b3215b2bc62579",
+      "bytes": 3404
+    },
+    {
+      "path": "packages/core/src/compiler/compile-protected-cycle-corners.ts",
+      "sha256": "b85a3d6528cddf2836fa03f71a311db0ffe554b986f9e90341e9876ad4bb83af",
+      "bytes": 7110
+    },
+    {
+      "path": "packages/core/src/compiler/compile-road-links.ts",
+      "sha256": "d08c5acffe7eebb075ba07cbb67c76dc916bdc311deab41b11bc7e265e4a2063",
+      "bytes": 3495
+    },
+    {
+      "path": "packages/core/src/compiler/compile-road-network.ts",
+      "sha256": "831a339f8ae201ab2231e4ee4a17a793313b8dbb2f0485b4c37a677663857023",
+      "bytes": 23375
+    },
+    {
+      "path": "packages/core/src/compiler/compile-road-structures.ts",
+      "sha256": "393468c307b3c388cc95f686f055fae85aa10f631a7253a629a63a52bc3d2048",
+      "bytes": 1996
+    },
+    {
+      "path": "packages/core/src/compiler/compile-road.ts",
+      "sha256": "40b1b90a47bcfe0dfecb91c318be08eea48d6e7d17033a955994bd35c83f2c1f",
+      "bytes": 11504
+    },
+    {
+      "path": "packages/core/src/compiler/compile-roadside-features.ts",
+      "sha256": "fa05c2c6e69c590776ac505ed065e9b8c953a0b6909563c9e828a613a311c007",
+      "bytes": 928
+    },
+    {
+      "path": "packages/core/src/compiler/compile-traffic-streams.ts",
+      "sha256": "58777e6b0a433299e0588acc3513dd4965f6856912c5e4e9d96578270c62d6e3",
+      "bytes": 2863
+    },
+    {
+      "path": "packages/core/src/compiler/compile-weaving-sections.ts",
+      "sha256": "95633de5b5404f57168e6c253f1bc68001568c8f6fafd01fe625375754890f85",
+      "bytes": 1891
+    },
+    {
+      "path": "packages/core/src/compiler/incremental-compile-reuse.ts",
+      "sha256": "1e5d8eae0556439db791369248db1dcf79d42ea0eef3844ba8be5c988c10afdf",
+      "bytes": 1293
+    },
+    {
+      "path": "packages/core/src/compiler/infer-junction-lane-continuations.ts",
+      "sha256": "6d80d06fb09ef504f2ea0814f375d9b0f00630a2158919289307a2e65d1c4349",
+      "bytes": 16730
+    },
+    {
+      "path": "packages/core/src/compiler/interaction-control.ts",
+      "sha256": "6a9b6a2b877c4e494cedd1a26e20d2910b2ed30a362e823df084a7de16eec403",
+      "bytes": 7798
+    },
+    {
+      "path": "packages/core/src/compiler/junction-marking-directions.ts",
+      "sha256": "87ed3accc56d5ae0a4d6b6c6b47aef50071a2913e587a22a2d63894b80117745",
+      "bytes": 1661
+    },
+    {
+      "path": "packages/core/src/compiler/junction-marking-eligibility.ts",
+      "sha256": "80d9fc4839d48e4369cb2c60e561d4392c476796db9520c7b403e6b097b8776a",
+      "bytes": 1062
+    },
+    {
+      "path": "packages/core/src/compiler/junction-marking-plan.ts",
+      "sha256": "65323499a2a4f2a7622e1aacdd9adac1b1cb40affa4d90698d2ae02c251467e1",
+      "bytes": 1035
+    },
+    {
+      "path": "packages/core/src/compiler/junction-marking-roads.ts",
+      "sha256": "68f44f5c97b7b33b31fa67be4ed15e8b5b4cf87af162c65a586da84f76985c80",
+      "bytes": 530
+    },
+    {
+      "path": "packages/core/src/compiler/maneuver-geometry.ts",
+      "sha256": "b27c7a35a3304b3135a14de4f15d56037c02de474b1edabeb1f281ae32c683ee",
+      "bytes": 2080
+    },
+    {
+      "path": "packages/core/src/compiler/maneuver-pairs.ts",
+      "sha256": "eb8d5aeae8eb15c68541ce8ee09c521da9f3c29dd44bfbb012b965dbc2ad929f",
+      "bytes": 285
+    },
+    {
+      "path": "packages/core/src/compiler/movement-interactions.ts",
+      "sha256": "ce89bd873e4e7ca2418727ce2bdb378f7bac7e013c83bbaf86a0179378e5698b",
+      "bytes": 3262
+    },
+    {
+      "path": "packages/core/src/compiler/stream-interactions.ts",
+      "sha256": "dc9802fecbd649ef99b1130de99dceb235cb1e131d97b721153dabb54df75d97",
+      "bytes": 8834
+    },
+    {
+      "path": "packages/core/src/compiler/traffic-management.ts",
+      "sha256": "b07497092b4434b8b9668c6b160753dd3d233495ac6c93f9bf305dfd9ed6709f",
+      "bytes": 7088
+    },
+    {
+      "path": "packages/core/src/design-authoring/alignment-types.ts",
+      "sha256": "085981fa5c1965ef6bc9e60a989ed072d52c0079808ae70216d9057a05e74e70",
+      "bytes": 1130
+    },
+    {
+      "path": "packages/core/src/design-authoring/solve-design-alignment.ts",
+      "sha256": "ab7f08b390f221e7e4ffd4bd7a0ae0db1ee7db9e3b1f51c0376fa19f6c32a75e",
+      "bytes": 8567
+    },
+    {
+      "path": "packages/core/src/design-authoring/solve-vertical-profile.ts",
+      "sha256": "69926d53112c7a80a9f7d6c5e4e6c652a432a106120f1a1b7518574f8428d1d3",
+      "bytes": 5409
+    },
+    {
+      "path": "packages/core/src/facilities/facility-types.ts",
+      "sha256": "451fd5d4b15d1e64f6c39308c7c27c467a1f9b3d2827d700ff186218618a2e70",
+      "bytes": 3190
+    },
+    {
+      "path": "packages/core/src/facilities/index.ts",
+      "sha256": "9c783aab112834bb4a9ae260082cd24f7cbeb79cdd79b0226d726129adadae45",
+      "bytes": 499
+    },
+    {
+      "path": "packages/core/src/facilities/materialize-facility.ts",
+      "sha256": "b1f406fd9e10ede93cbf2e5c97115714c86c29c3a45ac702dc497f7430b35de2",
+      "bytes": 11812
+    },
+    {
+      "path": "packages/core/src/geometry/adaptive-sampling.ts",
+      "sha256": "fc2b9ed21a7a0478d75f590b8e5231d975a1ec8e4f2176a0e78eb6781ab41d7d",
+      "bytes": 2236
+    },
+    {
+      "path": "packages/core/src/geometry/circular-connector.ts",
+      "sha256": "fd814dac94e67c999d916ba9d30d492a1479bac6cc58ad6f470b0d1d155ab855",
+      "bytes": 1723
+    },
+    {
+      "path": "packages/core/src/geometry/connector-curve.ts",
+      "sha256": "64db29f54d28630cd6199dac276c90a5c96c602cfb557e5db54f9e608cde8c9c",
+      "bytes": 11728
+    },
+    {
+      "path": "packages/core/src/geometry/corridor-band-validation.ts",
+      "sha256": "87ef44b4ac9f48a0cee076e939e77d4966a38d2cd1dd5a0c09ed8525d769841a",
+      "bytes": 1490
+    },
+    {
+      "path": "packages/core/src/geometry/elevation-profile.ts",
+      "sha256": "4e6ff32637635bd41ff3e31ba191eb5844e05e895081b38a81b2cd71ab6ac787",
+      "bytes": 708
+    },
+    {
+      "path": "packages/core/src/geometry/elevation.ts",
+      "sha256": "16ef71e56998684dc57835b045070dd4f8c1305bc0cd26e99bfb49368b7a73e3",
+      "bytes": 1570
+    },
+    {
+      "path": "packages/core/src/geometry/math.ts",
+      "sha256": "066a079bcf3af2fb2d6411fd86a188cb724d83767a1c558eb2dfa6dc980be70f",
+      "bytes": 3658
+    },
+    {
+      "path": "packages/core/src/geometry/minimum-radius.ts",
+      "sha256": "b9ade1430be58084e168c3582bf58953e7b73303d27692a8c5611e5ae952fb15",
+      "bytes": 435
+    },
+    {
+      "path": "packages/core/src/geometry/parallel-g2-connector.ts",
+      "sha256": "61b5006942bbd0c78f3b165483f767c6fc46198aaafe2343fbbe915353b524ae",
+      "bytes": 5491
+    },
+    {
+      "path": "packages/core/src/geometry/reference-line-boundary-contacts.ts",
+      "sha256": "b3f0367927e0d8ffed258c6ea37db21149578229fc38d6b92af231365f7df95c",
+      "bytes": 5297
+    },
+    {
+      "path": "packages/core/src/geometry/reference-line-intersections.ts",
+      "sha256": "a47ad9cf118936460856140c172fc38de4ab37324dc916208e18f4bc773e1e68",
+      "bytes": 14150
+    },
+    {
+      "path": "packages/core/src/geometry/reference-line-slice.ts",
+      "sha256": "a02faabf885bf6bd5a767cef6f352073a1d1c05ba37151b7327821cd2e2ce74e",
+      "bytes": 3666
+    },
+    {
+      "path": "packages/core/src/geometry/reference-line.ts",
+      "sha256": "8880e49f5d1990670fe7c6db70269ae9f77183633fc146c2e414d851a65a9aa6",
+      "bytes": 10659
+    },
+    {
+      "path": "packages/core/src/geometry/reference-offset-kinematics.ts",
+      "sha256": "2d0baaff0b809c842a55294f713994c2e8e5978ec8b79595c17a0465bfc33df9",
+      "bytes": 2634
+    },
+    {
+      "path": "packages/core/src/geometry/reference-surface-offset.ts",
+      "sha256": "b480f90241bdc5666fec526b83f64ef3f86113ade402a99dff2677d735689a24",
+      "bytes": 734
+    },
+    {
+      "path": "packages/core/src/geometry/road-frame.ts",
+      "sha256": "e5e6ae2b99e22f84ae93d13c204932e211b4b892067f9a82c80b42840d435246",
+      "bytes": 4046
+    },
+    {
+      "path": "packages/core/src/geometry/road-object-footprint.ts",
+      "sha256": "6944e79b73c015ae8f6291393066bfb4b1972f7cb4df46b24642f267c12f31bf",
+      "bytes": 3534
+    },
+    {
+      "path": "packages/core/src/geometry/roadside-feature.ts",
+      "sha256": "ae4bd413864fe5aadca0ca9f5880aea69ba1f84fb9fd7140d853262c3505c0ff",
+      "bytes": 4875
+    },
+    {
+      "path": "packages/core/src/geometry/station-profile.ts",
+      "sha256": "88dee6551c29a9f336ee783311ed2c0d82411c83c0ffbddf78e10a280f76ef61",
+      "bytes": 1341
+    },
+    {
+      "path": "packages/core/src/geometry/transitioned-circular-arc.ts",
+      "sha256": "9dd5fac2100fee6bfb8b1d1c9a32ae8b09b6eef86faa2e077b2f547d08e4d732",
+      "bytes": 3082
+    },
+    {
+      "path": "packages/core/src/geometry/turbo-block.ts",
+      "sha256": "e2902d65a7c08fc6282b7d4488492631ee1340cae7b76635508561d3838b1b75",
+      "bytes": 5069
+    },
+    {
+      "path": "packages/core/src/geometry/turbo-roundabout-geometry.ts",
+      "sha256": "279d8dbcc204456ee810925a769e50ec86b75f580d1aaff445f7203ef6e408c1",
+      "bytes": 7492
+    },
+    {
+      "path": "packages/core/src/geometry/turn-g2-connector.ts",
+      "sha256": "0f6f6e31f00c8efb08a15777e8504499b8e28c36c33862bb83ab793990c55028",
+      "bytes": 8139
+    },
+    {
+      "path": "packages/core/src/geometry/vector-3.ts",
+      "sha256": "d0f2383d0af0a1dc7cf3a5512d5e2a08fcd76f9f3e75f9b17aed1470d5aeeb55",
+      "bytes": 1411
+    },
+    {
+      "path": "packages/core/src/incremental-compilation/compile-authoring-region.ts",
+      "sha256": "f57585922c0001872bf799caba7358c1af9a3c7a9b0b3c84c005ba0a0f1493fc",
+      "bytes": 5901
+    },
+    {
+      "path": "packages/core/src/incremental-compilation/incremental-compilation-types.ts",
+      "sha256": "8bcf13215a740df22043ab403b86fb13876ef40a365c145b9c58c8062b735ca4",
+      "bytes": 1156
+    },
+    {
+      "path": "packages/core/src/incremental-compilation/index.ts",
+      "sha256": "5128591567bc0f1527be5b318475c8e78785b48864ad451c00f0e88ea0b2065d",
+      "bytes": 102
+    },
+    {
+      "path": "packages/core/src/index.ts",
+      "sha256": "7959ea22558d554865173ce77b8f7f5e9cb85997234495172703c6d8855efa7d",
+      "bytes": 23197
+    },
+    {
+      "path": "packages/core/src/lanes/connector-contact-contract.ts",
+      "sha256": "5fb2264401468c6c12323ee76024ae2d3c3426d9d50495ea8801d17fb75b32fc",
+      "bytes": 1783
+    },
+    {
+      "path": "packages/core/src/lanes/lane-contact.ts",
+      "sha256": "53e539b1e8a116cf2edb390b6858c413d7f5e178a7d3277fba62d3200ebd5ebe",
+      "bytes": 2843
+    },
+    {
+      "path": "packages/core/src/lanes/lane-continuation-semantics.ts",
+      "sha256": "9bd7126dd5abe4de584f76f8032b3bde1a6e4b934a4437d2e799ae2586e3523a",
+      "bytes": 370
+    },
+    {
+      "path": "packages/core/src/lanes/lane-cross-section.ts",
+      "sha256": "72898dc4fc8039792ac934271dd79dc8c659a12c33040ae92e86d1f873c1378e",
+      "bytes": 3702
+    },
+    {
+      "path": "packages/core/src/lanes/lane-edge-semantics.ts",
+      "sha256": "324a6fca08df551805ab1dfddd845e3f6439dfdf5c94c5929a6b96045bbb817d",
+      "bytes": 675
+    },
+    {
+      "path": "packages/core/src/lanes/lane-geometry.ts",
+      "sha256": "6cc339b0fabcceb8d44911dc10638b97ecb97ff6363b04795481430ee9c67c80",
+      "bytes": 9296
+    },
+    {
+      "path": "packages/core/src/lanes/lane-participant-semantics.ts",
+      "sha256": "35660d4f4cdcabaa132d11f9ef18340e285b42a88bf5ffa7cc042f29ef0dfca7",
+      "bytes": 2022
+    },
+    {
+      "path": "packages/core/src/lanes/lane-plan-kinematics.ts",
+      "sha256": "15573885fc28c9f0e2ac5b890f2143bd841e2b1596cb3d79ce164b1d3e663cd3",
+      "bytes": 3651
+    },
+    {
+      "path": "packages/core/src/lanes/lane-surface-extrema.ts",
+      "sha256": "291cb0dfc7c29d0fbd1779b223d7dfb374b626e0d8d21a378a84b7f49dbbfb46",
+      "bytes": 3197
+    },
+    {
+      "path": "packages/core/src/lanes/lane-surface.ts",
+      "sha256": "073df3bdd744cf69b4d2995d0229ee0fd233f2c3a412e44d2eb9cb725a40f33c",
+      "bytes": 2302
+    },
+    {
+      "path": "packages/core/src/lanes/lane-width-extrema.ts",
+      "sha256": "92d9e1ca19ef472b2ff8211e93ae475cf0279e352cc38ccf91938f544d940707",
+      "bytes": 2021
+    },
+    {
+      "path": "packages/core/src/lanes/road-lateral-extrema.ts",
+      "sha256": "5f9ef46a54000e64072a0771ccc27075c92dad1bc01cb7296bc88261c5e039ab",
+      "bytes": 3938
+    },
+    {
+      "path": "packages/core/src/lanes/transition-lane-ids.ts",
+      "sha256": "531d5041391b48ff2aa28a85c450dcb44f3b18fd9638a7697d61ad3d6cd4150c",
+      "bytes": 1797
+    },
+    {
+      "path": "packages/core/src/model.ts",
+      "sha256": "d6bbef7aba7c163965cfbb07d5fb5b8525371fa4ac0dffb99aff395ec6c3d2f4",
+      "bytes": 23958
+    },
+    {
+      "path": "packages/core/src/road-presets/apply-road-preset.ts",
+      "sha256": "b70ba771957b7f72d9e218523eef6f399c8c7221a844c6be5c290800d40bd2d1",
+      "bytes": 9523
+    },
+    {
+      "path": "packages/core/src/road-presets/german-highway-presets.ts",
+      "sha256": "46177a1d55fb0a4a2ccbfec38f0076c37e49e476e776cb02721dd3adbe512f0a",
+      "bytes": 4919
+    },
+    {
+      "path": "packages/core/src/road-presets/german-modal-presets.ts",
+      "sha256": "b2633208796584af4ba7e8e20f56d613e9896d731e64934d0452c7d0df1d0487",
+      "bytes": 3137
+    },
+    {
+      "path": "packages/core/src/road-presets/german-preset-builders.ts",
+      "sha256": "2a9e9df4eb936f94c87436b41f561a46021d68fda904fe707f799d43d32e6ec7",
+      "bytes": 4114
+    },
+    {
+      "path": "packages/core/src/road-presets/german-road-presets.ts",
+      "sha256": "5fd205f874ceecd21536f242ce13314ef5bf27b89ce344e4220ccdf01bc763e8",
+      "bytes": 740
+    },
+    {
+      "path": "packages/core/src/road-presets/german-rural-presets.ts",
+      "sha256": "223ebcd75088e10e69195f03b0dfb2e19072a6ed3a88cf22b3921edfc00e0262",
+      "bytes": 2676
+    },
+    {
+      "path": "packages/core/src/road-presets/german-urban-presets.ts",
+      "sha256": "9cb3edfddfea93bd3d8b91d381b98ebbc1a4fa5cafcf1b7970f50fb1e99f811a",
+      "bytes": 7768
+    },
+    {
+      "path": "packages/core/src/road-presets/resolve-explicit-urban-cross-section.ts",
+      "sha256": "ffda16d6f3638e2220416ad611767e4e8faf26a03c0b101110e164d21a2dcd31",
+      "bytes": 7866
+    },
+    {
+      "path": "packages/core/src/road-presets/resolve-urban-band-geometry.ts",
+      "sha256": "7749eaa10ecd3b965d8ade4c13d659205ad76f82d3932a24cb2b79c3a8bd0214",
+      "bytes": 8782
+    },
+    {
+      "path": "packages/core/src/road-presets/resolve-urban-cross-section-recipe.ts",
+      "sha256": "53e077fd7f228b3f264dfb2d80479b09a05682cf0a19283d9227f4ea754b01f2",
+      "bytes": 7655
+    },
+    {
+      "path": "packages/core/src/road-presets/road-preset.ts",
+      "sha256": "8847881a285297230811dfdea2347992b67e2daa994bc35c6538b8bc4bd8ba36",
+      "bytes": 1500
+    },
+    {
+      "path": "packages/core/src/road-presets/urban-cross-section-bands.ts",
+      "sha256": "830eb2cb528f9c2987fb2c86903a7fe59f41e42319d4429ecc1cc18c163d7931",
+      "bytes": 3015
+    },
+    {
+      "path": "packages/core/src/road-presets/urban-cross-section-recipe.ts",
+      "sha256": "39566defc40628e0ef37e267574270acbce580d4a65a2404e5eb7d6962bfd207",
+      "bytes": 2431
+    },
+    {
+      "path": "packages/core/src/road-presets/validate-urban-cross-section-recipe.ts",
+      "sha256": "aea6429e09de9ab8d546d59e6a1c578ea71ab6639ffb573447eb9ea9074f564b",
+      "bytes": 4396
+    },
+    {
+      "path": "packages/core/src/scenarios/active-modal-fixtures.ts",
+      "sha256": "8b44805544bccbf8826649454ab7e0b5e7c3b1cf66c0f28cfcc9a6c89fd3652c",
+      "bytes": 712
+    },
+    {
+      "path": "packages/core/src/scenarios/active-modal/t092-cycle-crossing-parallel-zebra.ts",
+      "sha256": "86713622302ed43012bea99d4700a4133bc73468f6e761d3d08a1f88fc1116cb",
+      "bytes": 1897
+    },
+    {
+      "path": "packages/core/src/scenarios/active-modal/t093-bike-lane-crosses-slip-lane.ts",
+      "sha256": "b107aa5705539444b627e6612f81b04bb00bbf4304cda540503474604a7bec58",
+      "bytes": 3325
+    },
+    {
+      "path": "packages/core/src/scenarios/active-modal/t094-bus-only-modal-filter.ts",
+      "sha256": "a5afe35c99e8cc1831d0257a524a479726c5c052df87e2d6749c86ce39bc05ba",
+      "bytes": 2734
+    },
+    {
+      "path": "packages/core/src/scenarios/active-modal/t097-raised-pedestrian-table-junction.ts",
+      "sha256": "b5ddbeea6f95259efe2041eb959cb275af47d95a2e205a9dd63fd7f7748d3a83",
+      "bytes": 4446
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical-authoring-scenario.ts",
+      "sha256": "54f8b52f22bf14cb6c1e36d482388b7e29782e72350da1bbb568ce6d1f6b389f",
+      "bytes": 347
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical-authoring-scenarios.ts",
+      "sha256": "cbfea5815711c122b3171cc10cdf0d2f3a4eb244e70b46f27a6101f50eb8c5dc",
+      "bytes": 11844
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical-case-coverage.ts",
+      "sha256": "53a39b856b6bc594ae547c8ae5d3eb350093b201e5993d3aa9e4452d0ff879f9",
+      "bytes": 1113
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical-scenario-groups/foundations.ts",
+      "sha256": "614528f064459e3cc5013a1431dc14bf975a6e76cc19fa94201b8cabe53bac13",
+      "bytes": 5013
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical-scenario-groups/geometry-and-profiles.ts",
+      "sha256": "d949a78557125a225bc37a54d41a94cf7feeec6be8ad93eb25e195b88a4f2516",
+      "bytes": 4687
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical-scenario-groups/junctions.ts",
+      "sha256": "ae8df697d2a8f3f4512ebd6ab2d990e585a39a79e01f52f71ec36856103159e9",
+      "bytes": 4412
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical-scenario-groups/motorway.ts",
+      "sha256": "88fcc14df442d38b2050ae4884746bac880a946ff577b61475cfdefc9d408969",
+      "bytes": 4484
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical-scenario-groups/road-details.ts",
+      "sha256": "47d7b44ed0aecf3a8032e12746dbd5ef2f2dfe6002b1d1d35635091d7d884afc",
+      "bytes": 3345
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical-scenario-groups/roundabouts.ts",
+      "sha256": "4574c221c37b63034f7f6655095752f656144b9bec00d207ce10783b75b3074f",
+      "bytes": 2636
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical-scenario-groups/urban-streets.ts",
+      "sha256": "f8d8e7cae9800d7cefc7494f0e99b84d72abb580fc09776e5f598b1f62581dae",
+      "bytes": 4049
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/acceleration-before-bridge-document.ts",
+      "sha256": "ddaadb44e222ac265b196b47ed9147488a83d6198314f4b166ade654d4754316",
+      "bytes": 2640
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/acceleration-before-bridge-layout.ts",
+      "sha256": "d07c41718da53651fd9d436af5d977446c3a8a19161f4bc2d8f527143763f355",
+      "bytes": 1793
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/acceleration-before-bridge-roads.ts",
+      "sha256": "078a2a49fcd6a513b54d3318367ae208abc731c0e988a63648eee2b8e58ee309",
+      "bytes": 1923
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/acceleration-before-bridge-structures.ts",
+      "sha256": "84e0aee0990b2b065c2f3d1ccd1a5f2954efcaf1bea1afd7e9aab402c43e85d6",
+      "bytes": 1867
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/acceleration-before-bridge-templates.ts",
+      "sha256": "9b8dedba5f199b2c7afaa60cbdf82ddffaf06d65f968b8d79d7066c2f328f1cd",
+      "bytes": 4244
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/asymmetric-lane-junction-document.ts",
+      "sha256": "88cc98c035d379fec31c0bc20757fa235d30f375e5579d54973784388d6e0e84",
+      "bytes": 8367
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/at-grade-tram-crossing-document.ts",
+      "sha256": "1f2a43d8275aba0b83911372a296e7ebe325e9217aedd570a708253bab3d5cab",
+      "bytes": 4113
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/bridge-narrowing-document.ts",
+      "sha256": "b1e4c50a26536d796f33fdd593b912e238d866b5cd26db6e6d7e5c4ee98f2b29",
+      "bytes": 953
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/bridge-narrowing-layout.ts",
+      "sha256": "d97def20990b398f01c9c724a8d0a438995ab09a00802db232c541f98b983484",
+      "bytes": 910
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/bridge-narrowing-road.ts",
+      "sha256": "222d1ad314ace9fcca0b7ac82ab5a56d3a23be5b43ab01c60f32a3493ac09af8",
+      "bytes": 953
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/bridge-narrowing-structure.ts",
+      "sha256": "e342bcf4828b0ae44fc6af426a3c8f880b7af63ae3a8d68db6fafe7c03673f86",
+      "bytes": 1447
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/bridge-narrowing-templates.ts",
+      "sha256": "19a1fadc9ada8cff188dca8bb1d98cb8c551ea746fc7877abfbad1b94fa2b748",
+      "bytes": 2961
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/bus-gate-document.ts",
+      "sha256": "a9c152d1ee03294588dfa05c93bc3c103e7a16311e32bedc8f7352c5f009cfc4",
+      "bytes": 1877
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/bus-gate-layout.ts",
+      "sha256": "275eaf3310b9226225163aa95b8717398654c235e85679737269f30c6f96b96e",
+      "bytes": 302
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/bus-gate-templates.ts",
+      "sha256": "0ad4798be8e9b5c5242deda0ee3a9ddbac290ad4ca8271286a0b9378264302ad",
+      "bytes": 767
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/bus-lane-document.ts",
+      "sha256": "88f8a8755348ca6dda7ae6de5caa27b92cb05636159831de92121672d4db082b",
+      "bytes": 3425
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/cloverleaf-loop-document.ts",
+      "sha256": "8499f1b8377ce0757f461955aa0621595c0811dbc8c695cf94e345395a97739e",
+      "bytes": 9972
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/cloverleaf-loop-layout.ts",
+      "sha256": "8a98e75c264b5488bf727ab0719802ac51ccd8c33d01e26fe3f343ec79196b75",
+      "bytes": 1805
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/cloverleaf-loop-profile.ts",
+      "sha256": "0325e02eb804f6faa8086e5b65ca6da44fa63c1b9ae90be3da81db5458e47f0c",
+      "bytes": 1106
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/cloverleaf-loop-templates.ts",
+      "sha256": "b5ad7a2bfb7978053b92e6125fab5bab69e7240dfa11ba17680216e47bac6f96",
+      "bytes": 4539
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/collector-distributor-document.ts",
+      "sha256": "4ba80ab0518234b2091b73dbe1aae76ac7890eb3a2bf86d94196f7f7f561e247",
+      "bytes": 4811
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/collector-distributor-layout.ts",
+      "sha256": "ccf35e950c9c74985c2eee376be98b0fe7a6eab5e11631fdc11370168e2afabf",
+      "bytes": 2557
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/collector-distributor-roads.ts",
+      "sha256": "4f49519f5a9f3541d6ac409cf5f2d009c67cdb3bcd60f3c8655aec1b7c16684f",
+      "bytes": 3589
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/collector-distributor-templates.ts",
+      "sha256": "1ed3df9313333c0121dd4cca161d642295c3e1b0e83717e261e8b59af435c720",
+      "bytes": 4220
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/complex-junction-arrows-document.ts",
+      "sha256": "d49a5579aaf528462206c68898c0fe2c95aa4532f414135b4c82360f5f9a2384",
+      "bytes": 4208
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/curved-zebra-document.ts",
+      "sha256": "2a2e0e2ae986daebbd85fa969151cd65569f2740360143e57c8009cc05214a14",
+      "bytes": 1451
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/cycle-slip-crossing-document.ts",
+      "sha256": "f9594e09c007360d668b33e0b1008d05239ab2c1d062be5954116597e0a3e59b",
+      "bytes": 2786
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/cycle-slip-crossing-layout.ts",
+      "sha256": "006c93833c774ad0c30684bcf634ad5978546de312842540b68fbe50157cfaaf",
+      "bytes": 934
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/cycle-slip-crossing-templates.ts",
+      "sha256": "f9c1cc2f10f8467d72783f8e95bd626a0512b2d055285ceb3626329bcc3bf454",
+      "bytes": 893
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/deceleration-inside-curve-document.ts",
+      "sha256": "72b52647ef42b945f3588e471ba786fd239affb6f6ca06fe727bfb5d6cc26141",
+      "bytes": 2980
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/deceleration-inside-curve-layout.ts",
+      "sha256": "27cfbbe1de18849bb87b8449236f3d335b406d45e46519bbb489e0f5381fdd79",
+      "bytes": 3734
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/deceleration-inside-curve-profiles.ts",
+      "sha256": "1c50b8b8c8ed52c90564aa0e600fa7d8d46b701aeda7591ec4694a3dc3e2e149",
+      "bytes": 1655
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/deceleration-inside-curve-roads.ts",
+      "sha256": "9bddddb29974ee9fc7bd6a732791923e167638b8537c745219a64f30f4eefae7",
+      "bytes": 2000
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/deceleration-inside-curve-templates.ts",
+      "sha256": "42f7071cfeb6489ec8798c6a685314104f2782615425eba7687bf47e6314e450",
+      "bytes": 4305
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/diamond-interchange-document.ts",
+      "sha256": "d1cabc491c06a582a722aeb7203d63064413ca2df4a594b97167ed658fd3baaa",
+      "bytes": 11831
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/diamond-interchange-layout.ts",
+      "sha256": "0e5132af085368cfb83ac330bcd2c51aaa44ccc5fe8b1194b434615ab4773542",
+      "bytes": 1872
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/diamond-interchange-templates.ts",
+      "sha256": "6796aa06d13ae46f75673fc4dca80ca9484df181200a2e39607b6a339a770a91",
+      "bytes": 6066
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/direct-lane-fork-document.ts",
+      "sha256": "7d18691056b99e540a1c7ba189b48ac038e19ce8e49d71681300044d392a1fe1",
+      "bytes": 3398
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/dual-crossing-document.ts",
+      "sha256": "62378d4147ae5c6d0469a00c468467b54272df50e22c63190fe52706c2c3a8a9",
+      "bytes": 1779
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/dual-crossing-junctions.ts",
+      "sha256": "a9d9b7139fe4d88976be34d2967d4d230fcff6b8119d8492bf175640a66a8532",
+      "bytes": 1965
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/dual-crossing-layout.ts",
+      "sha256": "c8cfde96bd254d54aaa35fd2d00ed86281a22a67c57852b6795af5c5a109bae2",
+      "bytes": 486
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/dual-crossing-roads.ts",
+      "sha256": "326470778ba4f8c421cf3ebbb85819ef7e7eec40e4d43571a01ff9deabca296d",
+      "bytes": 892
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/dual-crossing-templates.ts",
+      "sha256": "1641a023a9d484270fb1d0fe28d8bf8de8f9e27298f38b9a3159a398981a5cc9",
+      "bytes": 1474
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/emergency-lay-by-document.ts",
+      "sha256": "9332232b0c561f1a836fc57e7c1d32f8bdecc641d14b9451571a8927effeea87",
+      "bytes": 998
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/emergency-lay-by-layout.ts",
+      "sha256": "cdc702083ccff49bad6eef256daa1c999c9950c3968564fda0d628de6511915b",
+      "bytes": 304
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/emergency-lay-by-objects.ts",
+      "sha256": "8f1722ff70974f5b62743001777921d092871bffe36b987a1ae107149c4ff3bc",
+      "bytes": 697
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/emergency-lay-by-road.ts",
+      "sha256": "f27e922a4d580809491550bdfa0c7caf1e35d6a59a803593626fba49894a7c3d",
+      "bytes": 1115
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/emergency-lay-by-templates.ts",
+      "sha256": "466f5772d0ff92610b515c8fb4549edbf7937db9ae5d18d9d467d963aaee285e",
+      "bytes": 2038
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/expressway-signal-document.ts",
+      "sha256": "f9f011f9ba83802227c6388ff5f373670bc5702d22097d35141c79a913a5f232",
+      "bytes": 1010
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/expressway-signal-junction.ts",
+      "sha256": "b4bf6dfb85a87f06d13c91758271bdbf99170294d5b0525e9428089ebc993841",
+      "bytes": 4410
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/expressway-signal-layout.ts",
+      "sha256": "e8fa0fd54bcb3478f08c51e7365d3d074a0e08591365999abb34fae27adf715d",
+      "bytes": 633
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/expressway-signal-roads.ts",
+      "sha256": "a5d3a6ec7d93b25cd094b43922d2f48656cd7c1bd302fedc4694416491e96365",
+      "bytes": 1589
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/expressway-signal-templates.ts",
+      "sha256": "71ba6bf393d77798d44f7059f827248dce616d480b2436e0f14d0d59239375da",
+      "bytes": 3011
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/farm-road-access-document.ts",
+      "sha256": "cf718ac64ecab6256e5367ae5aef9eea8a8860e58787776547a0e5ad393d91cf",
+      "bytes": 2647
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/farm-road-access-layout.ts",
+      "sha256": "0828b3f53102489adb2ce297a5db3f72bfb4a99eb2507ca36b967cad6fa8061c",
+      "bytes": 103
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/farm-road-access-templates.ts",
+      "sha256": "85e347df584eb37b71df57d97b863b937ff65fb87e5f51a6468fa7272c5e9975",
+      "bytes": 1897
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/five-arm-tram-document.ts",
+      "sha256": "1cc73bf4a897382dafa46ce97a972834c44dd7131fce5dc37f6b83f30304eebf",
+      "bytes": 5419
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/five-arm-tram-layout.ts",
+      "sha256": "35cee9a1ec3467db04858516dbb0351e429a9b723cb0833bfb98efe8c5cbcf9b",
+      "bytes": 2541
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/five-arm-tram-templates.ts",
+      "sha256": "a988324a91219790563f8243d320343ffc024b7b5eb04692638450a56250209e",
+      "bytes": 2628
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/four-arm-junction-document.ts",
+      "sha256": "37ee6ce300f8f4be271416424a7b85c4585791a63a05303fac3708449aeab8c6",
+      "bytes": 4356
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/g2-ramp-terminal-document.ts",
+      "sha256": "d5878ff042521f4a3d0e4919f8651f93471228a9500b125c8a06a8be36aeecd4",
+      "bytes": 3792
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/grade-separated-crossing-document.ts",
+      "sha256": "128ca35023123982086df4b3c086df8f98bb8b776edc6c09aab97354ebe3d600",
+      "bytes": 2037
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/lane-drop-document.ts",
+      "sha256": "5eac2f7d6604f6eba2b4662cb49653e24cb7e74e8d82565877a4c0199b6cc18d",
+      "bytes": 2545
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/left-turn-pocket-document.ts",
+      "sha256": "2a2fff000cc2eadc6a4b225fc343492bbf4dfaccd2162412c3d997c71da812f0",
+      "bytes": 2912
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/motorway-add-drop-document.ts",
+      "sha256": "b1cb84f48674162a6571f7661022609ee85492e56c74bdfc318961cfb73f8b14",
+      "bytes": 4909
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/motorway-add-drop-templates.ts",
+      "sha256": "d4bcae61ed69b9e77629df7a15abeabb65af99f8e148e154bcc679c9364b0fcc",
+      "bytes": 4631
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/mountain-hairpin-document.ts",
+      "sha256": "b04df3f789228306f20b99b7c6a15312b5e65e006aec5730da9562c7dc4f6bdb",
+      "bytes": 885
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/mountain-hairpin-layout.ts",
+      "sha256": "6eaf277666813155b242ea507a7f5d0b9687a45fe217eba54054424b8b99a944",
+      "bytes": 1960
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/mountain-hairpin-road.ts",
+      "sha256": "e869b45411fca0b8026b7603bbb5a12491936929deff95742a821dd66feeaec6",
+      "bytes": 661
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/mountain-hairpin-roadside.ts",
+      "sha256": "8b31451c7d38f33eacbd74a86a45f1f5e50bf30130e554cc13de063ba28b9fe6",
+      "bytes": 1238
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/mountain-hairpin-template.ts",
+      "sha256": "3c12a1000db889d9bbe06f84e59e00530e5513a0f45eabccf95bbe022ee1b866",
+      "bytes": 1502
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/multiple-stop-lines-document.ts",
+      "sha256": "06050e1e162dbcb9dc3d6d301d103acebf992fb36eb330b4ebb8bce40ab6f87e",
+      "bytes": 3226
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/parking-to-bike-document.ts",
+      "sha256": "58d3a4dfad9d88edf29c5218728d19886533b965a604512dac16bba2b2e7445d",
+      "bytes": 3296
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/partial-cloverleaf-document.ts",
+      "sha256": "3a3ab6e100926228f43ead8d9fd7cdf8078e41321259a4752317340057ecfe9c",
+      "bytes": 1808
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/partial-cloverleaf-layout.ts",
+      "sha256": "d1969849fd355233a37023cc44e224c0dd341ee7cbd640079c818454162a5855",
+      "bytes": 3719
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/partial-cloverleaf-markings.ts",
+      "sha256": "afbdc4a1103f6ce1f3973d23cc4ec5aaca25584dedfa7e1fcaecf739cb1010e8",
+      "bytes": 1497
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/partial-cloverleaf-profiles.ts",
+      "sha256": "629d72d1f766696d69da7756b0a02328a43829a83fa538def94ac5f968cbefcb",
+      "bytes": 1375
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/partial-cloverleaf-roads.ts",
+      "sha256": "bcf618aa3ab5cdf8d5ce2113df106408397513bb8db74ade796d213b00cbb322",
+      "bytes": 7180
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/partial-cloverleaf-structures.ts",
+      "sha256": "ffd53728bf5f48d19e8f33a05cbd50187e0ef333284ff1274b78b0f3999bf071",
+      "bytes": 3297
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/partial-cloverleaf-templates.ts",
+      "sha256": "bfc405a6db0140d744db2793a63e0d88bd40212a64cf6101074423b2e5b419ab",
+      "bytes": 4441
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/partial-cloverleaf-terminals.ts",
+      "sha256": "e06944af930a196805bba76b58f83504b8e7ccaff18dafed510361e668565e64",
+      "bytes": 1640
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/priority-t-document.ts",
+      "sha256": "86d9f19e0679a1d405f8ba8d3b1a1762216fc859e14c3f6530f343872c21529a",
+      "bytes": 3488
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/protected-bike-document.ts",
+      "sha256": "e6d370c3f1b9ad0a561dad75e820e2f15283c73dd4398d88271dffb995055004",
+      "bytes": 2540
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/protected-cycle-junction-document.ts",
+      "sha256": "d2b0e19a0dfea70fc263c04227a7fd02886f5f24078875bdb0a304375b39f87b",
+      "bytes": 1012
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/protected-cycle-junction-intent.ts",
+      "sha256": "38e1f0d4c2f803f00ba5cc8055199a4546a6b9cddd04929a47a285770a6fbac3",
+      "bytes": 3216
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/protected-cycle-junction-layout.ts",
+      "sha256": "f7a44f95c2c6b715fb21c3e068333727f367251ef7c4a31bc74b7f5c63913e9b",
+      "bytes": 723
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/protected-cycle-junction-roads.ts",
+      "sha256": "21a0d5202da27c8812bc108f09e8ad1acd78ddcbe2a3b0914c2d340e231d3117",
+      "bytes": 709
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/protected-cycle-junction-template.ts",
+      "sha256": "0a7b8d0257778868493e275aa7e8baf8a4b2cee9457d7b3691b141d89115ae81",
+      "bytes": 1807
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/raised-junction-table-document.ts",
+      "sha256": "7f27d162e58ce5e430047d04f1295ee62a088bfd9f5040d6eab5867f17f53e27",
+      "bytes": 3602
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/roadworks-contraflow-document.ts",
+      "sha256": "e87552e9fa7ec4dcb6baade8adcfd596c635fe966d337d83e1e56658c24188c4",
+      "bytes": 1209
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/roadworks-contraflow-junctions.ts",
+      "sha256": "c6360dc62acaa3c898637160824086373dadc2c0176a86a64a9f92bd996c6859",
+      "bytes": 2202
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/roadworks-contraflow-layout.ts",
+      "sha256": "17c92f56889c15c6ac065605b228ffc101ba7a15adf3f7e7bcc1c959486c69bb",
+      "bytes": 1896
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/roadworks-contraflow-roads.ts",
+      "sha256": "8a9e34f10e2b1f75c0a4a28d65fbd388f10a1ec9f871eae597e9020b1196a9ac",
+      "bytes": 1998
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/roadworks-contraflow-templates.ts",
+      "sha256": "f875142fb676d6dc6e755cb01f2293141a8148ffb286615b90b0aff14487b332",
+      "bytes": 3318
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/roadworks-contraflow-traffic.ts",
+      "sha256": "f132ce6e239d0745788896229d00b68d3b0125ac69f45858d7a9bcdb4c80a73b",
+      "bytes": 4942
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/rural-bus-bay-document.ts",
+      "sha256": "c8f23927b4fe70af8754e9dc288f18c2d3c5acd647da939a186eb180b6f0eea1",
+      "bytes": 974
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/rural-bus-bay-layout.ts",
+      "sha256": "0d0402531b1b603c87c9a9d3ca71cf9db6569b1119d29b1b2a30bdc365dac382",
+      "bytes": 939
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/rural-bus-bay-road.ts",
+      "sha256": "84a511beacbf82b0762c016694c286e00453ccc16c1fd9098fe3e4973da25a27",
+      "bytes": 950
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/rural-bus-bay-roadside.ts",
+      "sha256": "554c44723965cf96f76ca51dd2aba403c7b36d79873d7544d16caa158a6dbea7",
+      "bytes": 1433
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/rural-bus-bay-templates.ts",
+      "sha256": "f27cb15d5c7cd3ff9db527e5d7c226f18fc0f67b705909cf4b7049eb926eee89",
+      "bytes": 2361
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/rural-overtaking-document.ts",
+      "sha256": "689fdf72a1182d9c563a86b5bb72e7f2e3994514a42695090805231a6c6a1633",
+      "bytes": 955
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/rural-overtaking-layout.ts",
+      "sha256": "a3ee4a804dd758ceaee45e6c5aacc419b6e53a9cd8745e29d5deed2a38543def",
+      "bytes": 855
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/rural-overtaking-road.ts",
+      "sha256": "df643ce6c13b010d72cf35b1dd87d580499a76875d8621bffd124a528848c47a",
+      "bytes": 2223
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/rural-overtaking-templates.ts",
+      "sha256": "d5b6a80f501a8233f08a8052e73351b51b6fb8b61f8718679cbfff5894910925",
+      "bytes": 2828
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/service-area-document.ts",
+      "sha256": "a96f3e761453895f74bdada77219c3a7a6839240db3822172055b23538a8133a",
+      "bytes": 2987
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/service-area-layout.ts",
+      "sha256": "abbdda311c291cda1724e684e37d1d57e0aa6db14952ea009013f2c6aac955fd",
+      "bytes": 1999
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/service-area-markings.ts",
+      "sha256": "e85fb895de1d984e0c956a562019b51cbb182dd8f781d089cafe798b963d849e",
+      "bytes": 2161
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/service-area-objects.ts",
+      "sha256": "b874f144044f3d470268b5a7b5e10a7bada16d658eebb129662b0e92727cef7a",
+      "bytes": 1032
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/service-area-roads.ts",
+      "sha256": "1aac4c26425fb72817db2e2c7d2672f5fb65c423cff7201ab9a2e544d34492c1",
+      "bytes": 3848
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/service-area-templates.ts",
+      "sha256": "d9baaddebc7ca03e20a8d850c333bb7636e86915aced659cbddc86de2327e051",
+      "bytes": 6114
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/sidewalk-level-bike-document.ts",
+      "sha256": "b432ef90c75883b0bbb4a291644c4cd3886232efb55994dd1e0095fcda0be4f6",
+      "bytes": 2095
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/single-lane-roundabout-document.ts",
+      "sha256": "ab882f132f6a4fa166f1f33901cf6cec60185b21b4973f63c810de8233d8b85b",
+      "bytes": 2202
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/skewed-four-arm-document.ts",
+      "sha256": "299a6edab7af1cd59317093544db95e2b9cfb3ee67686f0c154a348942aadb95",
+      "bytes": 4947
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/split-arterial-document.ts",
+      "sha256": "b5fa87fb5bb6a916b1b0e9d45c917c105670f14b69e26e5fcc7b16f8953dd0c5",
+      "bytes": 2091
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/superelevated-curve-junction-document.ts",
+      "sha256": "d7a82e11363fe9df93347b86dd61c320cf4e22280edc932f42129f97b9ae10de",
+      "bytes": 9206
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t001-asymmetric-lane-document.ts",
+      "sha256": "722d36f8de1b032bef5db0d889fd87029b30774438c72646745f04de90c6fbd0",
+      "bytes": 1062
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t001-asymmetric-lane-template.ts",
+      "sha256": "7860d03de4155932df70d3c1cc94d77ca803f01fd060ac81a1e38de72e83278c",
+      "bytes": 2132
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t002-long-s-curve-document.ts",
+      "sha256": "189e79337e672fba68c1ffd1e5a8db20f7de362cba3e77961f646fdb1ae2910f",
+      "bytes": 1074
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t002-long-s-curve-geometry.ts",
+      "sha256": "b4e53c47406394b2532ee666c3edf0a54b734e3b87909ac49feabeacc84054b6",
+      "bytes": 3035
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t002-long-s-curve-template.ts",
+      "sha256": "df3a2b8975d201c7411f901c06d50550c9760f3e0491f4c33875a7d074fa5acd",
+      "bytes": 1214
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t003-tiny-radius-document.ts",
+      "sha256": "763da1d3c3fa7ee8ec9941fe1aa2d32cf75eb0141010a245fb3b78c1abb3a508",
+      "bytes": 1035
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t003-tiny-radius-geometry.ts",
+      "sha256": "478b87f96749785ef8b074cab96103f7f45f7a052e7582ef1221a4d3af83d6c6",
+      "bytes": 2191
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t003-tiny-radius-template.ts",
+      "sha256": "d911e0084a4f700511ef2a70c1b55e4b57f22e0958cd9f33257c09d384fba4d3",
+      "bytes": 1166
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t004-compound-curve-width-change.ts",
+      "sha256": "ea50b91c89b2e8db4b6818e72636e12de90d41cca5c255390782e112ddd1208a",
+      "bytes": 1903
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t005-reverse-curve-center-island.ts",
+      "sha256": "35fae123ff2955c43cb1753eb57848d029d76413723e00b6af452f46c0747ea2",
+      "bytes": 2887
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t006-short-link-between-junctions.ts",
+      "sha256": "944301ee8c91ec914eebb4ca2d6d56f048cc7c3108d2d959b4b398001ca2d002",
+      "bytes": 2952
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t007-zero-length-edit-artifact.ts",
+      "sha256": "ef5b4c19f4d9e672741fe517ce48d9ebeb6b2fc561ed0aa0fc634e5e52e6c132",
+      "bytes": 1858
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t008-nearly-parallel-roads.ts",
+      "sha256": "7a8176a8289da8c9867e13eed5ffd07d7e7d3b7d96354cfbf8412a12ae3740df",
+      "bytes": 1401
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t010-bridge-crest-document.ts",
+      "sha256": "99de89f7f73468d32cf9a799922ecebf0f1e8eacbddcdd3c2bf2f987a940421a",
+      "bytes": 3829
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t014-slip-lane-document.ts",
+      "sha256": "d978443e543ae883eee59ade151d1cba53b6fe10a8850e579a1a99a4ded24601",
+      "bytes": 7353
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t018-driveway-parking-document.ts",
+      "sha256": "1c5e308367412ed5fda17c60fe3430f79f7fb48c023c57870a6c7594dc7e2492",
+      "bytes": 3089
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t019-center-tram-reservation-document.ts",
+      "sha256": "df71c244a22e58e46698afe77c3780d9c99cbc15c4ddeee5efb4e58bbabb54cb",
+      "bytes": 3273
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t021-lane-section-curve-document.ts",
+      "sha256": "711460b3c114d20c74f53266416eee2ab8393a819463cb7c19e412640d6344b4",
+      "bytes": 4717
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t022-sidewalk-trees-document.ts",
+      "sha256": "ab8266d9f425819f60a349d6e6710b632dd36b82f0ae7a26185dd8808d961e97",
+      "bytes": 4249
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t023-median-turn-lane-document.ts",
+      "sha256": "0c04838ebff9cd6c90425bd5b4182d3cdb55f8e6331ce7b953d16bb515355490",
+      "bytes": 5304
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t024-shoulder-running-document.ts",
+      "sha256": "0e093b262c6869c4cbe0fd06f1ef849cf216da27af122fb065beffaa409340b5",
+      "bytes": 6659
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t025-reversible-center-lane-document.ts",
+      "sha256": "bf1635e8c0471adbe4628e2b8eaa77162ecab4ef08ae7139756fcafd56faa26f",
+      "bytes": 5954
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t026-residential-street-document.ts",
+      "sha256": "3f615427a55f3187b0780aad9b1f4ebd0a739b9f2781c9d48234bf4cbb162e9c",
+      "bytes": 3665
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t027-shared-space-document.ts",
+      "sha256": "dbb06fc8f67b8f020451c0bd22cef37098b05319bb5e992fe9930e0cc240ded8",
+      "bytes": 2573
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t028-bicycle-street-document.ts",
+      "sha256": "47ffe52a348b1c491f2e3d1b761eaa927e3d21283b03a930f37708f98f345ba9",
+      "bytes": 3134
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t029-main-street-document.ts",
+      "sha256": "5b798f1599ed02f9032276d592f184187f12a23ef6799a575f33314255aa336d",
+      "bytes": 1702
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t029-main-street-template.ts",
+      "sha256": "bb6836aa250511f243ab2033c841650b1672470b8c6a40a64aa65df17d2852b0",
+      "bytes": 2288
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t030-alternating-parking-document.ts",
+      "sha256": "5520836e6ef973cb6e2fd619c3f3d404a7a648515b9a50b0cffe0679506e28eb",
+      "bytes": 2341
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t030-alternating-parking-templates.ts",
+      "sha256": "155c943ec0b45c6447f6bb1eea72aa87b684c2aa1faac4c144f267f2ce01845a",
+      "bytes": 1926
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t031-curb-extensions-document.ts",
+      "sha256": "cb00018f8a0fd515937f85e8464effbdaef9f6c4fb4ce7ad3ba33a8ce215614a",
+      "bytes": 2444
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t031-curb-extensions-templates.ts",
+      "sha256": "7306639d338ef15c88711dd218f1441eecddadc8a34bf230108e252a9559c4e0",
+      "bytes": 2609
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t032-loading-bay-document.ts",
+      "sha256": "e170011cc8272931c273e01da883bd95b92e7e8daa02c6801cc207612a18056c",
+      "bytes": 2601
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t032-loading-bay-templates.ts",
+      "sha256": "d95158e8fe67c48099517c9cc192aca21da37d88e93cec85d32c0ff9bfef0915",
+      "bytes": 2413
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t033-bus-bay-document.ts",
+      "sha256": "4400add8c819df72c59cc3674ce4da1d6c68d3cfacf7ffdc626dcddaa7f2a8ec",
+      "bytes": 2144
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t033-bus-bay-templates.ts",
+      "sha256": "75f68a3be2628817d3ab02a35bfe2dc8ab964c83354f90e3ec37258ee77f53d7",
+      "bytes": 2198
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t034-curbside-bus-stop-document.ts",
+      "sha256": "25ddbdca092e68dbb53725cb886c46c7795469de323f77df0c21528758182d6b",
+      "bytes": 2279
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t034-curbside-bus-stop-template.ts",
+      "sha256": "7d24910fef2b431a3b1ed387c4c75959ccd8b46ebfe21cf3eab263b61997304e",
+      "bytes": 1270
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t035-school-crossing-document.ts",
+      "sha256": "415369d6eabd13d55076290ac3615b4b49b521f0248d94338515b6be975e3f94",
+      "bytes": 3834
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t035-school-crossing-templates.ts",
+      "sha256": "1e2b2fc141776234e0be36504e03324a6fa39ab01bf58e26a4ba8a5889c3c92c",
+      "bytes": 2705
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t036-thirty-zone-gateway-document.ts",
+      "sha256": "9214304da12d85b611f08de85a4863a0e22adbc97d4d50033ccde3a84c351288",
+      "bytes": 4335
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t037-contraflow-bike-document.ts",
+      "sha256": "1a206a517d534bed340edf79e2a311c6c8c89e2f69c66ccb61746f1b4c925e09",
+      "bytes": 2298
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t038-cul-de-sac-turning-head-document.ts",
+      "sha256": "ef5c28a1795d66829be8239d37df4b055d2ebfd601f28b4f3c530e520209cfab",
+      "bytes": 6269
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t039-service-alley-document.ts",
+      "sha256": "49d7ad4870d29bdeb03dad45737a539747240fbb54533c4c9f6d75e33bb573c7",
+      "bytes": 4922
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t040-pedestrian-plaza-document.ts",
+      "sha256": "f1aeb71ac504d4f4233e6e800eca35245469ba582eb2b7a0a4a114a8485b453f",
+      "bytes": 3357
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t042-offset-cross-intersection-document.ts",
+      "sha256": "6f361c1bf17ab3b2ec29c3a431af4f52a9875cc0e8a39818e7d7241f2e73c6ab",
+      "bytes": 5136
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t042-offset-cross-intersection-junction.ts",
+      "sha256": "51e214750320dca3b9091640bf4f27d3a6a0c7e314e8d2b85fbf0ba9b531ad9a",
+      "bytes": 3851
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t043-curved-stem-t-junction-document.ts",
+      "sha256": "ff844ebeb166e3d0517478690d633192b668592502cf86acc530234b546ca6d4",
+      "bytes": 4677
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t044-left-turn-pocket-t-junction-document.ts",
+      "sha256": "829e8a3da49e88a49815c45a16229320ec09eaaeb05ba4b52fbe2557d80dbf04",
+      "bytes": 5268
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t045-equal-priority-rural-y-fork-document.ts",
+      "sha256": "9707d70eba85c2b77880159552c24d0d6e5fa62b034c34607ba2e8a8cedfd7a1",
+      "bytes": 3601
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t048-channelized-slip-lane-document.ts",
+      "sha256": "4c100fcc61562d36a76c51c55beaa9b1c6bcfb59dadf6123fed6da7ee1d0c84f",
+      "bytes": 6939
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t048-channelized-slip-lane-layout.ts",
+      "sha256": "cd301be43972827a64e3ca4d1e44016c2531f702ca1921d1ed31f35b74f9b7df",
+      "bytes": 1422
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t048-channelized-slip-lane-templates.ts",
+      "sha256": "dfdeb97930cf7efaef5049c6f7029e7430c8dcec0b342bcb4fab85ab0e1915bd",
+      "bytes": 1395
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t049-channelized-left-turn-document.ts",
+      "sha256": "f16870d7199b0a4d5abba8ef09a67ea4b10dc8f8a8aafc73428ba73aed303c5a",
+      "bytes": 6434
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t050-protected-median-crossing-document.ts",
+      "sha256": "68cd9ed6be598a73d04d17c0e07c0fd953b1d9fe9e320daeb6bbe2e4a5a6c208",
+      "bytes": 7483
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t051-prohibited-left-turn-document.ts",
+      "sha256": "11e01b6c8c78691345787c065d20bd898283ddd843b3fdc44b218c442d247532",
+      "bytes": 5120
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t052-bus-only-right-turn-document.ts",
+      "sha256": "19879f03ed3f97ea5c43e661e13dd89daf3a8c465ce7156e9fe8ba198e8b2387",
+      "bytes": 4744
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t053-tram-only-connector-document.ts",
+      "sha256": "73b0b2d73129325d5fc38266ca9cf0613bad31cf9c44f4ef1917852cc07fb05e",
+      "bytes": 5382
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t054-bike-box-document.ts",
+      "sha256": "a32cde5a940c09455792944e106c4ce8fa2ae6421455bc2cc97a371b367dd220",
+      "bytes": 3770
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t055-diagonal-crossing-document.ts",
+      "sha256": "128469edb4b666c5c5519cef4136b67235015b32312f3bc6a0e7974e0dee308b",
+      "bytes": 4750
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t056-staggered-refuge-crossings-document.ts",
+      "sha256": "564c612d045d8581a54da7ed86753ebfe15ca6ea28d029c851199eb02db394dd",
+      "bytes": 5810
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t057-painted-mini-roundabout-document.ts",
+      "sha256": "c48c0b34a122028c2667ce70f8efbaef788261cb351d8c156eb6abf09de9e437",
+      "bytes": 3510
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t058-sloped-junction-document.ts",
+      "sha256": "1ba60b631a0b4fc4ddb598d9747e1a9ed1bb36b7592c57aa6df0b45a7ce05d7a",
+      "bytes": 4299
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t060-junction-after-lane-insertion-document.ts",
+      "sha256": "8a18e6b0e47aea26cc2b57daba0397eb4365e0efef8b6a6f1e43a861bffd3a41",
+      "bytes": 5363
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t061-single-lane-roundabout-document.ts",
+      "sha256": "315bc64e0e4d457d775ed2619a1b2c127e1f97d3d50ec181ef72cb342b140878",
+      "bytes": 2620
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t061-single-lane-roundabout-templates.ts",
+      "sha256": "97b9ad20aadeb97287d634e6b548e590e2fc5796085ba0482d77ef77e430c9cf",
+      "bytes": 1438
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t064-mini-roundabout-document.ts",
+      "sha256": "c8d9a3129117f7217b1b768d4c0e6da2d9546903850ed8fdcc86c8630fd595e7",
+      "bytes": 3445
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t065-bypass-roundabout-document.ts",
+      "sha256": "f5938715aba6494f5c5d95a70801396adb8d5f40a153bdf2f7b40dcf88d256c7",
+      "bytes": 2913
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t065-bypass-roundabout-junctions.ts",
+      "sha256": "1da3ec3cf10738b30f2fc31cf5e9bd459dbe15972523453f7226e16b8f50d1d5",
+      "bytes": 2744
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t065-bypass-roundabout-templates.ts",
+      "sha256": "960acc523f63216e18610c6813d48fec3ceabd9671bec653bee182b5d52e1acb",
+      "bytes": 1562
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t066-tram-roundabout-document.ts",
+      "sha256": "ab478a68e899532743154db4311bde4e1030b67e10697687ab47a5f3a06129ff",
+      "bytes": 6193
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t067-elliptical-roundabout-document.ts",
+      "sha256": "ab3e5964269ac4b9e8108e61512f1751c0dafbb5d10ac63d12ed6111730a0fac",
+      "bytes": 7582
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t067-elliptical-roundabout-geometry.ts",
+      "sha256": "88ad4614fd181352f5983f2fe5ae1577419e6dc2b567564bdcad4e60cf0e013a",
+      "bytes": 4048
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t068-private-driveway-roundabout-document.ts",
+      "sha256": "6b182da4626b1669f679776c5eb1ff98080b7aadc45c364a789f75d16d75efa9",
+      "bytes": 4558
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t069-divided-road-roundabout-document.ts",
+      "sha256": "7153d80497ca64675c3e6d6eef0fc85d2d2ab22fde9f36ea8c3e4df3240c5d74",
+      "bytes": 3969
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t070-roundabout-signal-link-document.ts",
+      "sha256": "a3a013f819fb57bdf4cd77d7c517f034101c175261df45699cb3c8dc7484c54d",
+      "bytes": 6286
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t071-motorway-baseline-document.ts",
+      "sha256": "158156ceec4c1037540da871a4242914030a12886723481f643260c788ea485d",
+      "bytes": 3417
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/t071-motorway-baseline-templates.ts",
+      "sha256": "24252faec4126f321704d6423fd48a9e503d1a2667adb941ae3d855968f9fe73",
+      "bytes": 2324
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/tram-stop-island-document.ts",
+      "sha256": "b0f51caf7cf5dc65fae0f5c806c7102700a11b2776efe6b46b0f4e402e5870b9",
+      "bytes": 2921
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/trumpet-interchange-document.ts",
+      "sha256": "7593edbf4732d16d1340e289100f49cadf4cd614b23932eb47a00bb08adcec42",
+      "bytes": 3329
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/trumpet-interchange-layout.ts",
+      "sha256": "3dc69be99522ace74c9dc74dd50d92458d104f3b5f2bcf82d50ee94c53c6f03f",
+      "bytes": 5496
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/trumpet-interchange-markings.ts",
+      "sha256": "4ea68523dcbc69df373e8b82824ffee125621fad8956c93de6fab15a80f2d236",
+      "bytes": 970
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/trumpet-interchange-profiles.ts",
+      "sha256": "d11730bc0e1761998be2a72d8759fe28a49203a331d4142708a79b0bee245440",
+      "bytes": 3449
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/trumpet-interchange-roads.ts",
+      "sha256": "70b93c025a46827bb2efb5f8cf44ef024322c0c715f8f4093acc1ef00010d6f5",
+      "bytes": 5991
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/trumpet-interchange-structures.ts",
+      "sha256": "acd9c21a0ac46c57fef4fb3bb323bb5d9353732ba1f64ba32a124b60079befa6",
+      "bytes": 3131
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/trumpet-interchange-templates.ts",
+      "sha256": "728ad27e0ffea4e40f03ae12673ba5ce4fe597c7d5d3f0a20dd63993615271fe",
+      "bytes": 6329
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/trumpet-interchange-terminals.ts",
+      "sha256": "842a8acfabb942e8145a720dfea302b3c4d14f2733f511c414bdd4acfbe08f7d",
+      "bytes": 2174
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/tunnel-portal-document.ts",
+      "sha256": "66309cd74429285760229208a1348f4053ed07221698c11f7bcd741287a51bd1",
+      "bytes": 978
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/tunnel-portal-layout.ts",
+      "sha256": "419fa78ad0412547e2609e592089e978e49d150736ada2230135ca93a3e77ea1",
+      "bytes": 459
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/tunnel-portal-profile.ts",
+      "sha256": "04c8ac5dbef0e2a698a7c5f5ea9dd4ac82c86c1da8452e9aad8e512896ef2076",
+      "bytes": 477
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/tunnel-portal-road.ts",
+      "sha256": "90259d05cf50c4990542fc52b4c9b6687d8535d61750eb57a12df086f07201b7",
+      "bytes": 992
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/tunnel-portal-structures.ts",
+      "sha256": "b725c3f6c2e113303f6dfde01a54577154cdfb667e704d648bbe9ece79360a91",
+      "bytes": 1362
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/tunnel-portal-templates.ts",
+      "sha256": "2c652a10ae705d73149c4f6c5c50ad4092b0c28b29b2d12a759e4c58d60ce018",
+      "bytes": 2179
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/turbo-roundabout-document.ts",
+      "sha256": "275e1b82a41b16358b0a3f3eeb0a678a86cef2c94e3ac5379307561e5ef002c7",
+      "bytes": 4092
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/two-lane-roundabout-document.ts",
+      "sha256": "7954b6d9dc14c25dafac7c28128b747d8a3fb865df8e39457345bdcd077f276e",
+      "bytes": 4713
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/urban-widening-document.ts",
+      "sha256": "813b883103660b5db9b2713d463c382f52ef7c4b146217b690de5d0ff5ed0d2d",
+      "bytes": 3005
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/virtual-driveway-document.ts",
+      "sha256": "04f9e08ffe776b544d857ed6842bf7880b79df2cfec0bb082c625041530b5b6c",
+      "bytes": 5985
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/weaving-section-document.ts",
+      "sha256": "c1c82fff7a39a78a7ae33d42e0ad2be7c0afe47ff68131d57d9cd629b9e1d28c",
+      "bytes": 3359
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/weaving-section-layout.ts",
+      "sha256": "f7cf3e69b2727b8ee4acaf754b970c552e3c7a1b1d0eb93d48a1f36f418dad83",
+      "bytes": 1528
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/weaving-section-roads.ts",
+      "sha256": "c2d3a5d64237dc8aa26480cd233dab9e19ef44802a5fb5fe474a1fdf9eda816b",
+      "bytes": 1907
+    },
+    {
+      "path": "packages/core/src/scenarios/canonical/weaving-section-templates.ts",
+      "sha256": "c105398a32ad3662f13ca9c1b5acf0339312be322f355539a297ecfd9c90a9a8",
+      "bytes": 4025
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/command-script-coverage.ts",
+      "sha256": "4c8b6ed8b19fb40c4873be1a0efe07fc125b076f07111e5f8b640df2dd09d56f",
+      "bytes": 1930
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/command-script-types.ts",
+      "sha256": "f8b43747c29a70f0535be13c9e36ab02dcdeada076369ddc884c7c19a401d810",
+      "bytes": 778
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/four-arm-script.ts",
+      "sha256": "e7ab119eb8571126bc2cb41477a047cf48f7e405f4f9976cb3ccfe6bb4396209",
+      "bytes": 850
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/index.ts",
+      "sha256": "6c5d9df37ae4193356b69f37f4761572b8bcde6a2ae6492cc1da3635fe073160",
+      "bytes": 3460
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/mixed-a/index.ts",
+      "sha256": "3f5f9c64bc3599a84a8e946c971abb5fcb423822574d343a523c3b3777992a04",
+      "bytes": 1025
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/mixed-a/t007-zero-length-cleanup-script.ts",
+      "sha256": "075d4066e6ea44fc9020ad990bf86d7520c617e952e815fb807c12f491de2962",
+      "bytes": 760
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/mixed-a/t008-nearly-parallel-script.ts",
+      "sha256": "85023b5e1bd4afeeb310c8fe5aa5270c547d1bf60d7dbdea0776bd199d76b33f",
+      "bytes": 1359
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/mixed-a/t010-bridge-crest-script.ts",
+      "sha256": "86b09b5f1b9291b47c8115de8e5835e6f7aa49a09ffb9f1b3116694a795885d6",
+      "bytes": 3026
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/mixed-a/t018-parking-interruptions-script.ts",
+      "sha256": "a095cbbce4f539fe0f8525935f136725f3f4868c7504a27ccb9503b57f0fdf5c",
+      "bytes": 2445
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/mixed-a/t019-tram-reservation-script.ts",
+      "sha256": "cfbb1b5a6c8c09421cb280a94956d4d81ccf769e97ee8dbdc8c8eb12f717eaad",
+      "bytes": 2049
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/priority-t-script.ts",
+      "sha256": "3f39ea2badb7d4fc1d8cc381c542c2bd52f5ebd22f7520ab9540f97a9c22a6f2",
+      "bytes": 836
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/replay-command-script.ts",
+      "sha256": "74c66ac98ea4cd8b6e5e612163e0e5bebc140e049b2c7d8d7e14579d16d0dad9",
+      "bytes": 1682
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/rural-motorway-b/index.ts",
+      "sha256": "a66899c8e1640e20100f3f9e35010666c32e202416fab9a7ec9060dac8fbc215",
+      "bytes": 1314
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/rural-motorway-b/t071-motorway-baseline-script.ts",
+      "sha256": "e88898cc4d2351c58aaef4dce3671edec0709e34ccd671d4a1c716bbddfd2123",
+      "bytes": 4083
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/rural-motorway-b/t082-emergency-lay-by-script.ts",
+      "sha256": "cbd7fb9c9ba45a92cf7aa08406a5c8b1f1ef3560a9d8ef59f6338a93d2194bf6",
+      "bytes": 2914
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/rural-motorway-b/t083-tunnel-portal-script.ts",
+      "sha256": "4df38c70164b7b0d090189ad76918d4368e700b6620510cb5e3ca1c43dde458d",
+      "bytes": 3543
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/rural-motorway-b/t086-rural-overtaking-script.ts",
+      "sha256": "c27067a1faef1f9ebd3ba81fa27da097d2cb030435ed2da7713febc8b3446043",
+      "bytes": 4624
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/rural-motorway-b/t088-rural-bus-bay-script.ts",
+      "sha256": "423d4214c77cbac4b5948eb583c517be3f6b92c634a5a310f33f15bb8f1b990f",
+      "bytes": 3907
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/rural-motorway-b/t089-bridge-narrowing-script.ts",
+      "sha256": "e0f6047878cadd0e3a212cd59c732ecee0844a4465e2742e859a5aaa7fe86750",
+      "bytes": 4565
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/rural-motorway-b/t090-mountain-hairpin-script.ts",
+      "sha256": "51b1b5a7eaa39af8c6a8cddcee1464ce95a5d0d941a579f79b1bf2381f42e8ce",
+      "bytes": 3790
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/single-roundabout-script.ts",
+      "sha256": "dd53ff39b77326306652527368a6b17823876d9fb0916583bb7b69c11f1eb5f1",
+      "bytes": 1197
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/straight-preset-script.ts",
+      "sha256": "d70387b9a68893fdca3d17c22dd1ed296d9595374372409eb75922538b189c8f",
+      "bytes": 525
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t001-t005/index.ts",
+      "sha256": "3e884420666c0f6759f8a9670bb8a36c07cc543034bb9b53739700b4059a7f5d",
+      "bytes": 1005
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t001-t005/t001-asymmetric-lane-script.ts",
+      "sha256": "8b418eb3dc488ef6f070b4149f7f339607c28342d5be87775c29d22ce1946ac3",
+      "bytes": 2498
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t001-t005/t002-long-s-curve-script.ts",
+      "sha256": "dfaf22dd29b61b167295f09800c3be1fb6d6b63f2068735a563e20af29ecfb79",
+      "bytes": 2866
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t001-t005/t003-tiny-radius-script.ts",
+      "sha256": "18a322cca397c6e6905909c4769b681fe678c73c5e18fe2153bd296e83b5d1f7",
+      "bytes": 1954
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t001-t005/t004-compound-curve-script.ts",
+      "sha256": "68e9704cb2c7c7c05762ed9515e1330e978f208bcd93444e68f85b63b1580c62",
+      "bytes": 1426
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t001-t005/t005-reverse-curve-script.ts",
+      "sha256": "4992d783c3fe382d1f911ed3f624f89342bace31b8bc04eb3e74d78b67cb4503",
+      "bytes": 2278
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/index.ts",
+      "sha256": "202aa98402f54cdd48ba6b352c23f817b1c16a9272bb5d419065cc44a473596b",
+      "bytes": 2036
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/script-support.ts",
+      "sha256": "2798efbcd7f0c949cf0422111490ffe064e4d941129931ad00874cd51f4f81eb",
+      "bytes": 2219
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/t006-short-link-script.ts",
+      "sha256": "b69d944d57365681eb1a574e61b2c4c1608ee0d9f17d4ddc47e96a73c8244d7a",
+      "bytes": 2504
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/t009-grade-separated-overlap-script.ts",
+      "sha256": "8a2d86348bb552122b402be93340213398f0862ec7bd61ae717dbdd70b4a8708",
+      "bytes": 1486
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/t011-urban-widening-script.ts",
+      "sha256": "99d6e2afa15f297643dcc09ca59b56779d64a950487b47f24dd8a8e40f69274d",
+      "bytes": 1220
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/t012-lane-drop-script.ts",
+      "sha256": "3576764e30b5b403ce9c3e79d925e05f1850e05c3a427db0c5e93d47ae713423",
+      "bytes": 1357
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/t013-turn-pocket-script.ts",
+      "sha256": "162121fd65c964572e48cb28de57483a1412619cc8c97c13db710db6b6f56d16",
+      "bytes": 1421
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/t014-slip-lane-script.ts",
+      "sha256": "8f8fd6bc462acdedd7f02496d3f0e00d4e5afb17ee851d49b8846fa8c63f1f33",
+      "bytes": 2532
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/t015-bus-lane-transition-script.ts",
+      "sha256": "0eebeffaf078871b393b888d62f2a6633ef82276f4673aeec5b80fb520a446ef",
+      "bytes": 1343
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/t016-parking-to-bike-script.ts",
+      "sha256": "9ae17158df08ed670e1fbcec82b63a61d437409fccd5bc189e0824401383988d",
+      "bytes": 1555
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/t017-protected-bike-buffer-script.ts",
+      "sha256": "559e7aa160f9832e192636cac6ade8245998de6d1590fcef13f0f95008d153f6",
+      "bytes": 1238
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t006-t020-gaps/t020-zero-width-taper-script.ts",
+      "sha256": "444b338ec0e740479caf25e6ec2df4bbe7ce940a920a67b242e81f00678f63ea",
+      "bytes": 1289
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t021-t025/canonical-scripts.ts",
+      "sha256": "0e3013783251749cd8cec85e82369c85b9407bd737f1362eba281652b6c67130",
+      "bytes": 1261
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t021-t025/index.ts",
+      "sha256": "8ef514540654602e2a5214220ff87b85367053f0235efcfb23b4a0055416dc91",
+      "bytes": 716
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t021-t025/script-support.ts",
+      "sha256": "a03fe1aa16c8b5ed5a0bcee9c5e7f8eec1ec2b3adabf38f511e5ea733657e449",
+      "bytes": 598
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t021-t025/t021-lane-section-curve.ts",
+      "sha256": "224a9074f4242ecdfa7e9df8efd4a5c130583c5f33df5ff7587a6ee9091bf1e6",
+      "bytes": 4108
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t021-t025/t022-sidewalk-trees.ts",
+      "sha256": "b841116038d997870818e049f5801c7d507452edf86868d50002e458fc0a1f52",
+      "bytes": 2821
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t021-t025/t023-median-turn-lane.ts",
+      "sha256": "e538c395719e6c915c2b285f4fc8b9f45fd303d79fe285a7f6d31c266cb83234",
+      "bytes": 3959
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t021-t025/t024-shoulder-running.ts",
+      "sha256": "9b3c47705cd86378302051bdfe899eb2039fe622ee83c7ca79504bb853846830",
+      "bytes": 5966
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t021-t025/t025-reversible-center-lane.ts",
+      "sha256": "b3ccc28f98c49f4cecdded7fbac65528eb1d242de0908205509b2bb468733aad",
+      "bytes": 4916
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t021-t025/template-lanes.ts",
+      "sha256": "a5a0cbf0ec3a1e839940a76bfff4f3db81382f2a1a5680526cc71dd81333f4d0",
+      "bytes": 1016
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t026-t087-gaps/index.ts",
+      "sha256": "5ed6af4b5f2ef541e51b6f7dd043638eb864ab325e382385eab66e5af6877f74",
+      "bytes": 1256
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t026-t087-gaps/script-support.ts",
+      "sha256": "8a0d4a630ac658d29184a0de44d6d74cbbb699d62fe3b20ab3e1a584403a0bee",
+      "bytes": 1065
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t026-t087-gaps/t026-right-before-left-script.ts",
+      "sha256": "8f748fd123b8f77a9d2d082d3d62ea1e563f0dcc688e0ef9571ae16efa7bd766",
+      "bytes": 1111
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t026-t087-gaps/t039-dropped-curb-service-access-script.ts",
+      "sha256": "3d4173e7331082e7c47a1ed4f5da28477827edb0948c3d2f2cfdeae8d2a0fa05",
+      "bytes": 2190
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t026-t087-gaps/t040-shared-pedestrian-plaza-script.ts",
+      "sha256": "22d718828a3d7f63bbcee11353d9a9e169a7aa250e0cdac8c8c941c46e27c4d7",
+      "bytes": 1935
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t026-t087-gaps/t084-motorway-contraflow-script.ts",
+      "sha256": "151b426eff1ba34f12b021aad751501c0caf4f2c07b0a5419582d47b48daf5fc",
+      "bytes": 3782
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t026-t087-gaps/t085-high-speed-signal-script.ts",
+      "sha256": "4bfe7dce589578599e12d411377f97b41255cdbba63e1601cfc4e24b2fcad57c",
+      "bytes": 1837
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t026-t087-gaps/t087-rural-farm-access-script.ts",
+      "sha256": "0f5e9332901cfd72b6de434bce02bb43d6c37715d6603e4170c050526fda9306",
+      "bytes": 2058
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t026-t087-gaps/templates.ts",
+      "sha256": "ce2ade27569bc4b6648f069d5f6ef248e74684cbcd89c343115bba523fd1e308",
+      "bytes": 2806
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t027-t032/canonical-scripts.ts",
+      "sha256": "725147c4047b31612fe322eefacdc20792ac831e6d6166f56edbfae7d3588d02",
+      "bytes": 1308
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t027-t032/index.ts",
+      "sha256": "288b27242bab135e3975e1272fce397bdad93927b61c229cbb18cb78e975c79d",
+      "bytes": 546
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t027-t032/replay-command-script.ts",
+      "sha256": "76b7cfa301e4e73668319ed52a61e8ec2e82e5664b2bd657d1dcecf4e45e80c4",
+      "bytes": 563
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t027-t032/t027-shared-space.ts",
+      "sha256": "c74011e2e91b5a3c3b6debfc38745466d0cb4263a3df353499746b65dc0e0d29",
+      "bytes": 2263
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t027-t032/t028-bicycle-street.ts",
+      "sha256": "5b59508341add3da69735fbf824d350434c03266ec9eff63a1118524647a05a8",
+      "bytes": 2405
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t027-t032/t029-main-street.ts",
+      "sha256": "4ca31d79c8b2f2427ac44ff19355acb5089178199fcac7e7e76f1fd5fb753658",
+      "bytes": 2761
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t027-t032/t030-alternating-parking.ts",
+      "sha256": "c59dfd0e2f061388fd338cbf188ccca2eae7544afc01fd484d6aea5bbd42d712",
+      "bytes": 3057
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t027-t032/t031-curb-extensions.ts",
+      "sha256": "ed013dd84d973e57f79b0fda9f43c83efa40415c71bca63451de91776bd7f2c8",
+      "bytes": 3513
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t027-t032/t032-loading-bay.ts",
+      "sha256": "7899051c9eb987126082467bb2a50871ea81038f7ace914b288bc0e88cded3ee",
+      "bytes": 3684
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t033-t038/canonical-scripts.ts",
+      "sha256": "78abb34fb06b0ab181a3e6a8d016b626abad786f9ef96eb96db7cca2dc845eff",
+      "bytes": 654
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t033-t038/index.ts",
+      "sha256": "e772f83b91c32c6092083f6b8e5d4c6c88b57d7e4c878484b2e333c6a5d2a8eb",
+      "bytes": 725
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t033-t038/script-support.ts",
+      "sha256": "070fdc2c563050f1eacbc41930ddda8fb91bf18c07a329b6b8ff288a6c44f9e3",
+      "bytes": 618
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t033-t038/t033-bus-bay.ts",
+      "sha256": "02ef014d93dfc3f972d905c167249166ae1c6e593cd26de344206d42256da524",
+      "bytes": 4109
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t033-t038/t034-curbside-bus-stop.ts",
+      "sha256": "52b2410a2cfae7af5aab386f42bfb5775641059afb2fea49cd614dae394de6db",
+      "bytes": 3198
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t033-t038/t035-school-crossing.ts",
+      "sha256": "857d6d9c10d83f2d2b055de8bb5ab302d9bf2085ef6526cc612fac3f64b8b6bb",
+      "bytes": 4771
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t033-t038/t036-thirty-zone-gateway.ts",
+      "sha256": "552f31b020e61cf0dced9d3a4363b14a61d3d704b5c3f81f3f91024c7d688eb8",
+      "bytes": 3601
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t033-t038/t037-contraflow-bike.ts",
+      "sha256": "aa7af2670b7a2f311ead6966db88efb3f917c64c4f8159e0ac893c794ea60ca7",
+      "bytes": 2716
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t033-t038/t038-cul-de-sac-turning-head.ts",
+      "sha256": "f35a02567322720c133e51f3bd62915758c1e83857cbe34dca0f50716c534799",
+      "bytes": 3727
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t041-t045/index.ts",
+      "sha256": "c82a5d1ace307f27430943b272cd67f55c8513f154f5602d08c81ba1208aabfb",
+      "bytes": 1175
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t041-t045/script-support.ts",
+      "sha256": "00f52037a962d259fde2600cf47ef4ae683f7d82004acee95fe1d8ad38323f67",
+      "bytes": 1444
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t041-t045/t041-skewed-four-arm-script.ts",
+      "sha256": "f94a6a1feeee5de21631ff6837992db7aa3f0899c3e6d10bba25c9ac79a13a12",
+      "bytes": 738
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t041-t045/t042-offset-cross-intersection-script.ts",
+      "sha256": "5252e9996c8fe744b77c95217bd22fedc01150703d6ff03b46a0bc75d9a760d1",
+      "bytes": 830
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t041-t045/t043-curved-stem-t-junction-script.ts",
+      "sha256": "85a49505569edb16174e985ba0fd0b6e45dd65c821dde2d54a4d9af7991fff45",
+      "bytes": 1042
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t041-t045/t044-left-turn-pocket-t-junction-script.ts",
+      "sha256": "05fedcd3573343a356cb7c72d9f82f5fb72f6d96e4ce19ba9786223829887ee0",
+      "bytes": 2106
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t041-t045/t045-rural-y-junction-script.ts",
+      "sha256": "c50660818443b0eb83e283a59cc0b35bfd99ff07672a1d119cb3a22d3cc1dbef",
+      "bytes": 772
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/index.ts",
+      "sha256": "4c8d96538b5658d6f3fd8ea95d804be800b2faba79a4d854fd8392a476749c11",
+      "bytes": 1828
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/script-support.ts",
+      "sha256": "87f5e6cca20764248b5f16986ac6fa7458969b03cce5d0f6388d19e149ab41fa",
+      "bytes": 1868
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/t046-five-arm-tram-script.ts",
+      "sha256": "950d13e39b6dbead83d00a0bad40d7976437483b5c50bcb05347be7e59d5fb00",
+      "bytes": 3859
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/t047-asymmetric-lane-junction-script.ts",
+      "sha256": "f8241f8fe5c23bcf15797fc291675d4437b6a11e86f8caf32a975bfa3ef36542",
+      "bytes": 4935
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/t048-channelized-slip-lane-script.ts",
+      "sha256": "1d8b9049868ddd0bc7ee1261184ed75d5809fa280482a9129a6c2ff8e94c3818",
+      "bytes": 5047
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/t049-channelized-left-turn-script.ts",
+      "sha256": "8909d8053e506ec1722eb95afe0d94abfea9975130e754cdebc776b087c0324e",
+      "bytes": 3020
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/t050-protected-median-crossing-script.ts",
+      "sha256": "64281baf725f9ab7e3b9fd4f62e801adb0f6887644defa85d9cf557742b3e7da",
+      "bytes": 3656
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/t051-prohibited-left-turn-script.ts",
+      "sha256": "c9e97ecedecffb58d722835f725e06c5c3fd9294c449ccd4adc9b5e5d6b06b60",
+      "bytes": 2809
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/t052-bus-only-right-turn-script.ts",
+      "sha256": "396a1adc22a182afc2e68f8ac9c1ac9a8a9eca56324ef2c39e49ecac98b7c0b3",
+      "bytes": 2827
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/t053-tram-only-connector-script.ts",
+      "sha256": "1ddbfbe8937db0888c06cd2672b1973d1f2850958dd59993795a0924c872f7c7",
+      "bytes": 2173
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t046-t053/templates.ts",
+      "sha256": "f4d0390dfbffee54609df7330dbd4823de84e521bdc855ca3272fe98da97e711",
+      "bytes": 2739
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t054-t060/index.ts",
+      "sha256": "be2ab8eb932e952a277f32e7a583e4276d74b3d6efc5e82e987b800a7373b69f",
+      "bytes": 1498
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t054-t060/script-support.ts",
+      "sha256": "954295443acea50ff2e182c916d60bd1210cbae5c85a3a7087b4bf413e6105fa",
+      "bytes": 1759
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t054-t060/t054-bike-box-script.ts",
+      "sha256": "97817b9066e5c0248fb115c6545841f178d5b75a91d21451e414cc2683762634",
+      "bytes": 2907
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t054-t060/t055-diagonal-crossing-script.ts",
+      "sha256": "2a3ec5c59e90536f23b57ae727003c5fefd5a2a0ee77cbd038b7dd7d3660ee79",
+      "bytes": 3138
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t054-t060/t056-staggered-refuge-script.ts",
+      "sha256": "59473ccaebdbacea01a0d32956cabfe4dfb498a46df00718b78dc858c4e94a5d",
+      "bytes": 4168
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t054-t060/t057-painted-mini-roundabout-script.ts",
+      "sha256": "089f5e19c219a11b5331041e7243494d85056ea3a37415ce85b40f8460c241f2",
+      "bytes": 3924
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t054-t060/t058-sloped-junction-script.ts",
+      "sha256": "fecb1332d8b81e0adb107aa79631d99211d5e186be095482dc03e41d8827a338",
+      "bytes": 2103
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t054-t060/t059-superelevated-junction-script.ts",
+      "sha256": "36c65440e0c58e25a00543f2f7bca717140e7bf2db449ef309baa32e6e5dd799",
+      "bytes": 5901
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t054-t060/t060-lane-insertion-script.ts",
+      "sha256": "6d6f4069936423dadd7b7ad7b4b07ecba7a1e38632280a47dd2b8a580d47bb97",
+      "bytes": 3004
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t061-t063/index.ts",
+      "sha256": "feb35ce9721619f9bbff42649e6ddecbf8f350c054781241a89bdea4851fdb0e",
+      "bytes": 701
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t061-t063/t061-single-lane-roundabout-script.ts",
+      "sha256": "9d7f282f427e94bbcb62d7dcc283f7a8f623e7a1e7f8145fe053207ac48ae211",
+      "bytes": 2927
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t061-t063/t062-two-lane-roundabout-script.ts",
+      "sha256": "78b5c7fe67db8e5f39314899ef6c319684046c24ef12db0b588117d691a773a7",
+      "bytes": 4478
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t061-t063/t063-turbo-roundabout-script.ts",
+      "sha256": "3aade4afd5b40c4b2e8edc3f75c9780f03f9572148c07df65226896a98559312",
+      "bytes": 3733
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t064-t070/index.ts",
+      "sha256": "1c6915f9dd0102d74ab1ccb1a142e662e80cb6d5b232b5f88df79586f1061ed8",
+      "bytes": 1724
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t064-t070/roundabout-script-support.ts",
+      "sha256": "c8749666b032cf24e4a5c4680f9c3f1b0524a85a0f8ef7b8fb0e7b41127d3c39",
+      "bytes": 2041
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t064-t070/t064-mini-roundabout-script.ts",
+      "sha256": "11e0610021538960383279d98d9c8e4def07b9f88faaa8d1d09f386bae927c5b",
+      "bytes": 1793
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t064-t070/t065-bypass-roundabout-script.ts",
+      "sha256": "2ab3cf40cd33d8557f40faeb8c80753b68913daf1d1df41d1e0c1a5565509208",
+      "bytes": 5095
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t064-t070/t066-tram-roundabout-script.ts",
+      "sha256": "272e779cb7c315303935fa814fce1a4654180ba890ca479b59475433ebee1583",
+      "bytes": 3418
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t064-t070/t067-elliptical-roundabout-script.ts",
+      "sha256": "68a8ee3b18d69f36a1b29e654a834c3676a0d5c06492a79d599e4e462c2e1776",
+      "bytes": 5566
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t064-t070/t068-private-driveway-roundabout-script.ts",
+      "sha256": "3d80e62ef58f93e3916985ee8bf915ecca6f8f88621bcf7502a62a4d60850c67",
+      "bytes": 3773
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t064-t070/t069-divided-road-roundabout-script.ts",
+      "sha256": "c7a349b2c3ba791acca3aecc5d5ab4d769ab70d808f0a74ea20d03e60ed797ff",
+      "bytes": 2265
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t064-t070/t070-roundabout-signal-link-script.ts",
+      "sha256": "b690c3c2622a7b3194ecf2322d15024913e752bb383a52b14a9a21a66d77ec96",
+      "bytes": 4056
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/index.ts",
+      "sha256": "89a2b727c2851da00c73cb09eeb70c3946f82aeae1dddab3d32b24a7a0f47a1f",
+      "bytes": 2133
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/script-support.ts",
+      "sha256": "ea15d4005442dd2784c671d5424f35da4c563e1551888a1ce286a7436c8e8144",
+      "bytes": 6448
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t072-motorway-lane-add-drop-script.ts",
+      "sha256": "340f7713ca97a53b21ca62bdca09663dc201889241aa0bc7dce5d0ecb8840409",
+      "bytes": 3050
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t073-diamond-geometry.ts",
+      "sha256": "8c562f77b55bf39d10743047f54ce99b4138f4dd6ee5265ee73074b57913f58e",
+      "bytes": 2222
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t073-diamond-interchange-script.ts",
+      "sha256": "837d439e83c7a6b55a5f51cca862716fff84a2d659749d5438ea766b431099dd",
+      "bytes": 10433
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t074-cloverleaf-loop-script.ts",
+      "sha256": "ae0fd5de13af38e1fcb4f592ae181743bcbe4ff3faa4e69790d698a8bf4b3029",
+      "bytes": 7954
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t075-trumpet-interchange-script.ts",
+      "sha256": "c0bf6c6f2d719b8de083817ed78c19cdabd4441b5ef631bd7b1cf183ae550110",
+      "bytes": 3673
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t076-partial-cloverleaf-script.ts",
+      "sha256": "2c2c6d412fddf5d8badcd3e3507abe8625e101b03bad6d4e962616d3d8ef92d8",
+      "bytes": 3472
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t077-weaving-section-script.ts",
+      "sha256": "3d8e4c66c0a4af9cd870a85df5916bf36cafb72a06216b9ff907c83e377e68ff",
+      "bytes": 3470
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t078-collector-distributor-script.ts",
+      "sha256": "ec8c863af0dd777bb4a07ad50b9642f5e357679ac5aecd7b0d0dc348de6f7884",
+      "bytes": 3458
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t079-acceleration-before-bridge-script.ts",
+      "sha256": "534262724f2157e3d12d4c3ad5eb1e1a14e16526f3127cc83770a03ba97d79b7",
+      "bytes": 1482
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t080-curved-deceleration-script.ts",
+      "sha256": "bf0e326bdf0bf0f40b1bce64d03992058b45b1f9544380044ec609f3654de864",
+      "bytes": 1835
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t072-t081/t081-service-area-script.ts",
+      "sha256": "3b8b36e956b1614d93d5edd6ed0a880fe31d698c4e5e0732a154d46fbf39bdeb",
+      "bytes": 2537
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/index.ts",
+      "sha256": "14b64d7a570a092529c5232683bfc73fe377b38dcd712e95ad68f873c88cc722",
+      "bytes": 2192
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/script-support.ts",
+      "sha256": "8666f2fb0d0db971d5584efbd120891f5773c3a7743931fc2043339901d935c9",
+      "bytes": 2867
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/t091-protected-cycle-corner-script.ts",
+      "sha256": "e662fee17fe4fb8c938a801074ed9f5b79a2ca344dbf7ece579e4cb22009ef08",
+      "bytes": 1553
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/t092-parallel-cycle-zebra-script.ts",
+      "sha256": "a38b315a809a1c2fd30fea5125235975561cc22a5a15ae76ca77a547dd9824a8",
+      "bytes": 2510
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/t093-cycle-slip-crossing-script.ts",
+      "sha256": "355dec01043646eabce5a53e43d1c390f32927c3ed2124a3bad1687e24e0514b",
+      "bytes": 2323
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/t094-bus-modal-filter-script.ts",
+      "sha256": "681d17e7efe7c6a10be7ec8647009d1ea4acd9b47d2e241cd9f7bcd4dae619a3",
+      "bytes": 1347
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/t095-tram-stop-island-script.ts",
+      "sha256": "1c66df17f650b3cf3d24d3b07d1aadcdd23ae68d2b940b703ebc9d71ecaa8e40",
+      "bytes": 2104
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/t096-sidewalk-level-bike-script.ts",
+      "sha256": "ee03de0512dd5c3b9f2dbcea3f88add8135915093a7313975f4918d1d4bfb729",
+      "bytes": 1241
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/t097-raised-junction-table-script.ts",
+      "sha256": "1c4c2aa719d65ab372eb44c4785348b835e57bd6e3fcf4d1d727c7d7c46a101f",
+      "bytes": 2366
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/t098-curved-zebra-script.ts",
+      "sha256": "57747a9abb748262c102ef64cf3c16742a64d656979372ff7af21f7eca3914ca",
+      "bytes": 665
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/t099-multiple-stop-lines-script.ts",
+      "sha256": "75842d28b4eaab448b0345e131015babbacd2539e29632f021cadf4a16973bfe",
+      "bytes": 3194
+    },
+    {
+      "path": "packages/core/src/scenarios/command-scripts/t091-t100/t100-complex-lane-arrows-script.ts",
+      "sha256": "5fbd74648df65f3b699dfc0f37dd6acfcd2d474d71b9072515c09f3d60e21b51",
+      "bytes": 3311
+    },
+    {
+      "path": "packages/core/src/scenarios/extended-fixtures.ts",
+      "sha256": "865082d04740dccbc33e44b72c1437fe148664b765a31847f3ea2263c3692ef5",
+      "bytes": 19758
+    },
+    {
+      "path": "packages/core/src/scenarios/generated-german-road-scenarios.ts",
+      "sha256": "e9d4cc66987df98343861cd2476e91d0623b0078ba73f8e6920cece3d350094b",
+      "bytes": 5860
+    },
+    {
+      "path": "packages/core/src/scenarios/geometry-fixtures.ts",
+      "sha256": "0b19ed06a65fd47bd593013996c78255cda1c5abf556dc40f4b58f9c390c1595",
+      "bytes": 14757
+    },
+    {
+      "path": "packages/core/src/scenarios/german-road-scenarios.ts",
+      "sha256": "6513e10520f3081df18f86c5c1a2fc0623df5c23fd5b85205ba21fb0357529c6",
+      "bytes": 9699
+    },
+    {
+      "path": "packages/core/src/scenarios/intersection-detail-fixtures.ts",
+      "sha256": "c822f3307a7f4d547883a06ad43c6928e1e87def13cea8aa6b731487373ef51e",
+      "bytes": 714
+    },
+    {
+      "path": "packages/core/src/scenarios/intersection-details/shared-intersection-detail.ts",
+      "sha256": "5154a38369a08ada32b857d44634bbf59b9dc7600aadb8afe55b0c8f5b968387",
+      "bytes": 1697
+    },
+    {
+      "path": "packages/core/src/scenarios/intersection-details/t054-bike-box-at-signal.ts",
+      "sha256": "9a569918b0195bce86752e1dad4631e01457f79103c942174d5f06e3812ad7f7",
+      "bytes": 2321
+    },
+    {
+      "path": "packages/core/src/scenarios/intersection-details/t055-diagonal-pedestrian-crossing.ts",
+      "sha256": "f891ecd1503ce75c97ab9ece21d90f61a118ac20cada507eefc0c061c0e340be",
+      "bytes": 3541
+    },
+    {
+      "path": "packages/core/src/scenarios/intersection-details/t056-staggered-refuge-crossing.ts",
+      "sha256": "274aa1fc5148c197cf111bcfcaacbc1e2b02854ffe81062ff4f463daf35558fb",
+      "bytes": 2122
+    },
+    {
+      "path": "packages/core/src/scenarios/intersection-details/t057-painted-mini-roundabout.ts",
+      "sha256": "4a92875877bc2af79cb31e8088df96f6a9a7d7ed232ce8bfee3669eafa023c17",
+      "bytes": 2530
+    },
+    {
+      "path": "packages/core/src/scenarios/junction-fixtures.ts",
+      "sha256": "0964a055d928b7fd34ca499a410e212173992e2311188c3a3a28b9cc6053b608",
+      "bytes": 1563
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t042-offset-cross-intersection.ts",
+      "sha256": "36c1442666c07f43cee7c9417b5f7b70e71d8ed821e84db0ca2f0c85edbf337f",
+      "bytes": 4377
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t043-curved-stem-t-junction.ts",
+      "sha256": "97db1fd4223b87654727ec38ebce56981a9438fc08fcf737337a62904e61ad51",
+      "bytes": 4366
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t044-t-junction-left-turn-pocket.ts",
+      "sha256": "e28a55c6aee717bfba8ed0f452261e31d9716e09f9019f9f1fea5f22782c06cb",
+      "bytes": 7349
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t046-five-arm-tram-junction.ts",
+      "sha256": "78a9fe6443b575ffaef9f6ab2f7fcfc8e7570d3bb3d58ef7102b7f36ad617728",
+      "bytes": 7057
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t049-channelized-left-turn.ts",
+      "sha256": "6abde88ef960b615c00a2c76b034de39a9390e507b0ee41bb6aff1d4eee30a88",
+      "bytes": 6914
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t050-protected-median-crossing.ts",
+      "sha256": "5a606a267e02f520dfd4fa474ff726671920c79868925034b84047d70c262af6",
+      "bytes": 7346
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t051-no-left-turn.ts",
+      "sha256": "89a56475fa6d0c19c77e065fbefcba2a45b6c32cbe374104ec0cd472c39dfb87",
+      "bytes": 5330
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t052-bus-only-right-turn.ts",
+      "sha256": "095325f60491f4abe07f5bfe27dcad1426a6be2ddbdd60be3a8c0ad5fcd439fa",
+      "bytes": 7032
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t053-tram-only-connector.ts",
+      "sha256": "cf62876540a978eb09a3fc098db3dbe422abc983374c0f77ed0200f8b350d8f9",
+      "bytes": 6553
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t059-superelevated-curve-junction.ts",
+      "sha256": "bed6fc38571f9248577aa31cb0e6b0b70152479e45301b9a49fe043eaeaa624d",
+      "bytes": 1181
+    },
+    {
+      "path": "packages/core/src/scenarios/junctions/t060-junction-after-lane-insertion.ts",
+      "sha256": "aa69c110869a127d1f6546029a169d0ecd2d09f2ec22fd0a8130e56517143997",
+      "bytes": 4927
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-fixtures.ts",
+      "sha256": "4bd66f732886a154adc2675387ed1155368dead80ccc899a07d5d76d5c6a174a",
+      "bytes": 768
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special-fixtures.ts",
+      "sha256": "e042a9b4c39ebe94fca08f457d56f1eb4f684f34fbfa5ac3707ed62a14c803f1",
+      "bytes": 1285
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special/shared-motorway-special.ts",
+      "sha256": "6cf01291914cc4fe8cdeb80e21cb591fc2788063f8ccfb130287f16b4de77124",
+      "bytes": 1670
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special/t076-partial-cloverleaf.ts",
+      "sha256": "be8e2268031e4d3317898107df25d0b37b443f62218e1748135166bec918c926",
+      "bytes": 5437
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special/t078-collector-distributor.ts",
+      "sha256": "8a065983d2a5f9a58381d46f94c12069032243fc8fd914bb60bfdb4cbee00b6a",
+      "bytes": 3409
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special/t079-acceleration-before-bridge.ts",
+      "sha256": "ce3fe967dd888648ef0d28583fb9f12be1059e048e9e9933d8eaeba5d495b1b8",
+      "bytes": 2970
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special/t080-deceleration-inside-curve.ts",
+      "sha256": "9eb167e0d47fe30d31f140962f13d050c17512117e54d3f759fe5013e32bde06",
+      "bytes": 3750
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special/t081-service-area.ts",
+      "sha256": "9b9358e8e09d2cbcdb3dd67a1406d6e82c853a73125377cd6434841b16cc95b0",
+      "bytes": 3811
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special/t082-emergency-layby.ts",
+      "sha256": "690f757e03a98628c94ebe192545ef303dbfaa1c605952aabbff8a9e23e879ba",
+      "bytes": 2674
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special/t083-tunnel-portal.ts",
+      "sha256": "2066e6513efd46d3ec91c0bab2efd8994feb555e5b45906f4ad5007a7478eb1c",
+      "bytes": 2145
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special/t084-roadworks-contraflow.ts",
+      "sha256": "65f9a467bd714e482d82db9c148e8d8e33e429cbed0dbc7d178b8da5f714d698",
+      "bytes": 3950
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway-special/t085-expressway-signal.ts",
+      "sha256": "1d2f013196b1aab0d6dc1e7500e2fc34365d56b818b5b09334e1d74283d749d5",
+      "bytes": 3115
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway/t024-shoulder-running-lane.ts",
+      "sha256": "6b74011ef13a910901966916610fe08f51faa7aec87626552c552c2cee88540f",
+      "bytes": 2535
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway/t071-motorway-hard-shoulders.ts",
+      "sha256": "21b1f5799ca767d52b1e01f83acd4259936dc64111134befd0d03536738f1376",
+      "bytes": 4362
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway/t073-simple-diamond-interchange.ts",
+      "sha256": "879e1a4859f48577e0c3e9a6febae13e32392ee0e4ee209e61815966f8e2a151",
+      "bytes": 9025
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway/t074-cloverleaf-loop-ramp.ts",
+      "sha256": "fcf60dc9d968b765eeebc5916dfa059ed66ef8d009f99ea65bb228f082f11c38",
+      "bytes": 5347
+    },
+    {
+      "path": "packages/core/src/scenarios/motorway/t075-trumpet-interchange.ts",
+      "sha256": "d751478f16217cb2bfcccdc622ebed6ed7a7ce4bd40f663fecf5524b56fe3843",
+      "bytes": 13627
+    },
+    {
+      "path": "packages/core/src/scenarios/nasty-fixtures.ts",
+      "sha256": "e85240473f7e8148fbede1b690aaa121ccaa422ce299eb0f738d329c5edcb799",
+      "bytes": 37064
+    },
+    {
+      "path": "packages/core/src/scenarios/road-drive-case-catalogue.ts",
+      "sha256": "636e9bedec529ee123e2bf17319f055c0c331af6f8584ad683346490c6814dc3",
+      "bytes": 11495
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabout-fixtures.ts",
+      "sha256": "e208ac775ad09d30bd4c1e7dcfad5429ded3d952ce059d15476a9cab29e84d16",
+      "bytes": 1139
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabouts/shared-roundabout.ts",
+      "sha256": "3c9ccfcd01f37b15c7a2dd9a2a01d24b7a7cceea7293e33df3f53f466953906c",
+      "bytes": 2251
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabouts/t062-two-lane-roundabout.ts",
+      "sha256": "ff66a7507c13ad9bfc7f6f9617f747709d2170ad65c2a586457fbcc9675b7b91",
+      "bytes": 2309
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabouts/t064-mini-roundabout.ts",
+      "sha256": "8d69696518d18fbd4dace2c0e77071d0f9d6985ce0215473c0025af484561cb2",
+      "bytes": 2253
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabouts/t065-roundabout-bypass.ts",
+      "sha256": "6a23f743b397eb8ad37377d369084d4772d924c097ed01771f3b4b27131efd2e",
+      "bytes": 3945
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabouts/t066-roundabout-tram.ts",
+      "sha256": "9a040a02a64d10f034a6c8c221b77086c35dc6dce4efd179602b57db492f81e8",
+      "bytes": 5935
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabouts/t067-elliptical-roundabout.ts",
+      "sha256": "47065d43b1502be87286886b755e1e715084ec1589ec85fd5492fad977b15764",
+      "bytes": 5614
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabouts/t068-private-driveway-roundabout.ts",
+      "sha256": "d6971a8cf8261c6fbad8c0b8f2d020ba220c2b3f6a90079101b68f9f6ac3bccc",
+      "bytes": 3564
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabouts/t069-divided-road-roundabout.ts",
+      "sha256": "53e8b10250d930c4fe82e576917236d080bdec7bab7a268c299daddd72626264",
+      "bytes": 5309
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabouts/t070-roundabout-near-signal.ts",
+      "sha256": "4d23e15f38a9873d4a0196ec8ea3eafa6516d4f28f0d834ce91bfb4adaa73d9b",
+      "bytes": 6446
+    },
+    {
+      "path": "packages/core/src/scenarios/roundabouts/test-helpers.ts",
+      "sha256": "c5600ff4355f9c601ae9e333398960f22dea79de756b275dc3445fa502184d53",
+      "bytes": 1321
+    },
+    {
+      "path": "packages/core/src/scenarios/rural-special-fixtures.ts",
+      "sha256": "814eaa4a54e8ba95587b5077562c1f67211429c5a2a0bccc7cca71d792bc6577",
+      "bytes": 616
+    },
+    {
+      "path": "packages/core/src/scenarios/rural-special/shared-rural-special.ts",
+      "sha256": "eb0c09b6ff73bb7ddd6aa875592aaf6544837b6c28788d04612c0ba179ea4248",
+      "bytes": 1520
+    },
+    {
+      "path": "packages/core/src/scenarios/rural-special/t087-farm-road-access.ts",
+      "sha256": "1bccca9919b138f6ba6c103c17986d4d22d00c0733902ae5920d35126860e2ed",
+      "bytes": 3048
+    },
+    {
+      "path": "packages/core/src/scenarios/rural-special/t088-rural-bus-bay-ditch.ts",
+      "sha256": "779d3b6e3739fd944ee44c6bddd28adcda566b0615498f9ac0b6fe7fc29f538f",
+      "bytes": 3080
+    },
+    {
+      "path": "packages/core/src/scenarios/rural-special/t089-bridge-narrowing.ts",
+      "sha256": "269fb60d4a3c446356d6c299d9d77cccc4971044ae5a93c6ed2fd20666403d56",
+      "bytes": 3238
+    },
+    {
+      "path": "packages/core/src/scenarios/rural-special/t090-hairpin-mountain-road.ts",
+      "sha256": "6648fcddc707ed9db389ecbf38183fa79f67187dbc735f542b0f673aa02e294a",
+      "bytes": 2438
+    },
+    {
+      "path": "packages/core/src/scenarios/scenario-markings.ts",
+      "sha256": "6e99acc21c98f43c94f3d9792de6ff97a58fa885de160e4324a6935a8c314df1",
+      "bytes": 2260
+    },
+    {
+      "path": "packages/core/src/scenarios/street-profile-fixtures.ts",
+      "sha256": "594bf2bebd8bec9dc86ea67d3614e3b67ad913bf8655aa85a59036f7891eeba0",
+      "bytes": 10237
+    },
+    {
+      "path": "packages/core/src/scenarios/urban-access-fixtures.ts",
+      "sha256": "3f314730a5b9e5ae6788529fcae3de43dbe9f4cd9395c0a421011d5a362d70e5",
+      "bytes": 7326
+    },
+    {
+      "path": "packages/core/src/scenarios/urban-profile-fixtures.ts",
+      "sha256": "7ebfa51240570d728c5ddbb2b25ea1748b9d656cf00a7423a60b8f3391e2ff5b",
+      "bytes": 8212
+    },
+    {
+      "path": "packages/core/src/station-operations/diff-cross-section-template.ts",
+      "sha256": "a3234a523f4fd023260c084a30d770018095b8ca7d40ab8d9fc839fa1c4c167f",
+      "bytes": 8288
+    },
+    {
+      "path": "packages/core/src/station-operations/index.ts",
+      "sha256": "27c0e0bc659d33b3e48688172d6c46a374a4556a31b72d260877b28888b3429c",
+      "bytes": 304
+    },
+    {
+      "path": "packages/core/src/station-operations/materialize-station-operation.ts",
+      "sha256": "c505a185a57eba9c133b6670b65c4e9a5565a14db2727d284f86d8a3b5c83094",
+      "bytes": 1967
+    },
+    {
+      "path": "packages/core/src/station-operations/station-operation.ts",
+      "sha256": "bdd14008b2a369a3b32bacb863d82c19a9e24a83c5d12fb972bd3962629e3370",
+      "bytes": 1372
+    },
+    {
+      "path": "packages/core/src/streetscape/streetscape-road-transforms.ts",
+      "sha256": "a98e6941c08fc7adcf317dce86ae25cf3a9e65c36ef504e33209bdaf238e26d8",
+      "bytes": 8931
+    },
+    {
+      "path": "packages/core/src/streetscape/streetscape-types.ts",
+      "sha256": "61c148c22f1c51ab7b83f5873499f42c67cc8d7648a893ebf965f1fdc778ccb4",
+      "bytes": 3796
+    },
+    {
+      "path": "packages/core/src/svg/__snapshots__/svg-renderer.test.ts.snap",
+      "sha256": "c2bdb91e66a82780db657d86301d080e043d90e76d14e8408a5d3652566a4c69",
+      "bytes": 3988852
+    },
+    {
+      "path": "packages/core/src/svg/grade-separation-deck.ts",
+      "sha256": "e975905d6f9c2e44679b333a89a5259ae383441c35315dcc9c552892c6c2a5ac",
+      "bytes": 4799
+    },
+    {
+      "path": "packages/core/src/svg/road-structure.ts",
+      "sha256": "12ff216edd096370bae0aa9a0ce219d163dcef27b274d60c63f2524ff3c7bede",
+      "bytes": 1362
+    },
+    {
+      "path": "packages/core/src/svg/roadside-feature.ts",
+      "sha256": "b3c1882c0d7f0f85c82e21a1bf3b18f644846df66304fa08d6dcee18eb13c26c",
+      "bytes": 902
+    },
+    {
+      "path": "packages/core/src/svg/scenario-svg-corpus.ts",
+      "sha256": "c9e9abed7dddce9d2e34aeeeed77cc07516b254a9e7bc9d74855876a35c9f84a",
+      "bytes": 799
+    },
+    {
+      "path": "packages/core/src/svg/svg-render-presets.ts",
+      "sha256": "e90cbe66593ab16fccb4dbb91d2e46ebbcc885c117f012ae576ab9e9870a5ef0",
+      "bytes": 3677
+    },
+    {
+      "path": "packages/core/src/svg/svg-renderer.ts",
+      "sha256": "cdf14a0e3aa0beaedc30df80c36059b8ed2bd68459bed6dbb991fcd30a475bda",
+      "bytes": 58771
+    },
+    {
+      "path": "packages/core/src/svg/svg-surface-palette.ts",
+      "sha256": "92d206f0142fa86657042f84f0e83fee906bb94ec93f8fbe4fa89c32810c4d05",
+      "bytes": 2803
+    },
+    {
+      "path": "packages/core/src/svg/traffic-management.ts",
+      "sha256": "d56c1867cb92ac8b54b4f05a6b9e3f11deb4c7fc8cdebd2143b0df56ff2b9b12",
+      "bytes": 1584
+    },
+    {
+      "path": "packages/core/src/svg/weaving-section.ts",
+      "sha256": "d6e75cc0bd486de246fe16320ece3cc4cc687ecd6346ccf4939f81baf2a49413",
+      "bytes": 2072
+    },
+    {
+      "path": "packages/core/src/topology/conflict-zones.ts",
+      "sha256": "ee4d1110d5404914b5ad0cc6577303cfab479bb335f9eee6c10226086287e1b2",
+      "bytes": 2173
+    },
+    {
+      "path": "packages/core/src/topology/corridor-topology.ts",
+      "sha256": "b4e26d0162e09f18567562a34897ed2907e48e5af854eacdfd980fcffcebcd0b",
+      "bytes": 11348
+    },
+    {
+      "path": "packages/core/src/topology/indexed-polygon.ts",
+      "sha256": "f200818b50eb2a46f676ab1c0df5131a1bb1dfc7fae66c959cc0eb5f71dbde98",
+      "bytes": 3057
+    },
+    {
+      "path": "packages/core/src/topology/junction-assembly-surfaces.ts",
+      "sha256": "0765c7321cdb32fb9dc238a544c0c93f21ee7e2638882e87c8500a4f4c44821f",
+      "bytes": 10522
+    },
+    {
+      "path": "packages/core/src/topology/junction-band-corridors.ts",
+      "sha256": "900d071375d5c4568dbc8ed67feae2d202c152882457eef75d7d4dbc7c30a4ec",
+      "bytes": 4856
+    },
+    {
+      "path": "packages/core/src/topology/junction-movement-surfaces.ts",
+      "sha256": "b4a8d4cfe2b6b2dd1e60065214127ee1592ff6b0e2adfa9a41367a16dd438918",
+      "bytes": 5867
+    },
+    {
+      "path": "packages/core/src/topology/junction-perimeter-surface.ts",
+      "sha256": "058bdd27f56c3eef72c6cbee93ad8a06270f67924878cc440fafac0165a90902",
+      "bytes": 5106
+    },
+    {
+      "path": "packages/core/src/topology/junction-portals.ts",
+      "sha256": "0bdc351df91fe9642731366655ffe8d1bb6221b1cb6a5128d22d331dc17eb2ff",
+      "bytes": 6203
+    },
+    {
+      "path": "packages/core/src/topology/junction-surface-fallback-selection.ts",
+      "sha256": "80105ef04aea66503d8fe60d8b91533485dbca214007240f6bf21288f624f1f9",
+      "bytes": 7496
+    },
+    {
+      "path": "packages/core/src/topology/junction-surface-fallback.ts",
+      "sha256": "fad00bd79f82fa5120ae3f87bf4d31c62065193a86dcc62a77b9d77fb493b1a3",
+      "bytes": 5590
+    },
+    {
+      "path": "packages/core/src/topology/junction-surface-geometry.ts",
+      "sha256": "a24cfeffc9644e16947dd03b8313fb1814e984ee9d31553908267d270b9671a5",
+      "bytes": 2170
+    },
+    {
+      "path": "packages/core/src/topology/junction-surface-material-partition.ts",
+      "sha256": "c17b7e193ca986a56d678b53841288f1ca4f9d0550cc8ad58035a79be892bade",
+      "bytes": 8906
+    },
+    {
+      "path": "packages/core/src/topology/junction-surfaces.ts",
+      "sha256": "ef33ae5100e985d08fe91c7396e7acf61f9f84d9d104ff258d433029309b0f66",
+      "bytes": 9805
+    },
+    {
+      "path": "packages/core/src/topology/junction-topology-tessellation.ts",
+      "sha256": "5c8d223780f75fe8346ae6138939c6b7d507950531f84f820f41e001d7b6c7b7",
+      "bytes": 26546
+    },
+    {
+      "path": "packages/core/src/topology/junction-topology.ts",
+      "sha256": "8fb0303072033c1e33b03eaf3458fc5d665dd714e817d44ddc5588e1d1c696ae",
+      "bytes": 20091
+    },
+    {
+      "path": "packages/core/src/topology/lane-graph.ts",
+      "sha256": "e564ff3fd6eab7a393c25aa24916741c74eb71b4937fc3ccb8b4a72df1b1a871",
+      "bytes": 17511
+    },
+    {
+      "path": "packages/core/src/topology/lane-routing.ts",
+      "sha256": "686ab7c99d8c116f773a66e5913d3055c563f2f93e78220e7c4c58a6d696424b",
+      "bytes": 2273
+    },
+    {
+      "path": "packages/core/src/topology/path-clipping.ts",
+      "sha256": "3ed82ccadf6df699c4c1d057bba09dc12a1a0fdb4c975bfe088a683d6c440cce",
+      "bytes": 6393
+    },
+    {
+      "path": "packages/core/src/topology/physical-topology.ts",
+      "sha256": "44ccda1743a6d6aafa02a1aad53d5e314b3f01afa95c9b999d984697acce9ac2",
+      "bytes": 5106
+    },
+    {
+      "path": "packages/core/src/topology/polygon-boolean.ts",
+      "sha256": "e47015b7d19c636b2d2b2a704653b90ed396481ff18c803362b95cfc3b3362f1",
+      "bytes": 6262
+    },
+    {
+      "path": "packages/core/src/topology/polygon-clip.ts",
+      "sha256": "7e9d5f01df64f478f5d13014b98b4c799eaf8dbd8d21f0ba43a2ee7d6ff9b46d",
+      "bytes": 3531
+    },
+    {
+      "path": "packages/core/src/topology/polygon-ring.ts",
+      "sha256": "81b16c227bee6e3e2e0faee98f607159e64ae3c2a08e2e4093084037f547631c",
+      "bytes": 5612
+    },
+    {
+      "path": "packages/core/src/topology/profile-transition-corridors.ts",
+      "sha256": "f592c4ce03d7f97f4d347c5ddb5f2a82a837cfe381963dffe95a2b7c49d533d9",
+      "bytes": 1052
+    },
+    {
+      "path": "packages/core/src/topology/surface-patches.ts",
+      "sha256": "a6192c3b063bbfa8b003daeec94306b91b776c5e24b7d8ec0a13b1f9a2d86c6c",
+      "bytes": 3793
+    },
+    {
+      "path": "packages/core/src/topology/traffic-occupancy.ts",
+      "sha256": "22b065a682a04233fca3e376ac76cd430a5ffef890ef86cd736c86af2ec2b8a2",
+      "bytes": 969
+    },
+    {
+      "path": "packages/core/src/validation/destination-zone-validation.ts",
+      "sha256": "15027454048a8d720c483952f6cc6b289a829d2e7c4317b6c14980bafcb62706",
+      "bytes": 2933
+    },
+    {
+      "path": "packages/core/src/validation/interactive-validation.ts",
+      "sha256": "2dbe5a203247c914a46987c81e8f62be0424f6e13f8f3f40795a83d0fa375c74",
+      "bytes": 1347
+    },
+    {
+      "path": "packages/core/src/validation/junction-stream-validation.ts",
+      "sha256": "1233b67f0dbbee9134647038838cd9631cbdd8ccf821c5fca27d7fd01d636e07",
+      "bytes": 7791
+    },
+    {
+      "path": "packages/core/src/validation/lane-marking-conflict-validation.ts",
+      "sha256": "6adb30f666c89a1af3154024bbe1b371061b1b81a8c7e92a11fa54747db6a4bb",
+      "bytes": 3103
+    },
+    {
+      "path": "packages/core/src/validation/lane-object-containment-validation.ts",
+      "sha256": "7ef65f7c002af0c916993296283b2a2cdb1ac0e41cb341994cb7dd0e12a46a7f",
+      "bytes": 7593
+    },
+    {
+      "path": "packages/core/src/validation/lane-transition-routing-validation.ts",
+      "sha256": "e26964f0641cb7f60465a47208e7f23eeb40ef0bbc290bdf8c9b60a4c6885095",
+      "bytes": 6436
+    },
+    {
+      "path": "packages/core/src/validation/physical-topology-validation.ts",
+      "sha256": "cadfc94ec79b246583694379e40bfc6b219653182f571f3a94656b4fb48dd0d6",
+      "bytes": 33850
+    },
+    {
+      "path": "packages/core/src/validation/road-design-validation.ts",
+      "sha256": "a9a4e705492ff30c8be1e5e7035ae918392711ab80ec21d1b6d272bc9ed8fc39",
+      "bytes": 8405
+    },
+    {
+      "path": "packages/core/src/validation/road-structure-validation.ts",
+      "sha256": "9ec4de25ade300b44671e648c4b73f454a0113b272c09dc71dffc3973edf30bb",
+      "bytes": 3023
+    },
+    {
+      "path": "packages/core/src/validation/road-surface-elevation-validation.ts",
+      "sha256": "248004ee038cb4a0544108bcf66750de9a67decfeb1610572bf9d6f61c942d30",
+      "bytes": 2046
+    },
+    {
+      "path": "packages/core/src/validation/roadside-feature-validation.ts",
+      "sha256": "fdd6040176e85f3661621d7331cd53312d1ae2dd8eb64027820dc42a924d7713",
+      "bytes": 3618
+    },
+    {
+      "path": "packages/core/src/validation/surface-clearance.ts",
+      "sha256": "4a825b8bd310ef87c4dd3bb5034c6a1070b4384000716e7426170654165d07a5",
+      "bytes": 1327
+    },
+    {
+      "path": "packages/core/src/validation/traffic-management-validation.ts",
+      "sha256": "cfb96d844dddfb8aed133ddf8fe226c3e8bb613d36145297a191da0e5891845f",
+      "bytes": 5627
+    },
+    {
+      "path": "packages/core/src/validation/validation.ts",
+      "sha256": "0c3b79b118e049295caa23aeaee0570e459b1f294045daad89a4310141ddbb9e",
+      "bytes": 72032
+    },
+    {
+      "path": "packages/core/src/validation/weaving-section-validation.ts",
+      "sha256": "4eda74c7c3c9ac0b0d152cc293ce190dc0e53e9614f2fb5d8d1e1c4a9fee750b",
+      "bytes": 4445
+    },
+    {
+      "path": "packages/dressing/package.json",
+      "sha256": "236012e2825dd57afdb5fe612473c3120b9c28ebcbe01c734adbc83359aeefae",
+      "bytes": 969
+    },
+    {
+      "path": "packages/dressing/README.md",
+      "sha256": "92b39cbb3c04ba0812cc06a09b25485e11cce8cb4c54cd341f813ee084f7fee4",
+      "bytes": 376
+    },
+    {
+      "path": "packages/dressing/src/automatic-rules.ts",
+      "sha256": "1d8409c3a8671e8bc5649df161b2e5d05e486598402978e257ee6904555cf724",
+      "bytes": 19820
+    },
+    {
+      "path": "packages/dressing/src/catalogue.ts",
+      "sha256": "aa7af655e559e92ffac8a0a8467f81b23815a44433171f360414e3b31df64bc3",
+      "bytes": 5281
+    },
+    {
+      "path": "packages/dressing/src/clearance-resolver.ts",
+      "sha256": "9f61f61ba0c2b2206863ea5e505104d2be1d58ed8d15eb96f8f8925f098d399a",
+      "bytes": 9923
+    },
+    {
+      "path": "packages/dressing/src/compile-road-streetscape.ts",
+      "sha256": "e8fbae098aae9a73fe68556cae85cff2543020a5755dfa365358e54c40005bc8",
+      "bytes": 3209
+    },
+    {
+      "path": "packages/dressing/src/compile-tracks.ts",
+      "sha256": "4325262059f5e3e53e8561bb649d267dd52dbcd1d6a0ced63ff2a3528688082a",
+      "bytes": 10586
+    },
+    {
+      "path": "packages/dressing/src/corridor-phase.ts",
+      "sha256": "a29683200fab0c25d1817be178b37d51c745bc036e51a71723352c982f6d1eec",
+      "bytes": 1497
+    },
+    {
+      "path": "packages/dressing/src/index.ts",
+      "sha256": "251e3a67c4eae87c1e7b6d46e990f231b9715466a0b96d6a4f29feef0ca5fa81",
+      "bytes": 1681
+    },
+    {
+      "path": "packages/dressing/src/junction-corner-placements.ts",
+      "sha256": "49ba00648be3e5fe73d2a0d835e0648d387601e711353b6f3cc6ffa0804aa24d",
+      "bytes": 2704
+    },
+    {
+      "path": "packages/dressing/src/junction-sockets.ts",
+      "sha256": "b767f2e951c3c4665b754b32c918e8dc6603755db5132a3de616d5901468b752",
+      "bytes": 3926
+    },
+    {
+      "path": "packages/dressing/src/junction-streetscape-tracks.ts",
+      "sha256": "f709256ec52615586a457786e04257643c7de5ddffa17dd49e868cc95462b6f7",
+      "bytes": 11357
+    },
+    {
+      "path": "packages/dressing/src/motorway-gantry-layout.ts",
+      "sha256": "dd5a80192f167f903b512d8b0c166b53b793d517cc4386faee92dab28a47439a",
+      "bytes": 2550
+    },
+    {
+      "path": "packages/dressing/src/motorway-infrastructure-overrides.ts",
+      "sha256": "5ee8fcac29e7a5feeb93c154540d8c97ab53c57017f4468f39b15fb6b90e9ee8",
+      "bytes": 1340
+    },
+    {
+      "path": "packages/dressing/src/motorway-roadside-sign-layout.ts",
+      "sha256": "3dc2324d53047197ff77c8e9169def16d4bbdc1ba889ae3ed11581dd559caa4d",
+      "bytes": 1255
+    },
+    {
+      "path": "packages/dressing/src/motorway-sign-raster.ts",
+      "sha256": "a9c7a820d2ba48be7efad0c51ef2898e5ccd3443a53eb4b410032b8eac360134",
+      "bytes": 6777
+    },
+    {
+      "path": "packages/dressing/src/motorway-sign-textures.ts",
+      "sha256": "de992be4da998b8e34958c9cb339e0f466a4616c953ce93afd902799b27e1f4c",
+      "bytes": 6173
+    },
+    {
+      "path": "packages/dressing/src/placement-rails.ts",
+      "sha256": "cb2f9f6f6f95c45e250bf654833c84ad0017133d965fc3361896861f631794bc",
+      "bytes": 4687
+    },
+    {
+      "path": "packages/dressing/src/presets.ts",
+      "sha256": "c1683eebbfb668911e44878e16a11510315c6e2a323fbdd735bbe4c0019e550c",
+      "bytes": 15383
+    },
+    {
+      "path": "packages/dressing/src/types.ts",
+      "sha256": "4cdb46202ded1895b6b618a5a78a45937c1c61d7707e6b59242f23b95c13ec55",
+      "bytes": 2061
+    },
+    {
+      "path": "packages/editor-bridge/package.json",
+      "sha256": "d9b696f304bfb4e1fc5257608c148b802643408766b97075db11b0d7d583dc57",
+      "bytes": 969
+    },
+    {
+      "path": "packages/editor-bridge/README.md",
+      "sha256": "2052a3db1b2a5a019f9699813c76c83739b1c0ad351b2228c6a3faa3d253bf61",
+      "bytes": 367
+    },
+    {
+      "path": "packages/editor-bridge/src/apply-road-edit.ts",
+      "sha256": "22d64d99c2984b8bd96dfd20d877c4bcd65c212dbc6588ad969b6887b60e56e9",
+      "bytes": 831
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-motorway-ramp-exit.ts",
+      "sha256": "05527a6321f3e9f9df845617291c04a2a7f7b4db42feb2975a5f9ea33674b8b7",
+      "bytes": 425
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-motorway-ramp.ts",
+      "sha256": "6560f0b625f3b69b3b19e01341d3dc7fa4174936720e79ff27e8524bd4816e3b",
+      "bytes": 412
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-ordinary-node-intent.ts",
+      "sha256": "31f6ed990898856cc3da4993c60090bff97a6339d74d04f424383d7a6446b61b",
+      "bytes": 377
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-ordinary-node-movement-pin.ts",
+      "sha256": "795f8b7ffa4108340c7d0471e68e07e3edb67afd76aee5a18a27dafa1942d2af",
+      "bytes": 1093
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-road-alignment-control.ts",
+      "sha256": "39116d0ecb7e96fd59a0615c1b5d7000e61be1989cc33976960e0583880b6fc5",
+      "bytes": 388
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-road-cross-section.ts",
+      "sha256": "0bd7de2f821fdb8630451c7bdddc48868e51d1c9e856d21432aaec01cf699e64",
+      "bytes": 469
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-road-draw.ts",
+      "sha256": "dfefe015c9ca8ab570f7a50bc5df698ce7f9c4b1a7c3943778a818a7ba42caa3",
+      "bytes": 395
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-road-edit.ts",
+      "sha256": "94994c5ad7c0c7d58aabaad901e9e07251b093314f66819d892d371f3e008635",
+      "bytes": 831
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-road-facility.ts",
+      "sha256": "e3541c03b1c9d1d75e9eee75c00c1a150127a027e86fb9194dce838d324d23fd",
+      "bytes": 355
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-road-profile.ts",
+      "sha256": "4dcadf970e26878a612ed5ba91e0436cb5e428d913f615a5279eda99076c0144",
+      "bytes": 683
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-road-roundabout.ts",
+      "sha256": "b37893e5fa166cbf677c6e27237604fdc0068861a3fba6932f8e0fe6f32d0c80",
+      "bytes": 438
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-road-source-delete.ts",
+      "sha256": "c67f069097d378a330011378a8125c7bb6e4d1825beb9e8d29653edebb6c7a92",
+      "bytes": 407
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-road-station-operation.ts",
+      "sha256": "ac4f450aa1a6e7b5cdba220b8523ed575ee0aee0f219a60733c064204192c53f",
+      "bytes": 397
+    },
+    {
+      "path": "packages/editor-bridge/src/commit-virtual-access-junction.ts",
+      "sha256": "18530df4ca0e7c0f7deb412be01922876f51317a78e7c1c0f903317a8ca86b3b",
+      "bytes": 467
+    },
+    {
+      "path": "packages/editor-bridge/src/compile-road-editor-state.ts",
+      "sha256": "e95b93df61eda574cfef92f8812429e01530d578aebd505bfcda6479b3273a8a",
+      "bytes": 14957
+    },
+    {
+      "path": "packages/editor-bridge/src/create-road-editor-state.ts",
+      "sha256": "c17b0b9bfa04c03e86078f8e583803c612d718e90aa07b877b2bc37af2924133",
+      "bytes": 886
+    },
+    {
+      "path": "packages/editor-bridge/src/draw-road-command.ts",
+      "sha256": "d1c9e5069ce36b3a1dd99223ca5c210a777cd6269f7ab9c1f6d1ab949fdb6493",
+      "bytes": 4510
+    },
+    {
+      "path": "packages/editor-bridge/src/fit-road-draw-end-tangent.ts",
+      "sha256": "b84260c3be711dc25338f9d34e32afe2d85fc5bc616a550bda0f6141eb3604c2",
+      "bytes": 2404
+    },
+    {
+      "path": "packages/editor-bridge/src/fixed-radius-turn.ts",
+      "sha256": "d4ffa1d259c73bf09a43cbcc4b106d0d9c5d996b5492c4dba3a55a60270701a0",
+      "bytes": 2718
+    },
+    {
+      "path": "packages/editor-bridge/src/index.ts",
+      "sha256": "ff51b16da6daa9b554ace5d72d6c117751bbf69a6e54184e12c00c4590c81567",
+      "bytes": 6643
+    },
+    {
+      "path": "packages/editor-bridge/src/motorway-ramp-commands.ts",
+      "sha256": "b7dbc462658de79d2aeae2414e6bc25bc70145575e5e354a49eba5c048a44363",
+      "bytes": 72269
+    },
+    {
+      "path": "packages/editor-bridge/src/ordinary-node-movement-pins.ts",
+      "sha256": "01ce5aeae48a923044e6fe8ee3abc35494cd4292c3a9221460a7e851d7c51ec0",
+      "bytes": 2747
+    },
+    {
+      "path": "packages/editor-bridge/src/ordinary-node-movements.ts",
+      "sha256": "20db2274c6889929cf387b9e1719bf3b6fabbc53882b2727c03dc0bc18fe7974",
+      "bytes": 4580
+    },
+    {
+      "path": "packages/editor-bridge/src/ordinary-node-policy.ts",
+      "sha256": "6e748cb8254aaae58e9e86510b10b52cef6c74e8b8e04c7df6a5e0b9697ed72f",
+      "bytes": 3819
+    },
+    {
+      "path": "packages/editor-bridge/src/planar-sample-index.ts",
+      "sha256": "a6f3fcbe0ab52766405387e6285503614487d1bf3bb5f5956040e29517846035",
+      "bytes": 4044
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-motorway-ramp-exit.ts",
+      "sha256": "47d7527fde8a4bd080069e53c58efe061e346bceb5b066dd9da91f110ae582f6",
+      "bytes": 710
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-motorway-ramp.ts",
+      "sha256": "4125f7ebd0cb53c8037e67f6f37aff5db21c1b60faacede8d9106470412c0f08",
+      "bytes": 697
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-ordinary-node-intent.ts",
+      "sha256": "94b69f6c46ac425c8529a0903e74d653251608483e3c21f888b66b9792ba1142",
+      "bytes": 558
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-road-alignment-control.ts",
+      "sha256": "c6d5cb5f9a1dbc680a30051852a0a1602a7201c99e6ae6057e958ffca239d436",
+      "bytes": 397
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-road-cross-section.ts",
+      "sha256": "b057317d4577772a3690db986943e5ce6af383e36d94c13b5d1481e941cff738",
+      "bytes": 650
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-road-draw.ts",
+      "sha256": "936801e16b2dd7a821691227aa312075e82338621c94ae6edb437bb2e6d617e7",
+      "bytes": 431
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-road-edit.ts",
+      "sha256": "b90d52ee7849deca4662e17dacdec762ba0afb0a3cf6f7334f57305d4b2b784e",
+      "bytes": 1140
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-road-facility.ts",
+      "sha256": "5b2a51fdf990c81ed1a66d911d0abd74640b3d76b42bf9028d485228fab6b4e5",
+      "bytes": 670
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-road-profile.ts",
+      "sha256": "0c0282ecea68007a13b4a1d3923e5d1776ebb6012d22537d807787825c9e486d",
+      "bytes": 698
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-road-roundabout.ts",
+      "sha256": "83edcad0b155c2383c728b94863435e668122444a7896e58a7316030caae55ac",
+      "bytes": 619
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-road-station-operation.ts",
+      "sha256": "4f2ab1ebdeaa88b57676cfaea5c93e3e45934c57ae5e530c77f240fb2284b2e6",
+      "bytes": 712
+    },
+    {
+      "path": "packages/editor-bridge/src/preview-virtual-access-junction.ts",
+      "sha256": "ea5da2d4f9510b3feb94fee4d0b96efc53d21088311b3ecd4739a5b739c17fa6",
+      "bytes": 752
+    },
+    {
+      "path": "packages/editor-bridge/src/protected-cycle-corner-candidates.ts",
+      "sha256": "11363c4dfcb2b5d646275965641479deb88880c515422705245449667d2cb959",
+      "bytes": 2511
+    },
+    {
+      "path": "packages/editor-bridge/src/quadratic-road-geometry.ts",
+      "sha256": "e8358b30f345b180a6d333a6ca7ec8caffac742a18468ae89e86ee11e6e31319",
+      "bytes": 8758
+    },
+    {
+      "path": "packages/editor-bridge/src/reverse-road-draw-command.ts",
+      "sha256": "ef3c726e322af6c50ca8bd5dbce4304e96425d3ab414168eeb6daebe97958635",
+      "bytes": 4748
+    },
+    {
+      "path": "packages/editor-bridge/src/road-contact-profile.ts",
+      "sha256": "a8ac53f848746350a1b91f953ea5272739baeaba864efdf05beea98c560179d5",
+      "bytes": 6380
+    },
+    {
+      "path": "packages/editor-bridge/src/road-draw-commands.ts",
+      "sha256": "290829bcd31e62de7b58af6cec46b9731250202ea6ca2781e3e7575e924a97cc",
+      "bytes": 12558
+    },
+    {
+      "path": "packages/editor-bridge/src/road-editor-compilation-error.ts",
+      "sha256": "e51aa82974ac71787eda9b9af86d52095d5721730dde9ad97a338ea2970c2df1",
+      "bytes": 1014
+    },
+    {
+      "path": "packages/editor-bridge/src/road-editor-diagnostic-disposition.ts",
+      "sha256": "8c7847c22b597a8f6887a73d06022a3223afd73618190392ef5aaf1b2e70b03b",
+      "bytes": 10572
+    },
+    {
+      "path": "packages/editor-bridge/src/road-editor-diagnostic-policy.ts",
+      "sha256": "6a13ff2d91e6086e148db743664d7a3b65eb666d61224a8211ea820ed82515d6",
+      "bytes": 1354
+    },
+    {
+      "path": "packages/editor-bridge/src/road-editor-draw-intent-value.ts",
+      "sha256": "daf0a597f8fc7ab2a8142c4f13fda95fce199f1cf979b10f560c58ce6a0ea2e0",
+      "bytes": 4987
+    },
+    {
+      "path": "packages/editor-bridge/src/road-editor-history.ts",
+      "sha256": "d213ee23f460e071a773cd2dcef961ec667049b6ac14815b7c26c1921aa397d0",
+      "bytes": 683
+    },
+    {
+      "path": "packages/editor-bridge/src/road-editor-source-preset.ts",
+      "sha256": "3fb3589e722a8325deda565b2295c8377c87b097af921897b198b2c64814662b",
+      "bytes": 662
+    },
+    {
+      "path": "packages/editor-bridge/src/road-endpoint-anchor-generation.ts",
+      "sha256": "f2845cc75e78eb7f92e165b61140395ca5687416e872aa4f6194df37401ae713",
+      "bytes": 2526
+    },
+    {
+      "path": "packages/editor-bridge/src/road-endpoint-snap-anchor-types.ts",
+      "sha256": "d8941ffaae1eb824022447f181ccd58f1ec9c18ad345348b79466a577f56e6e6",
+      "bytes": 1640
+    },
+    {
+      "path": "packages/editor-bridge/src/road-endpoint-snap-anchors.ts",
+      "sha256": "d6a0d820f48cdc243e05ae7c2ce6c2764cb41683edf10f0be95be50b87cd2641",
+      "bytes": 4893
+    },
+    {
+      "path": "packages/editor-bridge/src/road-motorway-ramp-anchors.ts",
+      "sha256": "2be3ffff6267c94de9f1b5dc23354b27e706aee2b965df526a057b39097c3b21",
+      "bytes": 5497
+    },
+    {
+      "path": "packages/editor-bridge/src/road-profile-command.ts",
+      "sha256": "c417e7c274453451b068bcf7432bc352d71eb283f180b9312ae0f7f80fad83cd",
+      "bytes": 787
+    },
+    {
+      "path": "packages/editor-bridge/src/road-section-anchor-geometry.ts",
+      "sha256": "c2e50c6d4ccaca2dfe4de65d14d0ee38acaef606215e2b17ebb8f63df03bdebf",
+      "bytes": 8114
+    },
+    {
+      "path": "packages/editor-bridge/src/road-structure-edit.ts",
+      "sha256": "1c53b8fa5fe64e7ba9378a658003233eb67fc796197fbd7d319e70a73ce29b89",
+      "bytes": 1361
+    },
+    {
+      "path": "packages/editor-bridge/src/road-whole-elevation.ts",
+      "sha256": "9f16aefbc201f65903a3ebaabadaee7760c1cfe19c222ec643564f471abc1a8a",
+      "bytes": 7094
+    },
+    {
+      "path": "packages/editor-bridge/src/roundabout-conversion-commands.ts",
+      "sha256": "fd28ce9465466186417f8ba0c134ffb220205c51981027a408fab886964de85e",
+      "bytes": 16372
+    },
+    {
+      "path": "packages/editor-bridge/src/roundabout-placement-command.ts",
+      "sha256": "334c3cc24cb99cc01459860964d066bac7caef2539ce2542baa1f52b018da4d3",
+      "bytes": 2068
+    },
+    {
+      "path": "packages/editor-bridge/src/sample-road-alignment-control-preview.ts",
+      "sha256": "54782ced107114725cabfec771e37dc5a4fc7520ffb06977e631f92c7b4244e4",
+      "bytes": 2719
+    },
+    {
+      "path": "packages/editor-bridge/src/sample-road-draw-preview.ts",
+      "sha256": "aac2d6ec8a7a678ebea8de66314cc40d013c5155d086af9f13e387e29e94507d",
+      "bytes": 2729
+    },
+    {
+      "path": "packages/editor-bridge/src/snap-road-editor-point.ts",
+      "sha256": "138e6a62b4f1033e4a0cb55cfdedd65223029acd8cca1c8f4d6f6ea1b9d49afd",
+      "bytes": 11782
+    },
+    {
+      "path": "packages/editor-bridge/src/types.ts",
+      "sha256": "d211853871372026f0c520be1acda2aeef7efa253c46b90d1ed6ce5f5ebb4879",
+      "bytes": 2914
+    },
+    {
+      "path": "packages/editor-bridge/src/virtual-access-junction-commands.ts",
+      "sha256": "e653666dca527771043cc84db230fc08c8c7c915f3cbf36bfaf049e8a8e75fd1",
+      "bytes": 7121
+    },
+    {
+      "path": "packages/mesher/package.json",
+      "sha256": "178305180ef2accff2b27b73c0bdd44710110538c8557fb2a63f9a548b979e98",
+      "bytes": 877
+    },
+    {
+      "path": "packages/mesher/README.md",
+      "sha256": "4ba281d109747ef7e817d0918bed265969d7f0305b2dce9ca0c04ab3bd256b92",
+      "bytes": 511
+    },
+    {
+      "path": "packages/mesher/src/arrow-decals.ts",
+      "sha256": "445c76da24f658e1f6635dbb29908cfd81602d9937a056b217c166f117ab7c7d",
+      "bytes": 3432
+    },
+    {
+      "path": "packages/mesher/src/build-road-surface-model.ts",
+      "sha256": "49f946312f6eccb9119126562465135de42d4d068fc4e19f07d35c258b57ae7f",
+      "bytes": 25894
+    },
+    {
+      "path": "packages/mesher/src/clip-road-surface-patch.ts",
+      "sha256": "7f6e9f5dc0bc5ee256d0be1d5e0f309cc3fef00af54c63de45882d873228976d",
+      "bytes": 4797
+    },
+    {
+      "path": "packages/mesher/src/index.ts",
+      "sha256": "1325d31cc6099722dae503c55f4b27bb888a7c6e9ffb32a2875648212cc398fd",
+      "bytes": 1552
+    },
+    {
+      "path": "packages/mesher/src/junction-area-decals.ts",
+      "sha256": "144c3bc53d08d7dbe9637b08a38c4c008b12aad00756c6cc818e5a9cbb2cb688",
+      "bytes": 8521
+    },
+    {
+      "path": "packages/mesher/src/junction-surface-elevation.ts",
+      "sha256": "912ac39c1a0b4397267b96ca04b939b4b365d60c3d6df7c58d9bea56b797744b",
+      "bytes": 5588
+    },
+    {
+      "path": "packages/mesher/src/junction-surface-ring-sampling.ts",
+      "sha256": "eebfc527855da2d64e09c3453209374f94a059dca705ee6ced4974fa0e6bd96c",
+      "bytes": 4835
+    },
+    {
+      "path": "packages/mesher/src/loose-road-end-caps.ts",
+      "sha256": "7ec86ff2d651896fa2dc5c943c4054d23b4e243b09d1e1dc473d48ec82cae118",
+      "bytes": 12772
+    },
+    {
+      "path": "packages/mesher/src/marking-ribbons.ts",
+      "sha256": "03a689e1d55ab2d5b8c02809c836672c30d3c6756ff2bd4a4b24225b11c311cc",
+      "bytes": 6957
+    },
+    {
+      "path": "packages/mesher/src/mesh-builder.ts",
+      "sha256": "bf08b6260c3b7166afa168aa7256424296c048a507c73c7e31222d56d27d9f8a",
+      "bytes": 2594
+    },
+    {
+      "path": "packages/mesher/src/mesh-road-chunks.ts",
+      "sha256": "89718bd3079929f4763cc3cc11372854d1171313f2f81f1431632112c121490d",
+      "bytes": 3956
+    },
+    {
+      "path": "packages/mesher/src/mesh-road-surface-model.ts",
+      "sha256": "10505d137827231158fd4e56d434eddc0c7c470761bb934e5c2606fae1f7c21b",
+      "bytes": 8093
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/alignment-sweep.ts",
+      "sha256": "00ab4791a738820d68e3ee988737a72de48240890f880ffbfeb55233354b3b09",
+      "bytes": 2120
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/bridge-meshes.ts",
+      "sha256": "3758ed1235a0678fcdd5ed8d523f7f8d5a22a17872eaf4fee6dc5d4847cb476d",
+      "bytes": 18095
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/build-road-infrastructure-model.ts",
+      "sha256": "639a7e6ab39d2593480d144e5dcd14aea686e338a38ffec74a088932620e0788",
+      "bytes": 12025
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/continuous-corridor-meshes.ts",
+      "sha256": "b205600f764a24dfb5c8131da825114f46f17819ca9395dfde48f1bb9f9764cc",
+      "bytes": 6599
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/corridor-assets.ts",
+      "sha256": "ecf4563a282f6e6cbf7cf24103ecd3a6958c0ff99966777b8581dafba7edf689",
+      "bytes": 6546
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/direct-junction-clearance.ts",
+      "sha256": "bfebd7adadba13489879388c1b9d3570b7cb6b4d22ed9eb79a6afd6e0a7be134",
+      "bytes": 7207
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/earthwork-meshes.ts",
+      "sha256": "66a181b92e2b6ecd2bb7b8300b46f8aa8f1087e5fad8c45ba982eeaef3fef39c",
+      "bytes": 7839
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/incremental-infrastructure.ts",
+      "sha256": "69426bade4932d37ff1c79d447c0c11332826744076f57b358255fe2e6edd73a",
+      "bytes": 4658
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/index.ts",
+      "sha256": "f68d465601c5f0124a23480592ada2e958dc6180317228c16c2cf8e8102fb7b6",
+      "bytes": 608
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/instance-batches.ts",
+      "sha256": "3d9967de4c13779ae2c314862eedee4b1ba8b8b0527651b7b1cda8a5ff8bb3fc",
+      "bytes": 875
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/junction-assets.ts",
+      "sha256": "9c7ce1fe6986b70113ed49afc2dfc13899faad0969e34b48b123f5f6fd4d8945",
+      "bytes": 8852
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/junction-fill-meshes.ts",
+      "sha256": "712864abf19e73b6b8d6003041365d4b2bd8b04dfd4469fe6a0a34ca806b8792",
+      "bytes": 6805
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/junction-object-meshes.ts",
+      "sha256": "d0fa431f5870c07a514a5a6b985e74cc75c6af613beb9a1791cb7214e6d44c89",
+      "bytes": 5145
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/junction-structure-meshes.ts",
+      "sha256": "b31920990a25fbc5d397b8ca0f6e7c01b710aa069a400d0e9ebd125c99a6e758",
+      "bytes": 21661
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/lane-width-runs.ts",
+      "sha256": "994c4522dd161d258425878892a6199836a35ad8451db33a9d5ac442571dd7f8",
+      "bytes": 3357
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/loose-road-end-skirts.ts",
+      "sha256": "48bbd27a8f7e7a9faa0788856b37d0325fc35e0273c2679823a19acb841315f8",
+      "bytes": 10232
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/planted-median-meshes.ts",
+      "sha256": "3eb223d14331f526c1482db8bd0598d72decc8cf9700bf4e8e3271b6fd055043",
+      "bytes": 7617
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/platform-band-meshes.ts",
+      "sha256": "5ac7468155c93924178ef0597862a4850b5fdbab6fab251ac59f64205eb2340b",
+      "bytes": 7803
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/profile-transition-infrastructure.ts",
+      "sha256": "ca687ae10816b8e2e1c9b292075fa07ab43418ad79478b5f883eda8915faf15c",
+      "bytes": 5734
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/railway-track-meshes.ts",
+      "sha256": "2d92e21b9815221d11d7b34a0f1739b16704dab3462fe40a19e46806e022702d",
+      "bytes": 5286
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/raised-band-meshes.ts",
+      "sha256": "a8ba8fea3f8c3d04b85a40f70cd018b9b80717fee465d5fd952575f4d7a3588f",
+      "bytes": 16737
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/road-object-meshes.ts",
+      "sha256": "de5704f16470a176eba9ad2d2d2c95a8b07d2f8a2b3d1bb97075cbb872228aed",
+      "bytes": 6633
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/road-sampling.ts",
+      "sha256": "de882e679886a980307aed2a90d0f836e46926b26a1603af388fa40027f55d67",
+      "bytes": 2728
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/road-semantics.ts",
+      "sha256": "0d75256268ae03de1c301a9d0b08cf285d208a14bb833c0c815d61dbd9f88a45",
+      "bytes": 3818
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/structural-mesh-builder.ts",
+      "sha256": "72df9cf650c3b19eaa567af86481da73bc891c5cd8971c3437ed2fa00beec6da",
+      "bytes": 2300
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/swept-profile.ts",
+      "sha256": "d9afe2087a5892098c8e467135c98439a5ddacbc414263552ebb3a63078c2920",
+      "bytes": 2814
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/test-network.ts",
+      "sha256": "526aa5528f84a116e321568dbf07ae0d0021f6af88809fa760c4fc2d9fb2cbc2",
+      "bytes": 1676
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/tram-track-meshes.ts",
+      "sha256": "9779faf90bc4df29dc66cca8b9c22ae5983a031c613baaf88081c63b5c020efa",
+      "bytes": 6041
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/tunnel-finish.ts",
+      "sha256": "1611139c5048349753e66648c4a0d9931bf39e1014a4782845a6ba88a53d7aee",
+      "bytes": 5716
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/tunnel-infrastructure.ts",
+      "sha256": "96df7b3edf720198addc96998a052f64cb3dd252efbf6c92d2979cedf2bb261e",
+      "bytes": 4034
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/tunnel-lighting.ts",
+      "sha256": "217f34f3d502987b8cd16ebe027ec87d9b8a9a8b533f159feef18d4476a0efa2",
+      "bytes": 4380
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/tunnel-profile.ts",
+      "sha256": "02debd2a46f5e28aa171539e9c42252bd03e5a9e4a53383fa5f5f489e92006e8",
+      "bytes": 3179
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/tunnel-provenance.ts",
+      "sha256": "d7f5c4a4da0c92e4c5ede37854ed1d5acad5ec74bc96b3cbee34a1cbf8c32b36",
+      "bytes": 274
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/tunnel-terrain.ts",
+      "sha256": "58fb2a9c7cf62d66d1506dc0882fd8f5e4b12be254e5441f1c16468f8296e1cb",
+      "bytes": 7376
+    },
+    {
+      "path": "packages/mesher/src/road-infrastructure/types.ts",
+      "sha256": "bf3e5198e267c1b6ebd3adb9e4c37179624eb7a1bdc83846ec4c0f568f579697",
+      "bytes": 2961
+    },
+    {
+      "path": "packages/mesher/src/road-pattern-decals.ts",
+      "sha256": "8ea825c4770e6a6f9483883a060fcd209ba7bfd6c1924107a0ad50fb37d05a07",
+      "bytes": 5468
+    },
+    {
+      "path": "packages/mesher/src/road-render-owner.ts",
+      "sha256": "226a3447b87760e18998dd4e572cfd1e6662dbf5aafa0261dc9a4be3c6e43312",
+      "bytes": 263
+    },
+    {
+      "path": "packages/mesher/src/simple-polygon-triangulation.ts",
+      "sha256": "dfb7dc9b1be54a724554224cf52838cc88fe4ed5bc0fa593fc509c20f8e937f1",
+      "bytes": 5187
+    },
+    {
+      "path": "packages/mesher/src/station-sampling.ts",
+      "sha256": "03d2d23ecf69b06a749cfb1a84402ee11ffaeec2b4e07a3d9d555b7f7e6d062a",
+      "bytes": 4687
+    },
+    {
+      "path": "packages/mesher/src/strip-surface-height.ts",
+      "sha256": "1fac32b09005eaaf010a5cf446900d03a29c41e1dc9c6db05741fa0118a6c93c",
+      "bytes": 3311
+    },
+    {
+      "path": "packages/mesher/src/surface-points.ts",
+      "sha256": "d2c561b071848527ef66ff5adfc9e2e6613385c90fb60a0e507379984f7b2139",
+      "bytes": 4346
+    },
+    {
+      "path": "packages/mesher/src/surface-polygon-classification.ts",
+      "sha256": "6f98b958778a39d7ebb0f6aa23563f4f6fb331a66d1d10eada5a61c0bdaaaaa4",
+      "bytes": 3036
+    },
+    {
+      "path": "packages/mesher/src/types.ts",
+      "sha256": "d8a38393f3250a8c3da6b8df42e0095a79d58e5ce34d5813d1c862b95c6d3d32",
+      "bytes": 3167
+    },
+    {
+      "path": "packages/mesher/src/validation.ts",
+      "sha256": "f89cac2cdcbea0eeae10fc0953336b4cc8353c837ae5dc1892003c9279c56c2a",
+      "bytes": 4709
+    },
+    {
+      "path": "packages/mesher/src/vector.ts",
+      "sha256": "209bc73bc24b9fef4927b130e65304f8ed7acbd11d75c70f231241c71be47304",
+      "bytes": 1447
+    },
+    {
+      "path": "README.md",
+      "sha256": "008e974dab23aa943fd64c0260d51730d93464d22802f2cd5ee8bf52d04df145",
+      "bytes": 3864
+    }
+  ]
+}

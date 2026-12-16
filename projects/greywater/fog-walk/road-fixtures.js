@@ -13,8 +13,11 @@ function meshParts(root, materials = new Map()) {
     if (!mesh.isMesh) return;
     if (!materials.has(mesh.material)) {
       const standard = mesh.material.clone();
-      standard.envMapIntensity = 0.33;
-      materials.set(mesh.material, mistMaterial(standard, `
+      standard.envMapIntensity = 0.85;
+      // Kit v2 components arrive with baked colour/ORM/normal maps; they carry their own wear.
+      if (standard.map) {
+        materials.set(mesh.material, mistMaterial(standard));
+      } else materials.set(mesh.material, mistMaterial(standard, `
         vec3 p = vMistWorld;
         vec3 grain = floor(p*255.0);
         float speckle = fract(sin(dot(grain,vec3(12.73,19.19,43.72)))*4181.22);
@@ -24,7 +27,8 @@ function meshParts(root, materials = new Map()) {
     }
     const geometry = mesh.geometry.index ? mesh.geometry.toNonIndexed() : mesh.geometry.clone();
     for (const attr of Object.keys(geometry.attributes)) {
-      if (!['position','normal','uv'].includes(attr)) geometry.deleteAttribute(attr);
+      // Baked normal maps were authored against the exported (MikkTSpace) tangents, so keep them.
+      if (!['position','normal','uv','tangent'].includes(attr)) geometry.deleteAttribute(attr);
     }
     if (!geometry.hasAttribute('uv')) {
       geometry.setAttribute('uv', new THREE.Float32BufferAttribute(new Float32Array(geometry.getAttribute('position').count*2),2));

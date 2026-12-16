@@ -1,0 +1,102 @@
+{
+  "repo": "https://git.patch.gg/blendi/quarantine",
+  "commit": "cff0f6d97f61903ac59d8284161ab0faeef808e0",
+  "prefix": "quarantine",
+  "license": "MIT",
+  "author": "Blendi (patch.gg/@blendi); MIT notice names Patch",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "role": "license"
+    }
+  ],
+  "include": [
+    "README.md",
+    "CREDITS.md",
+    "MISSING_ASSETS.md",
+    "LICENSE-ART",
+    "LICENSES",
+    "package.json",
+    "index.html",
+    "vite.config.mjs",
+    "src",
+    "tools",
+    "concepts",
+    "assets",
+    "public"
+  ],
+  "exclude": [
+    "assets",
+    "public/tex/pieces.jpg",
+    "public/tex-half/pieces.jpg",
+    "public/rig",
+    "public/scene-night/bounce.f16z"
+  ],
+  "groups": [
+    {
+      "include": [
+        "public/scene-night/scene.glb",
+        "public/scene-night/sun.png",
+        "public/scene-night/meta.json",
+        "tools/build_scene.py",
+        "concepts",
+        "public/people"
+      ],
+      "license": "CC0-1.0",
+      "author": "Blendi (patch.gg/@blendi)",
+      "notices": [
+        {
+          "path": "LICENSE-ART",
+          "role": "notice"
+        }
+      ]
+    },
+    {
+      "include": [
+        "public/tex",
+        "public/tex-half",
+        "public/CREDITS.md",
+        "public/LICENSES",
+        "LICENSES"
+      ],
+      "license": "CC0-1.0",
+      "author": "Poly Haven, ambientCG and OpenGameArt artists (CREDITS.md)",
+      "notices": [
+        {
+          "path": "LICENSE-ART",
+          "role": "notice"
+        },
+        {
+          "path": "CREDITS.md",
+          "role": "notice"
+        }
+      ]
+    },
+    {
+      "include": [
+        "public/scene-night/targets.glb"
+      ],
+      "license": "CC-BY-4.0",
+      "author": "HippoStance (Shooting Target Set, Sketchfab); placed by Blendi",
+      "notices": [
+        {
+          "path": "LICENSE-ART",
+          "role": "notice"
+        },
+        {
+          "path": "CREDITS.md",
+          "role": "notice"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "threejs",
+    "horror",
+    "fps",
+    "zombies",
+    "body-cam",
+    "survival",
+    "patch-gg"
+  ]
+}

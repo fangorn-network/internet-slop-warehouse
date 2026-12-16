@@ -1,0 +1,158 @@
+{
+  "repo": "https://github.com/apekshik/three-nanite",
+  "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+  "fetched": "2026-11-26T01:53:13.690Z",
+  "license": "MIT",
+  "author": "three-nanite contributors (apekshik)",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "4d1bb432b2f28c1bcc1f78e699f8e35b80779ee0ab387be263722f3cd6fd8567"
+  },
+  "files": [
+    {
+      "path": "bin/three-nanite.mjs",
+      "sha256": "8afb6b4298792ba71d92c79ad09f29e96881ff878950a62a903297cc43287945",
+      "bytes": 2730
+    },
+    {
+      "path": "docs/images/budget_300k_at_11px.jpg",
+      "sha256": "557fdb34e35bb6b6e4c4e3eccf03c2d5571f54a966456ae723dd39e97811651a",
+      "bytes": 59436
+    },
+    {
+      "path": "docs/images/budget_300k_at_8px.jpg",
+      "sha256": "d778b34afa8f12b7027d624c284f1a8f195a321ffcfeeaaa23de182e2ec95545",
+      "bytes": 37092
+    },
+    {
+      "path": "docs/images/demo_clusters.jpg",
+      "sha256": "59e6888dc7cf93f7d22591e2638eb7e9349b1c2fa4007704fd2cb6378ff47399",
+      "bytes": 115681
+    },
+    {
+      "path": "docs/images/demo_levels.jpg",
+      "sha256": "5e50d35e8485c4f594bac746339a5192377e7d30fd75c7019fdbc7896175a8a4",
+      "bytes": 95378
+    },
+    {
+      "path": "docs/images/demo_textured.jpg",
+      "sha256": "ec74d9fc91d93972a199502157d83b9566298c10b34a572866855264087f5460",
+      "bytes": 95056
+    },
+    {
+      "path": "docs/REPORT.md",
+      "sha256": "c309649cdae2f9944227e1570116126aea8d6ef5e9eec0dd112927b49dbb52c3",
+      "bytes": 19825
+    },
+    {
+      "path": "docs/RESEARCH.md",
+      "sha256": "092a1542089b7266ffdd4231494da1a108e82ef040ac2be04f837b031524a6b8",
+      "bytes": 29793
+    },
+    {
+      "path": "docs/research/browser-capabilities.md",
+      "sha256": "c186366ff96d29fdba38ef768a86525433b1c9f023b8f93a766241c68d47677f",
+      "bytes": 46229
+    },
+    {
+      "path": "docs/research/reimplementations.md",
+      "sha256": "65f0764ef15eabe703d46f6808c854ff8d1091cd9aa3730e4e163d27df478a6a",
+      "bytes": 59014
+    },
+    {
+      "path": "examples/bench-table.mjs",
+      "sha256": "d3ee315360fe4027cdedaa05fe88a84749a756f9a3649252302e0fc7d7e12a5e",
+      "bytes": 1227
+    },
+    {
+      "path": "examples/index.html",
+      "sha256": "256c578e306f7e6a53f935b36306d3e3cdd1a62ca39932fb9292bc80fda15d9a",
+      "bytes": 2283
+    },
+    {
+      "path": "examples/main.js",
+      "sha256": "293e9c88d01f39ca3f4b44cbfb04ca322b70a01c257ef85ee20a01e06b467784",
+      "bytes": 30686
+    },
+    {
+      "path": "examples/make-sample.mjs",
+      "sha256": "78c9f49ca3786d8f1a51ce4b7dbca267ee3422c29d1d2d2b83db0e5a3bdbdd6d",
+      "bytes": 10795
+    },
+    {
+      "path": "examples/minimal.html",
+      "sha256": "c48679d74d6915e5b9c092c3c4823cb24e017bd537b4501363622bbb18a75c71",
+      "bytes": 537
+    },
+    {
+      "path": "examples/minimal.js",
+      "sha256": "0f46851a607543bdb95417ce836a191b238bc19700245f908dbafc40e641ddf7",
+      "bytes": 2318
+    },
+    {
+      "path": "examples/prepare.mjs",
+      "sha256": "277fc290ddc0837a35ea5b58b6eefb1f057cf957b6b8273d3b5ac1a1fcbf95de",
+      "bytes": 1660
+    },
+    {
+      "path": "examples/vite.config.js",
+      "sha256": "e60f601952af19e331043c3e86c0d6e094312202589f705fefc3ed189c9f17f9",
+      "bytes": 1245
+    },
+    {
+      "path": "examples/webgpu.html",
+      "sha256": "33585c08ab59d4138c4993e55b1830dc7aba841929d839ce6b3c8307df03b64d",
+      "bytes": 502
+    },
+    {
+      "path": "examples/webgpu.js",
+      "sha256": "e56aae5562887f5a24f8580ab8da7fcd3f7c5da894dc04116dc01809bb7bbc87",
+      "bytes": 5361
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "4d1bb432b2f28c1bcc1f78e699f8e35b80779ee0ab387be263722f3cd6fd8567",
+      "bytes": 1082
+    },
+    {
+      "path": "package.json",
+      "sha256": "e202ebbc8443237eed28dd7d2db38690fd5c737e2fd8ac628d6cf6ec8abad864",
+      "bytes": 1320
+    },
+    {
+      "path": "README.md",
+      "sha256": "c825f9d2931c4f75acf70de92563c35b870d9dbfb2219c030d57852cc6d09793",
+      "bytes": 17059
+    },
+    {
+      "path": "src/build.d.ts",
+      "sha256": "f65047ec0a8a8ab2d4313dc0e8a449185ce46d5a034f183b367635a642391dc4",
+      "bytes": 1290
+    },
+    {
+      "path": "src/build.js",
+      "sha256": "7c276ba7d881b920ed76ad772958a8de0dccb637e47b3adeb8d424a338afc205",
+      "bytes": 31455
+    },
+    {
+      "path": "src/clod.js",
+      "sha256": "f4395a27825e9ae744b3db1f59cc4bef54bbd264fe685c455806b110319f2819",
+      "bytes": 28637
+    },
+    {
+      "path": "src/index.d.ts",
+      "sha256": "6962c6cfde2766f6f4ddb153081820708da1a90b2df8db563ca76830eef0ddba",
+      "bytes": 3432
+    },
+    {
+      "path": "src/index.js",
+      "sha256": "719d17e01ae6c1a52da40e53f9b2ac478ec121601c4103184090c9bfa634f3c4",
+      "bytes": 277
+    },
+    {
+      "path": "src/inspect.js",
+      "sha256": "624c00ad26c0b1edc830422413bbd9704c0aacebe7738b78d6f94e6656cd2f50",
+      "bytes": 5501
+    }
+  ]
+}

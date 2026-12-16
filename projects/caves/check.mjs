@@ -12,7 +12,8 @@ const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'applic
 const server = createServer(async (req, res) => {
   const file = resolve(root, '.' + decodeURIComponent(new URL(req.url, 'http://x').pathname));
   if (relative(root, file).startsWith('..')) return res.writeHead(403).end();
-  try { res.writeHead(200, { 'Content-Type': types[extname(file)] ?? 'application/octet-stream' }).end(await readFile(file)); } catch { res.writeHead(404).end(); }
+  let body; try { body = await readFile(file); } catch { return res.writeHead(404).end(); }
+  res.writeHead(200, { 'Content-Type': types[extname(file)] ?? 'application/octet-stream' }).end(body);
 });
 await new Promise(r => server.listen(0, '127.0.0.1', r));
 const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
@@ -63,6 +64,17 @@ try {
   result.out = await C(() => !__caves.ctx.view);
   result.said = await C(() => document.getElementById('say').textContent);
   if (!result.out) throw Error('could not get out in the lot');
+  // A sloppy driver, not the autopilot: back at the bay, floor it north, crank the wheel late at the road and hold it,
+  // then straighten up and floor it. The old drivable-rectangles car hit an invisible wall here; the autopilot shuffled past it.
+  result.sloppy = await C(() => {
+    const car = __caves.ctx.caves.car, p = car.object.position, step = (x, z, s) => { for (let t = 0; t < s; t += 0.05) car.update(0.05, { x, z: -z, yaw: 0, pitch: 0 }); };
+    p.set(1.6, 0, 20.75); car.heading = 0; car.speed = 0;
+    for (let t = 0; t < 20 && p.z < 47; t += 0.05) step(0, 1, 0.05);
+    for (let t = 0; t < 4 && car.heading < 1.45; t += 0.05) step(-1, 1, 0.05);   // let go of the wheel once it points east
+    step(0, 1, 10);
+    return [+p.x.toFixed(1), +p.z.toFixed(1), +car.speed.toFixed(1)];
+  });
+  if (!(result.sloppy[0] > 80 && result.sloppy[2] > 5)) throw Error('a sloppy driver could not get east on the frontage road: ' + result.sloppy);
 } catch (e) { errors.push('check: ' + e.message.split('\n')[0]); }
 result.errors = [...new Set(errors)];
 await writeFile(`${out}/check.json`, JSON.stringify(result, null, 2));

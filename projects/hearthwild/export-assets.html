@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><title>Hearthwild asset export</title>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+// Builds Hearthwild's procedural models and exports each as GLB (base64) on window.exported. Driven by export-assets.mjs.
+import * as THREE from 'three';
+import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+import { makeTreeModel } from './trees.js';
+import { deerModel, hareModel, wolfModel } from './fauna.js';
+import { makePackModel, herbGeometry } from './props.js';
+const models = {
+  'broadleaf-maple': () => makeTreeModel('maple', 0),
+  'broadleaf-sycamore': () => makeTreeModel('sycamore', 1),
+  'hawthorn-shrub': () => makeTreeModel('shrub', 2),
+  'scots-pine': () => makeTreeModel('pine', 0),
+  'norway-spruce': () => makeTreeModel('spruce', 1),
+  'silver-birch': () => makeTreeModel('birch', 2),
+  'red-deer-stag': () => { const m = deerModel(true); m.root.name = 'stag'; return m.root; },
+  'red-deer-hind': () => { const m = deerModel(false); m.root.name = 'hind'; return m.root; },
+  'brown-hare': () => { const m = hareModel(); m.root.name = 'hare'; return m.root; },
+  'grey-wolf': () => { const m = wolfModel(); m.root.name = 'wolf'; return m.root; },
+  'leather-rucksack': () => makePackModel(),
+  'meadow-herbs': () => { const g = new THREE.Group(), mat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.8, side: THREE.DoubleSide });
+    ['yarrow', 'thistle', 'clover', 'meadowsweet', 'mushroom', 'keys', 'blackberry', 'deadwood', 'marigold', 'resin', 'bilberry'].forEach((k, i) => { const m = new THREE.Mesh(herbGeometry(k), mat); m.name = k; m.position.x = (i - 3) * 0.9; g.add(m); }); g.name = 'meadow-herbs'; return g; },
+};
+const ex = new GLTFExporter(), b64 = (buf) => { let s = ''; const u = new Uint8Array(buf); for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode(...u.subarray(i, i + 0x8000)); return btoa(s); };
+window.exported = {};
+for (const [id, make] of Object.entries(models)) { const obj = make(); obj.updateMatrixWorld(true); window.exported[id] = b64(await ex.parseAsync(obj, { binary: true })); }
+window.done = true;
+</script>

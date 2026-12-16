@@ -1,0 +1,44 @@
+{
+  "name": "@three-roads/cdt",
+  "version": "0.1.0",
+  "description": "Fast pure TypeScript constrained Delaunay triangulation for road-network topology.",
+  "type": "module",
+  "license": "MIT",
+  "publishConfig": { "access": "public" },
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "API.md",
+    "NOTICE",
+    "LICENSE",
+    "tsconfig.json"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "prepack": "bun run build",
+    "test": "bun test test",
+    "bench": "bun run build && node dist/benchmark/bench.js",
+    "coverage": "bun test --coverage test"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "keywords": [
+    "cdt",
+    "delaunay",
+    "triangulation",
+    "geometry",
+    "typescript",
+    "world-authoring"
+  ]
+}

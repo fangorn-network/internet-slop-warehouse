@@ -16,6 +16,11 @@ export function buildLamps(ctx) {
   // Everything with a plug: { lamp (the object), noun, tether, socket, plugInto(s), unplug() }. lived-in.js's outlets
   // offer "Plug in" for any of them in reach and "Unplug" for whatever is in them.
   const plugs = [];
+  const inverse=new T.Matrix4();
+  function localBounds(object,box) {
+    scene.updateWorldMatrix(true,false);
+    return box.setFromObject(object).applyMatrix4(inverse.copy(scene.matrixWorld).invert());
+  }
   /**
    * An outlet a plug can go into: `o` the outlet model (the plug sits at PLUG in its frame), wall: the cord's tail runs
    * down the wall to the floor at height `y`; used: an appliance's cord is in it for good. A free one offers "Plug in"
@@ -30,7 +35,7 @@ export function buildLamps(ctx) {
     const s = { o, at, tail, used, plugAt };
     sockets.push(s);
     if (used) return s;
-    const p = new T.Vector3(), reach = l => l.lamp.getWorldPosition(p).distanceTo(at);
+    const p = new T.Vector3(), reach = l => scene.worldToLocal(l.lamp.getWorldPosition(p)).distanceTo(at);
     const near = () => plugs.filter(l => !l.socket && reach(l) < l.tether.length - 0.1).sort((a, b) => (game.holding?.() === b.noun) - (game.holding?.() === a.noun) || reach(a) - reach(b))[0];
     const inIt = () => plugs.find(l => l.socket === s);
     interact.push({ pos: at, r: 0.9, precise: true, when: () => s.used ? !!inIt() : !!near(),
@@ -61,7 +66,7 @@ export function buildLamps(ctx) {
       const at = new T.Vector3();
       interact.push({ pos: at, r: 1.0, precise: true, when: () => !game.physics?.held && !cordHeld, label: () => `Turn the ${noun} ${st.on ? 'off' : 'on'}`, use: () => { st.setOn(!st.on); game.sound?.click?.(); } });
       const b = new T.Box3();
-      updaters.push(() => { if (st.dirty || !at.lengthSq()) { b.setFromObject(lamp); at.set((b.min.x + b.max.x) / 2, b.min.y + (b.max.y - b.min.y) * 0.75, (b.min.z + b.max.z) / 2); } });
+      updaters.push(() => { if (st.dirty || !at.lengthSq()) { localBounds(lamp,b); at.set((b.min.x + b.max.x) / 2, b.min.y + (b.max.y - b.min.y) * 0.75, (b.min.z + b.max.z) / 2); } });
     }
     show();
     const cord = rope(st, under);
@@ -78,13 +83,13 @@ export function buildLamps(ctx) {
     updaters.push((dt) => {
       if (!st.ready) { st.ready = true; const free = sockets.filter(s => !s.used); if (out && free.length) st.plugInto(free.reduce((a, b) => Math.hypot(b.at.x - out[0], b.at.z - out[1]) < Math.hypot(a.at.x - out[0], a.at.z - out[1]) ? b : a)); else cord.end(null); }
       if (st.socket && tether.at !== st.socket.at) st.unplug(false, false);   // walked off with it (physics.js let go of the outlet): it drops out
-      lamp.getWorldPosition(p);
+      scene.worldToLocal(lamp.getWorldPosition(p));
       st.dirty = p.distanceToSquared(last) > 1e-6;
       if (st.dirty) { last.copy(p); if (light) light.pos.copy(p).add(litAt); cord.wake(); }
       cord.step(dt);
       if (!st.socket) {   // the loose plug lies at the cord's end, along it
         const [a, b] = cord.tip();
-        plug.position.copy(b); plug.lookAt(a); plug.rotateX(Math.PI / 2);
+        plug.position.copy(b); plug.lookAt(scene.localToWorld(a.clone())); plug.rotateX(Math.PI / 2);
       }
     });
     return st;
@@ -112,8 +117,10 @@ export function buildLamps(ctx) {
       tip: () => [pos[n - 2], pos[n - 1]],
       step(dt) {
         if (awake <= 0) return;
-        lamp.updateMatrixWorld(); anchor.set(0, 0.012, -0.075).applyMatrix4(lamp.matrixWorld);   // out of the back of the base
-        if (lamp.name === 'hotel-floor-lamp') anchor.set(0, 0.02, -0.13).applyMatrix4(lamp.matrixWorld);
+        lamp.updateWorldMatrix(true,false);
+        if (lamp.name === 'hotel-floor-lamp') anchor.set(0,0.02,-0.13);
+        else anchor.set(0,0.012,-0.075);
+        scene.worldToLocal(lamp.localToWorld(anchor));
         if (!near) { const r = tether.length + 0.3; near = colliders.filter(c => c.x1 > anchor.x - r && c.x0 < anchor.x + r && c.z1 > anchor.z - r && c.z0 < anchor.z + r && c.y1 > anchor.y - 3 && c.y0 < anchor.y + 1); }
         const s = st.socket, tail = s ? s.tail.slice(1) : [];
         if (s) endAt.set(...(s.tail[0] ?? [s.at.x, s.at.y, s.at.z])); else if (st.held) endAt.copy(st.hand);
@@ -133,7 +140,7 @@ export function buildLamps(ctx) {
         // something solid (a link against a wall): taken as ground, links touching a wall stepped up 30 cm a frame and climbed
         // it; a link beside a nightstand was lifted onto its top, and the snap became speed (it sprang up 70 cm).
         for (let i = 0; i < n; i++) { const g = P?.ground(pos[i].x, pos[i].y + 0.3, pos[i].z, 2.5, lamp); floor[i] = g !== null && g !== undefined && g < pos[i].y + 0.05 ? g : (pos[i].y > 2.5 ? 3.212 : 0.01); }
-        const tableUnder = under(); if (tableUnder) tb.setFromObject(tableUnder);
+        const tableUnder = under(); if (tableUnder) localBounds(tableUnder,tb);
         self.box = tableUnder ? tb : null;
         const steps = Math.min(4, Math.max(1, Math.round(dt * 60)));
         let moved = 0;
@@ -221,6 +228,7 @@ export function buildLamps(ctx) {
     const P = game.physics?.world;
     const hit = P?.raycast(eyeAt, look, 0.85);
     if (hit && hit.object !== cordHeld?.lamp) hand.copy(hit.point).addScaledVector(look, -0.03);
+    scene.worldToLocal(hand);
   }
   game.cordHeld = () => cordHeld;
   interact.push({ pos: hand, r: 2, when: () => !!cordHeld, label: () => freeNear(0.6) ? `Plug in the ${cordHeld.noun}` : `Drop the plug`,

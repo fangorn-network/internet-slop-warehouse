@@ -31,7 +31,7 @@ export const LITE = new Set(['ph-potted-plant-01', 'ph-potted-plant-02', 'ph-pot
 // Phones load decimated variants of the densest props (blender/mobile_lod.py: upholstery, cables, bottle lathes at ~30 %,
 // textures 512 px), published as <id>-mobile. Same names and nodes, so nothing else changes.
 export const MOBILE_LOD = new Set(['hotel-bar-stool', 'hotel-task-chair', 'hotel-market-cooler', 'hotel-desk-closed', 'hotel-snack-vending', 'hotel-sectional', 'hotel-lobby-sofa-2', 'hotel-luggage-cart-brass']);
-const file = id => economy && MOBILE_LOD.has(id) ? `${id}-mobile` : LITE.has(id) ? `${id}-lite` : id;
+const file = (id,compact=economy) => compact && MOBILE_LOD.has(id) ? `${id}-mobile` : LITE.has(id) ? `${id}-lite` : id;
 export const url = (id, ext = 'glb') => globalThis.WAREHOUSE_PARTS?.[id] ?? here(local[id] ?? (id.endsWith('-lite') ? `../../parts/lite/${id}.glb` : null) ?? (id.startsWith('hotel-') ? `./assets/${id}.glb` : null) ?? (id.startsWith('g3-') ? `../../parts/grab3d/${id}.glb` : id.startsWith('acg-') ? `../../parts/acg/${id}.jpg` : `../../parts/haven/${id}.${ext}`));
 
 const MODELS = [
@@ -68,15 +68,19 @@ const SURFACES = { parquet: PBR, carpet: PBR, 'stone-facade': PBR, lawn: ['color
 const STORE = { asphalt: 'ph-store-asphalt', tile: 'ph-store-floor', ceiling: 'acg-hotel-ceiling', corridor: 'acg-lobby-corridor', 'lobby-carpet': 'acg-lobby-carpet' }; // Maira's Dream; ambientCG (corridor: Carpet006, lobby-carpet: Carpet001)
 const SKIES = { dusk: 'ph-hotel-dusk-sky', day: 'ph-hotel-farm-sky' };   // indoor reflections are captured from the hotel itself (captureEnv)
 // Every warehouse part this game loads (package.mjs pins these).
-export const PART_IDS = [...new Set([...MODELS.map(file), ...Object.entries(SURFACES).flatMap(([k, roles]) => roles.map(r => `ph-hotel-${k}-${r}`)),
+export const PART_IDS = [...new Set([...MODELS.map(id=>file(id)), ...Object.entries(SURFACES).flatMap(([k, roles]) => roles.map(r => `ph-hotel-${k}-${r}`)),
   ...Object.values(STORE).flatMap(id => ['color', 'normal', 'roughness'].map(r => `${id}-${r}`)), ...Object.values(SKIES), 'kenney-thrift-foley', 'hotel-impact-foley', ...[...MOBILE_LOD].map(id => `${id}-mobile`)])];
 
 // opts.skies: the three HDRs (the hotel game's sky and reflections); opts.people: the Rocketbox staff and guests.
 // Hosts that bring their own sky and no staff (the heartland-hotel part) skip both: ~4 models and 3 HDRs less to hold.
 // opts.stream: load LAZY props after the first frame instead of before it (see lib.stream below).
 // opts.extra: more model part ids a remix brings (loaded and budgeted like the hotel's own).
-export async function loadLibrary(onProgress = () => {}, { skies: withSkies = true, people: withPeople = true, stream = false, extra = [] } = {}) {
-  const models_ = [...MODELS.filter(id => (withPeople || !id.startsWith('rb-')) && !(stream && LAZY.has(id))), ...extra];
+export async function loadLibrary(onProgress = () => {}, { skies: withSkies = true, people: withPeople = true, stream = false,
+  embedded = false, extra = [] } = {}) {
+  const exteriorOnly=/^g3-(?:1990s-|semi-truck|dumpster|utility-pole|street-light|fire-hydrant|traffic-cone|bollard|guard-rail)|^municipal-water-tower$/;
+  const models_ = [...MODELS.filter(id => (withPeople || !id.startsWith('rb-')) && !(stream && LAZY.has(id)) &&
+    !(embedded && (STATION_PARTS.includes(id) || exteriorOnly.test(id)))), ...extra];
+  const compact=economy||embedded;
   const gltf = new GLTFLoader(), tex = new T.TextureLoader();
   const total = models_.length + (withSkies ? Object.keys(SKIES).length : 0) + Object.values(SURFACES).flat().length + Object.keys(STORE).length * 3;
   let done = 0;
@@ -85,7 +89,7 @@ export async function loadLibrary(onProgress = () => {}, { skies: withSkies = tr
   const models = new Map(), maps = {};
   const loadMap = async (key, role, id) => {
     const t = await tex.loadAsync(url(id, 'jpg'));
-    if (economy) shrink(t, 512);
+    if (compact) shrink(t, 512);
     t.wrapS = t.wrapT = T.RepeatWrapping;
     t.colorSpace = role === 'color' ? T.SRGBColorSpace : T.NoColorSpace;
     t.anisotropy = 8;
@@ -94,7 +98,7 @@ export async function loadLibrary(onProgress = () => {}, { skies: withSkies = tr
   };
   // ponytail: 4 parallel downloads, fine for desktop; add priority loading if mobile startup drags.
   const jobs = [
-    ...models_.map(id => async () => { const m = await gltf.loadAsync(url(file(id))); budget(m.scene, id); models.set(id, m); tick(); }),
+    ...models_.map(id => async () => { const m = await gltf.loadAsync(url(file(id,compact))); budget(m.scene, id, compact); models.set(id, m); tick(); }),
     ...Object.entries(SURFACES).flatMap(([k, roles]) => roles.map(r => () => loadMap(k, r, `ph-hotel-${k}-${r}`))),
     ...Object.entries(STORE).flatMap(([k, id]) => ['color', 'normal', 'roughness'].map(r => () => loadMap(k, r, `${id}-${r}`))),
   ];
@@ -169,7 +173,7 @@ export async function loadLibrary(onProgress = () => {}, { skies: withSkies = tr
     if (!best) return;
     loading = true;
     try {
-      const m = await gltf.loadAsync(url(file(best))); budget(m.scene, best); models.set(best, m);
+      const m = await gltf.loadAsync(url(file(best,compact))); budget(m.scene,best,compact); models.set(best, m);
       const list = pending.get(best); pending.delete(best);
       const staging = new T.Group(), inners = list.map(([g, opts]) => [g, fill(new T.Group(), m, opts)]);
       for (const [, inner] of inners) staging.add(inner.parent);
@@ -184,26 +188,27 @@ export async function loadLibrary(onProgress = () => {}, { skies: withSkies = tr
   const person = (id, options) => { const p = createPerson(models.get(id), options); people.push(p); return p; };
 
   let foley = null;
-  try { foley = await (await fetch(url('kenney-thrift-foley'))).json(); } catch { /* footsteps are optional */ }
-  try { (foley ??= {}).impacts = await (await fetch(url('hotel-impact-foley'))).json(); } catch { /* impacts fall back to a synthesized knock */ }
+  if (!embedded) {
+    try { foley = await (await fetch(url('kenney-thrift-foley'))).json(); } catch { /* footsteps are optional */ }
+    try { (foley ??= {}).impacts = await (await fetch(url('hotel-impact-foley'))).json(); } catch { /* impacts fall back to a synthesized knock */ }
+  }
   return { models, maps, skies, surface, model, person, people, foley, stream: streaming };
 }
 
 // Texture budget. Every prop ships 1K PBR maps; held at full size the hotel needs ~1.4 GB of texture memory, past what a
 // phone tab survives. Textures are capped by the model's real size (a 0.6 m extinguisher does not need 1024 px), and
 // small props on phones drop their normal/roughness maps. Runs before anything renders, so no shader recompiles later.
-const PX_PER_M = economy ? 192 : 512, MIN_PX = economy ? 64 : 128, MAX_PX = economy ? 512 : 1024;
 const DETAIL = ['normalMap', 'roughnessMap', 'metalnessMap', 'aoMap'];
-export function budget(root, id = '') {
+export function budget(root, id = '', compact=economy) {
   const size = new T.Box3().setFromObject(root).getSize(new T.Vector3());
   const meters = Math.max(size.x, size.y, size.z) || 1;
   const big = id.startsWith('rb-') ? 2 : 1;   // faces read up close
-  const cap = Math.min(MAX_PX, Math.max(MIN_PX, 2 ** Math.round(Math.log2(meters * PX_PER_M * big))));
+  const cap = Math.min(compact?512:1024, Math.max(compact?64:128, 2 ** Math.round(Math.log2(meters * (compact?192:512) * big))));
   const done = new Set();
   root.traverse(n => {
     if (!n.isMesh) return;
     for (const m of [].concat(n.material)) {
-      if (economy && meters < 1.2) for (const k of DETAIL) if (m[k]) { m[k] = null; m.needsUpdate = true; }
+      if (compact && meters < 1.2) for (const k of DETAIL) if (m[k]) { m[k] = null; m.needsUpdate = true; }
       // Transmission (a clock's glass, a pole's insulators) makes three render every opaque object a second time into a
       // transmission target whenever one is in view: it doubled the lobby's draw calls. Thin glass reads the same as plain alpha.
       if (m.transmission > 0) { m.transmission = 0; m.transparent = true; m.opacity = Math.min(m.opacity, 0.2); m.depthWrite = false; m.needsUpdate = true; }

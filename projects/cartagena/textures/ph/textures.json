@@ -1,0 +1,124 @@
+{
+ "license": "CC0-1.0",
+ "sets": {
+  "plaster": {
+   "albedo": {
+    "file": "plaster-albedo.jpg",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_diff_2k.jpg"
+   },
+   "normal": {
+    "file": "plaster-normal.jpg",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_nor_gl_2k.jpg"
+   },
+   "orm": {
+    "file": "plaster-orm.jpg",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_arm_1k.jpg"
+   }
+  },
+  "plasterbrick": {
+   "albedo": {
+    "file": "plasterbrick-albedo.jpg",
+    "source": "https://polyhaven.com/a/rough_plasterbrick_05",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_plasterbrick_05/rough_plasterbrick_05_diff_2k.jpg"
+   },
+   "normal": {
+    "file": "plasterbrick-normal.jpg",
+    "source": "https://polyhaven.com/a/rough_plasterbrick_05",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_plasterbrick_05/rough_plasterbrick_05_nor_gl_2k.jpg"
+   },
+   "orm": {
+    "file": "plasterbrick-orm.jpg",
+    "source": "https://polyhaven.com/a/rough_plasterbrick_05",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_plasterbrick_05/rough_plasterbrick_05_arm_1k.jpg"
+   }
+  },
+  "paintwood": {
+   "albedo": {
+    "file": "paintwood-albedo.jpg",
+    "source": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_peeling_paint_weathered/wood_peeling_paint_weathered_diff_2k.jpg"
+   },
+   "normal": {
+    "file": "paintwood-normal.jpg",
+    "source": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_peeling_paint_weathered/wood_peeling_paint_weathered_nor_gl_2k.jpg"
+   },
+   "orm": {
+    "file": "paintwood-orm.jpg",
+    "source": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_peeling_paint_weathered/wood_peeling_paint_weathered_arm_1k.jpg"
+   }
+  },
+  "planks": {
+   "albedo": {
+    "file": "planks-albedo.jpg",
+    "source": "https://polyhaven.com/a/weathered_planks",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_planks/weathered_planks_diff_2k.jpg"
+   },
+   "normal": {
+    "file": "planks-normal.jpg",
+    "source": "https://polyhaven.com/a/weathered_planks",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_planks/weathered_planks_nor_gl_2k.jpg"
+   },
+   "orm": {
+    "file": "planks-orm.jpg",
+    "source": "https://polyhaven.com/a/weathered_planks",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_planks/weathered_planks_arm_1k.jpg"
+   }
+  },
+  "rooftile": {
+   "albedo": {
+    "file": "rooftile-albedo.jpg",
+    "source": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/clay_roof_tiles_02/clay_roof_tiles_02_diff_2k.jpg"
+   },
+   "normal": {
+    "file": "rooftile-normal.jpg",
+    "source": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/clay_roof_tiles_02/clay_roof_tiles_02_nor_gl_2k.jpg"
+   },
+   "orm": {
+    "file": "rooftile-orm.jpg",
+    "source": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles_02/clay_roof_tiles_02_arm_1k.jpg"
+   }
+  },
+  "cobble": {
+   "albedo": {
+    "file": "cobble-albedo.jpg",
+    "source": "https://polyhaven.com/a/cobblestone_floor_04",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_04/cobblestone_floor_04_diff_2k.jpg"
+   },
+   "normal": {
+    "file": "cobble-normal.jpg",
+    "source": "https://polyhaven.com/a/cobblestone_floor_04",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_04/cobblestone_floor_04_nor_gl_2k.jpg"
+   },
+   "orm": {
+    "file": "cobble-orm.jpg",
+    "source": "https://polyhaven.com/a/cobblestone_floor_04",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_04/cobblestone_floor_04_arm_1k.jpg"
+   }
+  },
+  "pavement": {
+   "albedo": {
+    "file": "pavement-albedo.jpg",
+    "source": "https://polyhaven.com/a/pavement_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pavement_02/pavement_02_diff_2k.jpg"
+   },
+   "normal": {
+    "file": "pavement-normal.jpg",
+    "source": "https://polyhaven.com/a/pavement_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pavement_02/pavement_02_nor_gl_2k.jpg"
+   },
+   "orm": {
+    "file": "pavement-orm.jpg",
+    "source": "https://polyhaven.com/a/pavement_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_02/pavement_02_arm_1k.jpg"
+   }
+  }
+ }
+}

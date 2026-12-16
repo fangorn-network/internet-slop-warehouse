@@ -8,6 +8,7 @@
 // room door, the ice machine, the beds…); the deeper you go, the more of the rest of the hotel has leaked into the halls.
 // Everything here is plain data plus one builder: generate() is pure (seed → grid), buildFloor() turns a grid into meshes,
 // colliders, surfaces, light anchors and interactions on the hotel's world.
+import { corridorTrim } from '../roadside-inn/world/corridor-trim.js';
 import * as T from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import * as F from '../roadside-inn/fixtures.js';
@@ -177,17 +178,24 @@ export function buildFloor({ scene, lib, world, game }, m, { origin, level, seed
   const isRoom = (i, d) => roomSites.some(([j, e]) => j === i && e === d);
 
   // Walls: a face per closed side of every cell, pillars at the corners so wall ends don't show a slit, a vinyl base.
-  const walls = quads(), base = quads(), up = V(0, CEIL, 0), baseUp = V(0, 0.1, 0);
+  const walls = quads(), up = V(0, CEIL, 0);
+  const trimRuns = [], trimOpenings = [];
+  function trimRun(a, b, yaw) {
+    trimRuns.push({ face: a.clone().lerp(b, .5), yaw, length: a.distanceTo(b) });
+  }
   const sides = [];   // [cell, dir] of every closed side: where doors, art and TVs can go
   for (let i = 0; i < m.w * m.h; i++) for (let d = 0; d < 4; d++) {
     if (!closed(i, d)) continue;
     sides.push([i, d]);
     const c = centre(i), face = c.clone().addScaledVector(out(d), C / 2 - WT), rt = right(d), n = out(d).negate();
     const a = face.clone().addScaledVector(rt, -C / 2), b = face.clone().addScaledVector(rt, C / 2);
+    const yaw = Math.atan2(n.x, n.z);
     if (isRoom(i, d)) {   // a doorway: the wall either side of it, and over its head
       const l = face.clone().addScaledVector(rt, -DOOR_W), rr = face.clone().addScaledVector(rt, DOOR_W);
       walls.add(a, l, up, n); walls.add(rr, b, up, n); walls.add(l.clone().setY(oy + DOOR_H), rr.clone().setY(oy + DOOR_H), V(0, CEIL - DOOR_H, 0), n);
-      base.add(a.clone().addScaledVector(n, 0.004), l.clone().addScaledVector(n, 0.004), baseUp, n); base.add(rr.clone().addScaledVector(n, 0.004), b.clone().addScaledVector(n, 0.004), baseUp, n);
+      trimRun(a, l.clone().addScaledVector(rt, -.086), yaw);
+      trimRun(rr.clone().addScaledVector(rt, .086), b, yaw);
+      trimOpenings.push({ face, yaw, width: 2 * DOOR_W, height: DOOR_H });
       const mid = c.clone().addScaledVector(out(d), C / 2), lo = C / 2 - DOOR_W;
       for (const sgn of [-1, 1]) {
         const q = mid.clone().addScaledVector(rt, sgn * (DOOR_W + lo / 2));
@@ -196,7 +204,7 @@ export function buildFloor({ scene, lib, world, game }, m, { origin, level, seed
       continue;
     }
     walls.add(a, b, up, n, (d % 2 ? c.z : c.x) - C / 2);
-    base.add(a.clone().addScaledVector(n, 0.004), b.clone().addScaledVector(n, 0.004), baseUp, n);
+    trimRun(a, b, yaw);
     // the partition, once per pair (each wall belongs to the cell on its north or west side, or to the edge)
     const j = m.at(i % m.w + DIRS[d][0], ((i / m.w) | 0) + DIRS[d][1]);
     if (j < 0 || d === 1 || d === 2) {
@@ -217,7 +225,7 @@ export function buildFloor({ scene, lib, world, game }, m, { origin, level, seed
   const paint = surface('linen', { repeat: [1 / 0.27, 1 / 0.27], color: level === 2 ? '#d9cbb4' : '#e4dccd', grade: 'saturate(35%)', normalScale: 0.8 });
   const wallGeo = mergeGeometries([walls.geometry(), ...pillars.map(g => { g.deleteAttribute('uv1'); g.setAttribute('uv1', g.attributes.uv.clone()); return g; })].map(g => g.index ? g.toNonIndexed() : g));
   group.add(Object.assign(new T.Mesh(wallGeo, paint), { receiveShadow: true, name: 'walls' }));
-  group.add(Object.assign(new T.Mesh(base.geometry(), F.mat('#3a3631', { roughness: 0.7 })), { name: 'cove base' }));
+  group.add(corridorTrim(trimRuns, trimOpenings));
   // Floor and ceiling: the corridor carpet (on the last floor, the lobby's), the acoustic tile.
   const matte = s => new T.MeshPhysicalMaterial({ map: s.map, normalMap: s.normalMap, normalScale: s.normalScale, color: s.color, roughness: 1, specularIntensity: 0 });
   const carpet = level === 2

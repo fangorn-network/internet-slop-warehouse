@@ -1,5 +1,6 @@
 import * as THREE from 'three';
-import { hazeGLSL, hazeMaterial } from '../../../parts/midwest-town/dusty-daylight.js';
+import { hazeGLSL, hazeMaterial, hazeUniforms } from '../../../parts/midwest-town/dusty-daylight.js';
+import { look } from './look.js';
 import { buildNeighborhood, sidewalkEnd, streetsStart } from './neighborhood.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { Reflector } from 'three/addons/objects/Reflector.js';
@@ -46,8 +47,12 @@ export function bridgeHeight(x, s) {
 
 const clearBand = [0, -1, 76, 105];
 
-export function mistMaterial(material, surface = '') {
-  return hazeMaterial(material, surface, { color: mist, clearBand });
+// Every hazed material and the river share these, so the look-dev panel moves the whole fog at once.
+export const haze = hazeUniforms({ color: mist, clearBand, density: look.fog.density, groundDensity: look.fog.groundDensity,
+  clear: look.fog.clear, scale: look.fog.scale, damp: look.surface.damp });
+
+export function mistMaterial(material, surface = '', roughness = '') {
+  return hazeMaterial(material, surface, { uniforms: haze, roughness });
 }
 
 function strip(scene, material, start, end, resolution, bounds, heightOffset = 0, altitude = ground) {
@@ -107,14 +112,15 @@ function approachPath(scene, material) {
   scene.add(new THREE.Mesh(geometry, material));
 }
 
-export function makeWater(scene, { width = 137, depth = 260, x = 61, z = -70, y = riverHeight } = {}) {
+export function makeWater(scene, { width = 137, depth = 260, x = 61, z = -70, y = riverHeight, reflectionInterval=0 } = {}) {
   const water = new Reflector(new THREE.PlaneGeometry(width, depth), {
-    multisample: 0, textureWidth: 768, textureHeight: 480, clipBias: 0.001,
+    multisample: 0, textureWidth: reflectionInterval?480:768, textureHeight: reflectionInterval?300:480, clipBias: 0.001,
     shader: {
       uniforms: {
-        tDiffuse: { value: null }, textureMatrix: { value: null }, color: { value: mist },
+        tDiffuse: { value: null }, textureMatrix: { value: null }, color: haze.mistColor,
         time: { value: 0 }, reflectionEnabled: { value: 1 },
-        hazeDensity: { value: new THREE.Vector2(0.009,0.034) }, clearBand: { value: new THREE.Vector4(...clearBand) },
+        hazeDensity: haze.hazeDensity, clearBand: haze.clearBand, hazeShape: haze.hazeShape,
+        hazeDatum: haze.hazeDatum, surfaceDamp: haze.surfaceDamp,
       },
       vertexShader: `
         uniform mat4 textureMatrix;
@@ -156,8 +162,18 @@ export function makeWater(scene, { width = 137, depth = 260, x = 61, z = -70, y 
   water.rotation.x = -Math.PI / 2;
   water.position.set(x, y, z);
   const reflect = water.onBeforeRender;
-  water.onBeforeRender = (...args) => {
-    if (water.material.uniforms.reflectionEnabled.value) reflect(...args);
+  let reflectedAt=-Infinity;
+  const lastEye=new THREE.Vector3(), lastLook=new THREE.Quaternion();
+  water.onBeforeRender = (renderer,scene,camera,...args) => {
+    const {time,reflectionEnabled}=water.material.uniforms;
+    if (!reflectionEnabled.value) { reflectedAt=-Infinity; return; }
+    if (time.value-reflectedAt<reflectionInterval) return;
+    if (reflectionInterval && time.value-reflectedAt<1.6 && lastEye.distanceToSquared(camera.position)<.09 &&
+        lastLook.angleTo(camera.quaternion)<.035) return;
+    reflectedAt=time.value;
+    lastEye.copy(camera.position);
+    lastLook.copy(camera.quaternion);
+    reflect(renderer,scene,camera,...args);
   };
   scene.add(water);
   return water;

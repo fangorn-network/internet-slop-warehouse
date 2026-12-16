@@ -1,0 +1,933 @@
+[
+ {
+  "id": "meadow-world",
+  "file": "hearthwild/meadow-world.js",
+  "type": "logic",
+  "kind": "rule",
+  "title": "Hearthwild world: biome WFC, winding lanes and habitats from a seed",
+  "description": "Pure data. Two WFC passes over a 720 m world. A 4×4 biome grid of 180 m regions (meadow, woodland, pinewood, heath, fen) is solved with adjacency rules (fen never borders pinewood), a meadow start beside woodland, and few, contiguous patches. Region weights blend over noise-bent borders. A 30×30 lane grid of 24 m cells (meadow, lane, bend, fork, dead end, camp, pond, standing stones) becomes continuous winding paths. Each biome shapes its own terrain (rolling meadow, ridged pinewood hills with tors, broad moor, flat fen with pools) and its own trees, rocks, ground cover (ferns, heather, reeds), forage (eleven plants) and animals. Also places a hamlet at a lane end and a wolf den in the far pinewood. Same seed, same world on every peer. Bundles the worldgen toolkit. CC0.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "wfc",
+   "wave-function-collapse",
+   "paths",
+   "terrain",
+   "worldgen",
+   "p2p"
+  ],
+  "exports": [
+   {
+    "name": "attach",
+    "signature": "attach(object, { seed, onReady }) → { world, update(), dispose() }",
+    "does": "Generate the world for a seed."
+   },
+   {
+    "name": "generate",
+    "signature": "generate(seed) → world",
+    "does": "The whole static world as plain data: map, lines, dist, heights, groundAt, pathDist, knolls, ponds, rings, trees, rocks, herbs, animals, camp, colliders."
+   },
+   {
+    "name": "biomeLayout",
+    "signature": "biomeLayout(seed) → { cells }",
+    "does": "The biome WFC."
+   }
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  },
+  "uses": [
+   "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/worldgen"
+  ]
+ },
+ {
+  "id": "meadow-land",
+  "file": "hearthwild/meadow-land.js",
+  "type": "logic",
+  "kind": "effect",
+  "title": "Meadow land: gradient sky, dirt lanes and wind-blown grass",
+  "description": "Three.js. A day-and-night gradient sky (dusk glow, stars, moon) with a sun disc that also lights the scene through PMREM, a cloud deck, a camera-following sun shadow box, haze. Terrain splat shader driven by a biome look texture (leaf litter, needles, heather over peat, fen sedge, rock on steep slopes) with packed-dirt lanes with ragged edges, dry patches and pond mud. About 190k grass blades, coloured and sized by biome, in a single instanced draw that wraps around the camera, sampling height and lane masks on the GPU, with travelling gusts and flutter. Ponds with moving normals. Takes a meadow-world world. CC0.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "grass",
+   "wind",
+   "sky",
+   "terrain",
+   "shader",
+   "instancing"
+  ],
+  "exports": [
+   {
+    "name": "attach",
+    "signature": "attach(scene, { world, renderer, grass: { radius, count } }) → { update(dt, camera), dispose() }",
+    "does": "Add sky, sun, terrain, grass and ponds."
+   },
+   {
+    "name": "makeGrass",
+    "signature": "makeGrass(heightTexture, maskTexture, { radius, count }) → Mesh",
+    "does": "The wrapping instanced grass field."
+   },
+   {
+    "name": "sunAt",
+    "signature": "sunAt(hours, out?) → Vector3",
+    "does": "Sun direction for a time of day."
+   },
+   {
+    "name": "lookField",
+    "signature": "lookField(world) → DataTexture",
+    "does": "Per-biome ground look for shaders."
+   }
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  },
+  "uses": [
+   "meadow-world"
+  ]
+ },
+ {
+  "id": "broadleaf-trees",
+  "file": "hearthwild/broadleaf-trees.js",
+  "type": "logic",
+  "kind": "effect",
+  "title": "Hearthwild trees: grown broadleaves and conifers with wind and LOD",
+  "description": "Three.js. Sycamore, maple, birch, hawthorn, Scots pine and Norway spruce (spruce grows in whorls). Branch skeletons grown from a seed (gnarl, phototropism, golden-angle forks, root flare), bark tubes with procedural sycamore-plate or furrowed-maple bark, and leaf-cluster cards whose normals point out of the crown so the tree shades as a volume. Vertex-shader sway and leaf flutter. Distance and frustum culled instancing with a light far LOD (big limbs and every third card), with separate near shadow casters. makeTreeModel gives a single tree for export. CC0.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "tree",
+   "forest",
+   "foliage",
+   "wind",
+   "instancing"
+  ],
+  "exports": [
+   {
+    "name": "attach",
+    "signature": "attach(scene, { world }) → { update(dt, camera), dispose() }",
+    "does": "Instance every tree in world.trees."
+   },
+   {
+    "name": "makeTreeModel",
+    "signature": "makeTreeModel(species, variant) → Group",
+    "does": "One maple, sycamore or shrub with bark and leaves meshes."
+   },
+   {
+    "name": "makeTrees",
+    "signature": "makeTrees(world, scene) → { update(dt, camera) }",
+    "does": "The instanced forest."
+   }
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  },
+  "uses": [
+   "meadow-world"
+  ]
+ },
+ {
+  "id": "meadow-fauna",
+  "file": "hearthwild/meadow-fauna.js",
+  "type": "logic",
+  "kind": "ai",
+  "title": "Meadow fauna: deer herds and hares that graze, freeze and flee",
+  "description": "Jointed red deer, grey wolves (stags with antlers) and brown hares built from primitives, with walk and gallop gaits, grazing necks, hops and a fall when killed. A small host-run mind: graze and wander near an anchor, freeze on noticing a threat, bolt away; alarm spreads through a herd. Noticing distance scales with how loud you are (crouched 0.45, sprinting 1.6) and with a calm effect. think() is pure state for p2p hosts; pose() renders states received from the host. recover() runs scarcity: carcasses are scavenged, herds with two or more living members raise young into empty places, hares return only while three remain. thinkWolves() runs a night pack that hunts players and deer, circles firelight without entering, bites on a cooldown and lies up at a rim den by day. CC0.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "animals",
+   "deer",
+   "hare",
+   "hunting",
+   "ai",
+   "p2p"
+  ],
+  "exports": [
+   {
+    "name": "attach",
+    "signature": "attach(scene, { world, threats }) → { animals, update(dt), dispose() }",
+    "does": "Spawn, think and pose every animal."
+   },
+   {
+    "name": "think",
+    "signature": "think(states, world, threats, dt) → states",
+    "does": "Advance the herd minds (host side)."
+   },
+   {
+    "name": "hurt",
+    "signature": "hurt(animal, damage, from) → killed",
+    "does": "Apply a blow."
+   },
+   {
+    "name": "spawn",
+    "signature": "spawn(world) → states",
+    "does": "Initial animal states from world.animals."
+   },
+   {
+    "name": "recover",
+    "signature": "recover(states, world, dt, now?) → revivedIds",
+    "does": "Scavenging and herd recovery (host side)."
+   },
+   {
+    "name": "thinkWolves",
+    "signature": "thinkWolves(states, world, { players, fires, night }, dt) → bites",
+    "does": "The night wolf pack (host side)."
+   },
+   {
+    "name": "scorch",
+    "signature": "scorch(states, x, z, yaw, reach, damage) → hitIds",
+    "does": "A cone of fire: burns and scatters every beast in it."
+   }
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  },
+  "uses": [
+   "meadow-world"
+  ]
+ },
+ {
+  "id": "meadow-camp",
+  "file": "hearthwild/meadow-camp.js",
+  "type": "logic",
+  "kind": "effect",
+  "title": "Meadow camp: campfire, bedroll, rucksack, rocks, standing stones, herbs",
+  "description": "Three.js. A stone-ringed tepee fire with noise-shader flames, smoke, embers and a flickering light; a spit, a sitting log, a slept-in bedroll and a leather rucksack. Lumpy mossy rocks, a ring of seven weathered standing stones with one fallen. Seven pickable herbs as instanced vertex-coloured models (yarrow, swiftthistle, hare's-foot clover, meadowsweet, field mushrooms, sycamore keys, blackberry bramble). Ground cover from world.decor: ferns, heather mounds and reed clumps in the wind. New herbs: marsh marigold, pine resin, bilberries. CC0.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "campfire",
+   "fire",
+   "props",
+   "herbs",
+   "foraging"
+  ],
+  "exports": [
+   {
+    "name": "attach",
+    "signature": "attach(scene, { world }) → { camp, herbs, update(dt), dispose() }",
+    "does": "Build the camp, rocks and herbs."
+   },
+   {
+    "name": "makePackModel",
+    "signature": "makePackModel() → Group",
+    "does": "The leather rucksack."
+   },
+   {
+    "name": "herbGeometry",
+    "signature": "herbGeometry(kind) → BufferGeometry",
+    "does": "A herb model with vertex colours."
+   },
+   {
+    "name": "makeDecor",
+    "signature": "makeDecor(world, scene) → Group",
+    "does": "Ferns, heather and reeds, instanced."
+   }
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  },
+  "uses": [
+   "meadow-world"
+  ]
+ },
+ {
+  "id": "hearthwild-rules",
+  "file": "hearthwild/hearthwild-rules.js",
+  "type": "logic",
+  "kind": "rule",
+  "title": "Hearthwild rules: origins, hunger, cooking and discovery alchemy",
+  "description": "Pure rules. Four origins (nomadic wanderer, knight errant, lost prince, villager fleeing the war) with their own stats, sword and pack. Inventory, health, stamina and hunger, timed effects. Cooking raw meat, and sickness if you eat it raw. Discovery alchemy: herbs have hidden properties. Eating a herb shows its first property; brewing two or three herbs in a flask yields every effect at least two share and teaches which properties took part. Effects: Haste, Leaping, Vigour, Mending, Calm, Owl-eye, Sickness. A trader market: a purse and stock that refill with game hours, and prices that sag with each unit you sell of the same thing (supply and demand). Signs (magic) that must be found: Ember, learned at the stones by night. Paid work whose demand refills daily. CC0.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "alchemy",
+   "potions",
+   "crafting",
+   "survival",
+   "rpg",
+   "cooking"
+  ],
+  "exports": [
+   {
+    "name": "attach",
+    "signature": "attach(object, { origin }) → { player, update(dt, { exertion }), dispose() }",
+    "does": "A new player body ticking hunger, stamina and effects."
+   },
+   {
+    "name": "brew",
+    "signature": "brew(player, herbs) → { ok, id, text, learned }",
+    "does": "Brew a potion by shared properties."
+   },
+   {
+    "name": "consume",
+    "signature": "consume(player, item) → text",
+    "does": "Eat or drink."
+   },
+   {
+    "name": "cook",
+    "signature": "cook(player, item) → text",
+    "does": "Cook raw meat."
+   },
+   {
+    "name": "strikeFire",
+    "signature": "strikeFire(player) → { ok, text }",
+    "does": "Spend three deadwood with flint and steel to make a fire."
+   },
+   {
+    "name": "fall",
+    "signature": "fall(player) → lostItems",
+    "does": "Waking after being brought down."
+   },
+   {
+    "name": "sellTo",
+    "signature": "sellTo(market, player, item) → { ok, price, text }",
+    "does": "Sell one item to the trader."
+   },
+   {
+    "name": "work",
+    "signature": "work(market, player) → { ok, text }",
+    "does": "Paid labour with a daily cap (split logs for silver)."
+   },
+   {
+    "name": "cast",
+    "signature": "cast(player, sign) → { ok, sign }",
+    "does": "Cast a learned sign for stamina (Ember)."
+   }
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "meadow-hamlet",
+  "file": "hearthwild/meadow-hamlet.js",
+  "type": "logic",
+  "kind": "ai",
+  "title": "Meadow hamlet: thatched cottages, a well, a stall and villagers on a daily round",
+  "description": "Three.js. A hamlet built at a meadow-world lane end: timber-framed wattle-and-daub cottages with stone plinths, steep thatched roofs, doors, shutters and chimneys; a stone well with a roofed winch; a woodpile and chopping block for paid work, a trader's stall with a striped awning, loaves, flasks and a hanging pelt. Four villagers with stride animation keep daily rounds (stall from seven till seven, well, fields, neighbours' doors, indoors at night). Positions are a pure function of the time of day (whereIs), so p2p peers agree without sending anything. CC0.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "wfc",
+   "wave-function-collapse",
+   "paths",
+   "terrain",
+   "worldgen",
+   "p2p",
+   "village",
+   "hamlet",
+   "npc",
+   "buildings",
+   "routines",
+   "medieval-architecture"
+  ],
+  "exports": [
+   {
+    "name": "attach",
+    "signature": "attach(scene, { world, hours }) → { update(dt), dispose() }",
+    "does": "Build the hamlet and run the villagers."
+   },
+   {
+    "name": "buildHamlet",
+    "signature": "buildHamlet(world, scene) → { where(hours), update(hours, dt) }",
+    "does": "Cottages, well, stall and villagers."
+   },
+   {
+    "name": "whereIs",
+    "signature": "whereIs(hamlet, i, hours) → { x, z, yaw, moving, visible, at }",
+    "does": "Where villager i is at a time of day (pure)."
+   },
+   {
+    "name": "woodpileAt",
+    "signature": "woodpileAt(hamlet) → { x, z, yaw }",
+    "does": "Where the work is."
+   }
+  ],
+  "uses": [
+   "meadow-world",
+   "meadow-camp"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "parchment-map",
+  "file": "hearthwild/parchment-map.js",
+  "type": "logic",
+  "kind": "effect",
+  "title": "Parchment map with fog of war",
+  "description": "A chart drawn once from a meadow-world world on a 2D canvas: biome inks blended by weight, hill shading from the height field, lanes, ponds, woods as dots, cottages, standing stones and tors, and a parchment vignette. Fog of war over 4 m cells lifts around the player and blurs at its edges. Labels (biome patches, the hamlet, landmarks) appear only once seen. Explored cells save as a compact base64 bitset. Player arrow, other players and fires as markers. CC0.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "wfc",
+   "wave-function-collapse",
+   "paths",
+   "terrain",
+   "worldgen",
+   "p2p",
+   "map",
+   "minimap",
+   "fog-of-war",
+   "exploration",
+   "ui",
+   "canvas"
+  ],
+  "exports": [
+   {
+    "name": "attach",
+    "signature": "attach(canvas, { world, saved, me }) → { map, update(dt), dispose() }",
+    "does": "A live map that reveals around the player."
+   },
+   {
+    "name": "makeMap",
+    "signature": "makeMap(world, saved?) → { reveal(x, z, r), draw(canvas, { me, others, fires }), save(), share() }",
+    "does": "The chart and its fog."
+   }
+  ],
+  "uses": [
+   "meadow-world"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "broadleaf-maple",
+  "file": "hearthwild/broadleaf-maple.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Broadleaf maple (summer)",
+  "description": "Original summer maple grown by broadleaf-trees (variant 0): furrowed procedural bark and alpha-cut leaf-cluster cards with crown-facing normals. Root at origin, Y up, metres, about 13 m. Alpha-test leaves at 0.42, double-sided.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "tree",
+   "maple",
+   "summer"
+  ],
+  "uses": [
+   "broadleaf-trees"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "broadleaf-sycamore",
+  "file": "hearthwild/broadleaf-sycamore.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Broadleaf sycamore (summer)",
+  "description": "Original tall sycamore grown by broadleaf-trees (variant 1): pale plate-flaking procedural bark, large palmate leaf cards. Root at origin, Y up, metres. Alpha-test leaves at 0.42, double-sided.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "tree",
+   "sycamore",
+   "summer"
+  ],
+  "uses": [
+   "broadleaf-trees"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "hawthorn-shrub",
+  "file": "hearthwild/hawthorn-shrub.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Hawthorn shrub",
+  "description": "Original multi-stem shrub from broadleaf-trees: small oval leaf cards on arching stems. Root at origin, Y up, metres, about 2 m. Alpha-test leaves at 0.42.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "shrub",
+   "bush",
+   "hedge"
+  ],
+  "uses": [
+   "broadleaf-trees"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "silver-birch",
+  "file": "hearthwild/silver-birch.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Silver birch",
+  "description": "Original slender silver birch from broadleaf-trees: white bark with black lenticel bands and patches, a narrow crown of small light leaves. Root at origin, Y up, metres. Alpha-test 0.42.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "tree",
+   "birch"
+  ],
+  "uses": [
+   "broadleaf-trees"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "norway-spruce",
+  "file": "hearthwild/norway-spruce.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Norway spruce",
+  "description": "Original conical spruce from broadleaf-trees: whorls of drooping branches up a straight trunk, shortening toward the top, dense dark needle cards. Root at origin, Y up, metres, about 15 m. Alpha-test 0.42.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "tree",
+   "spruce",
+   "conifer"
+  ],
+  "uses": [
+   "broadleaf-trees"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "scots-pine",
+  "file": "hearthwild/scots-pine.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Scots pine",
+  "description": "Original tall Scots pine grown by broadleaf-trees: a long bare trunk with grey plates turning papery orange, a high open crown of needle-spray cards with solid cores that survive mipmapping. Root at origin, Y up, metres, about 14 m. Alpha-test 0.42.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "tree",
+   "pine",
+   "conifer"
+  ],
+  "uses": [
+   "broadleaf-trees"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "red-deer-stag",
+  "file": "hearthwild/red-deer-stag.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Red deer stag (jointed)",
+  "description": "Original primitive-built stag from meadow-fauna, standing pose. Separate named nodes for body, neck, head and four two-joint legs (hip and knee groups) so you can animate it yourself. Y up, metres, faces +Z. A stand-in, not a scan.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "animal",
+   "deer",
+   "rig-ready"
+  ],
+  "uses": [
+   "meadow-fauna"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "red-deer-hind",
+  "file": "hearthwild/red-deer-hind.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Red deer hind (jointed)",
+  "description": "Original primitive-built hind (no antlers) from meadow-fauna, standing pose, with jointed leg groups. Y up, metres, faces +Z.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "animal",
+   "deer",
+   "rig-ready"
+  ],
+  "uses": [
+   "meadow-fauna"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "brown-hare",
+  "file": "hearthwild/brown-hare.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Brown hare (jointed)",
+  "description": "Original primitive-built brown hare from meadow-fauna, with long black-tipped ears, white scut and leg groups. Y up, metres, faces +Z.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "animal",
+   "hare",
+   "rig-ready"
+  ],
+  "uses": [
+   "meadow-fauna"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "grey-wolf",
+  "file": "hearthwild/grey-wolf.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Grey wolf (jointed)",
+  "description": "Original primitive-built grey wolf from meadow-fauna, with a bushy tail and jointed leg groups (hip and knee) ready to animate. Y up, metres, faces +Z. A stand-in, not a scan.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "animal",
+   "rig-ready",
+   "wolf",
+   "predator"
+  ],
+  "uses": [
+   "meadow-fauna"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "leather-rucksack",
+  "file": "hearthwild/leather-rucksack.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Leather rucksack",
+  "description": "Original medieval leather pack from meadow-camp: rounded body, flap, two buckled straps and a wool blanket roll. Procedural leather and wool textures. Origin at its base, Y up, metres, about 0.7 m.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "prop",
+   "bag",
+   "pack",
+   "medieval"
+  ],
+  "uses": [
+   "meadow-camp"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "meadow-herbs",
+  "file": "hearthwild/meadow-herbs.glb",
+  "type": "asset",
+  "mime": "model/gltf-binary",
+  "title": "Meadow herbs and deadwood (eleven forage models)",
+  "description": "Eleven original vertex-coloured forage models in a row, as named nodes: yarrow, swiftthistle, hare's-foot clover, meadowsweet, field mushrooms, sycamore keys, blackberry bramble, fallen deadwood, marsh marigold, pine resin, bilberries. Y up, metres. From meadow-camp.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "gltf",
+   "original",
+   "plants",
+   "herbs",
+   "foraging",
+   "flowers"
+  ],
+  "uses": [
+   "meadow-camp"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "hearthwild",
+  "file": "hearthwild/hearthwild.html",
+  "type": "game",
+  "title": "Hearthwild: a first morning",
+  "description": "A first-person medieval wander through a 720 m country grown from a seed, alone or peer-to-peer. A biome WFC lays out meadows, old woodland, pinewood highland, heath moor and fen; lanes wind through all of them, and the land, trees, ground cover, herbs and animals change as you cross. Wake by a low fire, take your pack, choose your origin (wanderer, knight errant, lost prince, villager fleeing the war). Forage eleven plants, stalk deer and hares (crouch with C), cook, and discover potions by experiment. The country is scarce: herbs regrow on a real clock, over-hunted herds never recover, fires burn out. Days pass in 24 minutes; after dusk a wolf pack hunts from its den in the pinewood, and only firelight keeps it off. The stone ring teaches the Ember sign at night (Q). A hamlet has villagers on daily rounds, a trader whose prices follow supply, and paid work at the woodpile. A parchment map with fog of war (M) fills in as you walk. Progress saves in the browser. Share a link and up to six people walk the same world. WASD, mouse or drag to look, E interact, F fire, Tab satchel, M map.",
+  "tags": [
+   "hearthwild",
+   "medieval",
+   "meadow",
+   "summer",
+   "procedural",
+   "seeded",
+   "cc0",
+   "first-person",
+   "rpg",
+   "open-world",
+   "hunting",
+   "alchemy",
+   "co-op",
+   "p2p",
+   "three.js",
+   "exploration"
+  ],
+  "uses": [
+   "meadow-world",
+   "meadow-land",
+   "broadleaf-trees",
+   "meadow-fauna",
+   "meadow-camp",
+   "hearthwild-rules",
+   "meadow-hamlet",
+   "parchment-map",
+   "p2p-room",
+   "trystero-027",
+   "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/worldgen"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "method": "procedural",
+   "ai": "code",
+   "tool": "Claude Code"
+  }
+ },
+ {
+  "id": "hearthwild-gdd",
+  "file": "../projects/hearthwild/SKILL.md",
+  "type": "skill",
+  "title": "Hearthwild: game design document and extension guide",
+  "description": "The full design of Hearthwild, a CC0 seeded first-person medieval simulation RPG with p2p play: pillars (the world is a function of the seed, p2p from day one, scarcity makes things matter, discovery over tutorials, real-looking renders), what exists, architecture and network channels, part contracts, recipes for adding herbs, effects, animals, buildings and trades, and the roadmap from foraging to shops, towns and war. Install it to extend or remix the game.",
+  "tags": [
+   "skill",
+   "gdd",
+   "design",
+   "hearthwild",
+   "rpg",
+   "medieval",
+   "p2p",
+   "economy",
+   "remix",
+   "cc0"
+  ],
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "uses": [
+   "hearthwild",
+   "meadow-world",
+   "meadow-land",
+   "broadleaf-trees",
+   "meadow-fauna",
+   "meadow-camp",
+   "hearthwild-rules",
+   "meadow-hamlet",
+   "parchment-map"
+  ]
+ }
+]

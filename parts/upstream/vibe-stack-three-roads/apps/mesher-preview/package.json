@@ -1,0 +1,22 @@
+{
+  "name": "@three-roads/mesher-preview",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:pages": "vite build --mode github-pages",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@three-roads/core": "workspace:*",
+    "@three-roads/mesher": "workspace:*",
+    "three": "^0.185.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.183.1",
+    "typescript": "~6",
+    "vite": "^8.1.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "repo": "https://github.com/maximilianfeix/plinkfx",
+  "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+  "prefix": "plinkfx",
+  "license": "MIT",
+  "author": "Maximilian Feix",
+  "notices": [{ "path": "LICENSE", "role": "license" }],
+  "include": ["skills/plinkfx", "src/core", "src/sounds.gen.ts", "library"],
+  "skills": [{ "root": "skills/plinkfx", "id": "plinkfx", "title": "plinkfx: sound effects as code" }],
+  "groups": [{
+    "include": ["library", "src/sounds.gen.ts"],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "notices": [{ "path": "LICENSE-SOUNDS", "role": "license" }]
+  }],
+  "tags": ["audio", "sfx", "web-audio", "procedural"]
+}

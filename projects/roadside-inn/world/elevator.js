@@ -102,7 +102,7 @@ export function buildElevator(ctx) {
     const LABEL = { 1: 'Press 1', 2: 'Press 2', open: 'Open doors', close: 'Close doors', alarm: 'Press the alarm', stop: () => state.stopped ? 'Pull out the stop switch' : 'Push the stop switch', phone: 'Press the phone button', fire: 'Fire service key switch' };
     const PRESS = {
       1: () => call(0, 'car'), 2: () => call(1, 'car'),
-      open: () => { state.pressed.open = 0.6; if (!state.moving && state.queue === null) { state.open = true; state.timer = Math.max(state.timer, 4); } },   // moving, it does nothing: doors don't open between floors
+      open: () => { state.pressed.open = 0.6; if (!state.moving && state.queue === null) { state.open = true; state.closeNow = false; state.timer = Math.max(state.timer, 4); } },   // moving, it does nothing: doors don't open between floors
       close: () => { state.pressed.close = 0.6; if (state.open && !state.moving) { state.timer = 0; state.closeNow = true; } },   // closes now, with you inside, unless someone stands in the doorway (the safety edge)
       alarm: () => { state.pressed.alarm = 1.2; game.sound.beep(false); game.say('A bell rings somewhere in the shaft. After a while, nothing happens.'); },
       stop: () => { state.stopped = !state.stopped; if (state.moving) game.sound.hum(!state.stopped); game.say(state.stopped ? (state.moving ? 'The car lurches to a stop between floors.' : 'The car won’t go anywhere now.') : 'The car hums back to life.'); },
@@ -113,6 +113,8 @@ export function buildElevator(ctx) {
       const w = b.node.getWorldPosition(new T.Vector3()), localY = w.y - car.position.y, label = LABEL[k];
       interact.push({ pos: w, r: 2.2, precise: true, when: inCar, dynamicY: () => state.y + localY, label: () => typeof label === 'function' ? label() : label, use: () => { game.sound.click(); PRESS[k](); } });
     }
+    state.callFloor = (floor,from='car') => { if (floor===0 || floor===1) call(floor,from); };
+    state.openDoors = PRESS.open;
     updaters.push((dt, t, player) => {
       const target = state.open ? 1 : 0;
       state.doors += Math.sign(target - state.doors) * Math.min(Math.abs(target - state.doors), dt * 1.2);

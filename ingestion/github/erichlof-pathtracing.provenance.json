@@ -1,0 +1,103 @@
+{
+  "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+  "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+  "fetched": "2026-12-11T19:57:07.475Z",
+  "license": "CC0-1.0",
+  "author": "Erich Loftis and contributors",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  "files": [
+    {
+      "path": "Cornell_Box.html",
+      "sha256": "584c188fff59a715d4ab8aa98ae7b607957de6704d2768c2f5f120841c7c5043",
+      "bytes": 1137
+    },
+    {
+      "path": "css/default.css",
+      "sha256": "f6f16f11ebd35b74d18f7655dd9de84495af80d49002bb73214800cdd46b9692",
+      "bytes": 1020
+    },
+    {
+      "path": "GameEngine_PathTracer.html",
+      "sha256": "bdc6c20f8ec28479ac2f38d20fdb0b2cb1626f91a7ec7f104a3b12bc8d9790ad",
+      "bytes": 1140
+    },
+    {
+      "path": "Geometry_Showcase.html",
+      "sha256": "b2e72589e2acbfcbde8054cdb1b1be674ce7fd6182e77b78f2e8dc0cd7df0c80",
+      "bytes": 1114
+    },
+    {
+      "path": "js/Cornell_Box.js",
+      "sha256": "1fa3304ee0531084078b861666e2166d28c9ac5e771dd0111b41be22c5e390a9",
+      "bytes": 3267
+    },
+    {
+      "path": "js/GameEngine_PathTracer.js",
+      "sha256": "0e23e2a2bf431536f64c8b8bd46edf96696dc3e17e0e5879019d32ea60c51c08",
+      "bytes": 2003
+    },
+    {
+      "path": "js/Geometry_Showcase.js",
+      "sha256": "7b2b8ef2b7646f3198784b3acfbaf060994a2c0cc4fe3e9ab4263f6218ede9da",
+      "bytes": 1869
+    },
+    {
+      "path": "js/Material_Roughness.js",
+      "sha256": "16e3e8b09749da766d65162e01899758920d24c594b16fddc84ceda722de5668",
+      "bytes": 4294
+    },
+    {
+      "path": "js/MobileJoystickControls.js",
+      "sha256": "c88c090853e0fe19d504f373daa394abbdc40674ce7f649542589a5e39d47a8e",
+      "bytes": 25582
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "Material_Roughness.html",
+      "sha256": "983627cfa39595f2cf7de1f9661528d0747c603356b963078e8388a8a918edbc",
+      "bytes": 1166
+    },
+    {
+      "path": "shaders/common_PathTracing_Vertex.glsl",
+      "sha256": "c3d6e9dc6419a07a2d885aec4454fb1e3a83870b073d018fe6c088e864db9107",
+      "bytes": 106
+    },
+    {
+      "path": "shaders/Cornell_Box_Fragment.glsl",
+      "sha256": "93baf37427de6fd968267c8edc0618cce0d5b02c49aed165fef88e3963cff44f",
+      "bytes": 10337
+    },
+    {
+      "path": "shaders/GameEngine_PathTracer_Fragment.glsl",
+      "sha256": "36234a69705cf3f0b2f46b5e42930b42e3e010c0b365312b51dca6d46f1cb68e",
+      "bytes": 27296
+    },
+    {
+      "path": "shaders/Geometry_Showcase_Fragment.glsl",
+      "sha256": "99ac3f5698a54b7f7743361695be022d699711e39dd936693dd7f625f59a93cb",
+      "bytes": 21162
+    },
+    {
+      "path": "shaders/Material_Roughness_Fragment.glsl",
+      "sha256": "27ac008fe5a142c67b3c8602ede7e157cc1ce502438a209cee332c49726225cc",
+      "bytes": 20035
+    },
+    {
+      "path": "shaders/ScreenCopy_Fragment.glsl",
+      "sha256": "1dea0056795c136badfdacd4ad4ecc46cb6a1808c0e45dcc20fd375640d3ef8e",
+      "bytes": 215
+    },
+    {
+      "path": "shaders/ScreenOutput_Fragment.glsl",
+      "sha256": "45a8a94ea582d410ab2982f75bbb539de3cf015e6b32b1f3c656d5edd9a10d97",
+      "bytes": 10838
+    }
+  ]
+}

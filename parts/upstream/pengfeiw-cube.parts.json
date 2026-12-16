@@ -1,0 +1,495 @@
+[
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-license",
+    "file": "upstream/pengfeiw-rubiks-cube/LICENSE",
+    "title": "pengfeiw-cube: LICENSE",
+    "description": "The licence that goes with every copy of pengfeiw/rubiks-cube files. Mirrored unchanged at c30b46d.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-index-html",
+    "file": "upstream/pengfeiw-rubiks-cube/index.html",
+    "title": "pengfeiw-cube: index.html",
+    "description": "index.html from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "index.html"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-package-json",
+    "file": "upstream/pengfeiw-rubiks-cube/package.json",
+    "title": "pengfeiw-cube: package.json",
+    "description": "package.json from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "package.json"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-readme-md",
+    "file": "upstream/pengfeiw-rubiks-cube/readme.md",
+    "title": "pengfeiw-cube: readme.md",
+    "description": "readme.md from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "readme.md"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-rollup-config-js",
+    "file": "upstream/pengfeiw-rubiks-cube/rollup.config.js",
+    "title": "pengfeiw-cube: rollup.config.js",
+    "description": "rollup.config.js from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "rollup.config.js"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-index-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/index.ts",
+    "title": "pengfeiw-cube: src/index.ts",
+    "description": "src/index.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/index.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-components-camera-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/components/camera.ts",
+    "title": "pengfeiw-cube: src/rubiks/components/camera.ts",
+    "description": "src/rubiks/components/camera.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/components/camera.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-components-renderer-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/components/renderer.ts",
+    "title": "pengfeiw-cube: src/rubiks/components/renderer.ts",
+    "description": "src/rubiks/components/renderer.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/components/renderer.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-components-scene-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/components/scene.ts",
+    "title": "pengfeiw-cube: src/rubiks/components/scene.ts",
+    "description": "src/rubiks/components/scene.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/components/scene.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-core-control-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/core/control.ts",
+    "title": "pengfeiw-cube: src/rubiks/core/control.ts",
+    "description": "src/rubiks/core/control.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/core/control.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-core-cube-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/core/cube.ts",
+    "title": "pengfeiw-cube: src/rubiks/core/cube.ts",
+    "description": "src/rubiks/core/cube.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/core/cube.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-core-cubedata-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/core/cubeData.ts",
+    "title": "pengfeiw-cube: src/rubiks/core/cubeData.ts",
+    "description": "src/rubiks/core/cubeData.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/core/cubeData.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-core-cubestate-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/core/cubeState.ts",
+    "title": "pengfeiw-cube: src/rubiks/core/cubeState.ts",
+    "description": "src/rubiks/core/cubeState.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/core/cubeState.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-core-square-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/core/square.ts",
+    "title": "pengfeiw-cube: src/rubiks/core/square.ts",
+    "description": "src/rubiks/core/square.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/core/square.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-core-statusbar-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/core/statusbar.ts",
+    "title": "pengfeiw-cube: src/rubiks/core/statusbar.ts",
+    "description": "src/rubiks/core/statusbar.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/core/statusbar.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-index-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/index.ts",
+    "title": "pengfeiw-cube: src/rubiks/index.ts",
+    "description": "src/rubiks/index.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/index.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-util-math-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/util/math.ts",
+    "title": "pengfeiw-cube: src/rubiks/util/math.ts",
+    "description": "src/rubiks/util/math.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/util/math.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-src-rubiks-util-transform-ts",
+    "file": "upstream/pengfeiw-rubiks-cube/src/rubiks/util/transform.ts",
+    "title": "pengfeiw-cube: src/rubiks/util/transform.ts",
+    "description": "src/rubiks/util/transform.ts from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "src/rubiks/util/transform.ts"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "pengfeiw-cube-tsconfig-json",
+    "file": "upstream/pengfeiw-rubiks-cube/tsconfig.json",
+    "title": "pengfeiw-cube: tsconfig.json",
+    "description": "tsconfig.json from pengfeiw/rubiks-cube at c30b46d, unchanged. MIT, © Pengfei Wang.",
+    "tags": [
+      "mirror",
+      "pengfeiw-cube",
+      "threejs",
+      "puzzle",
+      "cube-puzzle",
+      "typescript",
+      "drag-rotate"
+    ],
+    "license": "MIT",
+    "author": "Pengfei Wang",
+    "origin": {
+      "repo": "https://github.com/pengfeiw/rubiks-cube",
+      "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+      "path": "tsconfig.json"
+    },
+    "notices": [
+      "pengfeiw-cube-license"
+    ]
+  }
+]

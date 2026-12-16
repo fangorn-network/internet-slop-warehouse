@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // The Heartland Inn: a two-storey interstate hotel, its parking lot, and the highway beyond.
 // Plan (meters): building x -24..30, z -9..9; south (+z) faces the lot and I-62. Floor 1 is y=0, floor 2 is y=3.2.
+import { corridorTrim } from './world/corridor-trim.js';
 import * as T from 'three';
 import { flatParts } from './assets.js';
 import * as F from './fixtures.js';
@@ -271,6 +272,7 @@ export function buildWorld(scene, lib, game, { outside = true, people = true, st
 
   // A straight wall along X (axis 'x', at = z) or Z (axis 'z', at = x) from a0 to a1, base y0, height h.
   // holes: {a0, a1, b0, b1, pass} with b in meters above y0; pass=true leaves a walkable gap (doors).
+  const corridorFinishes = new Map();
   function wall(axis, at, a0, a1, y0, h, material, { t = 0.14, holes = [], collide = true } = {}) {
     const piece = (s0, s1, b0, b1, blocks) => {
       if (s1 - s0 < 0.001 || b1 - b0 < 0.001) return;
@@ -280,8 +282,26 @@ export function buildWorld(scene, lib, game, { outside = true, people = true, st
       scene.add(m); statics.push(m);
       if (collide && blocks) axis === 'x' ? solid(s0, s1, y0 + b0, y0 + b1, at - t / 2, at + t / 2) : solid(at - t / 2, at + t / 2, y0 + b0, y0 + b1, s0, s1);
     };
+    const sorted = [...holes].sort((p, q) => p.a0 - q.a0);
+    if (material === corridorPaint && axis === 'x' && Math.abs(at) === 1) {
+      if (!corridorFinishes.has(y0)) corridorFinishes.set(y0, { runs: [], openings: [] });
+      const { runs, openings } = corridorFinishes.get(y0);
+      const yaw = at > 0 ? Math.PI : 0;
+      const face = x => new T.Vector3(x, y0, at - Math.sign(at) * t / 2);
+      let start = a0;
+      const run = end => {
+        if (end > start) runs.push({ face: face((start + end) / 2), yaw, length: end - start });
+      };
+      for (const hole of sorted.filter(hole => hole.b0 === 0)) {
+        const casing = hole.b1 === 2.15;
+        run(Math.max(a0, hole.a0 - (casing ? .086 : 0)));
+        if (casing) openings.push({ face: face((hole.a0 + hole.a1) / 2), yaw, width: hole.a1 - hole.a0, height: hole.b1 });
+        start = hole.a1 + (casing ? .086 : 0);
+      }
+      run(a1);
+    }
     let cursor = a0;
-    for (const hole of [...holes].sort((p, q) => p.a0 - q.a0)) {
+    for (const hole of sorted) {
       piece(cursor, hole.a0, 0, h, true);
       piece(hole.a0, hole.a1, hole.b1, h, true);
       piece(hole.a0, hole.a1, 0, hole.b0, true);
@@ -547,6 +567,7 @@ export function buildWorld(scene, lib, game, { outside = true, people = true, st
   wall('x', -1, 12, 30, FLOOR2, CEIL, corridorPaint, { holes: north2.slice(4).map(x => ({ a0: x + 0.4, a1: x + 1.4, b0: 0, b1: 2.15 })) });
   wall('z', -12, -1, 1, FLOOR2, CEIL, corridorPaint);
   wall('z', 30, -1, 1, FLOOR2, CEIL, corridorPaint);
+  for (const { runs, openings } of corridorFinishes.values()) scene.add(corridorTrim(runs, openings));
   // Ice alcove (open to the corridor) beside the housekeeping closet.
   wall('z', 6, 1, 4, FLOOR2, CEIL, paint); wall('z', 9, 1, 4, FLOOR2, CEIL, paint); wall('x', 4, 6, 9, FLOOR2, CEIL, paint);
   // Our room, 212: x 12..16.5, z 1..9.

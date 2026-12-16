@@ -1,0 +1,1018 @@
+{
+  "repo": "https://github.com/opengamehq/opengame",
+  "commit": "a05190aad45a9f800a5c1bd9103094161af93cb7",
+  "fetched": "2026-11-24T05:20:57.358Z",
+  "license": "Apache-2.0",
+  "author": "Vesper Tech, Inc. (OpenGame)",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "e801338fd5ff9209452201663f027d204a89706941b2ddb5c63b9c51db4547cb"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "e801338fd5ff9209452201663f027d204a89706941b2ddb5c63b9c51db4547cb",
+      "bytes": 10245
+    },
+    {
+      "path": "skills/opengame-accessibility/CHANGELOG.md",
+      "sha256": "c75a6c7be5ed69c575c040812e6a92c822a40133ed7dcef7b6b5f1596781c223",
+      "bytes": 464
+    },
+    {
+      "path": "skills/opengame-accessibility/SKILL.md",
+      "sha256": "044a114516188c1c58cc39d5bee332fe66ee806a197bf0eac9f5c033a4bf53c7",
+      "bytes": 18698
+    },
+    {
+      "path": "skills/opengame-assets/CHANGELOG.md",
+      "sha256": "58714b490b44fe3db70867d6cc387611587c8641c405897e0f348065bb9d94b0",
+      "bytes": 773
+    },
+    {
+      "path": "skills/opengame-assets/references/pipeline.md",
+      "sha256": "24bc49a1699451f24c8814cd1e27aaf194455e846207d27aead767858b76a777",
+      "bytes": 8761
+    },
+    {
+      "path": "skills/opengame-assets/SKILL.md",
+      "sha256": "34e17909372da73dc4ed4eaed0b050f56472af5a2e42d3b5452886fcdd7729b9",
+      "bytes": 33216
+    },
+    {
+      "path": "skills/opengame-audio/CHANGELOG.md",
+      "sha256": "d0275c8ead3c92c3462e51b69eadd5b0ff3deab087cf9434e9af5ab8cf35c0e7",
+      "bytes": 802
+    },
+    {
+      "path": "skills/opengame-audio/helpers/audio-chain.js",
+      "sha256": "48d684f74671c78819cd0d5f2478c64f4a9676ca9a070b0e4fce329f93eae604",
+      "bytes": 16603
+    },
+    {
+      "path": "skills/opengame-audio/references/mix-notes.md",
+      "sha256": "70178e557e388eb99d443255e033dc1ccfb43ee6ddb38467798cfc79d263c61e",
+      "bytes": 7040
+    },
+    {
+      "path": "skills/opengame-audio/references/qa-without-ears.md",
+      "sha256": "0cf526ec97b0a3127e88aff3e5f8c16bf14d3eb7ed0ab9157d6ba136072253f4",
+      "bytes": 8825
+    },
+    {
+      "path": "skills/opengame-audio/SKILL.md",
+      "sha256": "d06ca4627d448f96c54ded1ce7dcac868e1b1382e934d634d219003901227ce6",
+      "bytes": 47937
+    },
+    {
+      "path": "skills/opengame-brush-stroke-shader-style/CHANGELOG.md",
+      "sha256": "d8e8669fcec3177ee0f4039fe358fa51efa086f09eb5d6a44e2596f464d554a8",
+      "bytes": 1306
+    },
+    {
+      "path": "skills/opengame-brush-stroke-shader-style/helpers/brush-check.mjs",
+      "sha256": "b7a0b0358883e29e76592784e9c724f34f73d515b51a4d114ccd5b357cdf9e7b",
+      "bytes": 11482
+    },
+    {
+      "path": "skills/opengame-brush-stroke-shader-style/helpers/brush-core.js",
+      "sha256": "1a28bdf6777ff8e0d4189b6af612dd5e387ba88ea031d916f4d5a18b8fcc1f79",
+      "bytes": 49480
+    },
+    {
+      "path": "skills/opengame-brush-stroke-shader-style/helpers/brush-hud.js",
+      "sha256": "c0a06908378497b656b59ca7330cb30a714ed7addee7f374060beae751e0e4ff",
+      "bytes": 9507
+    },
+    {
+      "path": "skills/opengame-brush-stroke-shader-style/helpers/brush-looks.js",
+      "sha256": "a90bf320ba278ead6b227159e127accf6e9ac7443ad8bf9a7115a15cb5f394c9",
+      "bytes": 136
+    },
+    {
+      "path": "skills/opengame-brush-stroke-shader-style/helpers/brush-three.js",
+      "sha256": "08a13ba4dcd0ae545b6306b613d5c08739aae2a1c8590cca7e688610281e0425",
+      "bytes": 27971
+    },
+    {
+      "path": "skills/opengame-brush-stroke-shader-style/references/engines.md",
+      "sha256": "4f40ada27441d060768071f694c29f9c61f9f0490959c83e4abe1081fe6d4e8a",
+      "bytes": 7522
+    },
+    {
+      "path": "skills/opengame-brush-stroke-shader-style/references/method.md",
+      "sha256": "c3d603d2e23e41030ef7db186ed1859ab6e98aad70c8c01f29685b137c8e3981",
+      "bytes": 6925
+    },
+    {
+      "path": "skills/opengame-brush-stroke-shader-style/references/values.md",
+      "sha256": "bc62c8413f8ad9885be6433a3564040607907ee7109f47a403c1ae5748f6bb19",
+      "bytes": 7942
+    },
+    {
+      "path": "skills/opengame-brush-stroke-shader-style/SKILL.md",
+      "sha256": "cbb29f60136ccfb6e5aa1ad92421a1d1aab3f747d6e5b2ee93af8b3e45759658",
+      "bytes": 24678
+    },
+    {
+      "path": "skills/opengame-capture/CHANGELOG.md",
+      "sha256": "01ac534197c12aed13ca98bbed8f38ffb86b7dec8a6073ce7fcdaf52c6570b25",
+      "bytes": 713
+    },
+    {
+      "path": "skills/opengame-capture/references/pipeline.md",
+      "sha256": "a61ee4ae67672bd921c6a85a5c91d31992cc54a9088c0cfdcd4693825b1edbcd",
+      "bytes": 6792
+    },
+    {
+      "path": "skills/opengame-capture/references/threejs.md",
+      "sha256": "0d30dd90c772a67093f6b3d97372f502ee5f4394334db2469152b3009b007c12",
+      "bytes": 8184
+    },
+    {
+      "path": "skills/opengame-capture/SKILL.md",
+      "sha256": "619be9fc76527923983a4de1f887861d15f263d899191b6de2d3bf1931d64802",
+      "bytes": 28087
+    },
+    {
+      "path": "skills/opengame-characters/CHANGELOG.md",
+      "sha256": "a31ea2bbd7bfb79aa2138660a3c0d8620a8b3805fcd66905018a018a6469646d",
+      "bytes": 1292
+    },
+    {
+      "path": "skills/opengame-characters/references/first-person-body.md",
+      "sha256": "9864196991ffaef43c65ed3982a8948a8f30aa32330df63e0d51f5218da70c51",
+      "bytes": 5934
+    },
+    {
+      "path": "skills/opengame-characters/references/integration.md",
+      "sha256": "e11d18459029e10427b7b252d79ddc493305b5726976169f838d6406b9a32898",
+      "bytes": 5906
+    },
+    {
+      "path": "skills/opengame-characters/references/player-og.md",
+      "sha256": "008146ee4704db17e5885ab671e7e6f6da984975be56b9af321e60a5f386274b",
+      "bytes": 10115
+    },
+    {
+      "path": "skills/opengame-characters/SKILL.md",
+      "sha256": "27a67d2595a6075943ded7d86a5d76948c8973c93bcbb262180e7e0e0f8be242",
+      "bytes": 36590
+    },
+    {
+      "path": "skills/opengame-depth/CHANGELOG.md",
+      "sha256": "d6486010653682f790fc82b5c9efb5b84529dff8b1828a45d6dbbea2474b5cb8",
+      "bytes": 582
+    },
+    {
+      "path": "skills/opengame-depth/SKILL.md",
+      "sha256": "c587dae4fe560655e42ea4ec3a6da62b015992133d10014518b77e648ceef1e3",
+      "bytes": 25705
+    },
+    {
+      "path": "skills/opengame-enemies/CHANGELOG.md",
+      "sha256": "c47ce334c5eba257e82161e7efd7ba2635c9d66792cd5c147e9f4a148f567828",
+      "bytes": 741
+    },
+    {
+      "path": "skills/opengame-enemies/references/pacing-and-bots.md",
+      "sha256": "158c1b63ba85d59bb31895e6adfb0cf8df0a610b2bdbf0f852c2d585840caa51",
+      "bytes": 5898
+    },
+    {
+      "path": "skills/opengame-enemies/references/threejs.md",
+      "sha256": "3aa3c777f22a04158ca11ec2cfa8c98e685adac35f64d7708e01b9ea3c1e211e",
+      "bytes": 8618
+    },
+    {
+      "path": "skills/opengame-enemies/SKILL.md",
+      "sha256": "dd6340bed8a5a99d77b71126caabbb79f7db74b7b2431350f1be2b1dc6a0f5b2",
+      "bytes": 29695
+    },
+    {
+      "path": "skills/opengame-front-end/CHANGELOG.md",
+      "sha256": "5a2345c6a6ec0bc17346bf11650f48ff869b4d0954c0d08a5a4fd345c4ef7a70",
+      "bytes": 626
+    },
+    {
+      "path": "skills/opengame-front-end/references/launch.md",
+      "sha256": "87326dc9a8e57665482c5ab9886fefe976c8214b942c8acec14d3071b84772e0",
+      "bytes": 2701
+    },
+    {
+      "path": "skills/opengame-front-end/references/menus.md",
+      "sha256": "c6ce2aea7eaba12605a96d315b2867cc717864cb9e3d0ff5bbe549499f504bb6",
+      "bytes": 4428
+    },
+    {
+      "path": "skills/opengame-front-end/SKILL.md",
+      "sha256": "fcada58ad8f4e71c04349f3f5092b9b7b6595c49506fe892b4ede9489d00844e",
+      "bytes": 38904
+    },
+    {
+      "path": "skills/opengame-game-feel/CHANGELOG.md",
+      "sha256": "7d426dc1a98a3709bd06c7285ef13793c3c85b4c0c64a70abc1fdbf27a21189f",
+      "bytes": 827
+    },
+    {
+      "path": "skills/opengame-game-feel/helpers/spring.js",
+      "sha256": "f923f88d327bf292832a0bd5fbcb15d773e56e682dd74894e87c98cc6f8ee9b2",
+      "bytes": 6426
+    },
+    {
+      "path": "skills/opengame-game-feel/references/feel-numbers.md",
+      "sha256": "f9c7eff35ebc5e44cf0231578da495aa53b5b8de1527b8f79528d3bbfe87a092",
+      "bytes": 7810
+    },
+    {
+      "path": "skills/opengame-game-feel/references/killcam.md",
+      "sha256": "ca93fc9fd64b360224c081c6189342c7ece0a339d878a3ecb5ba8242c4cea641",
+      "bytes": 4384
+    },
+    {
+      "path": "skills/opengame-game-feel/SKILL.md",
+      "sha256": "f253c030eea7056e8b2aee231e6c6015b52db687d3a094e89f238cae61f1639a",
+      "bytes": 35322
+    },
+    {
+      "path": "skills/opengame-lighting/CHANGELOG.md",
+      "sha256": "65c931b4149e2140ac75e451d104dd4b31a4ae6a08844404009eddebff2a3470",
+      "bytes": 682
+    },
+    {
+      "path": "skills/opengame-lighting/helpers/light-pool.js",
+      "sha256": "06f4e72f32865f8d8bfbc3512c25549a5806f6cde99a35432049e7961302c6a8",
+      "bytes": 10257
+    },
+    {
+      "path": "skills/opengame-lighting/SKILL.md",
+      "sha256": "04c57c4d0f484d7495df5d247ee60137be8170078fc96b9b64ce408fc75ad815",
+      "bytes": 28612
+    },
+    {
+      "path": "skills/opengame-loading/CHANGELOG.md",
+      "sha256": "5b9dd169fb51156c51e98e3dea1cc551937c852564f9697734139157e8124393",
+      "bytes": 549
+    },
+    {
+      "path": "skills/opengame-loading/helpers/loading-count.mjs",
+      "sha256": "a369663786abcea1b3ca5964fb4ece00ef02197b121239eeb5a9a7510ce6de2b",
+      "bytes": 4849
+    },
+    {
+      "path": "skills/opengame-loading/references/threejs.md",
+      "sha256": "c4d5bb54b7d0b47e07f7f800559f8210a519692ffa0a0a196cd27eaefadf20dc",
+      "bytes": 7732
+    },
+    {
+      "path": "skills/opengame-loading/SKILL.md",
+      "sha256": "4aa6aff0c066d3bc204648ac3586b49f59846ccbe603421f309d6655231f79dd",
+      "bytes": 29937
+    },
+    {
+      "path": "skills/opengame-look/CHANGELOG.md",
+      "sha256": "5bfb9c0bf497fd8a7043b4e93e41393c4bcb57b3e7ef263e83c1c199234bbaa7",
+      "bytes": 624
+    },
+    {
+      "path": "skills/opengame-look/references/matching-a-reference.md",
+      "sha256": "faab389789d33bf80f4a54afd7ee150cf2003c7e22699f5763b98d35d4a1f462",
+      "bytes": 3966
+    },
+    {
+      "path": "skills/opengame-look/references/painterly.md",
+      "sha256": "2ab942a84b99a70e4487aefdd014716921a2f65cd939da2da4834519141d8293",
+      "bytes": 3335
+    },
+    {
+      "path": "skills/opengame-look/references/post-and-lens.md",
+      "sha256": "1f4aaf5c0fc8d2081d2e8c7722985a4694dc46e07ce46886dad536066a2f3827",
+      "bytes": 3723
+    },
+    {
+      "path": "skills/opengame-look/SKILL.md",
+      "sha256": "600f17a3547db612c243347d281304b9135ff1f52b1845310d7e7b8a81cb139b",
+      "bytes": 35816
+    },
+    {
+      "path": "skills/opengame-maps/CHANGELOG.md",
+      "sha256": "bf372c2f066aedec9cac155fc6139541f655542b307b4f30767c93c2ba71a94a",
+      "bytes": 460
+    },
+    {
+      "path": "skills/opengame-maps/references/map-spec.md",
+      "sha256": "c4e75dfa234c4ca64ae07fecfa2fb5b4cf0310bb1619ab3865a205048879f74c",
+      "bytes": 3329
+    },
+    {
+      "path": "skills/opengame-maps/SKILL.md",
+      "sha256": "d51c9b955d0129798110ef5d2c3765611f527948278ad04df8513b34cb581958",
+      "bytes": 13190
+    },
+    {
+      "path": "skills/opengame-mobile/CHANGELOG.md",
+      "sha256": "84d1ec51c1162e21c05389612bdf1c0c649ce9c04fd954ad5b8aa16cce7aecc0",
+      "bytes": 507
+    },
+    {
+      "path": "skills/opengame-mobile/SKILL.md",
+      "sha256": "cc5a3f3daa3926e45a6125a8c7db2d495367f0c94df1439caecee74869d35f9a",
+      "bytes": 17018
+    },
+    {
+      "path": "skills/opengame-montage-make/CHANGELOG.md",
+      "sha256": "6773aa42719c8dfdc5627b3db39dd9eea2f86f0f03d4a0e79911fb4f3fa08b56",
+      "bytes": 386
+    },
+    {
+      "path": "skills/opengame-montage-make/references/briefs.md",
+      "sha256": "752b70b47a1af5db4837c3c73ffe7fb10540cd627363b75162ed1722aaadc81a",
+      "bytes": 25466
+    },
+    {
+      "path": "skills/opengame-montage-make/references/day-one-questions.md",
+      "sha256": "39c0dcf8088b4072560b09f62042da5f3ac5141c56e52a847efe7accd30b173b",
+      "bytes": 7465
+    },
+    {
+      "path": "skills/opengame-montage-make/references/edge-cases.md",
+      "sha256": "e4d7726d96330a42b46e177ab71edebc910eebe376f974d4b67e41e128aa99f4",
+      "bytes": 6571
+    },
+    {
+      "path": "skills/opengame-montage-make/references/filmable.md",
+      "sha256": "bd0a93ae372c96486e5a558c2d86af61e0456212c8b1e2d62243ef00f0497c0c",
+      "bytes": 24480
+    },
+    {
+      "path": "skills/opengame-montage-make/references/finishing.md",
+      "sha256": "7b35f77f888dac7bc06e4c8d1e1d48e7326903f306883f6735f0e320f64eafa4",
+      "bytes": 9779
+    },
+    {
+      "path": "skills/opengame-montage-make/references/measure.md",
+      "sha256": "d6333abdee7205e2d79404562fce825ccef1622d5fd93be8be810ac6503b6216",
+      "bytes": 20325
+    },
+    {
+      "path": "skills/opengame-montage-make/references/montage-capture.md",
+      "sha256": "603bf9b08709e7b180df014c64e77d3e0cd17982ee2ac0dc0e30c15840df2e18",
+      "bytes": 11770
+    },
+    {
+      "path": "skills/opengame-montage-make/references/montage-gates.md",
+      "sha256": "0c1a77a9a39fc89ce9d2a3cc6126621503fcdf5685014ace4e51544091821f7f",
+      "bytes": 6352
+    },
+    {
+      "path": "skills/opengame-montage-make/references/montage-genres.md",
+      "sha256": "c89d9ec8d5dd197bcbe5bc52ecaeaf18db158598c04bc048a2f3d7a950ca1d63",
+      "bytes": 20189
+    },
+    {
+      "path": "skills/opengame-montage-make/references/montage-grammar.md",
+      "sha256": "963969ebd45bf91735c74bd5170bce39569d22ebd001ea3501e6d1472781a3b5",
+      "bytes": 29296
+    },
+    {
+      "path": "skills/opengame-montage-make/references/montage-ops.md",
+      "sha256": "e662acbd6f63638bc51af65fb0cab5a4680f02a47ead8b57a288b7a7a9676e54",
+      "bytes": 12088
+    },
+    {
+      "path": "skills/opengame-montage-make/references/og-snipers-record.md",
+      "sha256": "a3585510f2ed6f7f1e066c831ea6193e0bb5b47856a11dddad3b4753594c56a2",
+      "bytes": 11303
+    },
+    {
+      "path": "skills/opengame-montage-make/references/owner-eye.md",
+      "sha256": "482fa2c9365582eeb80e9f68c0d980a1dbea6c058bc556f75f1db17ead0c7532",
+      "bytes": 21020
+    },
+    {
+      "path": "skills/opengame-montage-make/references/reference-study.md",
+      "sha256": "f183a4558e33e28f26cd2d34d94ae47d514d9a1063ae7ad202fb05984ddad684",
+      "bytes": 25284
+    },
+    {
+      "path": "skills/opengame-montage-make/references/song.md",
+      "sha256": "8ff8c99c70ada47400eee3eb14df4e04cdd285c07567d507ddd3b328126c7868",
+      "bytes": 4719
+    },
+    {
+      "path": "skills/opengame-montage-make/SKILL.md",
+      "sha256": "d68c7b4c005ed3f8ed0695a3321987c0b90e1a8abb9e7f3e3d2be24a88891282",
+      "bytes": 15710
+    },
+    {
+      "path": "skills/opengame-montage-plan/CHANGELOG.md",
+      "sha256": "bb9cdf340af8915c35b8cc25f7e49f3d9170c493af79537a4d9369cffed78fd4",
+      "bytes": 361
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/briefs.md",
+      "sha256": "752b70b47a1af5db4837c3c73ffe7fb10540cd627363b75162ed1722aaadc81a",
+      "bytes": 25466
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/day-one-questions.md",
+      "sha256": "39c0dcf8088b4072560b09f62042da5f3ac5141c56e52a847efe7accd30b173b",
+      "bytes": 7465
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/filmable.md",
+      "sha256": "bd0a93ae372c96486e5a558c2d86af61e0456212c8b1e2d62243ef00f0497c0c",
+      "bytes": 24480
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/measure.md",
+      "sha256": "d6333abdee7205e2d79404562fce825ccef1622d5fd93be8be810ac6503b6216",
+      "bytes": 20325
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/montage-capture.md",
+      "sha256": "603bf9b08709e7b180df014c64e77d3e0cd17982ee2ac0dc0e30c15840df2e18",
+      "bytes": 11770
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/montage-gates.md",
+      "sha256": "0c1a77a9a39fc89ce9d2a3cc6126621503fcdf5685014ace4e51544091821f7f",
+      "bytes": 6352
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/montage-genres.md",
+      "sha256": "c89d9ec8d5dd197bcbe5bc52ecaeaf18db158598c04bc048a2f3d7a950ca1d63",
+      "bytes": 20189
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/montage-grammar.md",
+      "sha256": "963969ebd45bf91735c74bd5170bce39569d22ebd001ea3501e6d1472781a3b5",
+      "bytes": 29296
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/montage-ops.md",
+      "sha256": "e662acbd6f63638bc51af65fb0cab5a4680f02a47ead8b57a288b7a7a9676e54",
+      "bytes": 12088
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/og-snipers-record.md",
+      "sha256": "a3585510f2ed6f7f1e066c831ea6193e0bb5b47856a11dddad3b4753594c56a2",
+      "bytes": 11303
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/owner-eye.md",
+      "sha256": "482fa2c9365582eeb80e9f68c0d980a1dbea6c058bc556f75f1db17ead0c7532",
+      "bytes": 21020
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/reference-study.md",
+      "sha256": "f183a4558e33e28f26cd2d34d94ae47d514d9a1063ae7ad202fb05984ddad684",
+      "bytes": 25284
+    },
+    {
+      "path": "skills/opengame-montage-plan/references/song.md",
+      "sha256": "8ff8c99c70ada47400eee3eb14df4e04cdd285c07567d507ddd3b328126c7868",
+      "bytes": 4719
+    },
+    {
+      "path": "skills/opengame-montage-plan/SKILL.md",
+      "sha256": "79424c18bc1e7799cd470746dcfd53020da5217ea698bc17eeb2c162f4fe2787",
+      "bytes": 15480
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/CHANGELOG.md",
+      "sha256": "6f924eca92eb1208a779d3918073b6db04006ab53f6bac02f165d2f98c5c7f7c",
+      "bytes": 376
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/briefs.md",
+      "sha256": "752b70b47a1af5db4837c3c73ffe7fb10540cd627363b75162ed1722aaadc81a",
+      "bytes": 25466
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/day-one-questions.md",
+      "sha256": "39c0dcf8088b4072560b09f62042da5f3ac5141c56e52a847efe7accd30b173b",
+      "bytes": 7465
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/filmable.md",
+      "sha256": "bd0a93ae372c96486e5a558c2d86af61e0456212c8b1e2d62243ef00f0497c0c",
+      "bytes": 24480
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/finishing.md",
+      "sha256": "7b35f77f888dac7bc06e4c8d1e1d48e7326903f306883f6735f0e320f64eafa4",
+      "bytes": 9779
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/measure.md",
+      "sha256": "d6333abdee7205e2d79404562fce825ccef1622d5fd93be8be810ac6503b6216",
+      "bytes": 20325
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/montage-capture.md",
+      "sha256": "603bf9b08709e7b180df014c64e77d3e0cd17982ee2ac0dc0e30c15840df2e18",
+      "bytes": 11770
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/montage-gates.md",
+      "sha256": "0c1a77a9a39fc89ce9d2a3cc6126621503fcdf5685014ace4e51544091821f7f",
+      "bytes": 6352
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/montage-genres.md",
+      "sha256": "c89d9ec8d5dd197bcbe5bc52ecaeaf18db158598c04bc048a2f3d7a950ca1d63",
+      "bytes": 20189
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/montage-grammar.md",
+      "sha256": "963969ebd45bf91735c74bd5170bce39569d22ebd001ea3501e6d1472781a3b5",
+      "bytes": 29296
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/montage-ops.md",
+      "sha256": "e662acbd6f63638bc51af65fb0cab5a4680f02a47ead8b57a288b7a7a9676e54",
+      "bytes": 12088
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/og-snipers-record.md",
+      "sha256": "a3585510f2ed6f7f1e066c831ea6193e0bb5b47856a11dddad3b4753594c56a2",
+      "bytes": 11303
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/owner-eye.md",
+      "sha256": "482fa2c9365582eeb80e9f68c0d980a1dbea6c058bc556f75f1db17ead0c7532",
+      "bytes": 21020
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/reference-study.md",
+      "sha256": "f183a4558e33e28f26cd2d34d94ae47d514d9a1063ae7ad202fb05984ddad684",
+      "bytes": 25284
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/references/song.md",
+      "sha256": "8ff8c99c70ada47400eee3eb14df4e04cdd285c07567d507ddd3b328126c7868",
+      "bytes": 4719
+    },
+    {
+      "path": "skills/opengame-montage-review-and-improve/SKILL.md",
+      "sha256": "528096f71b992af71f6efd7298c6c2e225f67d390f2728b93368b0c3364c2b07",
+      "bytes": 14593
+    },
+    {
+      "path": "skills/opengame-multiplayer/CHANGELOG.md",
+      "sha256": "4e1e007aa328ec5995c7de00d9350539710dbf71848cf3c73e55c15f24b20b90",
+      "bytes": 1368
+    },
+    {
+      "path": "skills/opengame-multiplayer/references/bot-lobbies.md",
+      "sha256": "dab22ed18a9a94c9e1a6cf82e7e93a3ba9c33982ae7fa30f3af6f3a254fe8673",
+      "bytes": 3302
+    },
+    {
+      "path": "skills/opengame-multiplayer/references/netcode.md",
+      "sha256": "369c5d3b3f71f431ef012614b8bce55ed5aefb5cc2c8c351d46dd9abf2b12a1a",
+      "bytes": 8347
+    },
+    {
+      "path": "skills/opengame-multiplayer/SKILL.md",
+      "sha256": "7af4f0509ab15a8225318078b29e3dd004e168d40a78f2929350429577ca6a6c",
+      "bytes": 28470
+    },
+    {
+      "path": "skills/opengame-performance/CHANGELOG.md",
+      "sha256": "2f6f111eb6b616dfd2276fb7eb99d7f9d142d154f542251f066d4eccdaf3d0dc",
+      "bytes": 961
+    },
+    {
+      "path": "skills/opengame-performance/helpers/landing-pacer.mjs",
+      "sha256": "d9cc0ac7cb268eb81c97f4c279f7d0eb341bf4b2c4ce1d95e6dff0382b93e9a7",
+      "bytes": 3480
+    },
+    {
+      "path": "skills/opengame-performance/references/measuring.md",
+      "sha256": "9ae28e9094c00024e2d264c19c7991bbcd7038f6eea36ee381eed614781606f7",
+      "bytes": 7004
+    },
+    {
+      "path": "skills/opengame-performance/references/webgpu.md",
+      "sha256": "dd3d9d83f978ddff5a44854ded59630e434d9e5ff6cab74ead8fc260d0f44448",
+      "bytes": 5063
+    },
+    {
+      "path": "skills/opengame-performance/SKILL.md",
+      "sha256": "8c22c63f7222a2fedda2ea420757f6b3773dee9804b79a6b7218a4d77079c931",
+      "bytes": 41881
+    },
+    {
+      "path": "skills/opengame-production/CHANGELOG.md",
+      "sha256": "a88cb7c16c8254415d9736fa69ca96ac44c3ea9b83f5cbded767562931bedfed",
+      "bytes": 961
+    },
+    {
+      "path": "skills/opengame-production/references/team.md",
+      "sha256": "7c55dc1825ff9ac2079e9412e3a4b6791458d89afce626739650c16c69f5cc13",
+      "bytes": 6642
+    },
+    {
+      "path": "skills/opengame-production/references/templates.md",
+      "sha256": "8e6c359663c63a612deeee4abc5c4cf5177d8e5e00ab0b229f114841f93ec711",
+      "bytes": 6888
+    },
+    {
+      "path": "skills/opengame-production/SKILL.md",
+      "sha256": "a9df9428a851f82fb11f6922fa826aeb97c53b42deafe58e91441884617185a1",
+      "bytes": 40910
+    },
+    {
+      "path": "skills/opengame-quality-bar/CHANGELOG.md",
+      "sha256": "178eeeb0095f222a7c83aa9c6a80c432600859022a7e105b6b9ba2df2a229116",
+      "bytes": 798
+    },
+    {
+      "path": "skills/opengame-quality-bar/references/cheap-tells.md",
+      "sha256": "3dffc965c367a2c329ec2e32c72e3ea59d8afad5801e081d66ac015a950e5e39",
+      "bytes": 6079
+    },
+    {
+      "path": "skills/opengame-quality-bar/references/judges.md",
+      "sha256": "70e2707292d2c45f3d72db0fbbf5edf27573db0d33889ff5f9f92d210283b093",
+      "bytes": 5964
+    },
+    {
+      "path": "skills/opengame-quality-bar/references/review-prompt.md",
+      "sha256": "a1445e247d61b563648ee23ccdf4b24be4307039e7612b15b05abb5b06e96b3a",
+      "bytes": 1978
+    },
+    {
+      "path": "skills/opengame-quality-bar/SKILL.md",
+      "sha256": "cfba3db0ad568f1bb78c3baf56e06de2cfa6b6e05278fea64a6b810d748bdece",
+      "bytes": 31470
+    },
+    {
+      "path": "skills/opengame-rhythm/CHANGELOG.md",
+      "sha256": "174ee65be180c7cd739eda8ecb76e7c1410f35291bc3677d052a3cec270c6692",
+      "bytes": 298
+    },
+    {
+      "path": "skills/opengame-rhythm/references/charting.md",
+      "sha256": "ed406d694b5d267731ffba74983efc69781aa5edee73ef3ec4e1659208bf3042",
+      "bytes": 5805
+    },
+    {
+      "path": "skills/opengame-rhythm/references/timing.md",
+      "sha256": "6abe502e7b463d778aabed0695743139af7d0c124fa48a1ec1b60883bb82e08b",
+      "bytes": 4092
+    },
+    {
+      "path": "skills/opengame-rhythm/SKILL.md",
+      "sha256": "a231b1aee46d01ac3e652dc3521efef6e0a7ed183607ea93bc94d65502f5ffe6",
+      "bytes": 20239
+    },
+    {
+      "path": "skills/opengame-scene-audit/CHANGELOG.md",
+      "sha256": "1d2ae7043cbc4ba4f23685ec46bd389831491e93b5179b7ede52eb50c12e25c5",
+      "bytes": 956
+    },
+    {
+      "path": "skills/opengame-scene-audit/helpers/scene-audit.js",
+      "sha256": "e0184e6c69c6d447455deef6ef28ac9f00bdaad323058839cfe86b2897463d2b",
+      "bytes": 36691
+    },
+    {
+      "path": "skills/opengame-scene-audit/SKILL.md",
+      "sha256": "bf437236bf32ad161941f4c527cc908e45e01ca587e9fd56281360262e023972",
+      "bytes": 21255
+    },
+    {
+      "path": "skills/opengame-stability/CHANGELOG.md",
+      "sha256": "dfb7bd73ce214324d1c067d4576377950174463b4457cfc44f38c55b2990905e",
+      "bytes": 482
+    },
+    {
+      "path": "skills/opengame-stability/SKILL.md",
+      "sha256": "dbe313f651c492f4110e7e69cf1713df444dfd6cbf2360352513c1dcd6476397",
+      "bytes": 25298
+    },
+    {
+      "path": "skills/opengame-trailer-make/CHANGELOG.md",
+      "sha256": "c38d3e701692f3e4377af681d96d32faaca081b9e9333bd42047edbefd62f49b",
+      "bytes": 346
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/archetypes.md",
+      "sha256": "5bc0d50de29534c249749200fe4e5abbabad2df9d9dc19bca8803018632f2dd6",
+      "bytes": 11223
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/briefs.md",
+      "sha256": "e062c4741eab1695a9cf3cca06a3986111b24fb9cf909261c9a78651334249ce",
+      "bytes": 22988
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/core.md",
+      "sha256": "8f53296898a6afff498eb41edaae55c7305bff719799da35b632f8cc7916ffc0",
+      "bytes": 9732
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/craft.md",
+      "sha256": "69c1a4743004845f14bb9ddf355136031724205bd2d49b8e06b4114eea5f24fa",
+      "bytes": 23530
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/edge-cases.md",
+      "sha256": "e4d7726d96330a42b46e177ab71edebc910eebe376f974d4b67e41e128aa99f4",
+      "bytes": 6571
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/filmable.md",
+      "sha256": "bd0a93ae372c96486e5a558c2d86af61e0456212c8b1e2d62243ef00f0497c0c",
+      "bytes": 24480
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/finishing.md",
+      "sha256": "7b35f77f888dac7bc06e4c8d1e1d48e7326903f306883f6735f0e320f64eafa4",
+      "bytes": 9779
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/gates.md",
+      "sha256": "d773a8b5e17243548f8ca5a9c00177fb0e738ee74c2ce3302966c01541f2b4bc",
+      "bytes": 15268
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/measure.md",
+      "sha256": "d6333abdee7205e2d79404562fce825ccef1622d5fd93be8be810ac6503b6216",
+      "bytes": 20325
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/music.md",
+      "sha256": "76df1e6bd77be573147bc76b8d196ab4cea57e0c0db891d400592bbfc8d03c40",
+      "bytes": 11682
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/og-clash-record.md",
+      "sha256": "446817c6504c70eef833310c57f70782806c4420e132dac6178679192a7c7bba",
+      "bytes": 11113
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/ops.md",
+      "sha256": "6723c147a41074a0db59f88969a1428143344b2a7e19719bb79d2cc3232590a6",
+      "bytes": 12679
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/owner-eye.md",
+      "sha256": "482fa2c9365582eeb80e9f68c0d980a1dbea6c058bc556f75f1db17ead0c7532",
+      "bytes": 21020
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/review.md",
+      "sha256": "ab96e53483c0c8b7ae7fe3dabb93d7733c78b86ca0b7d9b6e7702e7cc56e8d2d",
+      "bytes": 10922
+    },
+    {
+      "path": "skills/opengame-trailer-make/references/title.md",
+      "sha256": "5ba8fd8df6553be61cc14ff33fe7f016c5fb88b086937b06532af1d73cf828b9",
+      "bytes": 7868
+    },
+    {
+      "path": "skills/opengame-trailer-make/SKILL.md",
+      "sha256": "cb8385a2b2a5ac927222a8ec53f0ac4553d81c790da11e12d41584357ca6f442",
+      "bytes": 12917
+    },
+    {
+      "path": "skills/opengame-trailer-plan/CHANGELOG.md",
+      "sha256": "0957543700e5922168ff4963a6800698542fcc77c7b16e767092bc96494c6181",
+      "bytes": 323
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/archetypes.md",
+      "sha256": "5bc0d50de29534c249749200fe4e5abbabad2df9d9dc19bca8803018632f2dd6",
+      "bytes": 11223
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/briefs.md",
+      "sha256": "e062c4741eab1695a9cf3cca06a3986111b24fb9cf909261c9a78651334249ce",
+      "bytes": 22988
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/core.md",
+      "sha256": "8f53296898a6afff498eb41edaae55c7305bff719799da35b632f8cc7916ffc0",
+      "bytes": 9732
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/craft.md",
+      "sha256": "69c1a4743004845f14bb9ddf355136031724205bd2d49b8e06b4114eea5f24fa",
+      "bytes": 23530
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/edge-cases.md",
+      "sha256": "e4d7726d96330a42b46e177ab71edebc910eebe376f974d4b67e41e128aa99f4",
+      "bytes": 6571
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/filmable.md",
+      "sha256": "bd0a93ae372c96486e5a558c2d86af61e0456212c8b1e2d62243ef00f0497c0c",
+      "bytes": 24480
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/finishing.md",
+      "sha256": "7b35f77f888dac7bc06e4c8d1e1d48e7326903f306883f6735f0e320f64eafa4",
+      "bytes": 9779
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/gates.md",
+      "sha256": "d773a8b5e17243548f8ca5a9c00177fb0e738ee74c2ce3302966c01541f2b4bc",
+      "bytes": 15268
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/measure.md",
+      "sha256": "d6333abdee7205e2d79404562fce825ccef1622d5fd93be8be810ac6503b6216",
+      "bytes": 20325
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/music.md",
+      "sha256": "76df1e6bd77be573147bc76b8d196ab4cea57e0c0db891d400592bbfc8d03c40",
+      "bytes": 11682
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/og-clash-record.md",
+      "sha256": "446817c6504c70eef833310c57f70782806c4420e132dac6178679192a7c7bba",
+      "bytes": 11113
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/ops.md",
+      "sha256": "6723c147a41074a0db59f88969a1428143344b2a7e19719bb79d2cc3232590a6",
+      "bytes": 12679
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/owner-eye.md",
+      "sha256": "482fa2c9365582eeb80e9f68c0d980a1dbea6c058bc556f75f1db17ead0c7532",
+      "bytes": 21020
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/reference-set.md",
+      "sha256": "464be81f2b4052d8470408519871b1d69e4a5fb3faaab614dfe35c91a3698100",
+      "bytes": 7158
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/review.md",
+      "sha256": "ab96e53483c0c8b7ae7fe3dabb93d7733c78b86ca0b7d9b6e7702e7cc56e8d2d",
+      "bytes": 10922
+    },
+    {
+      "path": "skills/opengame-trailer-plan/references/title.md",
+      "sha256": "5ba8fd8df6553be61cc14ff33fe7f016c5fb88b086937b06532af1d73cf828b9",
+      "bytes": 7868
+    },
+    {
+      "path": "skills/opengame-trailer-plan/SKILL.md",
+      "sha256": "e2e201a4870050a5d365eb7c85334114eb1bee9e9a91cc0fc6b9072ac8ad26bf",
+      "bytes": 13187
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/CHANGELOG.md",
+      "sha256": "ab0c45807820775ea46162336f1bbed6b27785377fcf8aa49851c9c1fb80af62",
+      "bytes": 316
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/archetypes.md",
+      "sha256": "5bc0d50de29534c249749200fe4e5abbabad2df9d9dc19bca8803018632f2dd6",
+      "bytes": 11223
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/briefs.md",
+      "sha256": "e062c4741eab1695a9cf3cca06a3986111b24fb9cf909261c9a78651334249ce",
+      "bytes": 22988
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/core.md",
+      "sha256": "8f53296898a6afff498eb41edaae55c7305bff719799da35b632f8cc7916ffc0",
+      "bytes": 9732
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/craft.md",
+      "sha256": "69c1a4743004845f14bb9ddf355136031724205bd2d49b8e06b4114eea5f24fa",
+      "bytes": 23530
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/edge-cases.md",
+      "sha256": "e4d7726d96330a42b46e177ab71edebc910eebe376f974d4b67e41e128aa99f4",
+      "bytes": 6571
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/filmable.md",
+      "sha256": "bd0a93ae372c96486e5a558c2d86af61e0456212c8b1e2d62243ef00f0497c0c",
+      "bytes": 24480
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/finishing.md",
+      "sha256": "7b35f77f888dac7bc06e4c8d1e1d48e7326903f306883f6735f0e320f64eafa4",
+      "bytes": 9779
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/gates.md",
+      "sha256": "d773a8b5e17243548f8ca5a9c00177fb0e738ee74c2ce3302966c01541f2b4bc",
+      "bytes": 15268
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/measure.md",
+      "sha256": "d6333abdee7205e2d79404562fce825ccef1622d5fd93be8be810ac6503b6216",
+      "bytes": 20325
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/music.md",
+      "sha256": "76df1e6bd77be573147bc76b8d196ab4cea57e0c0db891d400592bbfc8d03c40",
+      "bytes": 11682
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/og-clash-record.md",
+      "sha256": "446817c6504c70eef833310c57f70782806c4420e132dac6178679192a7c7bba",
+      "bytes": 11113
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/ops.md",
+      "sha256": "6723c147a41074a0db59f88969a1428143344b2a7e19719bb79d2cc3232590a6",
+      "bytes": 12679
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/owner-eye.md",
+      "sha256": "482fa2c9365582eeb80e9f68c0d980a1dbea6c058bc556f75f1db17ead0c7532",
+      "bytes": 21020
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/review.md",
+      "sha256": "ab96e53483c0c8b7ae7fe3dabb93d7733c78b86ca0b7d9b6e7702e7cc56e8d2d",
+      "bytes": 10922
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/references/title.md",
+      "sha256": "5ba8fd8df6553be61cc14ff33fe7f016c5fb88b086937b06532af1d73cf828b9",
+      "bytes": 7868
+    },
+    {
+      "path": "skills/opengame-trailer-review-and-improve/SKILL.md",
+      "sha256": "e6ec6a69f091050e87719e64b85af9acf17aab5972d0d72115419b59fbf28074",
+      "bytes": 10018
+    },
+    {
+      "path": "skills/opengame-verification/CHANGELOG.md",
+      "sha256": "0c4b9ecfcad91508b888ab06c4fecadbae13c0b451cf16a028a70e4cd8397ec3",
+      "bytes": 893
+    },
+    {
+      "path": "skills/opengame-verification/helpers/browser-evidence.mjs",
+      "sha256": "f3de911d9c6027f66ef4642047d53954ee8123bc4a19dc4955a1b68b8aa83eee",
+      "bytes": 5105
+    },
+    {
+      "path": "skills/opengame-verification/SKILL.md",
+      "sha256": "f75d95de77133270286c80321ee00fec7de3ea0d64e102a78702a05aad454c91",
+      "bytes": 39083
+    },
+    {
+      "path": "skills/opengame-weapons/CHANGELOG.md",
+      "sha256": "0d6e9aa5eb335546e795b2102a383b8b945bb096eef353cc04e77c7974199a01",
+      "bytes": 795
+    },
+    {
+      "path": "skills/opengame-weapons/references/handling-numbers.md",
+      "sha256": "f702675591e634b446b70c879fdadc599bec44d8551faa6de78d7c4cbd6a0341",
+      "bytes": 5367
+    },
+    {
+      "path": "skills/opengame-weapons/references/reloads-and-hands.md",
+      "sha256": "6a60769abf8ef4534bdfefb8a1cd2f93022c1592a4e4a1430935f47ba69ac823",
+      "bytes": 5787
+    },
+    {
+      "path": "skills/opengame-weapons/references/sights-and-scopes.md",
+      "sha256": "2a414c4387963dd9587523175f52a632df43bbfffa88a6408aef76d33b9008ec",
+      "bytes": 5410
+    },
+    {
+      "path": "skills/opengame-weapons/references/threejs.md",
+      "sha256": "ea536b17ef914079bdae2cfd30ffa26515ef8511fa862dc6ecf99d9f2ca231bd",
+      "bytes": 10788
+    },
+    {
+      "path": "skills/opengame-weapons/SKILL.md",
+      "sha256": "c6285db27c9bc8ed8cad0169ce7a857d652813aa3eb7b961463e305d2d82e27c",
+      "bytes": 44875
+    },
+    {
+      "path": "skills/opengame-world-physics/CHANGELOG.md",
+      "sha256": "102fb473e7298fd4155a05987f5ff7e0697e0716d16a9efee56dde5427c69969",
+      "bytes": 675
+    },
+    {
+      "path": "skills/opengame-world-physics/references/measured-failures.md",
+      "sha256": "e3cbba13f31a92ae73bc33ccef413276b4c2d98039285d67e393223dc7d2b8e5",
+      "bytes": 5304
+    },
+    {
+      "path": "skills/opengame-world-physics/SKILL.md",
+      "sha256": "74dc78478135bb6cd4c66c28129aaaab2b1b48d57c8d321bbdcf29d2c4b94ef3",
+      "bytes": 24084
+    }
+  ]
+}

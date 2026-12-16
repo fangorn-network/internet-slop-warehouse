@@ -1,0 +1,2005 @@
+[
+  {
+    "id": "lt-table-lantern",
+    "type": "asset",
+    "mime": "model/gltf-binary",
+    "file": "../projects/lamplighter/assets/lt-table-lantern.glb",
+    "title": "LanternTown table lantern (hurricane iron stub)",
+    "description": "The \"hurricane_iron_stub\" variant of LanternTown's table lantern generator (assets/lighting/table_lantern.py), full detail, metres, +z front, light sockets as sock:light:* nodes. Materials are named by LanternTown library (extras.tsq_lib, tsq_tint, tsq_params; uv in metres); the lt-mat-* parts are their baked maps. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "lighting",
+      "parametric",
+      "town",
+      "night",
+      "glb",
+      "meshopt"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 (headless) running the generator unchanged via tools/tsq; meshopt-compressed by build-assets.mjs",
+      "detail": "assets/lighting/table_lantern.py variant hurricane_iron_stub, lod 0"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-assets-lighting-table-lantern-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-tk-init-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-barrel",
+    "type": "asset",
+    "mime": "model/gltf-binary",
+    "file": "../projects/lamplighter/assets/lt-barrel.glb",
+    "title": "LanternTown barrel (old keg)",
+    "description": "The \"old_keg\" variant of LanternTown's barrel generator (assets/street/barrel.py), full detail, metres, +z front, light sockets as sock:light:* nodes. Materials are named by LanternTown library (extras.tsq_lib, tsq_tint, tsq_params; uv in metres); the lt-mat-* parts are their baked maps. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "street",
+      "parametric",
+      "town",
+      "night",
+      "glb",
+      "meshopt"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 (headless) running the generator unchanged via tools/tsq; meshopt-compressed by build-assets.mjs",
+      "detail": "assets/street/barrel.py variant old_keg, lod 0"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-assets-street-barrel-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-tk-init-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-crate-stack",
+    "type": "asset",
+    "mime": "model/gltf-binary",
+    "file": "../projects/lamplighter/assets/lt-crate-stack.glb",
+    "title": "LanternTown crate stack (dock six)",
+    "description": "The \"dock_six\" variant of LanternTown's crate stack generator (assets/street/crate_stack.py), its level of detail 1, metres, +z front, light sockets as sock:light:* nodes. Materials are named by LanternTown library (extras.tsq_lib, tsq_tint, tsq_params; uv in metres); the lt-mat-* parts are their baked maps. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "street",
+      "parametric",
+      "town",
+      "night",
+      "glb",
+      "meshopt"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 (headless) running the generator unchanged via tools/tsq; meshopt-compressed by build-assets.mjs",
+      "detail": "assets/street/crate_stack.py variant dock_six, lod 1"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-assets-street-crate-stack-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-tk-init-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-cafe-chair",
+    "type": "asset",
+    "mime": "model/gltf-binary",
+    "file": "../projects/lamplighter/assets/lt-cafe-chair.glb",
+    "title": "LanternTown cafe chair (bentwood black)",
+    "description": "The \"bentwood_black\" variant of LanternTown's cafe chair generator (assets/street/cafe_chair.py), full detail, metres, +z front, light sockets as sock:light:* nodes. Materials are named by LanternTown library (extras.tsq_lib, tsq_tint, tsq_params; uv in metres); the lt-mat-* parts are their baked maps. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "street",
+      "parametric",
+      "town",
+      "night",
+      "glb",
+      "meshopt"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 (headless) running the generator unchanged via tools/tsq; meshopt-compressed by build-assets.mjs",
+      "detail": "assets/street/cafe_chair.py variant bentwood_black, lod 0"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-assets-street-cafe-chair-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-tk-init-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-luggage-stack",
+    "type": "asset",
+    "mime": "model/gltf-binary",
+    "file": "../projects/lamplighter/assets/lt-luggage-stack.glb",
+    "title": "LanternTown luggage stack (worn pair)",
+    "description": "The \"worn_pair\" variant of LanternTown's luggage stack generator (assets/street/luggage_stack.py), full detail, metres, +z front, light sockets as sock:light:* nodes. Materials are named by LanternTown library (extras.tsq_lib, tsq_tint, tsq_params; uv in metres); the lt-mat-* parts are their baked maps. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "street",
+      "parametric",
+      "town",
+      "night",
+      "glb",
+      "meshopt"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 (headless) running the generator unchanged via tools/tsq; meshopt-compressed by build-assets.mjs",
+      "detail": "assets/street/luggage_stack.py variant worn_pair, lod 0"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-assets-street-luggage-stack-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-tk-init-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-brass-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/brass-albedo.jpg",
+    "title": "LanternTown material: brass (albedo)",
+    "description": "The albedo map of LanternTown's procedural brass material (materials/brass.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.4 × 0.4 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-brass-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-brass-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/brass-normal.jpg",
+    "title": "LanternTown material: brass (normal)",
+    "description": "The normal map of LanternTown's procedural brass material (materials/brass.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.4 × 0.4 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-brass-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-brass-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/brass-orm.jpg",
+    "title": "LanternTown material: brass (orm)",
+    "description": "The orm map of LanternTown's procedural brass material (materials/brass.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.4 × 0.4 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-brass-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-burlap-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/burlap-albedo.jpg",
+    "title": "LanternTown material: burlap (albedo)",
+    "description": "The albedo map of LanternTown's procedural burlap material (materials/burlap.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.15 × 0.15 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-burlap-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-burlap-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/burlap-normal.jpg",
+    "title": "LanternTown material: burlap (normal)",
+    "description": "The normal map of LanternTown's procedural burlap material (materials/burlap.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.15 × 0.15 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-burlap-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-burlap-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/burlap-orm.jpg",
+    "title": "LanternTown material: burlap (orm)",
+    "description": "The orm map of LanternTown's procedural burlap material (materials/burlap.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.15 × 0.15 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-burlap-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-canvas-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/canvas-albedo.jpg",
+    "title": "LanternTown material: canvas (albedo)",
+    "description": "The albedo map of LanternTown's procedural canvas material (materials/canvas.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.25 × 0.25 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-canvas-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-canvas-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/canvas-normal.jpg",
+    "title": "LanternTown material: canvas (normal)",
+    "description": "The normal map of LanternTown's procedural canvas material (materials/canvas.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.25 × 0.25 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-canvas-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-canvas-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/canvas-orm.jpg",
+    "title": "LanternTown material: canvas (orm)",
+    "description": "The orm map of LanternTown's procedural canvas material (materials/canvas.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.25 × 0.25 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-canvas-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-iron-painted-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/iron_painted-albedo.jpg",
+    "title": "LanternTown material: iron painted (albedo)",
+    "description": "The albedo map of LanternTown's procedural iron_painted material (materials/iron_painted.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.6 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-iron-painted-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-iron-painted-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/iron_painted-normal.jpg",
+    "title": "LanternTown material: iron painted (normal)",
+    "description": "The normal map of LanternTown's procedural iron_painted material (materials/iron_painted.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.6 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-iron-painted-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-iron-painted-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/iron_painted-orm.jpg",
+    "title": "LanternTown material: iron painted (orm)",
+    "description": "The orm map of LanternTown's procedural iron_painted material (materials/iron_painted.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.6 × 0.6 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-iron-painted-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-iron-rusty-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/iron_rusty-albedo.jpg",
+    "title": "LanternTown material: iron rusty (albedo)",
+    "description": "The albedo map of LanternTown's procedural iron_rusty material (materials/iron_rusty.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.6 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-iron-rusty-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-iron-rusty-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/iron_rusty-normal.jpg",
+    "title": "LanternTown material: iron rusty (normal)",
+    "description": "The normal map of LanternTown's procedural iron_rusty material (materials/iron_rusty.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.6 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-iron-rusty-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-iron-rusty-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/iron_rusty-orm.jpg",
+    "title": "LanternTown material: iron rusty (orm)",
+    "description": "The orm map of LanternTown's procedural iron_rusty material (materials/iron_rusty.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.6 × 0.6 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-iron-rusty-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-leather-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/leather-albedo.jpg",
+    "title": "LanternTown material: leather (albedo)",
+    "description": "The albedo map of LanternTown's procedural leather material (materials/leather.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.4 × 0.4 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-leather-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-leather-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/leather-normal.jpg",
+    "title": "LanternTown material: leather (normal)",
+    "description": "The normal map of LanternTown's procedural leather material (materials/leather.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.4 × 0.4 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-leather-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-leather-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/leather-orm.jpg",
+    "title": "LanternTown material: leather (orm)",
+    "description": "The orm map of LanternTown's procedural leather material (materials/leather.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.4 × 0.4 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-leather-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-paper-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/paper-albedo.jpg",
+    "title": "LanternTown material: paper (albedo)",
+    "description": "The albedo map of LanternTown's procedural paper material (materials/paper.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.5 × 0.5 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-paper-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-paper-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/paper-normal.jpg",
+    "title": "LanternTown material: paper (normal)",
+    "description": "The normal map of LanternTown's procedural paper material (materials/paper.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.5 × 0.5 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-paper-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-paper-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/paper-orm.jpg",
+    "title": "LanternTown material: paper (orm)",
+    "description": "The orm map of LanternTown's procedural paper material (materials/paper.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.5 × 0.5 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-paper-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-rope-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/rope-albedo.jpg",
+    "title": "LanternTown material: rope (albedo)",
+    "description": "The albedo map of LanternTown's procedural rope material (materials/rope.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.06 × 0.03 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-rope-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-rope-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/rope-normal.jpg",
+    "title": "LanternTown material: rope (normal)",
+    "description": "The normal map of LanternTown's procedural rope material (materials/rope.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.06 × 0.03 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-rope-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-rope-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/rope-orm.jpg",
+    "title": "LanternTown material: rope (orm)",
+    "description": "The orm map of LanternTown's procedural rope material (materials/rope.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.06 × 0.03 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-rope-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wax-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wax-albedo.jpg",
+    "title": "LanternTown material: wax (albedo)",
+    "description": "The albedo map of LanternTown's procedural wax material (materials/wax.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.3 × 0.3 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wax-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wax-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wax-normal.jpg",
+    "title": "LanternTown material: wax (normal)",
+    "description": "The normal map of LanternTown's procedural wax material (materials/wax.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.3 × 0.3 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wax-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wax-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wax-orm.jpg",
+    "title": "LanternTown material: wax (orm)",
+    "description": "The orm map of LanternTown's procedural wax material (materials/wax.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.3 × 0.3 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wax-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-endgrain-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_endgrain-albedo.jpg",
+    "title": "LanternTown material: wood endgrain (albedo)",
+    "description": "The albedo map of LanternTown's procedural wood_endgrain material (materials/wood_endgrain.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.3 × 0.3 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-endgrain-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-endgrain-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_endgrain-normal.jpg",
+    "title": "LanternTown material: wood endgrain (normal)",
+    "description": "The normal map of LanternTown's procedural wood_endgrain material (materials/wood_endgrain.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.3 × 0.3 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-endgrain-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-endgrain-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_endgrain-orm.jpg",
+    "title": "LanternTown material: wood endgrain (orm)",
+    "description": "The orm map of LanternTown's procedural wood_endgrain material (materials/wood_endgrain.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.3 × 0.3 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-endgrain-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-oak-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_oak-albedo.jpg",
+    "title": "LanternTown material: wood oak (albedo)",
+    "description": "The albedo map of LanternTown's procedural wood_oak material (materials/wood_oak.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.2 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-oak-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-oak-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_oak-normal.jpg",
+    "title": "LanternTown material: wood oak (normal)",
+    "description": "The normal map of LanternTown's procedural wood_oak material (materials/wood_oak.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.2 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-oak-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-oak-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_oak-orm.jpg",
+    "title": "LanternTown material: wood oak (orm)",
+    "description": "The orm map of LanternTown's procedural wood_oak material (materials/wood_oak.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.2 × 0.6 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-oak-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-painted-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_painted-albedo.jpg",
+    "title": "LanternTown material: wood painted (albedo)",
+    "description": "The albedo map of LanternTown's procedural wood_painted material (materials/wood_painted.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.2 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-painted-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-painted-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_painted-normal.jpg",
+    "title": "LanternTown material: wood painted (normal)",
+    "description": "The normal map of LanternTown's procedural wood_painted material (materials/wood_painted.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.2 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-painted-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-painted-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_painted-orm.jpg",
+    "title": "LanternTown material: wood painted (orm)",
+    "description": "The orm map of LanternTown's procedural wood_painted material (materials/wood_painted.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.2 × 0.6 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-painted-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-planks-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_planks-albedo.jpg",
+    "title": "LanternTown material: wood planks (albedo)",
+    "description": "The albedo map of LanternTown's procedural wood_planks material (materials/wood_planks.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.6 × 1 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-planks-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-planks-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_planks-normal.jpg",
+    "title": "LanternTown material: wood planks (normal)",
+    "description": "The normal map of LanternTown's procedural wood_planks material (materials/wood_planks.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.6 × 1 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-planks-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-planks-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_planks-orm.jpg",
+    "title": "LanternTown material: wood planks (orm)",
+    "description": "The orm map of LanternTown's procedural wood_planks material (materials/wood_planks.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.6 × 1 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-planks-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-weathered-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_weathered-albedo.jpg",
+    "title": "LanternTown material: wood weathered (albedo)",
+    "description": "The albedo map of LanternTown's procedural wood_weathered material (materials/wood_weathered.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.2 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-weathered-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-weathered-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_weathered-normal.jpg",
+    "title": "LanternTown material: wood weathered (normal)",
+    "description": "The normal map of LanternTown's procedural wood_weathered material (materials/wood_weathered.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.2 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-weathered-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-wood-weathered-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/wood_weathered-orm.jpg",
+    "title": "LanternTown material: wood weathered (orm)",
+    "description": "The orm map of LanternTown's procedural wood_weathered material (materials/wood_weathered.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 1.2 × 0.6 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-wood-weathered-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-zinc-albedo",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/zinc-albedo.jpg",
+    "title": "LanternTown material: zinc (albedo)",
+    "description": "The albedo map of LanternTown's procedural zinc material (materials/zinc.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.6 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "albedo"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-zinc-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-zinc-normal",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/zinc-normal.jpg",
+    "title": "LanternTown material: zinc (normal)",
+    "description": "The normal map of LanternTown's procedural zinc material (materials/zinc.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.6 × 0.6 m. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "normal"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-zinc-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "id": "lt-mat-zinc-orm",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "file": "../projects/lamplighter/assets/mat/zinc-orm.jpg",
+    "title": "LanternTown material: zinc (orm)",
+    "description": "The orm map of LanternTown's procedural zinc material (materials/zinc.py), baked at 1024 px and saved as a 512 px JPEG. Tiles every 0.6 × 0.6 m; R occlusion, G roughness, B metalness. MIT © 2026 Johnathon Selstad (github.com/zalo); LanternTown: https://github.com/zalo/LanternTown at 35caee9, mirrored in the warehouse as the lanterntown-* parts. Built for Lamplighter.",
+    "tags": [
+      "lanterntown",
+      "zalo",
+      "material",
+      "texture",
+      "tileable",
+      "orm"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "made": {
+      "method": "procedural",
+      "ai": "code",
+      "tool": "Blender 4.0.2 baking the material generator via tools/tsq mat; resized with sharp"
+    },
+    "uses": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-materials-zinc-py",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license"
+    ]
+  },
+  {
+    "type": "asset",
+    "id": "lanterntown-out-web-nextglb-town-best-glb",
+    "file": "upstream/zalo-LanternTown/out/web/_nextglb/town_best.glb",
+    "title": "LanternTown: the baked town (finest level of detail)",
+    "description": "The whole lantern-lit town at full detail (8 M triangles): unlit, light baked in Cycles into the vertex colours (every lantern lit), WebP textures, Draco geometry, an equirectangular night sky; regions as nodes, the spawn and sky described in the scene's extras. Opens in three.js with the stock GLTFLoader. Built and published by zalo/LanternTown from commit 35caee9 (https://zalo.github.io/LanternTown/out/web/_nextglb/town_best.glb), unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "lanterntown",
+      "threejs",
+      "procedural",
+      "blender",
+      "parametric",
+      "town",
+      "environment",
+      "webgpu",
+      "built"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/LanternTown",
+      "commit": "35caee91a7f8f2bbebe07b7da8265c80dc333ca6",
+      "path": "out/web/_nextglb/town_best.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_best.glb"
+    },
+    "notices": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-third-party-notices-md"
+    ],
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "asset",
+    "id": "lanterntown-out-web-nextglb-town-near-glb",
+    "file": "upstream/zalo-LanternTown/out/web/_nextglb/town_near.glb",
+    "title": "LanternTown: the baked town (near level of detail)",
+    "description": "The whole lantern-lit town at its near level of detail (3.2 M triangles): unlit, light baked in Cycles into the vertex colours (every lantern lit), WebP textures, Draco geometry, an equirectangular night sky; regions as nodes, the spawn and sky described in the scene's extras. Opens in three.js with the stock GLTFLoader. Built and published by zalo/LanternTown from commit 35caee9 (https://zalo.github.io/LanternTown/out/web/_nextglb/town_near.glb), unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "lanterntown",
+      "threejs",
+      "procedural",
+      "blender",
+      "parametric",
+      "town",
+      "environment",
+      "webgpu",
+      "built"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/LanternTown",
+      "commit": "35caee91a7f8f2bbebe07b7da8265c80dc333ca6",
+      "path": "out/web/_nextglb/town_near.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_near.glb"
+    },
+    "notices": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-third-party-notices-md"
+    ],
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "asset",
+    "id": "lanterntown-out-web-nextglb-town-mid-glb",
+    "file": "upstream/zalo-LanternTown/out/web/_nextglb/town_mid.glb",
+    "title": "LanternTown: the baked town (middle level of detail)",
+    "description": "The whole lantern-lit town as one portable GLB: unlit, light baked in Cycles into the vertex colours (every lantern lit), WebP textures, Draco geometry, an equirectangular night sky; regions as nodes, the spawn and sky described in the scene's extras. Opens in three.js with the stock GLTFLoader. Built and published by zalo/LanternTown from commit 35caee9 (https://zalo.github.io/LanternTown/out/web/_nextglb/town_mid.glb), unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "lanterntown",
+      "threejs",
+      "procedural",
+      "blender",
+      "parametric",
+      "town",
+      "environment",
+      "webgpu",
+      "built"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/LanternTown",
+      "commit": "35caee91a7f8f2bbebe07b7da8265c80dc333ca6",
+      "path": "out/web/_nextglb/town_mid.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_mid.glb"
+    },
+    "notices": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-third-party-notices-md"
+    ],
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "asset",
+    "id": "lanterntown-out-web-nextglb-town-lo-glb",
+    "file": "upstream/zalo-LanternTown/out/web/_nextglb/town_lo.glb",
+    "title": "LanternTown: the baked town (lowest level of detail)",
+    "description": "The whole lantern-lit town at its lowest level of detail (0.5 M triangles), the level his walker collides with: unlit, light baked in Cycles into the vertex colours (every lantern lit), WebP textures, Draco geometry, an equirectangular night sky; regions as nodes, the spawn and sky described in the scene's extras. Opens in three.js with the stock GLTFLoader. Built and published by zalo/LanternTown from commit 35caee9 (https://zalo.github.io/LanternTown/out/web/_nextglb/town_lo.glb), unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "lanterntown",
+      "threejs",
+      "procedural",
+      "blender",
+      "parametric",
+      "town",
+      "environment",
+      "webgpu",
+      "built"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/LanternTown",
+      "commit": "35caee91a7f8f2bbebe07b7da8265c80dc333ca6",
+      "path": "out/web/_nextglb/town_lo.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_lo.glb"
+    },
+    "notices": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-third-party-notices-md"
+    ],
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "source",
+    "id": "lanterntown-web-glbtown-bvhwalk-js",
+    "file": "upstream/zalo-LanternTown/web/glbtown/bvhwalk.js",
+    "title": "lanterntown: web/glbtown/bvhwalk.js",
+    "description": "web/glbtown/bvhwalk.js from zalo/LanternTown at 35caee9, unchanged. MIT, © Johnathon Selstad; after a three-mesh-bvh example (MIT).",
+    "tags": [
+      "mirror",
+      "lanterntown",
+      "threejs",
+      "procedural",
+      "blender",
+      "parametric",
+      "town",
+      "environment",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; after a three-mesh-bvh example (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/LanternTown",
+      "commit": "35caee91a7f8f2bbebe07b7da8265c80dc333ca6",
+      "path": "web/glbtown/bvhwalk.js"
+    },
+    "notices": [
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-third-party-notices-md"
+    ]
+  },
+  {
+    "id": "lamplighter-market-night",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "file": "../projects/lamplighter/assets/market-night.mp3",
+    "title": "Christmas market, Birmingham (3 min loop)",
+    "description": "A crowd at a Christmas market: voices, footsteps, a fairground organ far off. A seamless 180 s loop (3 s crossfade at the seam) cut from 55-250 s of \"Christmas Market Birmingham\" by JonLakeMusic, recorded 2015 (https://freesound.org/s/267400/, CC0 1.0), loudness-normalised to -20 LUFS, 80 kbps stereo MP3. Taken from the Pixabay re-host of the same recording. Lamplighter fades it as the lamps die.",
+    "tags": [
+      "ambience",
+      "crowd",
+      "market",
+      "christmas",
+      "town",
+      "night",
+      "loop",
+      "mp3"
+    ],
+    "license": "CC0-1.0",
+    "author": "JonLakeMusic (freesound)",
+    "made": {
+      "method": "mixed",
+      "ai": "none",
+      "tool": "ffmpeg: trim, crossfade loop, loudnorm"
+    }
+  },
+  {
+    "file": "worldgen.js",
+    "type": "logic",
+    "id": "worldgen",
+    "kind": "rule",
+    "title": "Worldgen: seeded 2D/3D WFC, noise, playtest bot and seed sweep",
+    "description": "Pure-data procedural generation toolkit. mulberry32 rng and a stateless coordinate hash (a world as a function of seed, x, y), smooth value noise and fbm, and wave function collapse in 2D or stacked 3D layers: clockwise [n,e,s,w(,up,down)] sockets, automatic distinct rotations ('%' in vertical sockets becomes the rotation, so stair halves stack facing the same way), sealed borders, pinned cells, weighted minimum-entropy choice, propagation and deterministic restarts; throws on contradictory rules. fromExample() learns directional tile rules and border rules from a hand-drawn character map. flood() checks reachability through passable sockets in 2D/3D. playRows() is a playtest bot for character maps (# wall, S start, G goal, a-z keys, A-Z doors); sweep() runs any generator over many seeds and returns failing seeds plus min/median/max of every metric. No renderer or browser. Original code dedicated to CC0.",
+    "tags": [
+      "procedural",
+      "procgen",
+      "wfc",
+      "wave-function-collapse",
+      "noise",
+      "fbm",
+      "seeded",
+      "deterministic",
+      "playtest",
+      "roguelike",
+      "level-generation",
+      "tilemap",
+      "kit",
+      "cc0",
+      "3d",
+      "wfc-3d",
+      "example-based",
+      "reachability"
+    ],
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "method": "hand",
+      "ai": "code",
+      "tool": "Claude Code"
+    },
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, opts) → { world, update(dt), dispose() }",
+        "does": "Collapse once with the collapse options and pass the grid to onReady."
+      },
+      {
+        "name": "rng",
+        "signature": "rng(seed) → random()",
+        "does": "Deterministic PRNG in [0,1)."
+      },
+      {
+        "name": "hash",
+        "signature": "hash(...ints) → uint32",
+        "does": "Stateless integer hash for per-cell or per-chunk seeds."
+      },
+      {
+        "name": "noise2",
+        "signature": "noise2(x, y, seed) → [0,1]",
+        "does": "Smooth value noise."
+      },
+      {
+        "name": "fbm",
+        "signature": "fbm(x, y, { seed, octaves, lacunarity, gain }) → [0,1]",
+        "does": "Fractal value noise for terrain, moisture, density."
+      },
+      {
+        "name": "withRotations",
+        "signature": "withRotations(tiles) → tiles",
+        "does": "Add the distinct quarter turns of tiles marked rotate: true, as id@1..3 with base and rotation."
+      },
+      {
+        "name": "playRows",
+        "signature": "playRows(rows, { wall }) → { ok, steps, keys, coverage, reason }",
+        "does": "Greedy playtest bot for character maps: collect reachable keys, open doors, reach G."
+      },
+      {
+        "name": "sweep",
+        "signature": "sweep({ generate, check, seeds, from }) → { seeds, passed, failures, stats }",
+        "does": "Run generate(seed) → check(world) over many seeds; collect failures and metric ranges."
+      },
+      {
+        "name": "collapse",
+        "signature": "collapse({ width, height, depth, seed, tiles, fixed, edge, maxRestarts }) → { width, height, depth, seed, attempt, cells }",
+        "does": "Socketed, directional or neighbour-list WFC in 2D or 3D; cells are tile ids, index (z*height+y)*width+x."
+      },
+      {
+        "name": "fromExample",
+        "signature": "fromExample(rows) → { tiles, edge }",
+        "does": "Learn tiles, weights, per-direction neighbours and border rules from a character-map example; spread into collapse."
+      },
+      {
+        "name": "flood",
+        "signature": "flood(world, tiles, { from, passable, solid }) → { reached, dist, coverage }",
+        "does": "Reachability and walking distance through passable sockets, 2D or 3D."
+      }
+    ],
+    "options": [
+      {
+        "name": "width",
+        "type": "integer",
+        "default": 16,
+        "does": "Grid width in cells (width × height ≤ 16384)."
+      },
+      {
+        "name": "height",
+        "type": "integer",
+        "default": 16,
+        "does": "Grid height in cells."
+      },
+      {
+        "name": "seed",
+        "type": "uint32",
+        "default": 1,
+        "does": "World identity; send once to peers."
+      },
+      {
+        "name": "maxRestarts",
+        "type": "integer",
+        "default": 24,
+        "does": "Deterministic restarts before throwing."
+      },
+      {
+        "name": "depth",
+        "type": "integer",
+        "default": 1,
+        "does": "Layers (storeys); >1 needs six sockets per tile."
+      },
+      {
+        "name": "tiles",
+        "type": "Tile[]",
+        "default": "required",
+        "does": "{ id, weight, sockets: [n,e,s,w(,up,down)], rotate } or { id, weight, allow: [[n],[e],[s],[w]] } or { id, weight, neighbors }."
+      },
+      {
+        "name": "fixed",
+        "type": "{x,y,z,id}[]",
+        "default": "[]",
+        "does": "Cells pinned to a tile."
+      },
+      {
+        "name": "edge",
+        "type": "string | socket[6] | (tile, d) => boolean",
+        "default": "none",
+        "does": "Seal the outside: one side socket, a socket per direction, or a rule (fromExample gives one)."
+      }
+    ],
+    "hooks": [
+      {
+        "name": "onReady",
+        "default": "none",
+        "does": "Receive the collapsed grid from attach."
+      }
+    ]
+  },
+  {
+    "file": "hotel-wfc.js",
+    "type": "logic",
+    "id": "hotel-wfc",
+    "kind": "rule",
+    "title": "Hotel WFC: multi-storey corridors, rooms and stairwells",
+    "description": "A hotel from 3D wave function collapse. Base tiles with [n,e,s,w,up,down] sockets (c corridor, r room, w wall, d door, s% stair): halls, corners, tees, dead ends, corridor doors, rectangular rooms of any size with doors, and one-cell stairwells whose halves only stack facing the same way. A lobby crossroads and the stair beside it are pinned; every plan is flood-checked from the lobby and re-rolled on sub-seeds until it reaches an upper floor, a room and a minimum share of the building. Returns the world, reachable cells, walking distances and the farthest room as a goal. Takes worldgen's functions as options. Pure data; draw it with socket-mesher. Original code dedicated to CC0.",
+    "tags": [
+      "procedural",
+      "procgen",
+      "wfc",
+      "wfc-3d",
+      "hotel",
+      "interior",
+      "building",
+      "liminal",
+      "horror",
+      "multi-storey",
+      "stairs",
+      "seeded",
+      "kit",
+      "cc0"
+    ],
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "method": "hand",
+      "ai": "code",
+      "tool": "Claude Code"
+    },
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, opts) → { hotel, update(dt), dispose() }",
+        "does": "Generate once and hand the hotel to onReady."
+      },
+      {
+        "name": "generate",
+        "signature": "generate({ seed, width, height, floors, minCoverage, collapse, withRotations, flood, hash }) → { world, tiles, start, goal, reached, dist, coverage, rooms, attempts }",
+        "does": "Collapse and flood-check a hotel."
+      },
+      {
+        "name": "TILES",
+        "signature": "Tile[]",
+        "does": "Editable base tile set; weights shape the plan."
+      },
+      {
+        "name": "kind",
+        "signature": "kind(tile) → void | corridor | room | stair-low | stair-high",
+        "does": "What a tile is, for drawing and dressing."
+      },
+      {
+        "name": "passable",
+        "signature": "passable(socket) → boolean",
+        "does": "Walkable faces: corridor, room, door, stair."
+      }
+    ],
+    "options": [
+      {
+        "name": "seed",
+        "type": "uint32",
+        "default": 1,
+        "does": "Hotel identity."
+      },
+      {
+        "name": "width",
+        "type": "integer",
+        "default": 14,
+        "does": "Cells east-west."
+      },
+      {
+        "name": "height",
+        "type": "integer",
+        "default": 14,
+        "does": "Cells north-south."
+      },
+      {
+        "name": "floors",
+        "type": "integer",
+        "default": 2,
+        "does": "Storeys, 1–6."
+      },
+      {
+        "name": "minCoverage",
+        "type": "number",
+        "default": 0.6,
+        "does": "Share of non-void cells the lobby must reach."
+      }
+    ],
+    "hooks": [
+      {
+        "name": "onReady",
+        "default": "none",
+        "does": "Receive the hotel from attach."
+      }
+    ]
+  },
+  {
+    "file": "socket-mesher.js",
+    "type": "logic",
+    "id": "socket-mesher",
+    "kind": "effect",
+    "title": "Socket mesher: draw WFC grids from their sockets",
+    "description": "Turn any 2D or 3D wave function collapse grid into three.js without a model per tile. Say which pieces stand on a face with a given socket (a wall on 'w', a door frame on 'd') and which go inside a cell (floor, ceiling, stairs, furniture); pieces are modelled once for the north face or rotation 0 and turned into place. placements() is pure data with a per-cell seeded random for dressing; build() makes one InstancedMesh per piece and material; a piece may be a whole GLB scene (its meshes baked and merged per material), so draw calls equal piece kinds, not cells. footprints() turns placements into collision boxes from each model's own bounds. Pass flood().reached as only to skip sealed-off cells. Original code dedicated to CC0.",
+    "tags": [
+      "cc0",
+      "dressing",
+      "glb",
+      "gltf",
+      "instancing",
+      "kit",
+      "kitbash",
+      "level-builder",
+      "modular",
+      "performance",
+      "procedural",
+      "three.js",
+      "wfc"
+    ],
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "method": "hand",
+      "ai": "code",
+      "tool": "Claude Code"
+    },
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(parent, { world, tiles, pieces, cell, storey, only, face, inside }) → { group, update(dt), dispose() }",
+        "does": "Build the grid into parent."
+      },
+      {
+        "name": "placements",
+        "signature": "placements(world, tiles, { cell, storey, only, face, inside, seed }) → Map(piece → [{ x, y, z, rot }])",
+        "does": "Where every piece goes, from socket rules."
+      },
+      {
+        "name": "build",
+        "signature": "build(placements, pieces, { chunk }) → Group",
+        "does": "One InstancedMesh per piece and material (per chunk, if given, so blocks frustum-cull); pieces are { geometry, material } or Object3D (a loaded GLB)."
+      },
+      {
+        "name": "footprints",
+        "signature": "footprints(placements, { piece: [x0, x1, z0, z1] }) → [{ piece, x0, x1, z0, z1, y }]",
+        "does": "Turned collision boxes for placed pieces."
+      }
+    ],
+    "options": [
+      {
+        "name": "cell",
+        "type": "number",
+        "default": 3,
+        "does": "Cell width in metres."
+      },
+      {
+        "name": "storey",
+        "type": "number",
+        "default": 3,
+        "does": "Layer height in metres."
+      },
+      {
+        "name": "only",
+        "type": "Set<number>",
+        "default": "all cells",
+        "does": "Cells to draw."
+      },
+      {
+        "name": "pieces",
+        "type": "{ name: { geometry, material } }",
+        "default": "required",
+        "does": "The kit."
+      },
+      {
+        "name": "chunk",
+        "type": "number | { piece: number }",
+        "default": 0,
+        "does": "build: block size in metres for culling, for every piece or per piece; 0 = one mesh per piece."
+      }
+    ],
+    "hooks": [
+      {
+        "name": "face",
+        "default": "() => []",
+        "does": "(ctx) → pieces on one side face, modelled for north."
+      },
+      {
+        "name": "inside",
+        "default": "() => []",
+        "does": "(ctx) → pieces inside a cell, modelled for rotation 0."
+      }
+    ]
+  },
+  {
+    "id": "lamplighter",
+    "type": "game",
+    "file": "../artifacts/lamplighter/lamplighter.html",
+    "title": "Lamplighter · get out before the last lamp dies",
+    "description": "An extraction raid through zalo's LanternTown at night, played in his own baked town: the square, the Market Gate, the canal and the Hôtel de Ville, lit as he baked them in Cycles. The lamps go out one by one after midnight and the things that live in the dark come up out of the cellars. Lamplight is safe ground; a flask of oil relights a lamp; your own lantern keeps them off you but shows you to the whole square. When a lamp runs dry its corner of the bake goes dark, and the night closes in away from living light. Pick through what's been left by the doorsteps (running is loud), and go into the Hôtel de Ville, a different building inside every raid (wave function collapse), for the best of it: the register on the front desk in its deepest room. Get out through the Market Gate or by rowboat down the canal, or lose what you carry. Your stash keeps between raids. First person, desktop and touch.",
+    "tags": [
+      "extraction",
+      "raid",
+      "night",
+      "lanterns",
+      "town",
+      "hotel",
+      "procedural",
+      "wfc",
+      "stealth",
+      "first-person",
+      "remix",
+      "lanterntown",
+      "mobile"
+    ],
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0 AND MIT",
+    "made": {
+      "method": "hand",
+      "ai": "code",
+      "tool": "Claude Code"
+    },
+    "parent": {
+      "publisher": "0x7b16387C5A8c514880E48bcacd52782FCF9Da936",
+      "id": "lanterntown-readme-md"
+    },
+    "uses": [
+      "worldgen",
+      "hotel-wfc",
+      "socket-mesher",
+      "fps-controls",
+      "touch-controls",
+      "perception-brain",
+      "grid-navigation",
+      "resource-inventory",
+      "health",
+      "phase-cycle",
+      "trigger-zones",
+      "save-codec",
+      "seeded-random",
+      "lanterntown-web-glbtown-bvhwalk-js",
+      "lt-table-lantern",
+      "lt-barrel",
+      "lt-crate-stack",
+      "lt-cafe-chair",
+      "lt-luggage-stack",
+      "lt-mat-brass-albedo",
+      "lt-mat-brass-normal",
+      "lt-mat-brass-orm",
+      "lt-mat-burlap-albedo",
+      "lt-mat-burlap-normal",
+      "lt-mat-burlap-orm",
+      "lt-mat-canvas-albedo",
+      "lt-mat-canvas-normal",
+      "lt-mat-canvas-orm",
+      "lt-mat-iron-painted-albedo",
+      "lt-mat-iron-painted-normal",
+      "lt-mat-iron-painted-orm",
+      "lt-mat-iron-rusty-albedo",
+      "lt-mat-iron-rusty-normal",
+      "lt-mat-iron-rusty-orm",
+      "lt-mat-leather-albedo",
+      "lt-mat-leather-normal",
+      "lt-mat-leather-orm",
+      "lt-mat-paper-albedo",
+      "lt-mat-paper-normal",
+      "lt-mat-paper-orm",
+      "lt-mat-rope-albedo",
+      "lt-mat-rope-normal",
+      "lt-mat-rope-orm",
+      "lt-mat-wax-albedo",
+      "lt-mat-wax-normal",
+      "lt-mat-wax-orm",
+      "lt-mat-wood-endgrain-albedo",
+      "lt-mat-wood-endgrain-normal",
+      "lt-mat-wood-endgrain-orm",
+      "lt-mat-wood-oak-albedo",
+      "lt-mat-wood-oak-normal",
+      "lt-mat-wood-oak-orm",
+      "lt-mat-wood-painted-albedo",
+      "lt-mat-wood-painted-normal",
+      "lt-mat-wood-painted-orm",
+      "lt-mat-wood-planks-albedo",
+      "lt-mat-wood-planks-normal",
+      "lt-mat-wood-planks-orm",
+      "lt-mat-wood-weathered-albedo",
+      "lt-mat-wood-weathered-normal",
+      "lt-mat-wood-weathered-orm",
+      "lt-mat-zinc-albedo",
+      "lt-mat-zinc-normal",
+      "lt-mat-zinc-orm",
+      "lanterntown-out-web-nextglb-town-best-glb",
+      "lanterntown-out-web-nextglb-town-near-glb",
+      "lanterntown-out-web-nextglb-town-mid-glb",
+      "lanterntown-out-web-nextglb-town-lo-glb",
+      "lamplighter-market-night",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-readme-md",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-license",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-third-party-notices-md",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/lanterntown-prompt-md",
+      "0x7b16387C5A8c514880E48bcacd52782FCF9Da936/parametric-environment"
+    ]
+  }
+]

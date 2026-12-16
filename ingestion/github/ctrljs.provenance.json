@@ -1,0 +1,88 @@
+{
+  "repo": "https://github.com/zalo/ctrl.js",
+  "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+  "fetched": "2026-11-25T16:23:41.982Z",
+  "license": "MIT",
+  "author": "Johnathon Selstad (zalo)",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "fd7041b7087528b6277180c7ca91dedfd620b0556720cf5e832bef5127fa1179"
+  },
+  "files": [
+    {
+      "path": "bookmarklet.js",
+      "sha256": "5f306d173b6772597d44d39da2faba8d2a64a0ed38ee8f46241c064b3768fad6",
+      "bytes": 1021
+    },
+    {
+      "path": "ctrl.html",
+      "sha256": "d0f482c38829c749e7758d9463f3025b15d7644d97d04e14e141fdb65f6d2497",
+      "bytes": 1098
+    },
+    {
+      "path": "index.html",
+      "sha256": "c074db59d8a7299d57a1ec2d0685ffa5679a711425f836c6b6324d6819f4f603",
+      "bytes": 5267
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "fd7041b7087528b6277180c7ca91dedfd620b0556720cf5e832bef5127fa1179",
+      "bytes": 1074
+    },
+    {
+      "path": "README.md",
+      "sha256": "24222aee9116191bccbac1950ccc929ccdb649b82149ac04a837a2cdaf02f3e1",
+      "bytes": 2820
+    },
+    {
+      "path": "src/bookmarklet/injector.js",
+      "sha256": "d3503619249a32e90c33960e7de90bcf1bcf9da77d05bb133c4d3bb11bc73fbd",
+      "bytes": 16978
+    },
+    {
+      "path": "src/bookmarklet/touch_injector.js",
+      "sha256": "dcd5aace0bc6ccd238270e4bff908e8f95ce76ffa5705334e436bb876c91b46e",
+      "bytes": 11207
+    },
+    {
+      "path": "src/controller/controller.js",
+      "sha256": "ee23ddf8833e9cb45449e3fa5c7fe79e7deb72d014edfd26c579eec4b117b069",
+      "bytes": 13856
+    },
+    {
+      "path": "src/controller/controllerConnection.js",
+      "sha256": "a42a4549ecf360eb2e45262be2cdb761791c5e6d79350f911b098b9a491ff6e2",
+      "bytes": 4563
+    },
+    {
+      "path": "src/standalone/app.css",
+      "sha256": "f836836bdd5d14f1a53c1633bc317fa948889224e7ed16da6555763563e337c7",
+      "bytes": 1505
+    },
+    {
+      "path": "src/standalone/app.html",
+      "sha256": "4afbef7f85dd03a678259790d1af863dc22098b38feae0f971e3b9ff31fa592d",
+      "bytes": 1649
+    },
+    {
+      "path": "src/standalone/fakepeerjs.js",
+      "sha256": "007ab1fa4938ff74b528644c525143668278564ad3afaa9b03aa92170ec5e0d4",
+      "bytes": 2334
+    },
+    {
+      "path": "src/standalone/main.js",
+      "sha256": "c6aa64d25fa3c7b17f6fe46974596b4161fa3cff7aaf50f544c5f9cc44cec93e",
+      "bytes": 3142
+    },
+    {
+      "path": "src/standalone/README.md",
+      "sha256": "5f219282fd44cd2b01e4670eca63c68f2e2b13c9837ba06bd333b0141c685e62",
+      "bytes": 440
+    },
+    {
+      "path": "touch_bookmarklet.js",
+      "sha256": "799b0601ba638f0abe731066ed029a9d9dfb904860eda14a1d1eb353d248bea2",
+      "bytes": 1027
+    }
+  ]
+}

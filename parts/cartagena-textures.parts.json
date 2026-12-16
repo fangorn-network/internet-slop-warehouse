@@ -1,0 +1,422 @@
+[
+ {
+  "id": "ph-white-plaster-02-color",
+  "file": "haven/cartagena/ph-white-plaster-02-color.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "White Plaster 02 \u00b7 color map",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "color",
+   "plaster",
+   "cartagena"
+  ],
+  "description": "White Plaster 02, color map (2K). sRGB base color. Source https://polyhaven.com/a/white_plaster_02, by Rob Tuytel. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for plaster."
+ },
+ {
+  "id": "ph-white-plaster-02-normal",
+  "file": "haven/cartagena/ph-white-plaster-02-normal.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "White Plaster 02 \u00b7 normal map",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "normal",
+   "plaster",
+   "cartagena"
+  ],
+  "description": "White Plaster 02, normal map (2K). OpenGL +Y tangent-space normal, linear. Source https://polyhaven.com/a/white_plaster_02, by Rob Tuytel. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for plaster."
+ },
+ {
+  "id": "ph-white-plaster-02-orm",
+  "file": "haven/cartagena/ph-white-plaster-02-orm.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "White Plaster 02 \u00b7 ARM map",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "orm",
+   "plaster",
+   "cartagena"
+  ],
+  "description": "White Plaster 02, ARM map (1K). Packed ambient occlusion (R), roughness (G), metalness (B); linear. Source https://polyhaven.com/a/white_plaster_02, by Rob Tuytel. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for plaster."
+ },
+ {
+  "id": "ph-rough-plasterbrick-05-color",
+  "file": "haven/cartagena/ph-rough-plasterbrick-05-color.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Rough Plasterbrick 05 \u00b7 color map",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "color",
+   "plasterbrick",
+   "cartagena"
+  ],
+  "description": "Rough Plasterbrick 05, color map (2K). sRGB base color. Source https://polyhaven.com/a/rough_plasterbrick_05, by Rob Tuytel. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for plasterbrick."
+ },
+ {
+  "id": "ph-rough-plasterbrick-05-normal",
+  "file": "haven/cartagena/ph-rough-plasterbrick-05-normal.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Rough Plasterbrick 05 \u00b7 normal map",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "normal",
+   "plasterbrick",
+   "cartagena"
+  ],
+  "description": "Rough Plasterbrick 05, normal map (2K). OpenGL +Y tangent-space normal, linear. Source https://polyhaven.com/a/rough_plasterbrick_05, by Rob Tuytel. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for plasterbrick."
+ },
+ {
+  "id": "ph-rough-plasterbrick-05-orm",
+  "file": "haven/cartagena/ph-rough-plasterbrick-05-orm.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Rough Plasterbrick 05 \u00b7 ARM map",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "orm",
+   "plasterbrick",
+   "cartagena"
+  ],
+  "description": "Rough Plasterbrick 05, ARM map (1K). Packed ambient occlusion (R), roughness (G), metalness (B); linear. Source https://polyhaven.com/a/rough_plasterbrick_05, by Rob Tuytel. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for plasterbrick."
+ },
+ {
+  "id": "ph-wood-peeling-paint-weathered-color",
+  "file": "haven/cartagena/ph-wood-peeling-paint-weathered-color.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Wood Peeling Paint Weathered \u00b7 color map",
+  "author": "Rob Tuytel, Dimitrios Savva",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "color",
+   "paintwood",
+   "cartagena"
+  ],
+  "description": "Wood Peeling Paint Weathered, color map (2K). sRGB base color. Source https://polyhaven.com/a/wood_peeling_paint_weathered, by Rob Tuytel, Dimitrios Savva. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for paintwood."
+ },
+ {
+  "id": "ph-wood-peeling-paint-weathered-normal",
+  "file": "haven/cartagena/ph-wood-peeling-paint-weathered-normal.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Wood Peeling Paint Weathered \u00b7 normal map",
+  "author": "Rob Tuytel, Dimitrios Savva",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "normal",
+   "paintwood",
+   "cartagena"
+  ],
+  "description": "Wood Peeling Paint Weathered, normal map (2K). OpenGL +Y tangent-space normal, linear. Source https://polyhaven.com/a/wood_peeling_paint_weathered, by Rob Tuytel, Dimitrios Savva. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for paintwood."
+ },
+ {
+  "id": "ph-wood-peeling-paint-weathered-orm",
+  "file": "haven/cartagena/ph-wood-peeling-paint-weathered-orm.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Wood Peeling Paint Weathered \u00b7 ARM map",
+  "author": "Rob Tuytel, Dimitrios Savva",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "orm",
+   "paintwood",
+   "cartagena"
+  ],
+  "description": "Wood Peeling Paint Weathered, ARM map (1K). Packed ambient occlusion (R), roughness (G), metalness (B); linear. Source https://polyhaven.com/a/wood_peeling_paint_weathered, by Rob Tuytel, Dimitrios Savva. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for paintwood."
+ },
+ {
+  "id": "ph-weathered-planks-color",
+  "file": "haven/cartagena/ph-weathered-planks-color.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Weathered Planks \u00b7 color map",
+  "author": "Dario Barresi, Dimitrios Savva",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "color",
+   "planks",
+   "cartagena"
+  ],
+  "description": "Weathered Planks, color map (2K). sRGB base color. Source https://polyhaven.com/a/weathered_planks, by Dario Barresi, Dimitrios Savva. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for planks."
+ },
+ {
+  "id": "ph-weathered-planks-normal",
+  "file": "haven/cartagena/ph-weathered-planks-normal.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Weathered Planks \u00b7 normal map",
+  "author": "Dario Barresi, Dimitrios Savva",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "normal",
+   "planks",
+   "cartagena"
+  ],
+  "description": "Weathered Planks, normal map (2K). OpenGL +Y tangent-space normal, linear. Source https://polyhaven.com/a/weathered_planks, by Dario Barresi, Dimitrios Savva. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for planks."
+ },
+ {
+  "id": "ph-weathered-planks-orm",
+  "file": "haven/cartagena/ph-weathered-planks-orm.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Weathered Planks \u00b7 ARM map",
+  "author": "Dario Barresi, Dimitrios Savva",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "orm",
+   "planks",
+   "cartagena"
+  ],
+  "description": "Weathered Planks, ARM map (1K). Packed ambient occlusion (R), roughness (G), metalness (B); linear. Source https://polyhaven.com/a/weathered_planks, by Dario Barresi, Dimitrios Savva. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for planks."
+ },
+ {
+  "id": "ph-clay-roof-tiles-02-color",
+  "file": "haven/cartagena/ph-clay-roof-tiles-02-color.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Clay Roof Tiles 02 \u00b7 color map",
+  "author": "Amal Kumar",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "color",
+   "rooftile",
+   "cartagena"
+  ],
+  "description": "Clay Roof Tiles 02, color map (2K). sRGB base color. Source https://polyhaven.com/a/clay_roof_tiles_02, by Amal Kumar. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for rooftile."
+ },
+ {
+  "id": "ph-clay-roof-tiles-02-normal",
+  "file": "haven/cartagena/ph-clay-roof-tiles-02-normal.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Clay Roof Tiles 02 \u00b7 normal map",
+  "author": "Amal Kumar",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "normal",
+   "rooftile",
+   "cartagena"
+  ],
+  "description": "Clay Roof Tiles 02, normal map (2K). OpenGL +Y tangent-space normal, linear. Source https://polyhaven.com/a/clay_roof_tiles_02, by Amal Kumar. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for rooftile."
+ },
+ {
+  "id": "ph-clay-roof-tiles-02-orm",
+  "file": "haven/cartagena/ph-clay-roof-tiles-02-orm.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Clay Roof Tiles 02 \u00b7 ARM map",
+  "author": "Amal Kumar",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "orm",
+   "rooftile",
+   "cartagena"
+  ],
+  "description": "Clay Roof Tiles 02, ARM map (1K). Packed ambient occlusion (R), roughness (G), metalness (B); linear. Source https://polyhaven.com/a/clay_roof_tiles_02, by Amal Kumar. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for rooftile."
+ },
+ {
+  "id": "ph-cobblestone-floor-04-color",
+  "file": "haven/cartagena/ph-cobblestone-floor-04-color.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Cobblestone Floor 04 \u00b7 color map",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "color",
+   "cobble",
+   "cartagena"
+  ],
+  "description": "Cobblestone Floor 04, color map (2K). sRGB base color. Source https://polyhaven.com/a/cobblestone_floor_04, by Rob Tuytel. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for cobble."
+ },
+ {
+  "id": "ph-cobblestone-floor-04-normal",
+  "file": "haven/cartagena/ph-cobblestone-floor-04-normal.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Cobblestone Floor 04 \u00b7 normal map",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "normal",
+   "cobble",
+   "cartagena"
+  ],
+  "description": "Cobblestone Floor 04, normal map (2K). OpenGL +Y tangent-space normal, linear. Source https://polyhaven.com/a/cobblestone_floor_04, by Rob Tuytel. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for cobble."
+ },
+ {
+  "id": "ph-cobblestone-floor-04-orm",
+  "file": "haven/cartagena/ph-cobblestone-floor-04-orm.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Cobblestone Floor 04 \u00b7 ARM map",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "orm",
+   "cobble",
+   "cartagena"
+  ],
+  "description": "Cobblestone Floor 04, ARM map (1K). Packed ambient occlusion (R), roughness (G), metalness (B); linear. Source https://polyhaven.com/a/cobblestone_floor_04, by Rob Tuytel. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for cobble."
+ },
+ {
+  "id": "ph-pavement-02-color",
+  "file": "haven/cartagena/ph-pavement-02-color.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Pavement 02 \u00b7 color map",
+  "author": "Dario Barresi, Charlotte Baglioni",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "color",
+   "pavement",
+   "cartagena"
+  ],
+  "description": "Pavement 02, color map (2K). sRGB base color. Source https://polyhaven.com/a/pavement_02, by Dario Barresi, Charlotte Baglioni. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for pavement."
+ },
+ {
+  "id": "ph-pavement-02-normal",
+  "file": "haven/cartagena/ph-pavement-02-normal.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Pavement 02 \u00b7 normal map",
+  "author": "Dario Barresi, Charlotte Baglioni",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "normal",
+   "pavement",
+   "cartagena"
+  ],
+  "description": "Pavement 02, normal map (2K). OpenGL +Y tangent-space normal, linear. Source https://polyhaven.com/a/pavement_02, by Dario Barresi, Charlotte Baglioni. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for pavement."
+ },
+ {
+  "id": "ph-pavement-02-orm",
+  "file": "haven/cartagena/ph-pavement-02-orm.jpg",
+  "type": "asset",
+  "mime": "image/jpeg",
+  "title": "Pavement 02 \u00b7 ARM map",
+  "author": "Dario Barresi, Charlotte Baglioni",
+  "license": "CC0-1.0",
+  "tags": [
+   "polyhaven",
+   "texture",
+   "pbr",
+   "tileable",
+   "realistic",
+   "orm",
+   "pavement",
+   "cartagena"
+  ],
+  "description": "Pavement 02, ARM map (1K). Packed ambient occlusion (R), roughness (G), metalness (B); linear. Source https://polyhaven.com/a/pavement_02, by Dario Barresi, Charlotte Baglioni. CC0-1.0. Re-encoded JPEG; used by the Cartagena WFC town for pavement."
+ }
+]

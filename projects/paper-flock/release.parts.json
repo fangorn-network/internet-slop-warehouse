@@ -1,0 +1,1411 @@
+[
+  {
+    "type": "source",
+    "id": "papercraft-license",
+    "file": "upstream/xikhar-papercraft/LICENSE",
+    "title": "papercraft: LICENSE",
+    "description": "The licence that goes with every copy of xikhar/papercraft files. Mirrored unchanged at 5eea4eb.",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-examples-built-ground-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/examples/built-ground.js",
+    "title": "papercraft: assets/examples/built-ground.js",
+    "description": "skills/papercraft/assets/examples/built-ground.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/examples/built-ground.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-examples-countryside-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/examples/countryside.js",
+    "title": "papercraft: assets/examples/countryside.js",
+    "description": "skills/papercraft/assets/examples/countryside.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/examples/countryside.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-autumn-farmland-close-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/autumn-farmland-close.jpg",
+    "title": "papercraft: assets/gallery/autumn-farmland-close.jpg",
+    "description": "skills/papercraft/assets/gallery/autumn-farmland-close.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/autumn-farmland-close.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-autumn-farmland-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/autumn-farmland.jpg",
+    "title": "papercraft: assets/gallery/autumn-farmland.jpg",
+    "description": "skills/papercraft/assets/gallery/autumn-farmland.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/autumn-farmland.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-desert-oasis-close-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/desert-oasis-close.jpg",
+    "title": "papercraft: assets/gallery/desert-oasis-close.jpg",
+    "description": "skills/papercraft/assets/gallery/desert-oasis-close.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/desert-oasis-close.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-desert-oasis-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/desert-oasis.jpg",
+    "title": "papercraft: assets/gallery/desert-oasis.jpg",
+    "description": "skills/papercraft/assets/gallery/desert-oasis.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/desert-oasis.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-pine-forest-close-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/pine-forest-close.jpg",
+    "title": "papercraft: assets/gallery/pine-forest-close.jpg",
+    "description": "skills/papercraft/assets/gallery/pine-forest-close.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/pine-forest-close.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-pine-forest-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/pine-forest.jpg",
+    "title": "papercraft: assets/gallery/pine-forest.jpg",
+    "description": "skills/papercraft/assets/gallery/pine-forest.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/pine-forest.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-snow-hamlet-close-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/snow-hamlet-close.jpg",
+    "title": "papercraft: assets/gallery/snow-hamlet-close.jpg",
+    "description": "skills/papercraft/assets/gallery/snow-hamlet-close.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/snow-hamlet-close.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-snow-hamlet-night-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/snow-hamlet-night.jpg",
+    "title": "papercraft: assets/gallery/snow-hamlet-night.jpg",
+    "description": "skills/papercraft/assets/gallery/snow-hamlet-night.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/snow-hamlet-night.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-snow-hamlet-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/snow-hamlet.jpg",
+    "title": "papercraft: assets/gallery/snow-hamlet.jpg",
+    "description": "skills/papercraft/assets/gallery/snow-hamlet.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/snow-hamlet.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-spring-gardens-close-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/spring-gardens-close.jpg",
+    "title": "papercraft: assets/gallery/spring-gardens-close.jpg",
+    "description": "skills/papercraft/assets/gallery/spring-gardens-close.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/spring-gardens-close.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "papercraft-assets-gallery-spring-gardens-jpg",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/gallery/spring-gardens.jpg",
+    "title": "papercraft: assets/gallery/spring-gardens.jpg",
+    "description": "skills/papercraft/assets/gallery/spring-gardens.jpg from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/gallery/spring-gardens.jpg"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-lib-paper-life-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/lib/paper-life.js",
+    "title": "papercraft: assets/lib/paper-life.js",
+    "description": "skills/papercraft/assets/lib/paper-life.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/lib/paper-life.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-lib-paper-motion-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/lib/paper-motion.js",
+    "title": "papercraft: assets/lib/paper-motion.js",
+    "description": "skills/papercraft/assets/lib/paper-motion.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/lib/paper-motion.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-lib-paper-sound-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/lib/paper-sound.js",
+    "title": "papercraft: assets/lib/paper-sound.js",
+    "description": "skills/papercraft/assets/lib/paper-sound.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/lib/paper-sound.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-lib-paperkit-2d-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+    "title": "papercraft: assets/lib/paperkit-2d.js",
+    "description": "skills/papercraft/assets/lib/paperkit-2d.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/lib/paperkit-2d.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-lib-paperkit-3d-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+    "title": "papercraft: assets/lib/paperkit-3d.js",
+    "description": "skills/papercraft/assets/lib/paperkit-3d.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/lib/paperkit-3d.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-lights-json",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/lights.json",
+    "title": "papercraft: assets/lights.json",
+    "description": "skills/papercraft/assets/lights.json from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/lights.json"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-templates-popup-2d-harness-2d-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/templates/popup-2d/harness-2d.js",
+    "title": "papercraft: assets/templates/popup-2d/harness-2d.js",
+    "description": "skills/papercraft/assets/templates/popup-2d/harness-2d.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/templates/popup-2d/harness-2d.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-templates-popup-2d-index-html",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/templates/popup-2d/index.html",
+    "title": "papercraft: assets/templates/popup-2d/index.html",
+    "description": "skills/papercraft/assets/templates/popup-2d/index.html from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/templates/popup-2d/index.html"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-templates-popup-2d-scene-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/templates/popup-2d/scene.js",
+    "title": "papercraft: assets/templates/popup-2d/scene.js",
+    "description": "skills/papercraft/assets/templates/popup-2d/scene.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/templates/popup-2d/scene.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-templates-popup-3d-harness-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+    "title": "papercraft: assets/templates/popup-3d/harness.js",
+    "description": "skills/papercraft/assets/templates/popup-3d/harness.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/templates/popup-3d/harness.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-templates-popup-3d-index-html",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/templates/popup-3d/index.html",
+    "title": "papercraft: assets/templates/popup-3d/index.html",
+    "description": "skills/papercraft/assets/templates/popup-3d/index.html from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/templates/popup-3d/index.html"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-templates-popup-3d-scene-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/templates/popup-3d/scene.js",
+    "title": "papercraft: assets/templates/popup-3d/scene.js",
+    "description": "skills/papercraft/assets/templates/popup-3d/scene.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/templates/popup-3d/scene.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-templates-popup-3d-structures-html",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/templates/popup-3d/structures.html",
+    "title": "papercraft: assets/templates/popup-3d/structures.html",
+    "description": "skills/papercraft/assets/templates/popup-3d/structures.html from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/templates/popup-3d/structures.html"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-assets-templates-popup-3d-structures-js",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/assets/templates/popup-3d/structures.js",
+    "title": "papercraft: assets/templates/popup-3d/structures.js",
+    "description": "skills/papercraft/assets/templates/popup-3d/structures.js from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/assets/templates/popup-3d/structures.js"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-engines-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/engines.md",
+    "title": "papercraft: references/engines.md",
+    "description": "skills/papercraft/references/engines.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/engines.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-formats-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/formats.md",
+    "title": "papercraft: references/formats.md",
+    "description": "skills/papercraft/references/formats.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/formats.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-gallery-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/gallery.md",
+    "title": "papercraft: references/gallery.md",
+    "description": "skills/papercraft/references/gallery.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/gallery.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-image-gen-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/image-gen.md",
+    "title": "papercraft: references/image-gen.md",
+    "description": "skills/papercraft/references/image-gen.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/image-gen.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-look-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/look.md",
+    "title": "papercraft: references/look.md",
+    "description": "skills/papercraft/references/look.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/look.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-mechanisms-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/mechanisms.md",
+    "title": "papercraft: references/mechanisms.md",
+    "description": "skills/papercraft/references/mechanisms.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/mechanisms.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-motion-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/motion.md",
+    "title": "papercraft: references/motion.md",
+    "description": "skills/papercraft/references/motion.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/motion.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-palettes-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/palettes.md",
+    "title": "papercraft: references/palettes.md",
+    "description": "skills/papercraft/references/palettes.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/palettes.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-paper-ui-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/paper-ui.md",
+    "title": "papercraft: references/paper-ui.md",
+    "description": "skills/papercraft/references/paper-ui.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/paper-ui.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-procedural-art-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/procedural-art.md",
+    "title": "papercraft: references/procedural-art.md",
+    "description": "skills/papercraft/references/procedural-art.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/procedural-art.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-process-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/process.md",
+    "title": "papercraft: references/process.md",
+    "description": "skills/papercraft/references/process.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/process.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-sound-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/sound.md",
+    "title": "papercraft: references/sound.md",
+    "description": "skills/papercraft/references/sound.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/sound.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-structures-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/structures.md",
+    "title": "papercraft: references/structures.md",
+    "description": "skills/papercraft/references/structures.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/structures.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-three-js-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/three-js.md",
+    "title": "papercraft: references/three-js.md",
+    "description": "skills/papercraft/references/three-js.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/three-js.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-web-2d-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/web-2d.md",
+    "title": "papercraft: references/web-2d.md",
+    "description": "skills/papercraft/references/web-2d.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/web-2d.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-references-worlds-md",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/references/worlds.md",
+    "title": "papercraft: references/worlds.md",
+    "description": "skills/papercraft/references/worlds.md from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/references/worlds.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-scripts-ab-sheet-py",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/scripts/ab_sheet.py",
+    "title": "papercraft: scripts/ab_sheet.py",
+    "description": "skills/papercraft/scripts/ab_sheet.py from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/scripts/ab_sheet.py"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-scripts-capture-py",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/scripts/capture.py",
+    "title": "papercraft: scripts/capture.py",
+    "description": "skills/papercraft/scripts/capture.py from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/scripts/capture.py"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-scripts-measure-py",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/scripts/measure.py",
+    "title": "papercraft: scripts/measure.py",
+    "description": "skills/papercraft/scripts/measure.py from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/scripts/measure.py"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "papercraft-scripts-paper-textures-py",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/scripts/paper_textures.py",
+    "title": "papercraft: scripts/paper_textures.py",
+    "description": "skills/papercraft/scripts/paper_textures.py from xikhar/papercraft at 5eea4eb, unchanged. MIT, © Shikhar (xikhar).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/scripts/paper_textures.py"
+    },
+    "notices": [
+      "papercraft-license"
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "papercraft",
+    "file": "upstream/xikhar-papercraft/skills/papercraft/SKILL.md",
+    "title": "Papercraft",
+    "description": "Builds games, interactive scenes, web pages, animations and videos (any format: 16:9, a vertical 9:16 Reel, square, 4K) in a handcrafted pop-up book papercraft style, for any subject (a Mars base, a reef city, a village): printed cardstock pieces with thin cut edges that fold up on hinges from a printed ground, soft layered shadows coloured by the world, a tilt-shift macro lens, calm hinge motion and soft paper sounds, built in the browser with three.js or Canvas/SVG/CSS and no image generation needed. Use when something should look, move or sound like paper or card (pop-up, papercraft, paper diorama, cut-out, made of paper, handmade, storybook). Not for real folding instructions, printable craft patterns, or paper as in documents. By Shikhar (xikhar), mirrored unchanged from xikhar/papercraft at 5eea4eb (MIT).",
+    "tags": [
+      "mirror",
+      "papercraft",
+      "pop-up",
+      "threejs"
+    ],
+    "license": "MIT",
+    "author": "Shikhar (xikhar)",
+    "origin": {
+      "repo": "https://github.com/xikhar/papercraft",
+      "commit": "5eea4eb004727f03492cfb40309224e150475002",
+      "path": "skills/papercraft/SKILL.md"
+    },
+    "notices": [
+      "papercraft-license"
+    ],
+    "files": [
+      {
+        "path": "assets/examples/built-ground.js",
+        "part": "papercraft-assets-examples-built-ground-js"
+      },
+      {
+        "path": "assets/examples/countryside.js",
+        "part": "papercraft-assets-examples-countryside-js"
+      },
+      {
+        "path": "assets/gallery/autumn-farmland-close.jpg",
+        "part": "papercraft-assets-gallery-autumn-farmland-close-jpg"
+      },
+      {
+        "path": "assets/gallery/autumn-farmland.jpg",
+        "part": "papercraft-assets-gallery-autumn-farmland-jpg"
+      },
+      {
+        "path": "assets/gallery/desert-oasis-close.jpg",
+        "part": "papercraft-assets-gallery-desert-oasis-close-jpg"
+      },
+      {
+        "path": "assets/gallery/desert-oasis.jpg",
+        "part": "papercraft-assets-gallery-desert-oasis-jpg"
+      },
+      {
+        "path": "assets/gallery/pine-forest-close.jpg",
+        "part": "papercraft-assets-gallery-pine-forest-close-jpg"
+      },
+      {
+        "path": "assets/gallery/pine-forest.jpg",
+        "part": "papercraft-assets-gallery-pine-forest-jpg"
+      },
+      {
+        "path": "assets/gallery/snow-hamlet-close.jpg",
+        "part": "papercraft-assets-gallery-snow-hamlet-close-jpg"
+      },
+      {
+        "path": "assets/gallery/snow-hamlet-night.jpg",
+        "part": "papercraft-assets-gallery-snow-hamlet-night-jpg"
+      },
+      {
+        "path": "assets/gallery/snow-hamlet.jpg",
+        "part": "papercraft-assets-gallery-snow-hamlet-jpg"
+      },
+      {
+        "path": "assets/gallery/spring-gardens-close.jpg",
+        "part": "papercraft-assets-gallery-spring-gardens-close-jpg"
+      },
+      {
+        "path": "assets/gallery/spring-gardens.jpg",
+        "part": "papercraft-assets-gallery-spring-gardens-jpg"
+      },
+      {
+        "path": "assets/lib/paper-life.js",
+        "part": "papercraft-assets-lib-paper-life-js"
+      },
+      {
+        "path": "assets/lib/paper-motion.js",
+        "part": "papercraft-assets-lib-paper-motion-js"
+      },
+      {
+        "path": "assets/lib/paper-sound.js",
+        "part": "papercraft-assets-lib-paper-sound-js"
+      },
+      {
+        "path": "assets/lib/paperkit-2d.js",
+        "part": "papercraft-assets-lib-paperkit-2d-js"
+      },
+      {
+        "path": "assets/lib/paperkit-3d.js",
+        "part": "papercraft-assets-lib-paperkit-3d-js"
+      },
+      {
+        "path": "assets/lights.json",
+        "part": "papercraft-assets-lights-json"
+      },
+      {
+        "path": "assets/templates/popup-2d/harness-2d.js",
+        "part": "papercraft-assets-templates-popup-2d-harness-2d-js"
+      },
+      {
+        "path": "assets/templates/popup-2d/index.html",
+        "part": "papercraft-assets-templates-popup-2d-index-html"
+      },
+      {
+        "path": "assets/templates/popup-2d/scene.js",
+        "part": "papercraft-assets-templates-popup-2d-scene-js"
+      },
+      {
+        "path": "assets/templates/popup-3d/harness.js",
+        "part": "papercraft-assets-templates-popup-3d-harness-js"
+      },
+      {
+        "path": "assets/templates/popup-3d/index.html",
+        "part": "papercraft-assets-templates-popup-3d-index-html"
+      },
+      {
+        "path": "assets/templates/popup-3d/scene.js",
+        "part": "papercraft-assets-templates-popup-3d-scene-js"
+      },
+      {
+        "path": "assets/templates/popup-3d/structures.html",
+        "part": "papercraft-assets-templates-popup-3d-structures-html"
+      },
+      {
+        "path": "assets/templates/popup-3d/structures.js",
+        "part": "papercraft-assets-templates-popup-3d-structures-js"
+      },
+      {
+        "path": "references/engines.md",
+        "part": "papercraft-references-engines-md"
+      },
+      {
+        "path": "references/formats.md",
+        "part": "papercraft-references-formats-md"
+      },
+      {
+        "path": "references/gallery.md",
+        "part": "papercraft-references-gallery-md"
+      },
+      {
+        "path": "references/image-gen.md",
+        "part": "papercraft-references-image-gen-md"
+      },
+      {
+        "path": "references/look.md",
+        "part": "papercraft-references-look-md"
+      },
+      {
+        "path": "references/mechanisms.md",
+        "part": "papercraft-references-mechanisms-md"
+      },
+      {
+        "path": "references/motion.md",
+        "part": "papercraft-references-motion-md"
+      },
+      {
+        "path": "references/palettes.md",
+        "part": "papercraft-references-palettes-md"
+      },
+      {
+        "path": "references/paper-ui.md",
+        "part": "papercraft-references-paper-ui-md"
+      },
+      {
+        "path": "references/procedural-art.md",
+        "part": "papercraft-references-procedural-art-md"
+      },
+      {
+        "path": "references/process.md",
+        "part": "papercraft-references-process-md"
+      },
+      {
+        "path": "references/sound.md",
+        "part": "papercraft-references-sound-md"
+      },
+      {
+        "path": "references/structures.md",
+        "part": "papercraft-references-structures-md"
+      },
+      {
+        "path": "references/three-js.md",
+        "part": "papercraft-references-three-js-md"
+      },
+      {
+        "path": "references/web-2d.md",
+        "part": "papercraft-references-web-2d-md"
+      },
+      {
+        "path": "references/worlds.md",
+        "part": "papercraft-references-worlds-md"
+      },
+      {
+        "path": "scripts/ab_sheet.py",
+        "part": "papercraft-scripts-ab-sheet-py"
+      },
+      {
+        "path": "scripts/capture.py",
+        "part": "papercraft-scripts-capture-py"
+      },
+      {
+        "path": "scripts/measure.py",
+        "part": "papercraft-scripts-measure-py"
+      },
+      {
+        "path": "scripts/paper_textures.py",
+        "part": "papercraft-scripts-paper-textures-py"
+      }
+    ]
+  },
+  {
+    "id": "paper-flock",
+    "type": "game",
+    "title": "Paper Flock · herd the paper sheep home before sundown",
+    "description": "A pop-up papercraft countryside, printed cardstock folding up on hinges, and a flock of paper sheep scattered all over the page. Walk behind them to drive them through the gate into the fold before the daylight runs out; they shy away from you, drift together, graze and amble off. Space whistles and scatters every sheep near you, so use it sparingly. Each day brings more sheep (6 to 14); between days the whole world folds flat and pops back up. WASD / arrows. Built on Papercraft by Shikhar (xikhar), MIT, loaded from its warehouse parts.",
+    "tags": [
+      "herding",
+      "papercraft",
+      "pop-up",
+      "casual",
+      "arcade",
+      "threejs",
+      "sheep",
+      "countryside"
+    ],
+    "file": "../artifacts/paper-flock/paper-flock.html",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0 AND MIT",
+    "made": {
+      "method": "hand",
+      "ai": "code",
+      "tool": "Claude Code"
+    },
+    "uses": [
+      "papercraft",
+      "papercraft-assets-examples-built-ground-js",
+      "papercraft-assets-examples-countryside-js",
+      "papercraft-assets-lib-paper-life-js",
+      "papercraft-assets-lib-paper-motion-js",
+      "papercraft-assets-lib-paper-sound-js",
+      "papercraft-assets-lib-paperkit-2d-js",
+      "papercraft-assets-lib-paperkit-3d-js",
+      "papercraft-license"
+    ]
+  }
+]

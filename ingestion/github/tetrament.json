@@ -1,0 +1,43 @@
+{
+  "repo": "https://github.com/zalo/Tetrament",
+  "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+  "prefix": "tetrament",
+  "license": "MIT",
+  "author": "Johnathon Selstad (zalo)",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "role": "license"
+    }
+  ],
+  "include": [
+    "lib",
+    "examples",
+    "README.md",
+    "CLAUDE.md",
+    "index.html",
+    "package.json"
+  ],
+  "tags": [
+    "threejs",
+    "physics",
+    "softbody",
+    "fem",
+    "webgpu"
+  ],
+  "groups": [
+    {
+      "include": [
+        "lib/tetrahedralize"
+      ],
+      "author": "Johnathon Selstad; after Matthias Mueller's TetPlugin (MIT)"
+    },
+    {
+      "include": [
+        "lib/core",
+        "lib/colliders"
+      ],
+      "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)"
+    }
+  ]
+}

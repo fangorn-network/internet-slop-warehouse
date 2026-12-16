@@ -3,7 +3,32 @@
   "account_id": "2e0a41ed3fec719d427dfae6512efddf",
   "compatibility_date": "2025-09-15",
   "main": "worker/votes.js",
-  "assets": { "directory": "./site", "binding": "ASSETS" },
-  "d1_databases": [{ "binding": "VOTES", "database_name": "slop-votes", "database_id": "8db0da60-f691-458b-a10f-7634d794df21" }],
-  "workers_dev": true
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "VOTES",
+      "database_name": "slop-votes",
+      "database_id": "8db0da60-f691-458b-a10f-7634d794df21"
+    }
+  ],
+  "workers_dev": true,
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "CAST",
+        "class_name": "CastRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "cast-v1",
+      "new_sqlite_classes": [
+        "CastRoom"
+      ]
+    }
+  ]
 }

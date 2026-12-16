@@ -1,0 +1,487 @@
+[
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-license",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/LICENSE",
+    "title": "erichlof-pathtracing: LICENSE",
+    "description": "The licence that goes with every copy of erichlof/THREE.js-PathTracing-Renderer files. Mirrored unchanged at 696eeb5.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl",
+      "license"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-cornell-box-html",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/Cornell_Box.html",
+    "title": "erichlof-pathtracing: Cornell_Box.html",
+    "description": "Cornell_Box.html from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "Cornell_Box.html"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-gameengine-pathtracer-html",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/GameEngine_PathTracer.html",
+    "title": "erichlof-pathtracing: GameEngine_PathTracer.html",
+    "description": "GameEngine_PathTracer.html from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "GameEngine_PathTracer.html"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-geometry-showcase-html",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/Geometry_Showcase.html",
+    "title": "erichlof-pathtracing: Geometry_Showcase.html",
+    "description": "Geometry_Showcase.html from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "Geometry_Showcase.html"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-material-roughness-html",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/Material_Roughness.html",
+    "title": "erichlof-pathtracing: Material_Roughness.html",
+    "description": "Material_Roughness.html from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "Material_Roughness.html"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-css-default-css",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/css/default.css",
+    "title": "erichlof-pathtracing: css/default.css",
+    "description": "css/default.css from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "css/default.css"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-js-cornell-box-js",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/js/Cornell_Box.js",
+    "title": "erichlof-pathtracing: js/Cornell_Box.js",
+    "description": "js/Cornell_Box.js from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "js/Cornell_Box.js"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-js-gameengine-pathtracer-js",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/js/GameEngine_PathTracer.js",
+    "title": "erichlof-pathtracing: js/GameEngine_PathTracer.js",
+    "description": "js/GameEngine_PathTracer.js from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "js/GameEngine_PathTracer.js"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-js-geometry-showcase-js",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/js/Geometry_Showcase.js",
+    "title": "erichlof-pathtracing: js/Geometry_Showcase.js",
+    "description": "js/Geometry_Showcase.js from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "js/Geometry_Showcase.js"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-js-material-roughness-js",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/js/Material_Roughness.js",
+    "title": "erichlof-pathtracing: js/Material_Roughness.js",
+    "description": "js/Material_Roughness.js from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "js/Material_Roughness.js"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-js-mobilejoystickcontrols-js",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/js/MobileJoystickControls.js",
+    "title": "erichlof-pathtracing: js/MobileJoystickControls.js",
+    "description": "js/MobileJoystickControls.js from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "js/MobileJoystickControls.js"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-shaders-cornell-box-fragment-glsl",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/shaders/Cornell_Box_Fragment.glsl",
+    "title": "erichlof-pathtracing: shaders/Cornell_Box_Fragment.glsl",
+    "description": "shaders/Cornell_Box_Fragment.glsl from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "shaders/Cornell_Box_Fragment.glsl"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-shaders-gameengine-pathtracer-fragment-glsl",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/shaders/GameEngine_PathTracer_Fragment.glsl",
+    "title": "erichlof-pathtracing: shaders/GameEngine_PathTracer_Fragment.glsl",
+    "description": "shaders/GameEngine_PathTracer_Fragment.glsl from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "shaders/GameEngine_PathTracer_Fragment.glsl"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-shaders-geometry-showcase-fragment-glsl",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/shaders/Geometry_Showcase_Fragment.glsl",
+    "title": "erichlof-pathtracing: shaders/Geometry_Showcase_Fragment.glsl",
+    "description": "shaders/Geometry_Showcase_Fragment.glsl from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "shaders/Geometry_Showcase_Fragment.glsl"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-shaders-material-roughness-fragment-glsl",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/shaders/Material_Roughness_Fragment.glsl",
+    "title": "erichlof-pathtracing: shaders/Material_Roughness_Fragment.glsl",
+    "description": "shaders/Material_Roughness_Fragment.glsl from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "shaders/Material_Roughness_Fragment.glsl"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-shaders-screencopy-fragment-glsl",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/shaders/ScreenCopy_Fragment.glsl",
+    "title": "erichlof-pathtracing: shaders/ScreenCopy_Fragment.glsl",
+    "description": "shaders/ScreenCopy_Fragment.glsl from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "shaders/ScreenCopy_Fragment.glsl"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-shaders-screenoutput-fragment-glsl",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/shaders/ScreenOutput_Fragment.glsl",
+    "title": "erichlof-pathtracing: shaders/ScreenOutput_Fragment.glsl",
+    "description": "shaders/ScreenOutput_Fragment.glsl from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "shaders/ScreenOutput_Fragment.glsl"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "erichlof-pathtracing-shaders-common-pathtracing-vertex-glsl",
+    "file": "upstream/erichlof-THREE.js-PathTracing-Renderer/shaders/common_PathTracing_Vertex.glsl",
+    "title": "erichlof-pathtracing: shaders/common_PathTracing_Vertex.glsl",
+    "description": "shaders/common_PathTracing_Vertex.glsl from erichlof/THREE.js-PathTracing-Renderer at 696eeb5, unchanged. CC0-1.0, © Erich Loftis and contributors.",
+    "tags": [
+      "mirror",
+      "erichlof-pathtracing",
+      "threejs",
+      "webgl2",
+      "path-tracing",
+      "raytracing",
+      "rendering",
+      "glsl"
+    ],
+    "license": "CC0-1.0",
+    "author": "Erich Loftis and contributors",
+    "origin": {
+      "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+      "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+      "path": "shaders/common_PathTracing_Vertex.glsl"
+    },
+    "notices": [
+      "erichlof-pathtracing-license"
+    ]
+  }
+]

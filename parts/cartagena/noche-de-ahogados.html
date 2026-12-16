@@ -1,0 +1,1524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noche de Ahogados</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #e9d8bd; overflow: hidden; font: 13px/1.4 ui-monospace, Menlo, monospace; color: #fff; }
+  canvas { display: block; }
+  #hud { position: fixed; left: 14px; bottom: 12px; pointer-events: none; text-shadow: 0 1px 3px #000a; opacity: 0.85; }
+  #load { position: fixed; inset: 0; display: grid; place-items: center; background: #e9d8bd; color: #6b4a2b; letter-spacing: 0.12em; z-index: 10; }
+  #load .box { width: min(360px, 80vw); text-align: center; }
+  #load .title { font-size: 18px; letter-spacing: 0.3em; text-transform: uppercase; margin-bottom: 14px; }
+  #load .bar { height: 6px; background: #d4c0a0; border-radius: 3px; overflow: hidden; }
+  #load .bar i { display: block; height: 100%; width: 0; background: #b5452f; transition: width 0.25s ease-out; }
+  #loadtxt { margin-top: 10px; font-size: 12px; opacity: 0.8; }
+</style>
+<script type="importmap">{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.181.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.181.0/examples/jsm/"
+} }</script>
+</head>
+<body>
+<div id="load"><div class="box"><div class="title">Noche de Ahogados</div><div class="bar"><i id="loadbar"></i></div><div id="loadtxt">the sea is rising…</div></div></div>
+<div id="hud"></div>
+<script type="module">
+import * as THREE from 'three'
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
+import { clone as cloneSkinned } from 'three/addons/utils/SkeletonUtils.js'
+import { Sky } from 'three/addons/objects/Sky.js'
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js'
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js'
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js'
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js'
+
+// Parts: dev paths here; a published build fills PARTS with pinned warehouse URLs.
+// Parts: a published build has every part pinned in PARTS (id → gateway URL; logic stored as { js }).
+// In development PARTS is empty and the local paths below are used instead.
+const PARTS = {/*PARTS*/}
+const DEV = { 'cartagena-kit': './out/cartagena-kit.glb', 'cartagena-kit-lo': './out/cartagena-kit-lo.glb', 'cartagena-street': './out/cartagena-street.glb',
+  'cartagena-tiles': './out/cartagena-tiles.json', noche: './src/noche.js', 'noche-rules': './src/noche-rules.js', 'firearm-models': './src/vendor/firearm-models.js', 'firearm-viewmodel': './src/vendor/firearm-viewmodel.js', 'combat-audio': './src/vendor/combat-audio.js', worldgen: './src/worldgen.js', 'cartagena-town': './src/cartagena-town.js', 'house-wfc': './src/house-wfc.js', 'interior-view': './src/interior-view.js', 'papercraft-kit': './src/vendor/papercraft-kit.js', 'paper-map': './src/paper-map.js', 'furnish-wfc': './src/furnish-wfc.js', 'roof-wfc': './src/roof-wfc.js', 'furniture-mats': './src/furniture-mats.js', 'cartagena-furniture': './out/cartagena-furniture.glb', 'qt-thrift-casual': './out/people/qt-thrift-casual.glb', 'qt-thrift-manager': './out/people/qt-thrift-manager.glb', 'qt-thrift-cashier': './out/people/qt-thrift-cashier.glb' }
+const partUrl = id => PARTS[id] ?? (Object.keys(PARTS).length && PINNED[id] ? `https://ipfs-test.fangorn.network/ipfs/${PINNED[id]}` : DEV[id] ?? `./out/furn/${id}.glb`)
+// other publishers' logic, pinned by CID (Escape from Slopov's firearms and combat audio, 0xa6bd…)
+const LOGIC_PINNED = { 'firearm-models': 'bafkreifndjgx7fvur2qjlynq5nquuprzfnsmbuebbibl7givjxrbubf4ze', 'firearm-viewmodel': 'bafkreigxfcgbz4g6wvwowv77a77orn2wy2zay2ubbja7ch7xexrgqm4flm', 'combat-audio': 'bafkreic3btduwv43terejrntfe3bigwgdper3toj5c2g6sr526aaarfbva' }
+async function load(id) {   // logic: an ES module (dev) or a { js } record (published)
+  const url = PARTS[id] ?? (Object.keys(PARTS).length && LOGIC_PINNED[id] ? `https://ipfs-test.fangorn.network/ipfs/${LOGIC_PINNED[id]}` : null)
+  if (!url) return import(DEV[id])
+  const res = await fetch(url); if (!res.ok) throw Error('Could not load ' + id); const { js } = await res.json()
+  return import('data:text/javascript;charset=utf-8,' + encodeURIComponent(js))
+}
+// texture sets → warehouse asset ids (Poly Haven CC0 scans; LanternTown terracotta, MIT, pinned by CID)
+const TEXID = { plaster: 'ph-white-plaster-02', plasterbrick: 'ph-rough-plasterbrick-05', paintwood: 'ph-wood-peeling-paint-weathered', planks: 'ph-weathered-planks',
+  rooftile: 'ph-clay-roof-tiles-02', lawn: 'ph-hotel-lawn', cobble: 'ph-cobblestone-floor-04', pavement: 'ph-pavement-02', terracotta: 'lt-mat-terracotta' }
+// already-published parts from other pipelines: pinned as uses on chain, fetched by CID
+const PINNED = { "ph-potted-plant-01-lite": "bafybeicuqmmstbyref2rjdjmaoguwc3nhhfkl4iqo3g2kl6cakkrkftzyu", "ph-potted-plant-02-lite": "bafybeigjdn3usht2dazdncf5hew6h2w2a33mxx2fgrlvts2e4lwytk65ki", ...{"ph-gothiccommode-01": "bafybeiehjfg6nrawspjnxt4s4bmvhrmralwupqbqbvsumv3hrooh3akhw4", "ph-wooden-bookshelf-worn": "bafybeic46sunxysfmlz46zsgtlv7nqiok6yecnspbtlqhwqvkaowshmire", "ph-woodentable-01": "bafybeifggcqvavttu5xp3uatcihhfixl3zut3llievtkfjrh5c52lbnoza", "ph-sofa-02": "bafybeicgf3siktxj6y3ixsz5t26z5wm3d6chekzvy5ixpaaogwtfqaoc6m", "ph-side-table-01": "bafybeicmlvoz6yrbjnurogi6svjdeimydgyjhcow5ceh3qz5ccaemiaxye", "ph-wall-clock": "bafybeiggykacc7bvkyrrch5cx22tdwvaf7ilww4igoz4rbnq4bh7nabgsi", "ph-boombox": "bafybeihlrhy63fhn2kxwq7ub5spjdhllhzgt7nsyveqxhxn3frxqmylyzu", "ph-plastic-monobloc-chair-01": "bafybeih6xwdzpeab4gqpecdkdfobh5atgjhp34c5kaeazm42jajf3rasca", "ph-cashregister-01": "bafybeiha6fd5gw4lekd3id42ecp3txkza5elng2f5nnzcgo6odpjvsochi", "g3-upright-freezer-lite": "bafybeidi7rylhd4fjgfdr3vogvnesmotl76snxyqulze5v5mad5sy55zje", "ph-wooden-crate-01": "bafybeihdxbef66b7io3dyibzoh2nfrfzsmhuexvlkfqzmnhpux7xxs5ydu", "ph-wooden-stool-01": "bafybeicf2p65ruddeepai6q6vytpidlseuqqrmty7t2wozpj7gowzseoci", "ph-armchair-01-lite": "bafybeicq2usmxs6l3wl6p6gmvg3hgm7plk2h2qih5hamlyoyggfb22ujvm", "hotel-toilet": "bafkreictqrcsfxyihnmgj3fs4axtlx3lwore7nnkzsofmu63lh5rezgsoy", "hotel-vanity": "bafkreiesp5m2ugvzyi5jozobq66pt3pmcfg2vdohadqy52fktjninrzxum", "ph-painted-wooden-cabinet-02": "bafybeiamr3efattz5u76xhhvagpnl3fkxgedwlavuwisnmgtt6e2z4x64m", "ph-pot-enamel-01": "bafybeifg5s3yiciitkwvis3ylb4gjyiw2iamr6ekxd6kgnziuermucxawm", "ph-vintage-electric-kettle": "bafybeifohbm4tge3diwvuxkp45viwk2f6kosdosnredkcvpfoupsqjqlce"},"qt-thrift-casual": "bafybeie7emit7mzj6dauskxh5gfdygjb2p23vlbiuaovbicpap3oicct5m", "qt-thrift-manager": "bafybeifph62suywwj7pjgjo7maaso6djuret4r34p2jn2shbthylqslt3m", "qt-thrift-cashier": "bafybeibav6odei4dytvmlnrp5cxjrfscqjedquytgxdrpcfuq4445mhozu", "ph-hotel-lawn-color": "bafybeierot7ok55kmcmmfcjg7bmhcpqzehi6ep7c6kx6wfg4w3yuzbnrhu", "ph-hotel-lawn-normal": "bafybeif46ubg4s5per5sybw6qji7dcs34pnd4waigxdh2ae2so4jve4jqu"}
+const LT = { 'lt-mat-terracotta-albedo': 'bafkreidpwwophsnzxzs2ukwswowomlwvphxqbpd5xoj3m2ykxdzcznbuk4', 'lt-mat-terracotta-normal': 'bafkreibr3nh2ljg3gbu5hwk55lbd3luog344dsfwecfshncjr3uaz6dsku', 'lt-mat-terracotta-orm': 'bafkreidt2mubjultjy7nr4ra6ifwqw6jwrdyprev4j4lsutlfb2jqdqh2i' }
+const texUrl = name => {
+  if (!Object.keys(PARTS).length) return `./textures/ph/${name}.jpg`
+  const [set, kind] = name.split(/-(?=[^-]+$)/), id = TEXID[set], rid = `${id}-${id.startsWith('ph-') && kind === 'albedo' ? 'color' : kind}`
+  return PARTS[rid] ?? `https://ipfs-test.fangorn.network/ipfs/${LT[rid] ?? PINNED[rid]}`
+}
+const params = new URLSearchParams(location.search)
+const GAME = true /*GAME*/   // Noche de Ahogados: the game layer over the town (src/noche.js)
+const PEOPLE = params.get('people') === '1'   // NPCs are off by default: the stock characters looked cheap
+// ---------- loading: one bar over weighted phases; LOAD lines in the console say where the time went ----------
+const T0 = performance.now(), loadBar = document.getElementById('loadbar'), loadTxt = document.getElementById('loadtxt')
+const PHASES = { parts: 0.08, kit: 0.17, textures: 0.35, build: 0.15, shaders: 0.25 }, prog = {}
+function progress(phase, f, label) {
+  prog[phase] = Math.max(prog[phase] ?? 0, Math.min(1, f))
+  loadBar.style.width = (100 * Object.entries(PHASES).reduce((a, [k, w]) => a + w * (prog[k] ?? 0), 0)).toFixed(1) + '%'
+  if (label) loadTxt.textContent = label
+}
+const mark = phase => console.log(`LOAD ${phase} ${Math.round(performance.now() - T0)}ms`)
+const nextFrame = () => new Promise(r => requestAnimationFrame(() => setTimeout(r, 0)))
+// textures: each image decoded once, off the main thread (ImageBitmap), shared by every texture that uses it
+const bitmapLoader = new THREE.ImageBitmapLoader().setOptions({ imageOrientation: 'flipY', premultiplyAlpha: 'none', colorSpaceConversion: 'none' })
+const sources = {}, texWaits = []; let texLoaded = 0
+function source(name) {
+  if (sources[name]) return sources[name]
+  const s = sources[name] = { src: new THREE.Source(null), users: [] }
+  texWaits.push(bitmapLoader.loadAsync(texUrl(name)).then(bmp => {
+    s.src.data = bmp; for (const t of s.users) t.needsUpdate = true
+    progress('textures', ++texLoaded / texWaits.length, `mixing the paint… ${texLoaded}/${texWaits.length}`)
+  }))
+  return s
+}
+const TEX_SETS = ['plaster', 'plasterbrick', 'paintwood', 'planks', 'rooftile', 'cobble', 'pavement', 'terracotta']
+for (const set of TEX_SETS) for (const k of ['albedo', 'normal', 'orm']) source(`${set}-${k}`)   // start every download now
+source('lawn-albedo'); source('lawn-normal')
+const [worldgen, townMod, kit, gltf, houseMod, interiorMod, gltfLo, gltfStreet, furnishMod, gltfFurn] = await Promise.all([
+  load('worldgen'), load('cartagena-town'), fetch(partUrl('cartagena-tiles')).then(r => r.json()),
+  new GLTFLoader().loadAsync(partUrl('cartagena-kit'), e => progress('kit', e.loaded / (e.total || 1.8e6), 'carving the balconies…')).then(g => (progress('kit', 1), g)),
+  load('house-wfc'), load('interior-view'), new GLTFLoader().loadAsync(partUrl('cartagena-kit-lo')), new GLTFLoader().loadAsync(partUrl('cartagena-street')), load('furnish-wfc'), new GLTFLoader().loadAsync(partUrl('cartagena-furniture'))])
+const roofMod = await load('roof-wfc'), matsMod = await load('furniture-mats')
+
+// ---------- renderer, sky, sun ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' })
+// phones and tablets: touch controls, lighter rendering (pixel ratio 1, smaller shadow map, no AO, nearer interiors)
+const MOBILE = matchMedia('(pointer: coarse)').matches || params.has('mobile')
+renderer.setPixelRatio(MOBILE ? 1 : Math.min(devicePixelRatio, 1.5)); renderer.setSize(innerWidth, innerHeight)
+renderer.toneMapping = THREE.NeutralToneMapping; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap
+document.body.appendChild(renderer.domElement)
+const scene = new THREE.Scene()
+const camera = new THREE.PerspectiveCamera(65, innerWidth / innerHeight, 0.1, 3000)
+const sky = new Sky(); sky.scale.setScalar(5000); scene.add(sky)
+sky.material.uniforms.turbidity.value = 6; sky.material.uniforms.rayleigh.value = 1.6
+sky.material.uniforms.mieCoefficient.value = 0.006; sky.material.uniforms.mieDirectionalG.value = 0.85
+const sun = new THREE.DirectionalLight('#fff0dc', 3); sun.castShadow = true
+sun.shadow.mapSize.setScalar(MOBILE ? 2048 : 4096); sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.03
+const SHADOW_HALF = 60  // metres around the player; ~3 cm texels
+scene.add(sun, sun.target)
+const hemi = new THREE.HemisphereLight('#bcd4ff', '#c9a27a', 0.9); scene.add(hemi)
+const pmrem = new THREE.PMREMGenerator(renderer)
+scene.fog = new THREE.FogExp2('#d9e0e4', 0.0045)   // coastal haze: sea air thickens the far end of a street and the roofscape beyond
+
+// Plan space is Z-up metres (x east, y north). One group turns it into three's Y-up.
+const plan = new THREE.Group(); plan.rotation.x = -Math.PI / 2; scene.add(plan)
+
+// ---------- PBR materials (LanternTown albedo / normal / ORM, MIT) ----------
+progress('parts', 1); mark('parts+kit')
+const aniso = renderer.capabilities.getMaxAnisotropy(), texCache = {}
+const FM = matsMod.makeFurnitureMats(THREE, { anisotropy: aniso })   // procedural wood, cane, fabric, books
+function tex(name, srgb, repeat = 1) {  // one texture per (name, repeat), all sharing the image's single Source (one GPU upload)
+  const key = name + '@' + repeat
+  if (texCache[key]) return texCache[key]
+  const s = source(name), t = new THREE.Texture(); t.source = s.src; t.flipY = false   // the bitmap is already flipped
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = aniso; t.repeat.set(repeat, repeat)
+  if (srgb) t.colorSpace = THREE.SRGBColorSpace
+  if (s.src.data) t.needsUpdate = true; else s.users.push(t)
+  return texCache[key] = t
+}
+// lawn for courtyards and plaza beds: Poly Haven sparse grass (CC0, Amal Kumar), 2 m tiles on metre UVs
+const lawnMat = () => new THREE.MeshStandardMaterial({ map: tex('lawn-albedo', true, 0.5), normalMap: tex('lawn-normal', false, 0.5), roughness: 0.95, color: '#c8d8b0' })
+// Surface shader on top of MeshStandardMaterial:
+//  - anti-tiling: the albedo is sampled at two scales and blended by world-space noise, so repeats disappear
+//  - macro variation: ~8 m patches of staining and sun-fade
+//  - tinted: paint sets the colour, the texture keeps its detail (tint × mix(1, albedo, 0.35))
+//  - damp: walls darken near the street;  brick: patches where the plaster has fallen away show brick
+const NOISE = `
+  float h31(vec3 p) { p = fract(p * 0.1031); p += dot(p, p.zyx + 31.32); return fract((p.x + p.y) * p.z); }
+  float vnoise(vec3 p) { vec3 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
+    return mix(mix(mix(h31(i), h31(i + vec3(1,0,0)), f.x), mix(h31(i + vec3(0,1,0)), h31(i + vec3(1,1,0)), f.x), f.y),
+               mix(mix(h31(i + vec3(0,0,1)), h31(i + vec3(1,0,1)), f.x), mix(h31(i + vec3(0,1,1)), h31(i + vec3(1,1,1)), f.x), f.y), f.z); }
+  float fbm3(vec3 p) { return 0.5 * vnoise(p) + 0.3 * vnoise(p * 2.1) + 0.2 * vnoise(p * 4.3); }`
+// LMEAN: each scan's mean luminance (measured from the 2K albedo), so tinted detail is relative to the scan's own average
+const LMEAN = { plaster: 0.533, plasterbrick: 0.52, paintwood: 0.262, planks: 0.275, terracotta: 0.537, rooftile: 0.373, pavement: 0.517, cobble: 0.494 }
+//  tinted surfaces: 'plaster' keeps the scan's light/dark variation at `contrast` × its real strength (a 35% multiply
+//  left ±3%: flat paint); 'peel' reads the peeling-paint scan as paint (dark) over bare wood (light): the tint becomes
+//  the paint, and bare wood shows only where the scan is lightest (worn edges), not as mud under a colour.
+//  streaks: rain runs below sills and cornices, darker toward the street.
+function pbr(set, { repeat = 1, tinted = false, vertexColors = false, damp = false, brick = false, normal = 0.8, macro = 0.18, peel = false, contrast = 1.3, streaks = false, world = false } = {}) {
+  const t = (name, srgb) => tex(name, srgb, repeat)
+  const m = new THREE.MeshStandardMaterial({ map: t(`${set}-albedo`, true), normalMap: t(`${set}-normal`), roughnessMap: t(`${set}-orm`), metalness: 0, vertexColors })
+  m.normalScale.set(normal, normal)
+  const brickMap = brick ? t('plasterbrick-albedo', true) : null
+  m.onBeforeCompile = sh => {
+    if (brickMap) sh.uniforms.brickMap = { value: brickMap }
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vWP;')
+      .replace('#include <worldpos_vertex>', `#include <worldpos_vertex>
+        vec4 wpp = vec4(transformed, 1.0);
+        #ifdef USE_BATCHING
+          wpp = batchingMatrix * wpp;
+        #endif
+        #ifdef USE_INSTANCING
+          wpp = instanceMatrix * wpp;
+        #endif
+        vWP = (modelMatrix * wpp).xyz;
+        #ifdef WORLD_UV
+          // world-space planar UVs (2 m per unit, along the face's dominant axis): continuous across modules, so the
+          // plaster no longer restarts at every bay and storey edge (the seams drew a grid of lines over each facade)
+          vec3 onw = objectNormal;
+          #ifdef USE_BATCHING
+            onw = mat3(batchingMatrix) * onw;
+          #endif
+          #ifdef USE_INSTANCING
+            onw = mat3(instanceMatrix) * onw;
+          #endif
+          vec3 an = abs(normalize(mat3(modelMatrix) * onw));
+          vec2 wp2 = (an.y > max(an.x, an.z) ? vWP.xz : an.x > an.z ? vWP.zy : vWP.xy) * 0.5;
+          #ifdef USE_MAP
+            vMapUv = (mapTransform * vec3(wp2, 1.0)).xy;
+          #endif
+          #ifdef USE_NORMALMAP
+            vNormalMapUv = (normalMapTransform * vec3(wp2, 1.0)).xy;
+          #endif
+          #ifdef USE_ROUGHNESSMAP
+            vRoughnessMapUv = (roughnessMapTransform * vec3(wp2, 1.0)).xy;
+          #endif
+        #endif`)
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>\nvarying vec3 vWP;\n${brickMap ? 'uniform sampler2D brickMap;' : ''}\n${NOISE}`)
+      .replace('#include <map_fragment>', `
+        float n1 = fbm3(vWP * 0.35), n2 = fbm3(vWP * 0.12 + 17.0);
+        vec2 uvB = mat2(0.8, -0.6, 0.6, 0.8) * vMapUv * 0.37 + 0.31;
+        vec4 texel = mix(texture2D(map, vMapUv), texture2D(map, uvB), smoothstep(0.35, 0.65, n1));
+        float lum = dot(texel.rgb, vec3(0.299, 0.587, 0.114)), rel = lum / ${(LMEAN[set] ?? 0.5).toFixed(3)};
+        ${!tinted ? 'diffuseColor *= texel;' : peel ? `
+        float bare = smoothstep(1.25, 1.75, rel);                       // the lightest ~15% of the scan: worn to the wood
+        vec3 paintC = diffuseColor.rgb * clamp(0.82 + 0.3 * rel, 0.7, 1.12);
+        diffuseColor.rgb = mix(paintC, texel.rgb * 1.5, bare * 0.85);` : `
+        diffuseColor.rgb *= clamp(1.0 + (rel - 1.0) * ${contrast.toFixed(2)}, 0.55, 1.35) * 0.98;
+        float n3 = fbm3(vWP * 0.8 + 9.0), n4 = fbm3(vWP * vec3(2.4, 1.2, 2.4) + 4.0);   // lime-wash: uneven coats, faded blotches
+        diffuseColor.rgb *= (1.0 + (n3 - 0.5) * 0.3) * (1.0 - 0.1 * smoothstep(0.6, 0.85, n4));
+        // sun-fade: Caribbean sun bleaches the pigment out of lime-wash in clouds and drips, never evenly. Real walls are
+        // a range of one colour, chalkier where faded; one flat saturated value is what read as cartoon
+        float lumP = dot(diffuseColor.rgb, vec3(0.299, 0.587, 0.114)), fade = 0.1 + 0.26 * smoothstep(0.35, 0.8, fbm3(vWP * vec3(0.5, 0.9, 0.5) + 21.0));
+        diffuseColor.rgb = mix(diffuseColor.rgb, vec3(lumP) * 1.18 + 0.04, fade);`}
+        ${streaks ? `
+        float sk = fbm3(vec3(vWP.x * 1.7, vWP.y * 0.07, vWP.z * 1.7) + 3.0);
+        diffuseColor.rgb *= 1.0 - 0.22 * smoothstep(0.5, 0.78, sk) * smoothstep(10.0, 1.5, vWP.y) - 0.07 * smoothstep(0.58, 0.8, sk);` : ''}
+        diffuseColor.rgb *= 1.0 + (n2 - 0.5) * ${(macro * 2).toFixed(2)};                 // stains and sun-fade
+        ${damp ? 'diffuseColor.rgb *= mix(0.86, 1.0, smoothstep(0.1, 1.2, vWP.y + (n1 - 0.5) * 0.5));' : ''}
+        ${brickMap ? `
+        float patchN = fbm3(vWP * vec3(0.45, 0.6, 0.45) + 5.0);
+        float patchM = smoothstep(0.71, 0.74, patchN) * step(1.2, vWP.y);
+        vec3 brick = texture2D(brickMap, vMapUv * 1.3).rgb;
+        diffuseColor.rgb = mix(diffuseColor.rgb, brick, patchM);
+        diffuseColor.rgb *= 1.0 - 0.35 * (smoothstep(0.66, 0.71, patchN) - patchM) * step(1.2, vWP.y);  // dirty rim` : ''}`)
+  }
+  if (world) m.defines = { WORLD_UV: '' }
+  m.customProgramCacheKey = () => `${set}${tinted}${damp}${brick}${peel}${contrast}${streaks}${world}`
+  return m
+}
+// kit UVs are cube-projected at 2 m per unit
+const LIT = []  // materials that brighten at night (lamps, picó bulbs)
+const ROLE = {
+  paint: () => pbr('plaster', { repeat: 1.0, tinted: true, damp: true, macro: 0.14, normal: 2.2, contrast: 2.0, streaks: true, world: true }),
+  plinth: () => pbr('plaster', { repeat: 1.0, tinted: true, macro: 0.12, normal: 1.4, contrast: 1.7, streaks: true, world: true }),
+  accent: () => pbr('paintwood', { repeat: 1.2, tinted: true, normal: 1.3, peel: true }),
+  trim: () => { const m = pbr('plaster', { repeat: 1.0, tinted: true, macro: 0.1, normal: 1.2, contrast: 1.2, world: true }); m.color.set('#ece6d8'); return m },
+  wood: () => FM.woodFacade,
+  bark: () => FM.bark,   // tree trunks and limbs (the Blender colour alone read as white sticks)   // doors, shutters, balconies: varnished cabinet wood (the weathered planks photo read as crates)
+  tile: () => pbr('rooftile', { repeat: 1.0, normal: 1.0 }),
+  stone: () => pbr('pavement', { repeat: 1.0, world: true }),
+  picoart: () => new THREE.MeshStandardMaterial({ map: picoArt(), roughness: 0.3, metalness: 0.05 }),
+  lacquer: () => new THREE.MeshStandardMaterial({ color: '#08080a', roughness: 0.16, metalness: 0.1, envMapIntensity: 1.4 }),
+  chrome: () => new THREE.MeshStandardMaterial({ color: '#e4e6ea', roughness: 0.1, metalness: 1, envMapIntensity: 1.8 }),
+  cone: () => new THREE.MeshStandardMaterial({ color: '#1a1a1a', roughness: 0.9 }),
+  bulb: () => { const m = new THREE.MeshStandardMaterial({ color: '#ffe2b0', emissive: '#ffb45a', emissiveIntensity: 1.5, roughness: 0.3 }); LIT.push(m); return m },
+}
+// the picós' airbrushed name boards: 2 x 2 designs (invented names), sunset or night-sky ground, chrome-outlined letters
+// with a drop shadow, stars, flames, a slogan line. glTF UVs (flipY off).
+function picoArt() {
+  const S = 1024, cv = document.createElement('canvas'); cv.width = cv.height = S * 2; const g = cv.getContext('2d')
+  const D = [['LA TORMENTA', 'del Caribe', ['#2a0a4a', '#c8206a', '#f7a51c'], '#ffe23a'], ['EL COHETE', 'champeta · salsa · vallenato', ['#06143a', '#1b5fd6', '#38d6e8'], '#ff3a8a'],
+    ['SUPER NOVA', 'el rey del barrio', ['#3a0a0a', '#e0301c', '#ffd23a'], '#36e0ff'], ['LA BESTIA', 'sonido de Getsemaní', ['#0a2a14', '#1c9a4a', '#e8f23a'], '#ff7a1c']]
+  D.forEach(([name, sub, grad, ink], k) => {
+    const x = (k % 2) * S, y = Math.floor(k / 2) * S, gr = g.createLinearGradient(0, y, 0, y + S)
+    grad.forEach((c, i) => gr.addColorStop(i / (grad.length - 1), c)); g.fillStyle = gr; g.fillRect(x, y, S, S)
+    let sd = k * 97 + 3; const r = () => ((sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296)
+    for (let q = 0; q < 140; q++) { g.fillStyle = `rgba(255,255,255,${0.3 + r() * 0.7})`; const sx = x + r() * S, sy = y + r() * S * 0.45, sz = 1 + r() * 3; g.fillRect(sx, sy, sz, sz) }
+    g.save(); g.translate(x + S / 2, y + S * 0.9)   // a sunburst behind the name
+    for (let q = 0; q < 24; q++) { g.rotate(Math.PI / 12); g.fillStyle = `rgba(255,255,255,${q % 2 ? 0.05 : 0.11})`; g.beginPath(); g.moveTo(0, 0); g.lineTo(-60, -S); g.lineTo(60, -S); g.fill() }
+    g.restore()
+    for (let q = 0; q < 9; q++) { const fx = x + q * S / 8, fh = 120 + r() * 160, fg = g.createLinearGradient(0, y + S, 0, y + S - fh); fg.addColorStop(0, '#ff3a00'); fg.addColorStop(0.6, '#ffb000'); fg.addColorStop(1, 'rgba(255,240,120,0)')
+      g.fillStyle = fg; g.beginPath(); g.moveTo(fx - 70, y + S); g.quadraticCurveTo(fx - 30, y + S - fh * 0.6, fx + 10 * (r() - 0.5), y + S - fh); g.quadraticCurveTo(fx + 30, y + S - fh * 0.5, fx + 70, y + S); g.fill() }
+    g.textAlign = 'center'; g.textBaseline = 'middle'
+    let size = 220; do { g.font = `italic 900 ${size}px Impact, 'Arial Black', sans-serif`; size -= 6 } while (g.measureText(name).width > S - 80)
+    g.lineJoin = 'round'
+    g.fillStyle = 'rgba(0,0,0,0.55)'; g.fillText(name, x + S / 2 + 12, y + S * 0.48 + 14)
+    g.lineWidth = 26; g.strokeStyle = '#111'; g.strokeText(name, x + S / 2, y + S * 0.48)
+    g.lineWidth = 12; const cg = g.createLinearGradient(0, y + S * 0.38, 0, y + S * 0.58); cg.addColorStop(0, '#ffffff'); cg.addColorStop(0.5, '#8a96a8'); cg.addColorStop(0.52, '#3a4250'); cg.addColorStop(1, '#e8eef6'); g.strokeStyle = cg; g.strokeText(name, x + S / 2, y + S * 0.48)
+    g.fillStyle = ink; g.fillText(name, x + S / 2, y + S * 0.48)
+    g.font = `italic 700 74px Georgia, serif`; g.lineWidth = 10; g.strokeStyle = '#111'; g.strokeText(sub, x + S / 2, y + S * 0.7); g.fillStyle = '#fff'; g.fillText(sub, x + S / 2, y + S * 0.7)
+  })
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; t.flipY = false; return t
+}
+
+// ---------- real windows ----------
+// Glass you can see through (thin, reflective) and, behind it, a room by interior mapping: the window's back plane
+// casts the view ray into a box room 3.6 m deep (side walls, back wall, tiled floor, beamed ceiling), each window
+// with its own wall colour, furniture against the back wall, maybe sheer curtains, and at night maybe a lamp on.
+// One plane per window, no extra geometry: rooms cost a few dozen instructions per pixel of window.
+const GLASS = new THREE.MeshStandardMaterial({ color: '#1c2a30', roughness: 0.03, metalness: 0, transparent: true, opacity: 0.16, depthWrite: false, envMapIntensity: 1.6 })
+const ROOMS = []
+function roomMat(ceil) {
+  const m = new THREE.MeshBasicMaterial({ color: '#ffffff' })
+  const u = { uCeil: { value: ceil }, uDay: { value: 0.55 }, uNight: { value: 0 } }
+  m.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, u)
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vLoc, vCamL, vSeed; attribute float aPow; varying float vPow;')
+      .replace('#include <begin_vertex>', `#include <begin_vertex>
+        mat4 im = modelMatrix;
+        #ifdef USE_INSTANCING
+          im = modelMatrix * instanceMatrix;
+        #endif
+        vPow = aPow; vLoc = position; vCamL = (inverse(im) * vec4(cameraPosition, 1.0)).xyz; vSeed = floor(im[3].xyz * 3.0);   // one value per window: a per-vertex seed swirls into moiré`)
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
+        varying vec3 vLoc, vCamL, vSeed; varying float vPow; uniform float uCeil, uDay, uNight;
+        float hh(vec3 p) { p = fract(p * 0.1031); p += dot(p, p.zyx + 31.32); return fract((p.x + p.y) * p.z); }`)
+      .replace('vec4 diffuseColor = vec4( diffuse, opacity );', `
+        vec3 dir = normalize(vLoc - vCamL), p = vLoc;
+        float s1 = hh(vSeed), s2 = hh(vSeed + 7.1), s3 = hh(vSeed + 13.7), s4 = hh(vSeed + 2.3);
+        vec3 col;
+        if (dir.y < 0.0) discard;   // from inside the house the room plane vanishes: you see out through the glass
+        {
+          const float Y0 = 0.40, D = 3.6, X0 = 0.05, X1 = 3.55;
+          float tx = ((dir.x > 0.0 ? X1 : X0) - p.x) / dir.x, ty = (Y0 + D - p.y) / max(dir.y, 1e-4), tz = ((dir.z > 0.0 ? uCeil : 0.0) - p.z) / dir.z;
+          float t = min(min(abs(tx), ty), abs(tz)); vec3 h = p + dir * t;
+          vec3 wall = mix(vec3(0.93, 0.9, 0.82), s1 < 0.33 ? vec3(0.95, 0.86, 0.62) : s1 < 0.66 ? vec3(0.72, 0.84, 0.9) : vec3(0.92, 0.76, 0.7), 0.55);
+          float depth = (h.y - Y0) / D;
+          if (t == abs(tz) && dir.z < 0.0) {                                 // floor: terracotta tiles
+            vec2 g = fract(h.xy * 2.2); col = vec3(0.62, 0.36, 0.24) * (0.8 + 0.2 * step(0.06, min(g.x, g.y))) * (0.9 + 0.2 * hh(floor(vec3(h.xy * 2.2, 1.0))));
+          } else if (t == abs(tz)) {                                         // ceiling: dark beams over planks
+            col = mix(vec3(0.45, 0.32, 0.22), vec3(0.22, 0.14, 0.09), step(0.72, fract(h.y * 1.6)));
+          } else {
+            col = wall;
+            float u = t == ty ? h.x : h.y, v = h.z;                           // furniture and pictures on the back wall
+            if (t == ty) {
+              float c = 0.6 + s2 * 2.2;
+              if (s3 < 0.55 && abs(u - c) < 0.5 && v < 1.9) col = vec3(0.3, 0.19, 0.12) * (0.85 + 0.15 * step(0.03, abs(u - c)));  // wardrobe
+              else if (abs(u - (3.5 - c)) < 0.35 && abs(v - 1.75) < 0.28) col = mix(vec3(0.25, 0.4, 0.5), vec3(0.75, 0.35, 0.2), s4) * 0.8; // a picture
+              if (s4 > 0.6 && abs(u - 1.8) < 0.9 && v < 0.85 && v > 0.4) col = vec3(0.45, 0.28, 0.2);                // a sofa back
+            }
+            col *= 0.93 + 0.07 * step(0.25, v);                              // skirting
+          }
+          float lit = step(0.45, s2) * uNight * vPow;                        // some rooms have a lamp on at night, if the house has power
+          col *= uDay * mix(1.0, 0.45, depth) + lit * vec3(1.5, 1.05, 0.65) * mix(1.1, 0.6, depth);
+          // sheer curtains drawn to the sides of some windows
+          float cx = abs(p.x - 1.8);
+          if (s3 > 0.5 && cx > 0.32) col = mix(col, vec3(0.92, 0.9, 0.85) * (uDay * 0.9 + lit * 0.9) * (0.92 + 0.08 * sin(p.x * 16.0)), 0.6);
+        }
+        vec4 diffuseColor = vec4(col, 1.0);`)
+  }
+  m.customProgramCacheKey = () => 'room'
+  ROOMS.push(u); return m
+}
+
+// ---------- foliage: alpha-cut card textures drawn once on canvases (fronds, leaf clusters, bloom) ----------
+const FOLIAGE = (() => {
+  let sd = 9; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647
+  // Canvas pixels are premultiplied, so every transparent texel comes back with no colour; filtering and mipmaps then
+  // mix the leaf edges with it and the cut-outs get bright/dark rims. Bleed instead: each texel's colour is blended
+  // toward the texture's mean leaf colour by its transparency, and the result goes up as raw data (rows flipped to
+  // match a CanvasTexture), so the alpha cut always lands on leaf colour.
+  const mk = draw => { const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d', { willReadFrequently: true }); draw(g, 512)
+    const src = g.getImageData(0, 0, 512, 512).data, out = new Uint8Array(src.length); let mr = 0, mg = 0, mb = 0, n = 0
+    for (let i = 0; i < src.length; i += 4) if (src[i + 3] > 200) { mr += src[i]; mg += src[i + 1]; mb += src[i + 2]; n++ }
+    mr /= n || 1; mg /= n || 1; mb /= n || 1
+    for (let y = 0; y < 512; y++) for (let x = 0; x < 512; x++) { const i = (y * 512 + x) * 4, o = ((511 - y) * 512 + x) * 4, a = src[i + 3] / 255
+      out[o] = src[i] * a + mr * (1 - a); out[o + 1] = src[i + 1] * a + mg * (1 - a); out[o + 2] = src[i + 2] * a + mb * (1 - a); out[o + 3] = src[i + 3] }
+    const t = new THREE.DataTexture(out, 512, 512); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping; t.needsUpdate = true; return t }
+  const leaf = (g, x, y, rx, ry, rot, col) => { g.save(); g.translate(x, y); g.rotate(rot); g.fillStyle = col; g.beginPath(); g.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); g.fill(); g.restore() }
+  const green = (l = 30) => `hsl(${92 + r() * 22},${40 + r() * 15}%,${l + r() * 12}%)`
+  return {
+    // pinnate palm frond: a midrib up the middle (v along the frond), tapered leaflets angled toward the tip
+    tfrond: mk((g, S) => { const cx = S / 2
+      for (let y = S - 4; y > 4; y -= 5) { const t = 1 - y / S, L = (S / 2 - 8) * Math.pow(Math.sin(Math.PI * Math.min(1, t * 1.05)), 0.7), lean = L * 0.45
+        for (const s of [-1, 1]) { g.fillStyle = green(24); g.beginPath(); g.moveTo(cx, y); g.lineTo(cx + s * L * 0.5, y - lean * 0.5 - 3); g.lineTo(cx + s * L, y - lean); g.lineTo(cx + s * L * 0.5, y - lean * 0.5 + 1.5); g.closePath(); g.fill() } }
+      g.strokeStyle = '#8a8a4a'; g.lineWidth = 5; g.beginPath(); g.moveTo(cx, S); g.lineTo(cx, 0); g.stroke() }),
+    // broadleaf cluster (almendro): big glossy oval leaves in a rough disc
+    tcanopy: mk((g, S) => { for (let k = 0; k < 90; k++) { const a = r() * 6.28, rr = Math.sqrt(r()) * S * 0.42; leaf(g, S / 2 + Math.cos(a) * rr, S / 2 + Math.sin(a) * rr, 30 + r() * 16, 13 + r() * 6, r() * 6.28, green(r() < 0.05 ? 40 : 24)) } }),
+    // feathery flamboyán foliage: sprigs of tiny leaflets
+    tfern: mk((g, S) => { for (let k = 0; k < 22; k++) { const a = r() * 6.28, x0 = S / 2 + Math.cos(a) * r() * S * 0.15, y0 = S / 2 + Math.sin(a) * r() * S * 0.15, L = S * (0.25 + r() * 0.15)
+      for (let d = 0; d < L; d += 6) { const x = x0 + Math.cos(a) * d, y = y0 + Math.sin(a) * d; leaf(g, x - Math.sin(a) * 6, y + Math.cos(a) * 6, 6, 2.5, a + 0.6, green(28)); leaf(g, x + Math.sin(a) * 6, y - Math.cos(a) * 6, 6, 2.5, a - 0.6, green(28)) } } }),
+    // flamboyán bloom: clusters of five-petal red-orange flowers over a little green
+    tflame: mk((g, S) => { for (let k = 0; k < 40; k++) { const a = r() * 6.28, rr = Math.sqrt(r()) * S * 0.36; leaf(g, S / 2 + Math.cos(a) * rr, S / 2 + Math.sin(a) * rr, 16, 6, r() * 6.28, green(26)) }
+      for (let k = 0; k < 70; k++) { const a = r() * 6.28, rr = Math.sqrt(r()) * S * 0.42, x = S / 2 + Math.cos(a) * rr, y = S / 2 + Math.sin(a) * rr, hue = 4 + r() * 18
+        for (let p = 0; p < 5; p++) { const pa = p * 1.257 + r(); leaf(g, x + Math.cos(pa) * 7, y + Math.sin(pa) * 7, 8, 5, pa, `hsl(${hue},88%,${46 + r() * 10}%)`) }
+        g.fillStyle = '#f2c94c'; g.beginPath(); g.arc(x, y, 2.5, 0, 6.28); g.fill() } }),
+    // bougainvillea: papery magenta bracts over leaves
+    tbracts: mk((g, S) => { for (let k = 0; k < 60; k++) { const a = r() * 6.28, rr = Math.sqrt(r()) * S * 0.42; leaf(g, S / 2 + Math.cos(a) * rr, S / 2 + Math.sin(a) * rr, 18, 9, r() * 6.28, green(26)) }
+      for (let k = 0; k < 90; k++) { const a = r() * 6.28, rr = Math.sqrt(r()) * S * 0.4; for (let p = 0; p < 3; p++) leaf(g, S / 2 + Math.cos(a) * rr + Math.cos(p * 2.1) * 6, S / 2 + Math.sin(a) * rr + Math.sin(p * 2.1) * 6, 9, 7, p * 2.1, `hsl(${318 + r() * 16},${68 + r() * 15}%,${50 + r() * 10}%)`) } }),
+  }
+})()
+// No alphaToCoverage: the composer's render target has no MSAA, so a2c wrote leaf edges half-transparent and the page
+// background showed through as cream rims round every leaf. A plain alpha cut on bled textures is clean.
+for (const [role, map] of Object.entries(FOLIAGE)) ROLE[role] = () => new THREE.MeshStandardMaterial({ map, color: '#9ab88a', alphaTest: 0.4, vertexColors: true, side: THREE.DoubleSide, roughness: 0.85 })
+// canopy normals point out of the crown (centroid of the part), so foliage shades as a soft mass, not flat cards
+const crownNormals = g => {
+  const p = g.attributes.position, n = g.attributes.normal, c = new THREE.Vector3(), v = new THREE.Vector3()
+  for (let i = 0; i < p.count; i++) c.add(v.fromBufferAttribute(p, i)); c.divideScalar(p.count)
+  for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i).sub(c); v.z = v.z * 0.6 + Math.abs(v.length()) * 0.5; v.normalize(); n.setXYZ(i, v.x, v.y, v.z) }
+  n.needsUpdate = true
+  const col = new Float32Array(p.count * 3).fill(1), src = g.attributes.color   // float RGB everywhere (glTF gives normalised RGBA bytes)
+  if (src) for (let i = 0; i < p.count; i++) { col[3 * i] = src.getX(i); col[3 * i + 1] = src.getY(i); col[3 * i + 2] = src.getZ(i) }
+  g.setAttribute('color', new THREE.BufferAttribute(col, 3))   // untinted cards: white, not black
+  return g
+}
+// ---------- kit prototypes: geometry turned back to plan Z-up (facade faces -y, runs +x) ----------
+const proto = {}, roleMats = {}
+for (const obj of gltf.scene.children) {
+  const parts = []
+  obj.updateMatrixWorld(true)
+  obj.traverse(m => { if (m.isMesh) {
+    const role = m.material.name.split('.')[0]
+    let g = m.geometry.clone().applyMatrix4(m.matrixWorld).rotateX(Math.PI / 2); if (FOLIAGE[role]) g = crownNormals(g)
+    let mat = roleMats[role] ??= (ROLE[role] ? ROLE[role]() : m.material.clone())   // one material per role, so batches span module types
+    if (role === 'glow') mat = roomMat(obj.name.startsWith('g_') ? 4.3 : 3.5)   // the back of every window: a room you look into
+    if (role === 'lamp') mat.emissiveIntensity = 1.5
+    if (role === 'glass') mat = GLASS
+    parts.push({ g, mat, role })
+  } })
+  proto[obj.name] = parts
+}
+// street furniture (streetscape collapse): same role materials as the facades
+for (const obj of gltfStreet.scene.children) {
+  const parts = []; obj.updateMatrixWorld(true)
+  obj.traverse(m => { if (m.isMesh) { const role = m.material.name.split('.')[0]
+    let g = m.geometry.clone().applyMatrix4(m.matrixWorld).rotateX(Math.PI / 2); if (FOLIAGE[role]) g = crownNormals(g)
+    parts.push({ g, mat: roleMats[role] ??= (ROLE[role] ? ROLE[role]() : m.material.clone()), role }) } })
+  proto[obj.name] = parts
+}
+// street-name plaques: one canvas atlas of every name (glazed tile, blue border, painted letters), one merged mesh per town
+const plaqueAtlas = (() => {
+  const names = townMod.STREET_NAMES, cols = 4, cw = 512, ch = 184, rows = Math.ceil(names.length / cols)
+  const cv = document.createElement('canvas'); cv.width = cols * cw; cv.height = rows * ch; const g = cv.getContext('2d')
+  names.forEach((n, k) => {
+    const x = (k % cols) * cw, y = Math.floor(k / cols) * ch
+    g.fillStyle = '#efe9da'; g.fillRect(x, y, cw, ch)
+    g.strokeStyle = '#1f3f8f'; g.lineWidth = 10; g.strokeRect(x + 12, y + 12, cw - 24, ch - 24)
+    g.lineWidth = 3; g.strokeRect(x + 24, y + 24, cw - 48, ch - 48)
+    g.fillStyle = '#1b2f6b'; g.textAlign = 'center'; g.textBaseline = 'middle'
+    const [a, ...rest] = n.split(' '), line2 = rest.join(' ')
+    g.font = 'italic 30px Georgia, serif'; g.fillText(a, x + cw / 2, y + 62)
+    let size = 52; do { g.font = `bold ${size}px Georgia, serif`; size -= 2 } while (g.measureText(line2).width > cw - 70)
+    g.fillText(line2, x + cw / 2, y + 118)
+  })
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso
+  return { t, cols, rows, mat: new THREE.MeshStandardMaterial({ map: t, roughness: 0.35, polygonOffset: true, polygonOffsetFactor: -2 }), backMat: new THREE.MeshStandardMaterial({ color: '#d9d1bf', roughness: 0.6 }) }
+})()
+// furniture kit (room collapse): wood and iron share the facade materials; fabrics and paint take a per-house colour
+const FURN_MATS = { paint: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.85 }), accent: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.6 }),
+  linen: new THREE.MeshStandardMaterial({ color: '#efe9dc', roughness: 0.95 }), cane: new THREE.MeshStandardMaterial({ color: '#b8925a', roughness: 0.85 }),
+  glass: new THREE.MeshStandardMaterial({ color: '#cfe3e6', roughness: 0.05, transparent: true, opacity: 0.25, depthWrite: false }), water: new THREE.MeshStandardMaterial({ color: '#2a4a4a', roughness: 0.05 }) }
+// the flat colours read as plastic: wood, painted wood, cane, cloth and books get real (procedural) surfaces
+for (const k of ['wood', 'bentwood', 'accent', 'paint', 'linen', 'cane', 'books', 'azulejo', 'steel', 'enamel', 'dark', 'gingham', 'label', 'bottle', 'amber', 'brass', 'plastic', 'bladewood']) FURN_MATS[k] = FM[k]
+const CORD = new THREE.MeshStandardMaterial({ color: '#d8c8a8', roughness: 0.95 })
+const hammockCache = new Map()
+function hammockParts(span, seed) {   // drawn to the span between the room's two walls (cached per 5 cm)
+  const key = Math.round(span * 20) + ':' + (seed % 4)
+  if (!hammockCache.has(key)) { const g = matsMod.hammockGeometry(THREE, Math.round(span * 20) / 20)
+    hammockCache.set(key, [{ g: g.cloth, mat: FM.hammock(seed), role: 'cloth' }, { g: mergeGeometries(g.cords), mat: CORD, role: 'cord' }, { g: mergeGeometries(g.hooks), mat: roleMats.iron ?? FURN_MATS.cane, role: 'iron' }]) }
+  return hammockCache.get(key)
+}
+const furnProto = {}
+for (const obj of gltfFurn.scene.children) {
+  const parts = []; obj.updateMatrixWorld(true)
+  obj.traverse(m => { if (m.isMesh) { const role = m.material.name.split('.')[0]
+    parts.push({ g: m.geometry.clone().applyMatrix4(m.matrixWorld).rotateX(Math.PI / 2), mat: FURN_MATS[role] ?? (roleMats[role] ??= (ROLE[role] ? ROLE[role]() : m.material.clone())), role }) } })
+  furnProto[obj.name] = parts
+}
+// Poly Haven / Grab3D furniture (CC0): loaded in the background, normalised (centred, standing on z = 0, front -y),
+// drawn as one InstancedMesh per asset part across every nearby house. Pieces the room collapse names f_* map onto them.
+const FURN_ASSETS = ["ph-gothiccommode-01", "ph-woodentable-01", "ph-sofa-02", "ph-side-table-01", "ph-wall-clock", "ph-boombox", "ph-plastic-monobloc-chair-01", "ph-cashregister-01", "g3-upright-freezer-lite", "ph-wooden-crate-01", "ph-wooden-stool-01", "ph-armchair-01-lite", "hotel-toilet", "hotel-vanity", "ph-painted-wooden-cabinet-02", "ph-pot-enamel-01", "ph-vintage-electric-kettle", "ph-potted-plant-01-lite", "ph-potted-plant-02-lite"],
+  ASSET_MAP = { f_chest: 'ph-gothiccommode-01', f_sofa: 'ph-sofa-02', f_cooler: 'g3-upright-freezer-lite', f_crates: 'ph-wooden-crate-01', f_toilet: 'hotel-toilet', f_sink: 'hotel-vanity', f_alacena: 'ph-painted-wooden-cabinet-02', f_plant: 'ph-potted-plant-01-lite', f_plant2: 'ph-potted-plant-02-lite' }
+const assets = {}, assetGroup = new THREE.Group(); let assetsReady = false, assetsDirty = false
+plan.add(assetGroup)
+async function loadFurnAssets() {
+  const L = new GLTFLoader()
+  await Promise.all(FURN_ASSETS.map(async id => {
+    try {
+      const g = await L.loadAsync(partUrl(id)); g.scene.updateMatrixWorld(true); const parts = []
+      g.scene.traverse(m => { if (m.isMesh) parts.push({ g: m.geometry.clone().applyMatrix4(m.matrixWorld).rotateX(Math.PI / 2), mat: m.material }) })
+      const box = new THREE.Box3(); parts.forEach(p => { p.g.computeBoundingBox(); box.union(p.g.boundingBox) })
+      const c = box.getCenter(new THREE.Vector3()), hang = id === 'ph-wall-clock', wallHung = id === 'hotel-vanity', shift = new THREE.Vector3(-c.x, -c.y, hang ? -c.z : wallHung ? 0 : -box.min.z)   // a wall-hung vanity keeps its height
+      parts.forEach(p => p.g.translate(shift.x, shift.y, shift.z)); box.translate(shift)
+      assets[id] = { parts, box }
+    } catch (e) { console.warn('furniture asset failed', id) }
+  }))
+  assetsReady = true
+  for (const h of houses) if (h.interior) { h.interior.group.removeFromParent(); h.interior = null }   // rebuild nearby interiors with the real pieces
+}
+// measured boxes for the solver, [x0, x1, y0, y1, height] in each piece's frame, under the names furnish-wfc uses
+let furnBoxCache = null, furnBoxReady = false
+function furnBoxes() {
+  if (furnBoxCache && furnBoxReady === assetsReady) return furnBoxCache
+  const out = {}, put = (name, id) => { const b = boxOf(id); if (b) out[name] = [b.min.x, b.max.x, b.min.y, b.max.y, b.max.z - Math.min(0, b.min.z)].map(v => +v.toFixed(3)) }
+  for (const id of Object.keys(furnProto)) if (id !== 'f_fan') put(id, id)
+  for (const id of FURN_ASSETS) if (assets[id] && id !== 'ph-wall-clock') put(id, id)
+  if (assetsReady) for (const [f, id] of Object.entries(ASSET_MAP)) if (assets[id]) put(f, id)
+  furnBoxReady = assetsReady; return furnBoxCache = out
+}
+const boxOf = id => assets[id]?.box ?? (furnProto[id] ? (furnProto[id].box ??= furnProto[id].reduce((b, p) => (p.g.computeBoundingBox(), b.union(p.g.boundingBox)), new THREE.Box3())) : null)
+// where an item really stands: wall pieces pushed off the wall by their own depth (their back is +y)
+function itemMatrix(it, out = new THREE.Matrix4()) {
+  const box = boxOf(it.mesh), s = it.s ?? 1
+  let x = it.x, y = it.y
+  if (it.wall && box) { const back = box.max.y * s; x -= it.wall[0] * back; y -= it.wall[1] * back }
+  return out.compose(new THREE.Vector3(x, y, it.z), new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), it.rot), new THREE.Vector3(s, s, s))
+}
+function itemCollider(it) {
+  const box = boxOf(it.mesh); if (!box || it.hang || box.max.z - box.min.z < 0.5) return null
+  const b = box.clone().applyMatrix4(itemMatrix(it)); return { x0: b.min.x - 0.05, x1: b.max.x + 0.05, y0: b.min.y - 0.05, y1: b.max.y + 0.05, z0: it.z, z1: it.z + (box.max.z - box.min.z) * (it.s ?? 1) }
+}
+function rebuildAssets() {   // one InstancedMesh per asset part, over every nearby house's pieces
+  assetsDirty = false
+  assetGroup.children.slice().forEach(m => { m.removeFromParent(); m.dispose() })
+  const byId = {}
+  for (const h of houses) if (h.interior?.assetItems && h.interior.furnNear) for (const a of h.interior.assetItems) (byId[a.id] ??= []).push(a.m)
+  // ceiling fans: one InstancedMesh per part over every nearby house, spun in the frame loop
+  fans = { base: [], ims: [] }
+  for (const h of houses) if (h.interior?.fanItems && h.interior.furnNear) fans.base.push(...h.interior.fanItems)
+  if (fans.base.length) for (const part of furnProto.f_fan ?? []) { const im = new THREE.InstancedMesh(part.g, part.mat, fans.base.length); im.receiveShadow = true; im.frustumCulled = false; assetGroup.add(im); fans.ims.push(im) }
+  for (const [id, ms] of Object.entries(byId)) for (const part of assets[id]?.parts ?? []) {
+    const im = new THREE.InstancedMesh(part.g, part.mat, ms.length); ms.forEach((m, i) => im.setMatrixAt(i, m)); im.castShadow = true; im.receiveShadow = true; im.computeBoundingSphere(); assetGroup.add(im)
+  }
+}
+// a house's furniture merged into one mesh per material (local frame of the house)
+const FABRIC = ['#c8322b', '#2f5fc8', '#e9a21f', '#3a8f4a', '#d94f86', '#efe9dc', '#45b3a8']
+function furnitureMeshes(items, house) {
+  const byMat = new Map(), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), zAx = new THREE.Vector3(0, 0, 1), one = new THREE.Vector3(1, 1, 1), c = new THREE.Color()
+  const fabric = FABRIC[house.k % FABRIC.length], wood = house.accent ?? '#5a3416'
+  house.interior.assetItems = []; house.interior.fanItems = []
+  const frame = frameM(house)
+  for (const it0 of items) {
+    const id = assetsReady && assets[ASSET_MAP[it0.mesh]] ? ASSET_MAP[it0.mesh] : it0.mesh, it = { ...it0, mesh: id }
+    if (assets[id]) { house.interior.assetItems.push({ id, m: frame.clone().multiply(itemMatrix(it)) }); continue }
+    if (id === 'f_fan') { house.interior.fanItems.push(frame.clone().multiply(itemMatrix(it))); continue }   // instanced and spun (rebuildAssets)
+    for (const part of it.mesh === 'hammock' ? hammockParts(it.span, house.k) : furnProto[it.mesh] ?? proto[it.mesh] ?? []) {
+    const g = part.g.clone().applyMatrix4(itemMatrix(it, m4))
+    for (const k of Object.keys(g.attributes)) if (!['position', 'normal', 'uv'].includes(k)) g.deleteAttribute(k)
+    if (part.mat.vertexColors) { c.set(part.role === 'accent' ? wood : fabric); const col = new Float32Array(g.attributes.position.count * 3); for (let i = 0; i < col.length; i += 3) col.set([c.r, c.g, c.b], i); g.setAttribute('color', new THREE.BufferAttribute(col, 3)) }
+    if (g.index) { const ng = g.toNonIndexed(); g.dispose(); (byMat.get(part.mat) ?? byMat.set(part.mat, []).get(part.mat)).push(ng) } else (byMat.get(part.mat) ?? byMat.set(part.mat, []).get(part.mat)).push(g)
+  } }
+  assetsDirty = true
+  const out = []
+  for (const [mat, geos] of byMat) { const g = mergeGeometries(geos); geos.forEach(x => x.dispose()); if (!g) continue; const mesh = new THREE.Mesh(g, mat); mesh.castShadow = true; mesh.receiveShadow = true; out.push(mesh) }
+  return out
+}
+// low-detail twins (decimated in Blender): same parts, sharing the full-detail materials by role
+const protoLo = {}
+for (const obj of gltfLo.scene.children) {
+  const parts = [], hi = proto[obj.name] ?? []
+  obj.updateMatrixWorld(true)
+  obj.traverse(m => { if (m.isMesh) {
+    const role = m.material.name.split('.')[0], twin = hi.find(p => p.role === role)
+    if (twin) parts.push({ g: m.geometry.clone().applyMatrix4(m.matrixWorld).rotateX(Math.PI / 2), mat: twin.mat, role })
+  } })
+  protoLo[obj.name] = parts
+}
+// chunks: instances grouped by ~48 m cells, each with a full and a low-detail set, so culling and LOD work per chunk
+const CHUNK = 48, LOD_NEAR = 60
+let chunks = [], lastPlacements = null, paperMap = null, mapOpen = false
+
+// ---------- build a town (any seed, ~0.1 s) ----------
+let seed = +(params.get('seed') ?? 1), town, built = new THREE.Group(); plan.add(built)
+let fans = { base: [], ims: [] }, fanAngle = 0, glowPools = null, lanternMix = 1, colliders = [], lanterns = [], waterAt = [], birds = null, wallFloors = [], wallSteps = []
+const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), V = new THREE.Vector3(), S = new THREE.Vector3(1, 1, 1), C = new THREE.Color(), Z = new THREE.Vector3(0, 0, 1)
+const mats = {
+  road: pbr('cobble', { repeat: 0.45, normal: 1.0 }), walk: pbr('pavement', { repeat: 1.4, macro: 0.08 }), plaza: pbr('pavement', { repeat: 1.2, macro: 0.08 }),
+  stone: pbr('plasterbrick', { repeat: 0.35, macro: 0.12 }), body: pbr('plaster', { repeat: 0.5, tinted: true, vertexColors: true, damp: true, macro: 0.1, normal: 1.4, contrast: 1.5, streaks: true }),
+  roof: pbr('rooftile', { repeat: 0.5, vertexColors: true, tinted: true }),
+  yard: lawnMat(),
+  sea: new THREE.MeshStandardMaterial({ color: '#0d4a5c', roughness: 0.08, metalness: 0.2 }),
+  leaf: new THREE.MeshStandardMaterial({ color: '#3d6b2a', roughness: 0.9 }),
+  pole: new THREE.MeshStandardMaterial({ color: '#8d8a83', roughness: 0.85 }), drain: new THREE.MeshStandardMaterial({ color: '#6e6a63', roughness: 0.6, metalness: 0.3 }), iron: new THREE.MeshStandardMaterial({ color: '#2b2d2f', roughness: 0.5, metalness: 0.6 }),
+  stoneLight: pbr('pavement', { repeat: 0.8, macro: 0.08 }), dryBasin: new THREE.MeshStandardMaterial({ color: '#8a7f6e', roughness: 1 }),
+  water: new THREE.MeshStandardMaterial({ color: '#2f6f7a', roughness: 0.05, metalness: 0.1, envMapIntensity: 1.4 }),
+  trunk: new THREE.MeshStandardMaterial({ color: '#5a3f2a', roughness: 0.9 }),
+}
+// boxes(list, mat): list of [x, y, z, w, d, h, rot?, color?] (x, y centre; z base) merged into one mesh with UVs in metres
+function boxGeo(list) {
+  const geos = list.map(([x, y, z, w, d, h, rot = 0, color]) => {
+    const g = new THREE.BoxGeometry(w, d, h), uv = g.attributes.uv
+    const dims = [[d, h], [d, h], [w, h], [w, h], [w, d], [w, d]] // BoxGeometry face order: +x, -x, +y, -y, +z, -z
+    for (let f = 0; f < 6; f++) for (let k = 0; k < 4; k++) { const i = f * 4 + k; uv.setXY(i, uv.getX(i) * dims[f][0], uv.getY(i) * dims[f][1]) }
+    g.rotateZ(rot).translate(x, y, z + h / 2)
+    const c = new THREE.Color(color ?? '#ffffff'), col = new Float32Array(g.attributes.position.count * 3)
+    for (let i = 0; i < col.length; i += 3) { col[i] = c.r; col[i + 1] = c.g; col[i + 2] = c.b }
+    g.setAttribute('color', new THREE.BufferAttribute(col, 3))
+    return g
+  })
+  const g = mergeGeometries(geos); geos.forEach(x => x.dispose()); return g
+}
+// ---------- roofscape: tanks, plunge pools, terraces, laundry on the azoteas (roof-wfc data, drawn procedurally) ----------
+// Everything merges into four meshes for the whole town: painted/plastic parts (vertex colours), deck wood, pool water,
+// and laundry/canopy cloth (double-sided). Each house's items are in its local frame, standing on its roof (z = h + 0.12).
+const roofMats = {
+  solid: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.55 }),
+  wood: (() => { const m = pbr('planks', { repeat: 1.2 }); m.color.set('#a8784e'); return m })(),
+  water: new THREE.MeshStandardMaterial({ color: '#3fb3c6', roughness: 0.04, metalness: 0.05, envMapIntensity: 1.5, transparent: true, opacity: 0.88 }),
+  cloth: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, side: THREE.DoubleSide }),
+}
+function colorize(g, color) { const c = new THREE.Color(color), col = new Float32Array(g.attributes.position.count * 3); for (let i = 0; i < col.length; i += 3) col.set([c.r, c.g, c.b], i); g.setAttribute('color', new THREE.BufferAttribute(col, 3)); return g }
+const cylG = (x, y, z, r, h, color, seg = 16, r2 = r) => colorize(new THREE.CylinderGeometry(r2, r, h, seg).rotateX(Math.PI / 2).translate(x, y, z + h / 2), color)
+const coneG = (x, y, z, r, h, color, seg = 10) => colorize(new THREE.ConeGeometry(r, h, seg, 1, true).rotateX(Math.PI / 2).translate(x, y, z + h / 2), color)
+function roofscapeMeshes(perHouse) {
+  const L = { solid: [], wood: [], water: [], cloth: [] }, CLOTHES = ['#f2f0ea', '#c8322b', '#2f5fc8', '#e9a21f', '#3a8f4a', '#d94f86', '#f2f0ea', '#45b3a8', '#7d5bb8']
+  const TANK = { black: '#1b1d1f', blue: '#2c5d9e', grey: '#9c9a92' }, CANOPY = ['#f2f0ea', '#e9a21f', '#2f5fc8', '#c8322b', '#3a8f4a', '#efe3c8']
+  const box = (bin, list) => bin.push(boxGeo(list))
+  for (const [h, items] of perHouse) {
+    const M = frameM(h), z0 = h.h + 0.12, here = []                     // [bin, geometry] in the house frame
+    const B = (bin, x, y, z, w, d, hh, rot, color) => here.push([bin, boxGeo([[x, y, z0 + z, w, d, hh, rot, color]])])
+    const Cy = (bin, ...a) => { const g = cylG(...a); g.translate(0, 0, z0); here.push([bin, g]) }
+    for (const it of items) {
+      const { x, y } = it, c = Math.cos(it.rot), sn = Math.sin(it.rot), at = (u, v) => [x + u * c - v * sn, y + u * sn + v * c]
+      if (it.kind === 'tank') {
+        const s = it.size, r = 0.55 * s, ht = 1.15 * s, col = TANK[it.v], sh = it.stand === 'steel' ? 0.9 : 0.45
+        if (it.stand === 'steel') { for (const [u, v] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) B('solid', x + u * r * 0.8, y + v * r * 0.8, 0, 0.06, 0.06, sh, 0, '#4a4f52'); B('solid', x, y, sh - 0.06, r * 2 + 0.1, r * 2 + 0.1, 0.06, 0, '#4a4f52') }
+        else B('solid', x, y, 0, r * 2 + 0.15, r * 2 + 0.15, sh, 0, '#bdb6a8')
+        Cy('solid', x, y, sh, r, ht, col, 20, r * 0.92)                                    // slightly tapered body
+        for (const f of [0.25, 0.55, 0.85]) Cy('solid', x, y, sh + ht * f, r * (1.0 - f * 0.08) + 0.02, 0.04, col, 20)   // moulded ribs
+        Cy('solid', x, y, sh + ht, r * 0.5, 0.1, col, 16)                                      // screw lid
+        B('solid', x + r + 0.05, y, 0, 0.05, 0.05, sh + 0.25, 0, '#e8e4dc'); B('solid', x + r * 0.5 + 0.05, y, sh + 0.2, r + 0.1, 0.05, 0.05, 0, '#e8e4dc')   // PVC downpipe into the roof
+      } else if (it.kind === 'pool') {   // a raised plunge pool: tiled box, white coping, blue inside, water near the brim
+        const w = 2.7, d = 1.9, hh = 0.85, t = 0.14
+        B('wood', x, y, 0, w + 1.0, d + 1.0, 0.06, it.rot, '#ffffff')
+        for (const [u, v, ww, dd] of [[0, -d / 2 + t / 2, w, t], [0, d / 2 - t / 2, w, t], [-w / 2 + t / 2, 0, t, d], [w / 2 - t / 2, 0, t, d]]) { const [px, py] = at(u, v); B('solid', px, py, 0.06, ww, dd, hh, it.rot, '#e9eeea') }
+        for (const [u, v, ww, dd] of [[0, -d / 2 + t / 2, w + 0.1, t + 0.1], [0, d / 2 - t / 2, w + 0.1, t + 0.1], [-w / 2 + t / 2, 0, t + 0.1, d + 0.1], [w / 2 - t / 2, 0, t + 0.1, d + 0.1]]) { const [px, py] = at(u, v); B('solid', px, py, 0.06 + hh, ww, dd, 0.05, it.rot, '#f6f3ec') }
+        B('solid', x, y, 0.06, w - 2 * t, d - 2 * t, 0.12, it.rot, '#2f8fb5')
+        B('water', x, y, 0.06, w - 2 * t, d - 2 * t, hh - 0.1, it.rot, '#ffffff')
+        { const [px, py] = at(w / 2 + 0.25, -d / 2 + 0.3); for (const k of [0, 1, 2]) B('solid', px, py + k * 0.0, 0.06 + k * 0.28, 0.3, 0.45, 0.06, it.rot, '#f6f3ec') }   // steps up the side
+      } else if (it.kind === 'lounge') {   // two loungers and a parasol
+        for (const k of [-0.45, 0.45]) { const [px, py] = at(k * 1.6, -0.2), r2 = it.rot + Math.PI / 2
+          B('solid', px, py, 0.0, 0.65, 1.85, 0.32, r2, '#f2f0ea'); B('cloth', px, py, 0.32, 0.6, 1.4, 0.06, r2, CANOPY[it.v]); const [bx, by] = [px - Math.cos(r2) * 0 - Math.sin(r2) * 0, py]; B('solid', bx + (-Math.sin(r2)) * 0.75, by + Math.cos(r2) * 0.75, 0.32, 0.6, 0.12, 0.45, r2, '#f2f0ea') }
+        const [qx, qy] = at(0, 0.9); Cy('solid', qx, qy, 0, 0.025, 2.2, '#d9d4c8', 6); Cy('solid', qx, qy, 0, 0.25, 0.08, '#555', 12)
+        const cg = coneG(qx, qy, 1.95, 1.3, 0.4, CANOPY[(it.v + 2) % 6], 10); cg.translate(0, 0, z0); here.push(['cloth', cg])
+      } else if (it.kind === 'pergola') {   // timber pergola over a table, two chairs and two potted palms
+        for (const [u, v] of [[-1.3, -1], [1.3, -1], [1.3, 1], [-1.3, 1]]) { const [px, py] = at(u, v); B('wood', px, py, 0, 0.12, 0.12, 2.4, it.rot, '#ffffff') }
+        for (const v of [-1, 1]) { const [px, py] = at(0, v); B('wood', px, py, 2.4, 2.9, 0.14, 0.18, it.rot, '#ffffff') }
+        for (let k = 0; k < 9; k++) { const [px, py] = at(-1.4 + k * 0.35, 0); B('wood', px, py, 2.58, 0.07, 2.4, 0.1, it.rot, '#ffffff') }
+        Cy('solid', x, y, 0, 0.45, 0.04, '#f2f0ea', 16); Cy('solid', x, y, 0.04, 0.05, 0.7, '#3a3a3a', 8); Cy('solid', x, y, 0.72, 0.5, 0.04, '#f2f0ea', 20)
+        for (const k of [-1, 1]) { const [px, py] = at(k * 0.85, 0); B('solid', px, py, 0, 0.45, 0.45, 0.45, it.rot, '#f2f0ea'); B('solid', px + k * Math.cos(it.rot) * 0.2, py + k * Math.sin(it.rot) * 0.2, 0.45, 0.06, 0.45, 0.45, it.rot, '#f2f0ea') }
+        for (const k of [-1, 1]) { const [px, py] = at(k * 1.15, 0.85); Cy('solid', px, py, 0, 0.22, 0.5, '#b5532f', 12, 0.28); Cy('solid', px, py, 0.5, 0.05, 0.8, '#6b4a2b', 6)
+          for (let f = 0; f < 6; f++) { const a = f * 1.047, g = new THREE.PlaneGeometry(0.22, 0.9).translate(0, 0.45, 0).rotateX(-0.9).rotateZ(a).translate(px, py, z0 + 1.25); here.push(['cloth', colorize(g, '#3e7a2c')]) } }
+      } else if (it.kind === 'laundry') {   // two posts, three lines, the week's washing
+        const [ax, ay] = at(-1.4, 0), [bx, by] = at(1.4, 0)
+        for (const [px, py] of [[ax, ay], [bx, by]]) { B('solid', px, py, 0, 0.06, 0.06, 1.9, it.rot, '#8a8a84'); B('solid', px, py, 1.85, 0.06, 1.1, 0.05, it.rot, '#8a8a84') }
+        for (const v of [-0.45, 0, 0.45]) { const [mx, my] = at(0, v); B('solid', mx, my, 1.86, 2.8, 0.012, 0.012, it.rot, '#ddd')
+          let u = -1.25; let n = 0; while (u < 1.2) { const ww = 0.3 + ((it.v * 7 + n * 13 + Math.round(v * 10)) % 5) * 0.1, hh = 0.4 + ((n * 5 + it.v) % 4) * 0.12, [px, py] = at(u + ww / 2, v)
+            B('cloth', px, py, 1.86 - hh, ww, 0.015, hh, it.rot, CLOTHES[(it.v + n * 3 + Math.round(v * 20)) % CLOTHES.length]); u += ww + 0.12; n++ } }
+      } else if (it.kind === 'dish') {   // a satellite dish on a short mast, pointed up at the equatorial sky
+        Cy('solid', x, y, 0, 0.04, 1.1, '#9a9a94', 6)
+        const g = new THREE.SphereGeometry(0.45, 14, 6, 0, Math.PI * 2, 0, 0.7).rotateX(Math.PI / 2 + 0.9).translate(x, y, z0 + 1.15); here.push(['solid', colorize(g, '#e6e4de')])
+      }
+    }
+    for (const [bin, g] of here) { g.applyMatrix4(M); for (const k of Object.keys(g.attributes)) if (!['position', 'normal', 'uv', 'color'].includes(k)) g.deleteAttribute(k); L[bin].push(g.index ? g.toNonIndexed() : g); if (g.index) g.dispose() }
+  }
+  for (const [bin, geos] of Object.entries(L)) { if (!geos.length) continue
+    const g = mergeGeometries(geos); geos.forEach(x => x.dispose()); const m = new THREE.Mesh(g, roofMats[bin]); m.castShadow = bin !== 'water'; m.receiveShadow = true; built.add(m) }
+}
+function boxes(list, mat, { shadow = true } = {}) {
+  const m = new THREE.Mesh(boxGeo(list), mat)
+  m.castShadow = shadow; m.receiveShadow = true; built.add(m); return m
+}
+const imats = {
+  floor: pbr('terracotta', { repeat: 0.7, macro: 0.08 }), patio: pbr('pavement', { repeat: 1.2, macro: 0.08 }), stair: pbr('terracotta', { repeat: 0.7 }),
+  wall: (() => { const m = pbr('plaster', { repeat: 0.5, tinted: true, vertexColors: true, macro: 0.05 }); m.color.set('#efe7d8'); return m })(),
+  ceiling: pbr('planks', { repeat: 0.6 }), rail: (() => { const m = pbr('planks', { repeat: 1 }); m.color.set('#6a4a30'); return m })(),
+  f_terracotta: pbr('terracotta', { repeat: 0.7, macro: 0.08 }), f_wood: (() => { const m = pbr('planks', { repeat: 0.8 }); m.color.set('#b98a5e'); return m })(),
+  c_wood: (() => { const m = pbr('planks', { repeat: 0.6 }); m.color.set('#a07450'); return m })(), c_plaster: new THREE.MeshStandardMaterial({ color: '#f1ece2', roughness: 0.95 }), door: FM.wood,
+  beam: (() => { const m = pbr('planks', { repeat: 1.5 }); m.color.set('#5a3b24'); return m })(),
+}
+// ---------- floors and ceilings: what Cartagena houses actually stand on and look up at ----------
+// Baldosas hidráulicas (cement tiles, pigment pressed into the face) in salones and rooms: four-fold motifs in two or
+// three earth and sea colours, 22.5 cm tiles with grout lines, slightly worn; marble checkerboards in zaguanes and grand
+// salas; terracotta in kitchens and services; cement tile in shops; timber boards upstairs. Ceilings: vigas (timber
+// beams) under plank decking, or lime-washed plaster. Drawn once on canvases; UVs are local metres.
+const FLOORS = (() => {
+  let sd = 31; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647
+  const mk = (sizeM, draw, rough = 0.45) => { const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d'); draw(g, 512)
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1 / sizeM, 1 / sizeM)
+    return new THREE.MeshStandardMaterial({ map: t, roughness: rough, metalness: 0 }) }
+  const wear = (g, S, n = 2500) => { for (let k = 0; k < n; k++) { g.fillStyle = `rgba(${r() < 0.5 ? '255,255,255' : '0,0,0'},${0.03 + r() * 0.05})`; g.fillRect(r() * S, r() * S, 1 + r() * 3, 1 + r() * 3) } }
+  const PAL = [['#e9dfc8', '#1f1f1f', '#b5762f'], ['#efe9dc', '#2f6f78', '#a8452c'], ['#e6dcc6', '#8e3a26', '#7b7d78'], ['#f1ece2', '#2a4f8f', '#c99a3a'], ['#e3d6bb', '#3d5a3a', '#9b3b2b']]
+  // one tile's motif, drawn in a T×T square with four-fold symmetry (the pattern is made where four tiles meet)
+  const MOTIFS = [
+    (g, T, [a, b, c]) => { g.fillStyle = a; g.fillRect(0, 0, T, T); g.fillStyle = b; for (const [x, y] of [[0, 0], [T, 0], [0, T], [T, T]]) { g.beginPath(); g.arc(x, y, T * 0.42, 0, 7); g.fill() }
+      g.fillStyle = a; for (const [x, y] of [[0, 0], [T, 0], [0, T], [T, T]]) { g.beginPath(); g.arc(x, y, T * 0.3, 0, 7); g.fill() }
+      g.fillStyle = c; g.beginPath(); g.moveTo(T / 2, T * 0.18); g.lineTo(T * 0.82, T / 2); g.lineTo(T / 2, T * 0.82); g.lineTo(T * 0.18, T / 2); g.fill()
+      g.fillStyle = a; g.beginPath(); g.arc(T / 2, T / 2, T * 0.1, 0, 7); g.fill() },
+    (g, T, [a, b, c]) => { g.fillStyle = a; g.fillRect(0, 0, T, T); g.save(); g.translate(T / 2, T / 2)
+      for (let k = 0; k < 8; k++) { g.rotate(Math.PI / 4); g.fillStyle = k % 2 ? b : c; g.beginPath(); g.ellipse(0, -T * 0.24, T * 0.07, T * 0.2, 0, 0, 7); g.fill() }
+      g.fillStyle = b; g.beginPath(); g.arc(0, 0, T * 0.08, 0, 7); g.fill(); g.restore()
+      g.strokeStyle = b; g.lineWidth = T * 0.05; g.strokeRect(T * 0.03, T * 0.03, T * 0.94, T * 0.94) },
+    (g, T, [a, b, c]) => { g.fillStyle = b; g.fillRect(0, 0, T, T); g.fillStyle = a; const o = T * 0.29
+      g.beginPath(); g.moveTo(o, 0); g.lineTo(T - o, 0); g.lineTo(T, o); g.lineTo(T, T - o); g.lineTo(T - o, T); g.lineTo(o, T); g.lineTo(0, T - o); g.lineTo(0, o); g.fill()
+      g.fillStyle = c; g.beginPath(); g.moveTo(T / 2, T * 0.22); g.lineTo(T * 0.78, T / 2); g.lineTo(T / 2, T * 0.78); g.lineTo(T * 0.22, T / 2); g.fill() },
+    (g, T, [a, b, c]) => { g.fillStyle = a; g.fillRect(0, 0, T, T); g.strokeStyle = b; g.lineWidth = T * 0.07
+      for (const [x, y] of [[0, 0], [T, 0], [0, T], [T, T]]) { g.beginPath(); g.arc(x, y, T / 2, 0, 7); g.stroke() }
+      g.fillStyle = c; for (const [x, y] of [[T / 2, 0], [T, T / 2], [T / 2, T], [0, T / 2]]) { g.beginPath(); g.arc(x, y, T * 0.12, 0, 7); g.fill() } },
+  ]
+  const enc = (motif, pal) => mk(0.9, (g, S) => { const T = S / 4
+    for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { g.save(); g.translate(i * T, j * T); MOTIFS[motif](g, T, pal); g.restore() }
+    wear(g, S); g.strokeStyle = 'rgba(60,50,40,0.55)'; g.lineWidth = 2; for (let k = 0; k <= 4; k++) { g.beginPath(); g.moveTo(k * T, 0); g.lineTo(k * T, S); g.moveTo(0, k * T); g.lineTo(S, k * T); g.stroke() } }, 0.38)
+  const out = {}
+  MOTIFS.forEach((_, m) => PAL.forEach((pal, k) => { if ((m + k) % 2 === 0) out[`f_enc${m}_${k}`] = enc(m, pal) }))
+  const checker = (a, b) => mk(0.8, (g, S) => { const T = S / 2; for (let i = 0; i < 2; i++) for (let j = 0; j < 2; j++) { g.fillStyle = (i + j) % 2 ? b : a; g.fillRect(i * T, j * T, T, T) }
+    for (let k = 0; k < 14; k++) { g.strokeStyle = `rgba(${r() < 0.5 ? '120,120,120' : '230,230,230'},${0.15 + r() * 0.2})`; g.lineWidth = 0.6 + r() * 1.4; g.beginPath(); let x = r() * S, y = r() * S; g.moveTo(x, y); for (let q = 0; q < 5; q++) { x += (r() - 0.5) * 140; y += (r() - 0.3) * 90; g.lineTo(x, y) } g.stroke() }
+    g.strokeStyle = 'rgba(80,80,80,0.35)'; g.lineWidth = 1.5; for (let k = 0; k <= 2; k++) { g.beginPath(); g.moveTo(k * T, 0); g.lineTo(k * T, S); g.moveTo(0, k * T); g.lineTo(S, k * T); g.stroke() } }, 0.18)
+  out.f_marble = checker('#ece9e2', '#2b2b2b'); out.f_marble2 = checker('#ece9e2', '#9a958c')
+  out.f_cement = mk(0.6, (g, S) => { const T = S / 2; for (let i = 0; i < 2; i++) for (let j = 0; j < 2; j++) { const v = 178 + r() * 14; g.fillStyle = `rgb(${v},${v - 4},${v - 10})`; g.fillRect(i * T, j * T, T, T) } wear(g, S, 4000)
+    g.strokeStyle = 'rgba(70,65,60,0.5)'; g.lineWidth = 2; for (let k = 0; k <= 2; k++) { g.beginPath(); g.moveTo(k * T, 0); g.lineTo(k * T, S); g.moveTo(0, k * T); g.lineTo(S, k * T); g.stroke() } }, 0.5)
+  return out
+})()
+const ENC = Object.keys(FLOORS).filter(k => k.startsWith('f_enc'))
+// per house: one tile pattern for its best rooms, one for the rest; a ceiling style
+function finishFor(h) {
+  let sd = (h.k * 2654435761 + seed * 97) >>> 0; const r = () => ((sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296)
+  const best = ENC[Math.floor(r() * ENC.length)], other = ENC[Math.floor(r() * ENC.length)], grand = r() < 0.3, vigas = r() < 0.75, woodUp = r() < 0.6, shop = r() < 0.5 ? 'f_cement' : other
+  return (c, L) => {
+    const t = c.type, ceiling = vigas ? 'c_wood' : 'c_plaster', beams = vigas
+    if (t === 'zaguan') return { floor: grand ? 'f_marble' : best, ceiling, beams }
+    if (t === 'cocina' || t === 'bodega') return { floor: 'f_terracotta', ceiling: 'c_plaster', beams: false }
+    if (t === 'bano' || t === 'servicio') return { floor: 'f_cement', ceiling: 'c_plaster', beams: false }
+    if (t === 'restaurante') return { floor: grand ? 'f_marble' : best, ceiling, beams }
+    if (t === 'tienda') return { floor: shop, ceiling: 'c_plaster', beams: false }
+    if (t === 'gallery' || t === 'landing') return { floor: 'f_wood', ceiling, beams }
+    if (L > 0) return { floor: woodUp ? 'f_wood' : (t === 'sala' ? best : other), ceiling, beams }
+    return { floor: t === 'sala' ? (grand ? 'f_marble2' : best) : other, ceiling, beams }
+  }
+}
+Object.assign(imats, FLOORS)
+// a house: its body frame, shell colliders in local metres, and an interior built when you come close. The local frame
+// is unbent metres (x across the front, y inward); the house's affine frame (ax, ay) / (bx, by) puts it on the bent plan.
+let houses = []
+const local = (h, px, py) => { const dx = px - h.x, dy = py - h.y, det = h.ax * h.by - h.bx * h.ay; return [(h.by * dx - h.bx * dy) / det, (-h.ay * dx + h.ax * dy) / det] }
+const world = (h, lx, ly) => [h.x + h.ax * lx + h.bx * ly, h.y + h.ay * lx + h.by * ly]
+const frameM = h => new THREE.Matrix4().set(h.ax, h.bx, 0, h.x, h.ay, h.by, 0, h.y, 0, 0, 1, 0, 0, 0, 0, 1)
+
+const ROWS = 4   // house-wfc rows (street crujía, two patio rows, back crujía)
+// a party-wall box [x, y, z, w, D, h] split round the service doorway (1.1 m wide, 2.3 m clear over the 0.24 floor)
+function doorSplit(h, box, side) { if (!h.sideCut?.[side]) return [box]
+  const [x, , z, w, D, ht] = box, yc = D / 2 - D / (2 * ROWS), y0 = -D / 2, y1 = D / 2
+  return [[x, (y0 + yc - 0.55) / 2, z, w, yc - 0.55 - y0, ht], [x, (yc + 0.55 + y1) / 2, z, w, y1 - yc - 0.55, ht], [x, yc, 2.54, w, 1.1, ht - 2.54], [x, yc, 0, w + 0.01, 1.1, 0.24]] }
+function build(s) {
+  seed = s
+  built.removeFromParent(); built.traverse(o => { if (o.isInstancedMesh || o.isBatchedMesh) o.dispose(); else if (o.isMesh) o.geometry.dispose() }); built = new THREE.Group(); plan.add(built)
+  for (const h of houses) h.interior = null
+  setTimeout(() => people.setTown(lastPlacements?.spots ?? []), 0)
+  if (paperMap) { paperMap.dispose(); paperMap = null }
+  buildQueue = []
+  town = townMod.generate({ seed, kit, worldgen })
+  const { modules, bodies, wires, poles, manholes, fountains, drains, plaques = [], blockers = [], beds = [] } = (() => { const P = lastPlacements = townMod.placements(town, kit); P.modules.push(...(P.street ?? []).map(it => ({ accent: '#2a5d3c', ...it }))); return P })()
+  waterAt = fountains.filter(f => f.flowing)
+  // modules → one InstancedMesh per (module, material part)
+  const byChunk = new Map()
+  for (const p of modules) { const k = Math.floor(p.x / CHUNK) + ',' + Math.floor(p.y / CHUNK); let c = byChunk.get(k)
+    if (!c) byChunk.set(k, c = { modules: {}, x: (Math.floor(p.x / CHUNK) + 0.5) * CHUNK, y: (Math.floor(p.y / CHUNK) + 0.5) * CHUNK }); (c.modules[p.mesh] ??= []).push(p) }
+  chunks = []
+  const TINT = new Set(['paint', 'accent', 'plinth'])
+  for (const c of byChunk.values()) {
+    const hiG = new THREE.Group(), loG = new THREE.Group()
+    for (const [protos, group, near] of [[proto, hiG, true], [protoLo, loG, false]]) {
+      // one BatchedMesh per material: every module part using it, one draw call, per-instance culling and colour.
+      // Window glow keeps an InstancedMesh (its shader reads a per-instance attribute: which houses have power).
+      const byMat = new Map()
+      for (const [id, list] of Object.entries(c.modules)) for (const part of protos[id] ?? proto[id]) {
+        if (part.role === 'glow') {
+          const m = new THREE.InstancedMesh(part.g.clone().setAttribute('aPow', new THREE.InstancedBufferAttribute(Float32Array.from(list, p => p.pow ?? 1), 1)), part.mat, list.length)
+          list.forEach((p, i) => m.setMatrixAt(i, M4.set(p.ax, p.bx, 0, p.x, p.ay, p.by, 0, p.y, 0, 0, 1, p.z, 0, 0, 0, 1)))
+          m.computeBoundingSphere(); group.add(m); continue
+        }
+        let e = byMat.get(part.mat); if (!e) byMat.set(part.mat, e = { items: [], role: part.role, inst: 0, vert: 0, idx: 0 })
+        e.items.push({ g: part.g, list }); e.inst += list.length; e.vert += part.g.attributes.position.count; e.idx += part.g.index ? part.g.index.count : part.g.attributes.position.count
+        if (part.role === 'lamp' && !LIT.includes(part.mat)) LIT.push(part.mat)
+      }
+      for (const [mat, e] of byMat) {
+        const bm = new THREE.BatchedMesh(e.inst, e.vert, e.idx, mat)
+        for (const { g, list } of e.items) {
+          const gid = bm.addGeometry(g)
+          for (const p of list) {
+            const iid = bm.addInstance(gid)
+            bm.setMatrixAt(iid, M4.set(p.ax, p.bx, 0, p.x, p.ay, p.by, 0, p.y, 0, 0, 1, p.z, 0, 0, 0, 1))  // affine frame on the bent plan
+            if (TINT.has(e.role)) bm.setColorAt(iid, C.set(p[e.role] ?? '#9e2a2b'))
+          }
+        }
+        bm.castShadow = near && !['glass', 'lamp'].includes(e.role); bm.receiveShadow = e.role !== 'glass'
+        group.add(bm)
+      }
+    }
+    loG.visible = false; built.add(hiG, loG); chunks.push({ x: c.x, y: c.y, hi: hiG, lo: loG, near: true })
+  }
+  // building bodies, terracotta or lime-washed roofs
+  const r = worldgen.rng(seed + 5)
+  houses = bodies.map((b, k) => {
+    const h = { ...b, k, building: town.buildings[k], interior: null, cols: [] }
+    const W = b.w0, D = b.d, GH = kit.heights.ground
+    const C = (x0, x1, y0, y1, z0, z1) => h.cols.push({ x0, x1, y0, y1, z0, z1 })
+    C(-W / 2, -W / 2 + 0.25, -D / 2, D / 2, 0, b.h); C(W / 2 - 0.25, W / 2, -D / 2, D / 2, 0, b.h); C(-W / 2, W / 2, D / 2 - 0.25, D / 2, 0, b.h)
+    const fy0 = -D / 2 - kit.wall - 0.25, fy1 = -D / 2 + 0.05
+    h.building.rows[0].forEach((m, i) => {
+      const xs = -W / 2 + i * kit.bay, gap = /^g_door/.test(m) ? 1.7 : m === 'g_shop' ? 2.3 : 0
+      if (!gap) C(xs, xs + kit.bay, fy0, fy1, 0, GH)
+      else { C(xs, xs + (kit.bay - gap) / 2, fy0, fy1, 0, GH); C(xs + (kit.bay + gap) / 2, xs + kit.bay, fy0, fy1, 0, GH); C(xs, xs + kit.bay, fy0, fy1, 2.75, GH) }
+    })
+    C(-W / 2, W / 2, fy0, fy1, GH, b.h)
+    return h
+  })
+  // restaurants: houses whose front looks across the street onto a plaza. Side by side, they share a service corridor
+  // through the party wall at the back (both shells, linings and colliders get the opening; the plans are made now so
+  // the door is only cut where both kitchens really put their service cell at that wall)
+  { const plazas = town.blocks.filter(b => b.kind === 'plaza').map(b => b.rect), across = town.sidewalk * 2 + town.street + 1
+    const facesPlaza = b => { const w = b.bays * kit.bay, q = [b.origin[0] + b.dir[0] * w / 2 + b.normal[0] * across, b.origin[1] + b.dir[1] * w / 2 + b.normal[1] * across]
+      return plazas.some(([x, y, w2, h2]) => q[0] > x - 0.5 && q[0] < x + w2 + 0.5 && q[1] > y - 0.5 && q[1] < y + h2 + 0.5) }
+    for (const h of houses) { h.plan = null; h.sideCut = {}; h.program = facesPlaza(h.building) && (h.building.rows[0].some(m => /^g_door|g_shop/.test(m))) ? 'restaurante' : 'casa' }
+    const want = new Map()
+    for (let k = 1; k < houses.length; k++) { const a = houses[k - 1], b = houses[k], A = a.building, B = b.building
+      if (a.program !== 'restaurante' || b.program !== 'restaurante' || A.dir + '' !== B.dir + '' || A.normal + '' !== B.normal + '' || Math.abs(A.depth - B.depth) > 0.05 || A.open?.end || B.open?.start) continue
+      const e = [A.origin[0] + A.dir[0] * A.bays * kit.bay, A.origin[1] + A.dir[1] * A.bays * kit.bay]; if (Math.hypot(e[0] - B.origin[0], e[1] - B.origin[1]) > 0.1) continue
+      (want.get(a) ?? want.set(a, {}).get(a)).end = true; (want.get(b) ?? want.set(b, {}).get(b)).start = true }
+    for (const h of houses) if (h.program === 'restaurante') h.plan = houseMod.house({ seed: seed * 7919 + h.k, building: h.building, kit, worldgen, program: 'restaurante', sideDoors: want.get(h) ?? {} })
+    for (let k = 1; k < houses.length; k++) { const a = houses[k - 1], b = houses[k]
+      if (a.plan?.sideDoors?.some(d => d.side === 'end') && b.plan?.sideDoors?.some(d => d.side === 'start')) { a.sideCut.end = true; b.sideCut.start = true } }
+    for (const h of houses) for (const side of ['start', 'end']) if (h.sideCut[side]) {   // colliders: the party wall gets its doorway
+      const W = h.w0, D = h.d, yc = D / 2 - D / (2 * ROWS), xa = side === 'start' ? -W / 2 : W / 2 - 0.25, xb = xa + 0.25
+      h.cols = h.cols.filter(c => !(c.x0 === xa && c.y0 === -D / 2 && c.y1 === D / 2))
+      h.cols.push({ x0: xa, x1: xb, y0: -D / 2, y1: yc - 0.55, z0: 0, z1: h.h }, { x0: xa, x1: xb, y0: yc + 0.55, y1: D / 2, z0: 0, z1: h.h }, { x0: xa, x1: xb, y0: yc - 0.55, y1: yc + 0.55, z0: 2.54, z1: h.h }) }
+  }
+  // hollow shells: side walls, back wall and roof slab, in each house's local frame, put on the plan by its matrix.
+  // The facade is the front; interiors go inside.
+  const shellGeos = [], roofGeos = [], roofItems = []
+  for (const h of houses) if (!h.plan) h.plan = houseMod.house({ seed: seed * 7919 + h.k, building: h.building, kit, worldgen })   // every plan now: the roof needs its stair
+  for (const h of houses) {
+    const W = h.w0, D = h.d, M = frameM(h), list = [], P = h.plan, rf = P?.roof
+    if (rf) rf.z = h.h + 0.12   // the azotea's walking surface is the roof finish
+    // a side that turns a corner is the wing facade's wall, so no plain wall there (it would plug the wing's windows)
+    if (!h.open?.start) list.push(...doorSplit(h, [-W / 2 + 0.1, 0, 0, 0.2, D, h.h], 'start'))
+    if (!h.open?.end) list.push(...doorSplit(h, [W / 2 - 0.1, 0, 0, 0.2, D, h.h], 'end'))
+    list.push([0, D / 2 - 0.1, 0, W, 0.2, h.h])
+    // the roof slab, with the patio's light well cut out of it (house-wfc puts the patio in the middle bay, middle row
+    // of every house three bays or wider; the galleries above ring it, so it is open to the sky all the way down)
+    // the light well over the patio (house-wfc: the patio less the covered gallery round it) and the stair hut over the
+    // well (the switchback climbs to the azotea there: the slab is cut over the whole well bar its front landing)
+    const well = P?.lightWell ?? null
+    const cD = D / ROWS
+    const hut = rf ? [-W / 2 + rf.col * kit.bay + 0.1, -W / 2 + (rf.col + 1) * kit.bay - 0.1, -D / 2 + rf.j0 * cD + 1.15, D / 2 - 0.2] : null
+    const holes = [well, hut].filter(Boolean)
+    const slab = (z, t, pad, col) => {   // a slab with rectangular holes: cut on the grid of all hole edges
+      const X0 = -W / 2 - pad / 2, X1 = W / 2 + pad / 2, Y0 = -D / 2 - pad / 2, Y1 = D / 2 + pad / 2, out = []
+      const cuts = (a, b, k0, k1) => [...new Set([a, b, ...holes.flatMap(hl => [hl[k0], hl[k1]])])].filter(v => v >= a && v <= b).sort((p, q) => p - q)
+      const xs = cuts(X0, X1, 0, 1), ys = cuts(Y0, Y1, 2, 3)
+      for (let a = 0; a < xs.length - 1; a++) for (let b = 0; b < ys.length - 1; b++) {
+        const mx = (xs[a] + xs[a + 1]) / 2, my = (ys[b] + ys[b + 1]) / 2
+        if (holes.some(([hx0, hx1, hy0, hy1]) => mx > hx0 && mx < hx1 && my > hy0 && my < hy1)) continue
+        out.push([mx, my, z, xs[a + 1] - xs[a], ys[b + 1] - ys[b], t, 0, col])
+      }
+      return out }
+    list.push(...slab(h.h - 0.25, 0.25, 0).map(b => b.slice(0, 6)))
+    const RZ = h.h + 0.12, RC = (x0, x1, y0, y1, z1 = RZ + 1.1) => h.cols.push({ x0, x1, y0, y1, z0: h.h, z1 })   // roof colliders (skipped from the floors below)
+    if (well) { const [x0, x1, y0, y1] = well; list.push([(x0 + x1) / 2, y0 + 0.06, h.h, x1 - x0, 0.12, 1.0], [(x0 + x1) / 2, y1 - 0.06, h.h, x1 - x0, 0.12, 1.0], [x0 + 0.06, (y0 + y1) / 2, h.h, 0.12, y1 - y0, 1.0], [x1 - 0.06, (y0 + y1) / 2, h.h, 0.12, y1 - y0, 1.0])   // a waist-high curb round the light well
+      RC(x0 - 0.05, x1 + 0.05, y0 - 0.05, y0 + 0.15); RC(x0 - 0.05, x1 + 0.05, y1 - 0.15, y1 + 0.05); RC(x0 - 0.05, x0 + 0.15, y0, y1); RC(x1 - 0.15, x1 + 0.05, y0, y1) }
+    if (rf) {   // parapets round the azotea (party walls too: neighbours' roofs are theirs), the hut with a door on the exit side
+      list.push([0, D / 2 - 0.1, h.h, W, 0.2, 1.05], [-W / 2 + 0.1, 0, h.h, 0.2, D, 1.05], [W / 2 - 0.1, 0, h.h, 0.2, D, 1.05])
+      RC(-W / 2 - 0.2, W / 2 + 0.2, D / 2 - 0.25, D / 2 + 0.2); RC(-W / 2 - 0.2, -W / 2 + 0.25, -D / 2 - kit.wall, D / 2); RC(W / 2 - 0.25, W / 2 + 0.2, -D / 2 - kit.wall, D / 2); RC(-W / 2, W / 2, -D / 2 - kit.wall - 0.3, -D / 2 + 0.05)
+      // the hut: over the whole well (its front landing too), a door in its front wall onto the azotea
+      const HH = 2.55, hx0 = -W / 2 + rf.col * kit.bay + 0.08, hx1 = -W / 2 + (rf.col + 1) * kit.bay - 0.08, hy0 = -D / 2 + rf.j0 * cD, hy1 = D / 2 - 0.2, cx = (hx0 + hx1) / 2, T = 0.1
+      list.push([hx0 - 0.075, (hy0 + hy1) / 2, h.h, 0.15, hy1 - hy0, HH], [hx1 + 0.075, (hy0 + hy1) / 2, h.h, 0.15, hy1 - hy0, HH],                     // sides
+        [(hx0 + cx - 0.55) / 2, hy0 - 0.075, h.h, cx - 0.55 - hx0, 0.15, HH], [(cx + 0.55 + hx1) / 2, hy0 - 0.075, h.h, hx1 - cx - 0.55, 0.15, HH], [cx, hy0 - 0.075, h.h + 2.25, 1.1, 0.15, HH - 2.25],   // the door wall
+        [cx, (hy0 + D / 2) / 2 - 0.04, h.h + HH, hx1 - hx0 + 0.5, D / 2 - hy0 + 0.25, 0.15])   // its own little roof
+      RC(hx0 - 0.15, hx0, hy0, hy1, h.h + HH); RC(hx1, hx1 + 0.15, hy0, hy1, h.h + HH)
+      RC(hx0 - 0.15, cx - 0.55, hy0 - 0.15, hy0, h.h + HH); RC(cx + 0.55, hx1 + 0.15, hy0 - 0.15, hy0, h.h + HH) }
+    shellGeos.push(boxGeo(list.map(b => [...b, 0, h.paint])).applyMatrix4(M))
+    const roof = r() < 0.75 ? '#' + new THREE.Color().setHSL(0.05, 0.35, 0.75 + r() * 0.2).getHexString() : '#e8e2d6'
+    roofGeos.push(boxGeo(slab(h.h, 0.12, 0.05, roof)).applyMatrix4(M))
+    const pc = P?.patio ? [...Array(P.patio.i1 - P.patio.i0 + 1).keys()].flatMap(di => [...Array(P.patio.j1 - P.patio.j0 + 1).keys()].map(dj => ({ i: P.patio.i0 + di, j: P.patio.j0 + dj }))) : []
+    const roofItemsH = roofMod.roofscape({ bays: h.building.bays, rows: ROWS, cellW: kit.bay, cellD: cD, patio: null, blocked: [...pc, ...(rf ? [{ i: rf.col, j: rf.j0 }, { i: rf.col, j: rf.j0 + 1 }, { i: rf.col, j: rf.j0 - 1 }] : [])], quarter: lastPlacements.quarters?.[h.building.block] ?? 'C', seed: seed * 977 + h.k, worldgen })
+    roofItems.push([h, roofItemsH])
+    if (rf) for (const it of roofItemsH) {   // what stands on a walkable roof is solid
+      const e = it.kind === 'tank' ? 0.62 * (it.size ?? 1) : it.kind === 'dish' ? 0.35 : it.kind === 'pool' ? null : 0
+      if (it.kind === 'pool') h.cols.push({ x0: it.x - kit.bay / 2 + 0.3, x1: it.x + kit.bay / 2 - 0.3, y0: it.y - cD / 2 + 0.3, y1: it.y + cD / 2 - 0.3, z0: h.h, z1: h.h + 1.1 })
+      else if (e) h.cols.push({ x0: it.x - e, x1: it.x + e, y0: it.y - e, y1: it.y + e, z0: h.h, z1: h.h + 2 })
+    }
+  }
+  for (const [geos, mat] of [[shellGeos, mats.body], [roofGeos, mats.roof]]) {
+    const m = new THREE.Mesh(mergeGeometries(geos), mat); geos.forEach(g => g.dispose()); m.castShadow = m.receiveShadow = true; built.add(m)
+  }
+  roofscapeMeshes(roofItems)
+  colliders = []
+  for (const b of blockers) colliders.push([b.x, b.y, b.r, b.r, 1.3])
+  if (beds.length) boxes(beds.map(b => [b.x, b.y, 0.16, b.w, b.d, 0.07, b.rot]), mats.yard, { shadow: false })   // planted beds in the plazas         // bollards, café tables, benches, carts
+  if (plaques.length) {                                                        // name plaques: one merged quad mesh
+    const pos = [], uv = [], nor = [], idx = [], backs = [], A = plaqueAtlas, W = 0.95, Hh = 0.34
+    plaques.forEach((q, k) => {
+      const n = townMod.STREET_NAMES.indexOf(q.name), u0 = (n % A.cols) / A.cols, v0 = 1 - (Math.floor(n / A.cols) + 1) / A.rows
+      const al = Math.hypot(q.ax, q.ay), ax = q.ax / al, ay = q.ay / al, bl = Math.hypot(q.bx, q.by), ox = -q.bx / bl, oy = -q.by / bl  // along, outward
+      const cx = q.x + ox * 0.035, cy = q.y + oy * 0.035
+      for (const [du, dv] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) {
+        pos.push(cx + ax * du * W / 2, cy + ay * du * W / 2, q.z + dv * Hh / 2); nor.push(ox, oy, 0)
+        uv.push(u0 + (du + 1) / 2 / A.cols, v0 + (dv + 1) / 2 / A.rows)
+      }
+      const o = k * 4; idx.push(o, o + 1, o + 2, o, o + 2, o + 3)
+      backs.push([cx - ox * 0.02, cy - oy * 0.02, q.z - Hh / 2 - 0.05, W + 0.1, 0.04, Hh + 0.1, Math.atan2(ay, ax)])   // the tile's mount
+    })
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3))
+    g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx)
+    const m = new THREE.Mesh(g, plaqueAtlas.mat); m.receiveShadow = true; built.add(m)
+    boxes(backs, plaqueAtlas.backMat, { shadow: false })
+  }
+  // ground, blocks, plazas, trees, wall, sea
+  const [W, H] = town.size
+  boxes([[W / 2, H / 2, -0.1, W + 1200, H + 1200, 0.1]], mats.road, { shadow: false })
+  // ground pieces bend with the buildings: block pieces through their block's map (straight edges, like the fronts),
+  // the wall and sea through the town warp, sampled every ~3 m
+  const { p: wp } = townMod.warp(town)
+  const ring = ([x, y, w, h], step = 3, map = wp) => {
+    const pts = [], n = (a, b) => Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) / step))
+    const corners = [[x, y], [x + w, y], [x + w, y + h], [x, y + h]]
+    corners.forEach((c, i) => { const d = corners[(i + 1) % 4], k = n(c, d); for (let j = 0; j < k; j++) pts.push(map(c[0] + (d[0] - c[0]) * j / k, c[1] + (d[1] - c[1]) * j / k)) })
+    return pts.map(([px, py]) => new THREE.Vector2(px, py))
+  }
+  const slabs = (rects, z, h, mat, holes = [], maps = []) => {
+    const geos = rects.map((r, i) => {
+      const shape = new THREE.Shape(ring(r, 3, maps[i])); if (holes[i]) shape.holes.push(new THREE.Path(ring(holes[i]).reverse()))
+      return new THREE.ExtrudeGeometry(shape, { depth: h, bevelEnabled: false, curveSegments: 1 }).translate(0, 0, z)
+    })
+    for (const g of geos) { const c = new Float32Array(g.attributes.position.count * 3).fill(1); g.setAttribute('color', new THREE.BufferAttribute(c, 3)) }
+    const m = new THREE.Mesh(mergeGeometries(geos), mat); geos.forEach(g => g.dispose())
+    m.receiveShadow = true; m.castShadow = h > 1; built.add(m); return m
+  }
+  const bmap = new Map(town.blocks.map(b => [b, townMod.blockMap(town, b.rect)]))
+  const houseBlocks = town.blocks.filter(b => b.kind === 'houses'), plazaBlocks = town.blocks.filter(b => b.kind === 'plaza')
+  slabs(town.blocks.map(b => b.rect), 0, 0.16, mats.walk, [], town.blocks.map(b => bmap.get(b)))
+  slabs(houseBlocks.map(b => [b.rect[0] + 12, b.rect[1] + 12, b.rect[2] - 24, b.rect[3] - 24]), 0.16, 0.03, mats.yard, [], houseBlocks.map(b => bmap.get(b)))
+  slabs(plazaBlocks.map(b => [b.rect[0] + 1.1, b.rect[1] + 1.1, b.rect[2] - 2.2, b.rect[3] - 2.2]), 0.16, 0.03, mats.plaza, [], plazaBlocks.map(b => bmap.get(b)))
+  const treeAt = (x, y) => { const b = plazaBlocks.find(b => x >= b.rect[0] && x <= b.rect[0] + b.rect[2] && y >= b.rect[1] && y <= b.rect[1] + b.rect[3]); return b ? bmap.get(b)(x, y) : wp(x, y) }
+  const tg = new THREE.IcosahedronGeometry(2.6, 1).translate(0, 0, 4.4), trunk = new THREE.CylinderGeometry(0.2, 0.25, 3.4, 6).rotateX(Math.PI / 2).translate(0, 0, 1.7)
+  for (const [geo, mat] of [[tg, mats.leaf], [trunk, mats.trunk]]) {
+    const m = new THREE.InstancedMesh(geo, mat, beds.length ? 0 : town.trees.length)   // placeholder trees only where no garden collapse ran
+    town.trees.forEach(([x, y, s], i) => { const [px, py] = treeAt(x, y); m.setMatrixAt(i, M4.compose(V.set(px, py, 0), Q.identity(), S.set(s, s, s))) })
+    m.castShadow = true; built.add(m)
+  }
+  // city wall: a warped ring with battlements
+  const [wx, wy, ww, wh] = town.wall.rect, t = town.wall.thick, wz = town.wall.height
+  slabs([[wx, wy, ww, wh]], 0, wz, mats.stone, [[wx + t, wy + t, ww - 2 * t, wh - 2 * t]])
+  const merlons = []
+  for (const [ax, ay, bx, by] of [[wx, wy, wx + ww, wy], [wx + ww, wy, wx + ww, wy + wh], [wx + ww, wy + wh, wx, wy + wh], [wx, wy + wh, wx, wy]]) {
+    const L = Math.hypot(bx - ax, by - ay), dx = (bx - ax) / L, dy = (by - ay) / L
+    for (let d = 2; d < L - 1; d += 4) {
+      const ox = ax + dx * d - dy * 0.6, oy = ay + dy * d + dx * 0.6, [px, py] = wp(ox, oy)  // on the outer edge, 0.6 m in
+      merlons.push([px, py, wz, 2, 1.2, 1.2, Math.atan2(dy, dx)])
+    }
+  }
+  boxes(merlons, mats.stone)
+  // walking the wall: its body blocks the street but can be stood on (a 'step' collider: passable from at or above its
+  // top); ramps of steps climb its inner face mid-way along each side (two on the sea side); the outer edge keeps a
+  // parapet line, the inner edge too except where a ramp arrives
+  wallFloors = []
+  const ramps = [], RISE = 0.18, RUN = 0.34, NST = Math.ceil(wz / RISE), RL = NST * RUN, RW = 2.4
+  const sides = [   // plan: start, end, inward normal
+    [[wx, wy], [wx + ww, wy], [0, 1]], [[wx + ww, wy], [wx + ww, wy + wh], [-1, 0]], [[wx + ww, wy + wh], [wx, wy + wh], [0, -1]], [[wx, wy + wh], [wx, wy], [1, 0]]]
+  const seaSide = sides.reduce((a, b) => ((a[0][1] + a[1][1]) / 2 > (b[0][1] + b[1][1]) / 2 ? a : b))   // the sea is north (larger y)
+  for (const sd of sides) {
+    const [[ax, ay], [bx, by], [nx, ny]] = sd, L = Math.hypot(bx - ax, by - ay), dx = (bx - ax) / L, dy = (by - ay) / L
+    const at = (d, o) => [ax + dx * d + nx * o, ay + dy * d + ny * o], segs = 48, axisX = Math.abs(dx) > 0.5
+    const starts = sd === seaSide ? [L * 0.3, L * 0.7] : [L * 0.5]
+    for (const s0 of starts) {   // a flight along the inner face, rising toward +d
+      const d0 = s0 - RL / 2
+      ramps.push([d0 + RL - 3, d0 + RL + 1])
+      for (let k = 0; k < NST; k++) {
+        const [px, py] = wp(...at(d0 + (k + 0.5) * RUN, t + RW / 2)), z = (k + 1) * RISE
+        const bxw = axisX ? RUN / 2 + 0.01 : RW / 2, byw = axisX ? RW / 2 : RUN / 2 + 0.01
+        wallSteps.push([px, py, axisX ? RUN + 0.02 : RW, axisX ? RW : RUN + 0.02, z])
+        colliders.push([px, py, bxw, byw, z, 'step']); wallFloors.push([px, py, bxw, byw, z])
+      }
+    }
+    for (let k = 0; k < segs; k++) {
+      const d = (k + 0.5) * L / segs, hl = L / segs / 2, half = (o, w) => { const [px, py] = wp(...at(d, o)); return [px, py, axisX ? hl : w, axisX ? w : hl] }
+      const [px, py, hx, hy] = half(t / 2, t / 2)
+      colliders.push([px, py, hx + 0.35, hy + 0.35, wz, 'step']); wallFloors.push([px, py, hx, hy, wz])
+      const o = half(0.3, 0.3); colliders.push([o[0], o[1], o[2], o[3], wz + 1.4, 'top', wz])                       // outer parapet line
+      if (!ramps.some(([r0, r1]) => d > r0 && d < r1)) { const i = half(t - 0.2, 0.2); colliders.push([i[0], i[1], i[2], i[3], wz + 1.4, 'top', wz]) }   // inner edge
+    }
+    ramps.length = 0
+  }
+  boxes(wallSteps.map(([x, y, w, d, z]) => [x, y, 0, w, d, z, 0]), mats.stone)
+  wallSteps.length = 0
+  const [sx, sy, sw, sh] = town.sea; boxes([[sx + sw / 2, sy + sh / 2, -0.05, sw, sh, 0.06]], mats.sea, { shadow: false })
+  // overhead wires: each a parabola between its two anchors, drawn as a thin 4-sided tube, all in one mesh
+  {
+    const pos = [], idx = [], N = 10, R = 0.011
+    for (const w of wires) {
+      const [ax, ay, az] = w.a, [bx, by, bz] = w.b, dx = bx - ax, dy = by - ay, L = Math.hypot(dx, dy) || 1
+      const sx = -dy / L, sy = dx / L, base = pos.length / 3
+      for (let k = 0; k <= N; k++) {
+        const t = k / N, x = ax + dx * t, y = ay + dy * t, z = az + (bz - az) * t - w.sag * 4 * t * (1 - t)
+        pos.push(x + sx * R, y + sy * R, z, x, y, z + R, x - sx * R, y - sy * R, z, x, y, z - R)
+        if (k) for (let e = 0; e < 4; e++) { const a = base + (k - 1) * 4 + e, b = base + (k - 1) * 4 + (e + 1) % 4; idx.push(a, b, a + 4, b, b + 4, a + 4) }
+      }
+    }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals()
+    const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: '#16181a', roughness: 0.6 })); m.castShadow = true; built.add(m)
+  }
+  // the utility network made visible: poles where feeders meet (some with a transformer drum), manhole covers along
+  // the water mains, and fountains (flowing where the main reaches the source, a dry basin where it doesn't)
+  {
+    const inst = (geo, mat, list, f) => { const m = new THREE.InstancedMesh(geo, mat, Math.max(1, list.length)); m.count = list.length; list.forEach((x, i) => m.setMatrixAt(i, f(x))); m.castShadow = m.receiveShadow = true; built.add(m); return m }
+    const pole = new THREE.CylinderGeometry(0.11, 0.16, 1, 8).rotateX(Math.PI / 2).translate(0, 0, 0.5), arm = new THREE.BoxGeometry(1.6, 0.1, 0.1), drum = new THREE.CylinderGeometry(0.28, 0.28, 0.75, 12).rotateX(Math.PI / 2)
+    inst(pole, mats.pole, poles, q => M4.compose(V.set(q.x, q.y, 0), Q.identity(), S.set(1, 1, q.h)))
+    inst(arm, mats.pole, poles, q => M4.compose(V.set(q.x, q.y, q.h - 0.35), Q.setFromAxisAngle(Z, (q.x * 7 + q.y) % Math.PI), S.set(1, 1, 1)))
+    const tr = poles.filter(q => q.transformer); inst(drum, mats.iron, tr, q => M4.compose(V.set(q.x + 0.3, q.y, q.h - 1.6), Q.identity(), S.set(1, 1, 1)))
+    inst(new THREE.CylinderGeometry(0.36, 0.36, 0.03, 16).rotateX(Math.PI / 2), mats.iron, manholes, ([x, y]) => M4.compose(V.set(x, y, 0.015), Q.identity(), S.set(1, 1, 1))).castShadow = false
+    const basin = new THREE.CylinderGeometry(2.3, 2.4, 0.62, 28).rotateX(Math.PI / 2).translate(0, 0, 0.31), column = new THREE.CylinderGeometry(0.22, 0.32, 1.5, 12).rotateX(Math.PI / 2).translate(0, 0, 0.75)
+    const bowl = new THREE.CylinderGeometry(0.85, 0.35, 0.3, 20).rotateX(Math.PI / 2).translate(0, 0, 1.55), disc = new THREE.CylinderGeometry(2.1, 2.1, 0.02, 28).rotateX(Math.PI / 2)
+    const at = (f, z = 0.16) => M4.compose(V.set(f.x, f.y, z), Q.identity(), S.set(1, 1, 1))
+    for (const g of [basin, column, bowl]) inst(g, mats.stoneLight, fountains, f => at(f))
+    inst(disc, mats.water, fountains.filter(f => f.flowing), f => at(f, 0.62)); inst(disc, mats.dryBasin, fountains.filter(f => !f.flowing), f => at(f, 0.3))
+    inst(new THREE.CylinderGeometry(0.75, 0.75, 0.02, 20).rotateX(Math.PI / 2), mats.water, fountains.filter(f => f.flowing), f => at(f, 1.86))
+    // roof downpipes: a pipe down the wall, a hopper at the eaves, a shoe turned out over the sidewalk
+    const pipe = new THREE.CylinderGeometry(0.055, 0.055, 1, 8).rotateX(Math.PI / 2).translate(0, 0, 0.5), hop = new THREE.CylinderGeometry(0.13, 0.07, 0.25, 8).rotateX(Math.PI / 2)
+    const shoe = new THREE.CylinderGeometry(0.055, 0.055, 0.3, 8).translate(0, 0.15, 0)
+    inst(pipe, mats.drain, drains, d => M4.compose(V.set(d.x, d.y, 0.25), Q.identity(), S.set(1, 1, d.h - 0.25)))
+    inst(hop, mats.drain, drains, d => M4.compose(V.set(d.x, d.y, d.h), Q.identity(), S.set(1, 1, 1)))
+    inst(shoe, mats.drain, drains, d => M4.compose(V.set(d.x, d.y, 0.28), Q.setFromAxisAngle(Z, Math.atan2(d.ay, d.ax) - Math.PI / 2), S.set(1, 1, 1)))
+  }
+  // birds: a few flocks wheeling over the plazas by day (one instanced mesh, moved on the CPU: ~40 matrices a frame)
+  {
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute([0, 0.12, 0, -0.32, -0.05, 0.06, 0, -0.08, 0, 0, 0.12, 0, 0, -0.08, 0, 0.32, -0.05, 0.06], 3)); g.computeVertexNormals()
+    const centres = town.blocks.filter(b => b.kind === 'plaza').map(b => bmap.get(b)(b.rect[0] + b.rect[2] / 2, b.rect[1] + b.rect[3] / 2))
+    if (!centres.length) centres.push([town.size[0] / 2, town.size[1] / 2])
+    birds = { mesh: new THREE.InstancedMesh(g, new THREE.MeshStandardMaterial({ color: '#2a2622', side: THREE.DoubleSide, roughness: 1 }), 42), list: [] }
+    for (let k = 0; k < 42; k++) { const c = centres[k % centres.length]; birds.list.push({ c, r: 14 + (k * 7.3) % 18, h: 22 + (k * 3.1) % 14, ph: k * 0.7, sp: 0.25 + (k % 5) * 0.04, flap: k }) }
+    birds.mesh.frustumCulled = false; built.add(birds.mesh)
+  }
+  lanterns = modules.filter(p => p.mesh === 'deco_lantern').map(p => [p.x - p.bx * 0.55, p.y - p.by * 0.55, 3.6])   // the lamp hangs 0.55 m out from the wall
+  // every lantern's light, cheaply, at any distance: a warm pool on the street below it and a glow on the wall behind it
+  // (additive quads, night only). Only the nearest few lanterns are real lights, faded in by rank (see the frame loop),
+  // so walking down a street no longer goes dark, step, dark, step, light.
+  glowPools = (() => {
+    const cv = document.createElement('canvas'); cv.width = cv.height = 128; const g = cv.getContext('2d'), gr = g.createRadialGradient(64, 64, 0, 64, 64, 64)
+    gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(0.35, 'rgba(255,255,255,0.45)'); gr.addColorStop(0.7, 'rgba(255,255,255,0.12)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128)
+    const map = new THREE.CanvasTexture(cv), mk = () => new THREE.MeshBasicMaterial({ map, color: '#ff9a40', transparent: true, opacity: 0.5, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -4, fog: true })
+    const ls = modules.filter(p => p.mesh === 'deco_lantern'), n = ls.length, ground = new THREE.InstancedMesh(new THREE.PlaneGeometry(1, 1), mk(), Math.max(1, n)), wall = new THREE.InstancedMesh(new THREE.PlaneGeometry(1, 1).rotateX(Math.PI / 2), mk(), Math.max(1, n))
+    const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), Z = new THREE.Vector3(0, 0, 1)
+    ls.forEach((p, i) => { const L = Math.hypot(p.bx, p.by) || 1, ox = -p.bx / L, oy = -p.by / L   // outward from the wall
+      ground.setMatrixAt(i, m4.compose(new THREE.Vector3(p.x + ox * 1.6, p.y + oy * 1.6, 0.19), q.identity(), new THREE.Vector3(9, 9, 1)))
+      wall.setMatrixAt(i, m4.compose(new THREE.Vector3(p.x + ox * 0.06, p.y + oy * 0.06, 3.1), q.setFromAxisAngle(Z, Math.atan2(oy, ox) + Math.PI / 2), new THREE.Vector3(3.6, 1, 4.2))) })
+    for (const m of [ground, wall]) { m.count = n; m.frustumCulled = false; m.renderOrder = 2; built.add(m) }
+    const keep = [ground, wall].map(m => m.instanceMatrix.array.slice()), zero = new THREE.Matrix4().makeScale(0, 0, 0)
+    const set = (i, on) => [ground, wall].forEach((m, k) => { if (on) m.instanceMatrix.array.set(keep[k].subarray(i * 16, i * 16 + 16), i * 16); else m.setMatrixAt(i, zero); m.instanceMatrix.needsUpdate = true })
+    return { ground, wall, set }
+  })()
+  // shadow camera covers the whole town
+  const sc = sun.shadow.camera, half = SHADOW_HALF
+  sc.left = -half; sc.right = half; sc.top = half; sc.bottom = -half; sc.near = 1; sc.far = 700; sc.updateProjectionMatrix()
+  // start in a street near the middle, facing north
+  const b = town.blocks[Math.floor(town.blocks.length / 2)].rect
+  me.set(b[0] - town.street / 2, 1.7, -(b[1] + 2)); yaw = 0; pitch = 0
+  if (params.has('cam')) { const [x, y, z, yw, pt] = params.get('cam').split(',').map(Number); me.set(x, z, -y); yaw = yw * Math.PI / 180; pitch = (pt || 0) * Math.PI / 180 }  // ?cam=x,y,height,yawDeg,pitchDeg (plan coords)
+  if (params.has('wallcam')) {   // ?wallcam=1: up on the sea wall, looking along it with the sea on the right
+    const [wx0, wy0, ww0, wh0] = town.wall.rect, tt = town.wall.thick, { p: wp0 } = townMod.warp(town), [x, y] = wp0(wx0 + ww0 * 0.5, wy0 + wh0 - tt / 2), [tx, ty] = wp0(wx0 + ww0 * 0.2, wy0 + wh0 + 6)
+    me.set(x, town.wall.height + 1.7, -y); fly = true; yaw = Math.atan2(-(tx - x), ty - y); pitch = -0.1 }
+  if (params.has('roofcam')) {   // ?roofcam=N[,stair]: on the Nth walkable roof by its hut door, or at the foot of its flight
+    const [n, mode] = params.get('roofcam').split(','), hs = houses.filter(h => h.plan?.roof), h = hs[+n % hs.length]
+    if (h) { const p = h.plan, rf = p.roof, W = p.bays * p.cellW, D = p.rows * p.cellD, cx = -W / 2 + (rf.col + 0.5) * p.cellW, fy = -D / 2 + rf.j0 * p.cellD
+      const [a, b, z] = mode === 'stair' ? [[cx, fy - 1.2], [cx, D / 2], p.floorZ[rf.L] || 0.24] : [[cx, fy - 2.0], [cx, -D / 2], rf.z]
+      const [x, y] = world(h, ...a), [tx, ty] = world(h, ...b); me.set(x, z + 1.7, -y); fly = true; yaw = Math.atan2(-(tx - x), ty - y); pitch = mode === 'stair' ? 0.25 : -0.12 } }
+  if (params.has('room')) {   // ?room=N,type: stand in the corner of the Nth ground-floor room of that type, looking across it (checks)
+    const [n, type = 'patio', flip] = params.get('room').split(','); let k = 0
+    for (const h of houses) { if (params.get('prog') && h.program !== params.get('prog')) continue; if (flip === 'cut' && !h.sideCut?.end) continue; const p = h.plan ?? houseMod.house({ seed: seed * 7919 + h.k, building: h.building, kit, worldgen }); if (!p) continue
+      const W = p.bays * p.cellW, D = p.rows * p.cellD, cell = p.cells.slice(0, params.get('find') ? p.walkLevels : 1).flatMap((lv, L) => lv.flatMap((r, j) => r.map((c, i) => [c, i, j, L]))).find(([c, i]) => c.type === type && (flip !== 'cut' || i === p.bays - 1))
+      if (cell && params.get('find')) {   // debug: only a room whose furniture includes this piece
+        const W0 = p.bays * p.cellW, D0 = p.rows * p.cellD, cx0 = -W0 / 2 + cell[1] * p.cellW, cy0 = -D0 / 2 + cell[2] * p.cellD
+        const f = furnishMod.furnish(p, { worldgen, seed: seed * 131 + h.k, shell: 0.2, boxes: furnBoxes() }).items
+        const hit = f.find(it => it.mesh === params.get('find') && Math.abs(it.z - (cell[3] ? p.floorZ[cell[3]] : 0.24)) < 0.5 && it.x > cx0 && it.x < cx0 + p.cellW && it.y > cy0 && it.y < cy0 + p.cellD)
+        if (!hit) continue
+        if (k++ >= +n) {   // frame the piece: stand at the point of its room cell farthest from it, look at it
+          const zf = cell[3] ? p.floorZ[cell[3]] : 0.24, spots = [[0.7, 0.7], [p.cellW - 0.7, 0.7], [0.7, p.cellD - 0.7], [p.cellW - 0.7, p.cellD - 0.7], [p.cellW / 2, 0.7], [p.cellW / 2, p.cellD - 0.7]].map(([u, v]) => [cx0 + u, cy0 + v])
+          const at = spots.reduce((a, b) => Math.hypot(b[0] - hit.x, b[1] - hit.y) > Math.hypot(a[0] - hit.x, a[1] - hit.y) ? b : a), [x, y] = world(h, ...at), [tx, ty] = world(h, hit.x, hit.y)
+          me.set(x, zf + 1.6, -y); yaw = Math.atan2(-(tx - x), ty - y); pitch = -Math.atan2(0.9, Math.hypot(tx - x, ty - y)); break }
+        continue }
+      if (!cell || k++ < +n) continue
+      const [, i, j] = cell, lx = -W / 2 + i * p.cellW, ly = -D / 2 + j * p.cellD, a = flip === 'cut' ? [lx + p.cellW * 0.35, ly + p.cellD * 0.5] : flip ? [lx + p.cellW - 0.35, ly + p.cellD / 2] : [lx + 0.9, ly + 0.8], b = flip === 'cut' ? [lx + p.cellW + 2, ly + p.cellD / 2] : flip ? [lx - 1, ly + p.cellD / 2] : [lx + p.cellW, ly + p.cellD], [x, y] = world(h, ...a), [tx, ty] = world(h, ...b)
+      me.set(x, (cell[3] ? p.floorZ[cell[3]] : 0.24) + 1.6, -y); yaw = Math.atan2(-(tx - x), ty - y); pitch = -0.32; break }
+  }
+  hud()
+}
+
+// ---------- time of day ----------
+const TIMES = [
+  { name: 'golden hour', el: 18, az: 250, sun: 4.2, hemi: 0.22, exp: 1.0, lit: 0.6, env: 0.3 },
+  { name: 'midday', el: 58, az: 200, sun: 3.6, hemi: 0.45, exp: 0.9, lit: 0.15, env: 0.6 },
+  { name: 'dusk', el: 1.5, az: 245, sun: 0.9, hemi: 0.45, exp: 1.25, lit: 1.4 },
+  { name: 'night', el: -12, az: 245, sun: 0.0, hemi: 0.12, exp: 1.6, lit: 2.6 },
+]
+let ti = +(params.get('t') ?? 0) % TIMES.length
+const sunDir = new THREE.Vector3(0, 1, 0)
+const near = Array.from({ length: 6 }, () => { const l = new THREE.PointLight('#ffb060', 0, 16, 1.4); plan.add(l); return l })
+const roomLights = Array.from({ length: 4 }, () => { const l = new THREE.PointLight('#ffcf9a', 0, 10, 1.5); plan.add(l); return l })
+let skyNow = TIMES[ti]
+function setTime(i) { applySky(TIMES[ti = i]) }
+function applySky(T, env = true) {   // T: a TIMES entry, or (in the game) one blended between them
+  skyNow = T
+  const phi = THREE.MathUtils.degToRad(90 - T.el), theta = THREE.MathUtils.degToRad(T.az), dir = new THREE.Vector3().setFromSphericalCoords(1, phi, theta)
+  sky.material.uniforms.sunPosition.value.copy(dir)
+  const [W, H] = town.size, c = new THREE.Vector3(W / 2, 0, -H / 2)
+  sunDir.copy(dir)
+  sun.intensity = T.sun; sun.color.set(T.el < 15 ? '#ffc890' : '#fff3e2'); hemi.intensity = T.hemi
+  hemi.color.set(T.el < 0 ? '#2a3a66' : '#bcd4ff')
+  renderer.toneMappingExposure = T.exp; scene.environmentIntensity = T.env ?? 0.4
+  for (const m of LIT) m.emissiveIntensity = T.lit * 2.5 * (T.power ?? 1)
+  for (const u of ROOMS) { u.uDay.value = T.el > 10 ? 0.3 : T.el > 0 ? 0.2 : 0.05; /* rooms are much darker than the street by day */ u.uNight.value = T.lit > 1 ? Math.min(1, T.lit / 2) : 0 }
+  if (glowPools) for (const m of [glowPools.ground, glowPools.wall]) { m.visible = T.lit > 1; m.material.opacity = Math.min(0.75, 0.22 * T.lit) }
+  if (T.power !== undefined) for (const u of ROOMS) u.uNight.value *= T.power   // the apagón: no lamps behind the windows
+  scene.fog.color.set(T.el < 0 ? '#0e1424' : T.el < 5 ? '#d9a982' : T.el < 25 ? '#e6d2b6' : '#d9e0e4'); scene.fog.density = (T.el < 0 ? 0.0085 : T.el < 5 ? 0.0075 : T.el < 25 ? 0.0062 : 0.0045) * (params.has('haze') ? +params.get('haze') : 1)   // humid golden hour and dusk, clearer midday
+  if (!env) return
+  if (scene.environment) scene.environment.dispose()
+  const envScene = new THREE.Scene(); envScene.add(sky)
+  scene.environment = pmrem.fromScene(envScene).texture  // sky reflections in glass and the sea
+  scene.add(sky)
+  scene.background = T.el < 0 ? new THREE.Color('#0b1020') : null; sky.visible = T.el >= 0
+  hud()
+}
+
+// ---------- roam ----------
+let yaw = 0, pitch = 0, drag = null, fly = false, vz = 0, onGround = true, game = null, lanternOn = null   // lanternOn: the game's per-lantern mask (null: all)
+const me = new THREE.Vector3(0, 1.7, 0), canvas = renderer.domElement
+canvas.addEventListener('click', () => canvas.requestPointerLock?.())
+addEventListener('pointerdown', e => { if (!document.pointerLockElement) drag = [e.clientX, e.clientY] })
+addEventListener('pointerup', () => drag = null)
+addEventListener('mousemove', e => {
+  let dx, dy
+  if (document.pointerLockElement) { dx = e.movementX; dy = e.movementY } else if (drag) { dx = e.clientX - drag[0]; dy = e.clientY - drag[1]; drag = [e.clientX, e.clientY] } else return
+  yaw -= dx * 0.0025; pitch = Math.max(-1.5, Math.min(1.5, pitch - dy * 0.0022))
+})
+const keys = new Set()
+addEventListener('keydown', e => {
+  keys.add(e.code); if (e.code === 'Space') e.preventDefault()
+  if (e.code === 'KeyN' && !GAME) { build(seed + 1); setTime(ti) }
+  if (e.code === 'KeyT' && !GAME) setTime((ti + 1) % TIMES.length)
+  if (e.code === 'KeyG' && !GAME) fly = !fly
+  if (e.code === 'Space' && GAME && onGround && !game?.frozen) vz = 5.2
+  if (e.code === 'KeyM') toggleMap()
+})
+addEventListener('keyup', e => keys.delete(e.code)); addEventListener('blur', () => keys.clear())
+function collideHouses(p, feet) {
+  const R = 0.35
+  for (const h of houses) {
+    if (Math.abs(h.x - p.x) > 30 || Math.abs(h.y + p.z) > 30) continue
+    let [lx, ly] = local(h, p.x, -p.z), moved = false
+    for (const c of h.interior ? [...h.cols, ...h.interior.colliders] : h.cols) {
+      if (feet + 1.8 < c.z0 || feet + 0.35 > c.z1) continue
+      const ox0 = lx - (c.x0 - R), ox1 = (c.x1 + R) - lx, oy0 = ly - (c.y0 - R), oy1 = (c.y1 + R) - ly
+      if (ox0 > 0 && ox1 > 0 && oy0 > 0 && oy1 > 0) {
+        const m = Math.min(ox0, ox1, oy0, oy1); moved = true
+        if (m === ox0) lx -= ox0; else if (m === ox1) lx += ox1; else if (m === oy0) ly -= oy0; else ly += oy1
+      }
+    }
+    if (moved) { const [x, y] = world(h, lx, ly); p.x = x; p.z = -y }
+  }
+}
+// floor under the player: inside a house with an interior, its floorAt; otherwise the street
+let indoorNow = false, indoorHouse = null
+function floorUnder(p, feet) {
+  for (const h of houses) {
+    if (!h.interior || Math.abs(h.x - p.x) > 20 || Math.abs(h.y + p.z) > 20) continue
+    const [lx, ly] = local(h, p.x, -p.z), f = h.interior.floorAt(lx, ly, feet)
+    if (f !== null) { indoorNow = !(h.plan?.roof && f >= h.plan.roof.z - 0.01); indoorHouse = indoorNow ? h : null; return f }   // up on the azotea is outdoors
+  }
+  indoorNow = false; indoorHouse = null
+  // the city wall: its top and the steps of its ramps
+  let best = 0; const px = p.x, py = -p.z
+  for (const [x, y, hx, hy, z] of wallFloors) if (z > best && z <= feet + 0.6 && Math.abs(px - x) < hx && Math.abs(py - y) < hy) best = z
+  return best
+}
+// interiors: queued nearest-first, at most one built per frame (no hitch when twenty houses come into range at once)
+let lastStream = 0, buildQueue = []
+function makeInterior(h) {
+  const p = h.plan ?? houseMod.house({ seed: seed * 7919 + h.k, building: h.building, kit, worldgen })
+  if (!p) { h.noInterior = true; return }
+  // a side that turns a corner is the wing's full facade wall (kit.wall), not a 0.2 m shell: keep rooms clear of its window reveals
+  const shell = { start: h.open?.start ? kit.wall + 0.02 : 0.2, end: h.open?.end ? kit.wall + 0.02 : 0.2, back: 0.2 }
+  h.interior = interiorMod.buildInterior(p, { THREE, boxGeo, mats: imats, shell, finish: finishFor(h) })
+  // line the shell's side and back walls with interior plaster (the shell is painted the outside colour both sides)
+  { const W = p.bays * p.cellW, D = p.rows * p.cellD, Ht = p.floorZ[p.levels - 1] + p.storey[p.levels - 1]
+    const lining = new THREE.Mesh(boxGeo([...doorSplit(h, [-W / 2 + shell.start + 0.012, 0, 0, 0.02, D, Ht], 'start').slice(0, 3), ...doorSplit(h, [W / 2 - shell.end - 0.012, 0, 0, 0.02, D, Ht], 'end').slice(0, 3), [0, D / 2 - shell.back - 0.012, 0, W, 0.02, Ht]]), imats.wall)
+    lining.receiveShadow = true; h.interior.group.add(lining) }
+  const furn = furnishMod.furnish(p, { worldgen, seed: seed * 131 + h.k, shell, boxes: furnBoxes() })
+  h.interior.colliders.push(...furn.colliders)   // every piece is solid: its footprint as the solver placed it
+  h.interior.furn = new THREE.Group(); h.interior.furnNear = true; h.interior.group.add(h.interior.furn)
+  for (const m of furnitureMeshes(furn.items, h)) h.interior.furn.add(m)
+  h.interior.group.matrixAutoUpdate = false; h.interior.group.matrix.copy(frameM(h)); built.add(h.interior.group)
+}
+function stream(now) {
+  if (buildQueue.length) { const h = buildQueue.shift(); if (!h.interior && !h.noInterior) makeInterior(h) }
+  if (now - lastStream < 250) return; lastStream = now
+  const px = me.x, py = -me.z, R = MOBILE ? 20 : 32
+  for (const c of chunks) {   // full detail near, decimated twins far (10 m of hysteresis so edges don't flicker)
+    const d = Math.hypot(c.x - px, c.y - py), near = c.near ? d < LOD_NEAR + 10 : d < LOD_NEAR
+    if (near !== c.near) { c.near = near; c.hi.visible = near; c.lo.visible = !near }
+  }
+  for (const h of houses) {
+    const d = Math.hypot(h.x - px, h.y - py); h.dist = d
+    if (h.interior?.furn) { const near = d < 16; if (near !== h.interior.furnNear) { h.interior.furnNear = near; h.interior.furn.visible = near; assetsDirty = true } }   // furniture only near
+    if (d < R && !h.interior && !h.noInterior && !buildQueue.includes(h)) buildQueue.push(h)
+    else if (d > 48 && h.interior) { h.interior.group.removeFromParent(); h.interior.group.traverse(o => o.geometry?.dispose()); h.interior = null; assetsDirty = true }
+  }
+  buildQueue = buildQueue.filter(h => h.dist < R).sort((a, b) => a.dist - b.dist)
+  // room lights: the nearest few rooms of nearby interiors
+  // room lights: rooms on the floor you're on, near you; each light reaches only its own room (distance = the room's
+  // half-diagonal), faded by rank so they never pop. Lamps at night, a soft fill by day (the patio does the rest)
+  const cand = [], feetZ = me.y - 1.7
+  for (const h of houses) if (h.interior && h.dist < 24) for (const [lx, ly, z, meta] of h.interior.lights) {
+    if (feetZ < z - 3.4 || feetZ > z - 1.0) continue   // not the floor you're on
+    const [x, y] = world(h, lx, ly), d = Math.hypot(x - px, y - py); if (d < (meta?.radius ?? 4) + 6) cand.push([x, y, z, d, meta?.radius ?? 4])
+  }
+  cand.sort((a, b) => a[3] - b[3])
+  const cutR = cand[roomLights.length]?.[3] ?? 1e9, lampI = (skyNow.lit > 1 ? 9 : skyNow.el < 5 ? 5 : 2.2) * (skyNow.power ?? 1)
+  roomLights.forEach((l, k) => { const c = cand[k]; if (!c) { l.intensity = 0; return } l.position.set(c[0], c[1], c[2]); l.distance = c[4] + 1; l.decay = 1.6; l.intensity = lampI * Math.min(1, Math.max(0, (cutR - c[3]) / 3)) })
+}
+// the papercraft map (M): built on first open from the same town data, rebuilt for each new town
+async function toggleMap() {
+  mapOpen = !mapOpen
+  if (!mapOpen) return
+  document.exitPointerLock?.()
+  if (!paperMap) {
+    const [paperkit, pm] = await Promise.all([load('papercraft-kit'), load('paper-map')])
+    paperMap = pm.buildPaperMap({ THREE, paperkit, town, placements: lastPlacements, blockMap: townMod.blockMap, names: townMod.STREET_NAMES,
+      atlas: { texture: plaqueAtlas.t, cols: plaqueAtlas.cols, rows: plaqueAtlas.rows }, renderer, merge: mergeGeometries })
+    paperMap.resize(innerWidth, innerHeight)
+  }
+}
+let mapDrag = null
+addEventListener('pointerdown', e => { if (mapOpen) mapDrag = [e.clientX, e.clientY] })
+addEventListener('pointerup', () => { mapDrag = null })
+addEventListener('pointermove', e => { if (mapOpen && mapDrag && paperMap) { paperMap.orbit(e.clientX - mapDrag[0], e.clientY - mapDrag[1]); mapDrag = [e.clientX, e.clientY] } })
+addEventListener('wheel', e => { if (mapOpen && paperMap) paperMap.zoom(e.deltaY > 0 ? 1.1 : 0.9) }, { passive: true })
+addEventListener('resize', () => paperMap?.resize(innerWidth, innerHeight))
+if (params.has('map')) setTimeout(toggleMap, 1500)
+// what the sound engine needs to know about where you are
+const _fwd = new THREE.Vector3()
+function soundEnv() {
+  const px = me.x, py = -me.z, sp = (lastPlacements?.spots ?? []).filter(s => s.kind === 'vendor' || s.kind === 'palenquera')
+  const near = sp.map(s => [s.x, s.y, (s.x - px) ** 2 + (s.y - py) ** 2]).sort((a, b) => a[2] - b[2]).slice(0, 2).map(([x, y]) => [x, 1.6, -y])
+  camera.getWorldDirection(_fwd)
+  return { tod: ti, seaDist: Math.max(0, town.sea[1] - py), onWall: me.y - 1.7 > town.wall.height - 1, indoor: indoorNow, vendors: near, pos: [me.x, me.y, me.z], fwd: [_fwd.x, _fwd.y, _fwd.z] }
+}
+// ---------- people: Quaternius characters (CC0) at the streetscape's spots, and walkers on the street lattice ----------
+// A pool of at most 16 skinned characters near you. Standing: vendors at their stalls (Interact), neighbours by their
+// doors, palenqueras with a fruit bowl on the head (the woman model in bright dress colours); walkers stroll the streets
+// and turn at random at crossings. Each person gets a skin tone and clothes colours from a seeded hash.
+const people = (() => {
+  const bases = {}, active = [], MAX = 16, scene3 = scene
+  let spots = [], walkers = [], lastPick = 0, ready = false
+  const SKIN = ['#5a3a26', '#6b4430', '#7a4e33', '#8d5b3c', '#a06a45', '#b47a52', '#c58c62', '#e0b48c']   // weighted to the coast's people
+  const CLOTH = ['#f2f0ea', '#f2f0ea', '#c8322b', '#2f5fc8', '#e9a21f', '#3a8f4a', '#d94f86', '#45b3a8', '#7d5bb8', '#2a2a2a', '#c9a27a']
+  const DRESS = ['#f2b52e', '#d9542f', '#2f5fc8', '#d94f86', '#45b3a8', '#3a8f4a']
+  const hash = (n) => { n = (n ^ 61) ^ (n >>> 16); n = n + (n << 3); n ^= n >>> 4; n = Math.imul(n, 0x27d4eb2d); return ((n ^ (n >>> 15)) >>> 0) / 4294967296 }
+  async function init() {
+    const L = new GLTFLoader()
+    for (const id of ['qt-thrift-casual', 'qt-thrift-manager', 'qt-thrift-cashier']) {
+      const g = await L.loadAsync(partUrl(id)); const box = new THREE.Box3().setFromObject(g.scene), h = box.max.y - box.min.y
+      bases[id] = { gltf: g, scale: (id.endsWith('cashier') ? 1.6 : 1.72) / h }
+    }
+    ready = true
+  }
+  function dress(obj, seedN, kind) {
+    const r = k => hash(seedN * 7 + k), skin = SKIN[Math.floor(r(1) * SKIN.length)], top = kind === 'palenquera' ? DRESS[Math.floor(r(2) * DRESS.length)] : CLOTH[Math.floor(r(2) * CLOTH.length)], bottom = kind === 'palenquera' ? top : CLOTH[Math.floor(r(3) * CLOTH.length)]
+    obj.traverse(m => { if (!m.isMesh) return; m.castShadow = true; m.frustumCulled = false
+      m.material = m.material.clone(); const n = m.material.name
+      if (/^Skin/.test(n)) m.material.color.set(skin)
+      else if (/Hair|Eyebrow/.test(n)) { if (r(4) < 0.9) m.material.color.set(r(5) < 0.7 ? '#17110d' : '#3a2416') }   // dark hair, mostly
+      else if (/Eye/.test(n)) {}
+      else if (/White|Orange|Red|Tie|Shirt/.test(n)) m.material.color.set(top)
+      else if (/Grey|Brown|Suit|Black/.test(n) && !/Hair/.test(n)) m.material.color.set(bottom) })
+  }
+  function bowl() {   // a palenquera's enamel basin of fruit, for the head
+    const g = new THREE.Group(), fruitCols = ['#f2b52e', '#e0562a', '#7fbf3a', '#f2d24a', '#c8322b']
+    g.add(new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.18, 0.1, 18, 1, true), new THREE.MeshStandardMaterial({ color: '#f2f0ea', side: THREE.DoubleSide, roughness: 0.4 })))
+    for (let k = 0; k < 14; k++) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.06 + (k % 3) * 0.015, 8, 6), new THREE.MeshStandardMaterial({ color: fruitCols[k % 5], roughness: 0.6 })); const a = k * 2.4, rr = 0.08 + (k % 4) * 0.045; f.position.set(Math.cos(a) * rr, 0.06 + (k % 2) * 0.05, Math.sin(a) * rr); g.add(f) }
+    return g
+  }
+  function spawn(def) {
+    const base = bases[def.model]; const obj = cloneSkinned(base.gltf.scene); obj.scale.setScalar(base.scale)
+    dress(obj, def.seed, def.kind)
+    if (def.kind === 'palenquera') { let head = null; obj.traverse(o => { if (o.isBone && /head/i.test(o.name) && !head) head = o }); if (head) { const b = bowl(); b.scale.setScalar(1 / base.scale); b.position.y = 0.22 / base.scale; head.add(b) } }
+    const mixer = new THREE.AnimationMixer(obj), clip = n => base.gltf.animations.find(a => a.name === n)
+    const act = mixer.clipAction(clip(def.walk ? 'Walk' : def.kind === 'vendor' ? 'Interact' : 'Idle') ?? base.gltf.animations[0]); act.time = hash(def.seed) * 3; act.play()
+    scene3.add(obj); return { def, obj, mixer, act }
+  }
+  const yawOf = r => Math.atan2(Math.cos(r), -Math.sin(r))   // plan heading → three yaw for a model facing +z
+  function setTown(spotList) {
+    for (const a of active) { a.obj.removeFromParent() } active.length = 0; walkers = []
+    spots = spotList.map((s, k) => ({ ...s, seed: k + 1, model: s.kind === 'palenquera' ? 'qt-thrift-cashier' : ['qt-thrift-casual', 'qt-thrift-manager', 'qt-thrift-cashier'][k % 3] }))
+  }
+  // walkers: a random walk on the street lattice (crossings), on the right of the street centre
+  const { p: wp } = { p: (x, y) => [x, y] }
+  function newWalker(px, py, k) {
+    const nx = town.xs.length, ny = town.ys.length
+    let best = null; for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) { const [x, y] = townMod.warp(town).p(town.xs[i], town.ys[j]), d = Math.hypot(x - px, y - py); if (d > 14 && d < 40 && (!best || hash(k * 31 + i * 7 + j) > best.r)) best = { i, j, r: hash(k * 31 + i * 7 + j) } }
+    if (!best) return null
+    return { seed: 1000 + k, kind: 'walker', walk: true, model: ['qt-thrift-casual', 'qt-thrift-manager', 'qt-thrift-cashier'][k % 3], from: [best.i, best.j], to: null, t: 0, side: hash(k) < 0.5 ? -1 : 1 }
+  }
+  function nextNode(w) {
+    const [i, j] = w.to ?? w.from, opts = [[i + 1, j], [i - 1, j], [i, j + 1], [i, j - 1]].filter(([a, b]) => a >= 0 && b >= 0 && a < town.xs.length && b < town.ys.length && !(w.prev && w.prev[0] === a && w.prev[1] === b))
+    w.prev = w.to ? w.from : null; if (w.to) w.from = w.to; w.to = opts[Math.floor(hash(w.seed * 13 + (w.n = (w.n ?? 0) + 1)) * opts.length)]; w.t = 0
+  }
+  function update(dt, now) {
+    if (!ready || !town) return
+    const px = me.x, py = -me.z
+    if (now - lastPick > 500) {   // who should be here: the nearest spots, plus a few walkers
+      lastPick = now
+      for (const a of [...active]) {
+        const d = a.def.walk ? Math.hypot(a.obj.position.x - px, -a.obj.position.z - py) : Math.hypot(a.def.x - px, a.def.y - py)
+        if (d > 50) { a.obj.removeFromParent(); active.splice(active.indexOf(a), 1) }
+      }
+      const want = spots.map(s => [s, Math.hypot(s.x - px, s.y - py)]).filter(([, d]) => d < 40).sort((a, b) => a[1] - b[1]).slice(0, 10).map(([s]) => s)
+      for (const s of want) if (active.length < MAX - 4 && !active.some(a => a.def === s)) { const a = spawn(s); a.obj.position.set(s.x, 0.16, -s.y); a.obj.rotation.y = yawOf(s.rot) + (s.kind === 'vendor' ? 0 : 0); active.push(a) }
+      while (active.filter(a => a.def.walk).length < 5 && active.length < MAX) { const w = newWalker(px, py, Math.floor(now / 500) + active.length); if (!w) break; nextNode(w); const a = spawn(w); active.push(a) }
+    }
+    const warpP = townMod.warp(town).p
+    for (const a of active) {
+      a.mixer.update(dt)
+      const w = a.def; if (!w.walk || !w.to) continue
+      const A = warpP(town.xs[w.from[0]], town.ys[w.from[1]]), B = warpP(town.xs[w.to[0]], town.ys[w.to[1]]), L = Math.hypot(B[0] - A[0], B[1] - A[1])
+      w.t += 1.25 * dt / L; if (w.t >= 1) { nextNode(w); continue }
+      const dx = (B[0] - A[0]) / L, dy = (B[1] - A[1]) / L, off = 2.3 * w.side
+      const x = A[0] + (B[0] - A[0]) * w.t + dy * off, y = A[1] + (B[1] - A[1]) * w.t - dx * off
+      a.obj.position.set(x, 0.05, -y); a.obj.rotation.y = yawOf(Math.atan2(dy, dx))
+    }
+  }
+  return { init, setTown, update }
+})()
+function collide(p) {
+  const px = p.x, py = -p.z
+  const feet = p.y - 1.7
+  for (const [x, y, hx, hy, h, kind, base] of colliders) {
+    if (kind === 'step' ? feet >= h - 0.45 : kind === 'top' ? feet < base - 0.45 || feet > h : p.y > h + 1.7) continue   // steps: climbable from at/above their top; 'top': only for someone up on the wall
+    const ox = px - x, oy = py - y
+    if (Math.abs(ox) < hx && Math.abs(oy) < hy) {
+      if (hx - Math.abs(ox) < hy - Math.abs(oy)) p.x = x + Math.sign(ox || 1) * hx
+      else p.z = -(y + Math.sign(oy || 1) * hy)
+    }
+  }
+}
+function hud() { if (GAME) return; document.getElementById('hud').textContent = MOBILE ? `seed ${seed} · ${TIMES[ti].name} — left thumb walk · right thumb look · ☀ time · ✦ new town` : `seed ${seed} · ${town.buildings.length} casas · ${TIMES[ti].name} — click to look · M map · WASD walk · Shift run · Space fly up · Q down · G fly on/off · walk in through open doors · N new town · T time of day` }
+// ---------- sound: CC0 field recordings from Colombia's Caribbean coast (Freesound), plus synthesized wind ----------
+// Beds crossfade by time of day: Santa Marta at 6 am (birds, first voices) for golden hour, a Santa Marta street and
+// Cartagena café chatter by day, a night in Palenque after dark; the sea grows as you near the wall. Vendors call from
+// the streetscape's vendor and palenquera spots (positional). Footsteps are cut at runtime from stone-footstep
+// recordings into single steps. Indoors, the outside is muffled. Starts on the first click or key (autoplay rules).
+// Recordings (all CC0): jaime_enrique (Santa Marta street, 6am ×3, Ocean 01), kintana24 (Cartagena café), nicotep
+// (noche Palenque), guanescape (street vendor), nicotep (a mango seller's call), fran_marenco (Distant Sea), kyles / SecureSubset / HenKonen (footsteps).
+const SOUNDS = { dawn: ['fs-729130', 'fs-729131'], street: ['fs-424757'], people: ['fs-494606'], night: ['fs-619307'], sea: ['fs-424756', 'fs-796627'],
+  vendor: ['fs-639298', 'fs-846445'], steps: ['fs-637555', 'fs-813622', 'fs-757207'] }
+const soundUrl = id => PARTS['freesound-' + id.slice(3)] ?? `./audio/${id}.mp3`   // published: warehouse asset freesound-<id>
+const sound = (() => {
+  let ctx = null, master, outside, muffle, windF, windG, splashG, stepAcc = 0
+  const beds = {}, steps = [], vendors = [], buffers = {}
+  const noise = (secs) => { const b = ctx.createBuffer(1, ctx.sampleRate * secs, ctx.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b }
+  const get = async id => buffers[id] ??= fetch(soundUrl(id)).then(r => r.arrayBuffer()).then(a => ctx.decodeAudioData(a)).catch(() => null)
+  // a seamless loop: the last 2 s crossfaded over the first 2 s (recordings are trimmed at arbitrary MP3 frames)
+  const seamless = buf => {
+    if (buf.duration < 8 || buf._seamless) return buf
+    const sr = buf.sampleRate, xf = Math.floor(sr * 2), n = buf.length - xf, out = ctx.createBuffer(buf.numberOfChannels, n, sr)
+    for (let c = 0; c < buf.numberOfChannels; c++) { const d = buf.getChannelData(c), o = out.getChannelData(c); o.set(d.subarray(0, n)); for (let i = 0; i < xf; i++) { const k = i / xf; o[i] = d[i] * k + d[n + i] * (1 - k) } }
+    out._seamless = true; return out
+  }
+  const loopBuf = (buf, dest, offset = 0) => { const s = ctx.createBufferSource(); s.buffer = seamless(buf); s.loop = true; s.connect(dest); s.start(0, offset % s.buffer.duration); return s }
+  // cut a footstep recording into single steps: envelope peaks at least 0.25 s apart, 40 ms before to 300 ms after
+  function slice(buf) {
+    const d = buf.getChannelData(0), sr = buf.sampleRate, win = Math.floor(sr * 0.01), env = []
+    for (let i = 0; i + win < d.length; i += win) { let m = 0; for (let k = i; k < i + win; k++) m = Math.max(m, Math.abs(d[k])); env.push(m) }
+    const sorted = [...env].sort((a, b) => a - b), thr = Math.max(sorted[Math.floor(env.length * 0.6)] * 3, sorted[env.length - 1] * 0.25)
+    let last = -1e9
+    for (let i = 1; i < env.length - 1 && steps.length < 40; i++) {
+      if (env[i] > thr && env[i] >= env[i - 1] && env[i] >= env[i + 1] && i - last > 25) {
+        last = i; const a = Math.max(0, i * win - sr * 0.04), b = Math.min(d.length, i * win + sr * 0.3), out = ctx.createBuffer(1, b - a, sr), o = out.getChannelData(0)
+        for (let k = 0; k < b - a; k++) o[k] = d[a + k] * Math.min(1, (b - a - k) / (sr * 0.08))   // fade the tail
+        steps.push({ buf: out, gain: 0.5 / Math.max(0.05, env[i]) })                              // level-match the steps
+      }
+    }
+  }
+  async function start() {
+    if (ctx || params.get('sound') === '0') return
+    ctx = new AudioContext(); master = ctx.createGain(); master.connect(ctx.destination)
+    muffle = ctx.createBiquadFilter(); muffle.type = 'lowpass'; muffle.frequency.value = 18000; outside = ctx.createGain(); outside.connect(muffle).connect(master)
+    windF = ctx.createBiquadFilter(); windF.type = 'bandpass'; windF.Q.value = 0.8; windG = ctx.createGain(); windG.gain.value = 0
+    loopBuf(noise(4), windF); windF.connect(windG).connect(master)
+    const sf = ctx.createBiquadFilter(); sf.type = 'highpass'; sf.frequency.value = 1800; splashG = ctx.createGain(); splashG.gain.value = 0
+    loopBuf(noise(3), sf); sf.connect(splashG).connect(outside)
+    for (const [name, ids] of Object.entries(SOUNDS)) {
+      if (name === 'steps') { ids.forEach(id => get(id).then(b => b && slice(b))); continue }
+      if (name === 'vendor') continue
+      const g = ctx.createGain(); g.gain.value = 0; g.connect(outside); beds[name] = g
+      ids.forEach(id => get(id).then(b => b && loopBuf(b, g, Math.random() * b.duration)))   // stacked takes, random offsets
+    }
+    SOUNDS.vendor.forEach((id, k) => get(id).then(b => {   // two positional vendor voices that follow the nearest vendor spots
+      if (!b) return
+      {
+        const p = ctx.createPanner(); p.panningModel = 'HRTF'; p.distanceModel = 'inverse'; p.refDistance = 3; p.maxDistance = 60; p.rolloffFactor = 1.4
+        const g = ctx.createGain(); g.gain.value = 0; loopBuf(b, g, Math.random() * b.duration); g.connect(p).connect(outside); vendors.push({ p, g })
+      }
+    }))
+  }
+  function step(run, indoor) {
+    if (!steps.length) return
+    const s = steps[Math.floor(Math.random() * steps.length)], t = ctx.currentTime, src = ctx.createBufferSource()
+    src.buffer = s.buf; src.playbackRate.value = (run ? 1.08 : 0.95) * (0.92 + Math.random() * 0.16)
+    const g = ctx.createGain(); g.gain.value = Math.min(1.6, s.gain) * (run ? 0.55 : 0.38) * (indoor ? 1.15 : 1)
+    const f = ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = indoor ? 9000 : 6000 + Math.random() * 2000
+    src.connect(f).connect(g).connect(master); src.start(t)
+  }
+  // env: { tod: 0 golden · 1 midday · 2 dusk · 3 night, seaDist, indoor, vendors: [[x, y, z], …] nearest first, pos, fwd }
+  function update(speed, walking, run, dt, night, fountainDist = Infinity, env = {}) {
+    if (!ctx) return
+    const t = ctx.currentTime, tod = env.tod ?? (night ? 3 : 1), ramp = (g, v, k = 1.5) => g && g.gain.setTargetAtTime(v, t, k)
+    ramp(beds.dawn, tod === 0 ? 0.55 : 0); ramp(beds.street, tod === 1 ? 0.3 : tod === 2 ? 0.18 : 0)
+    ramp(beds.people, tod === 1 ? 0.22 : tod === 2 ? 0.3 : tod === 0 ? 0.08 : 0.04); ramp(beds.night, tod === 3 ? 0.6 : tod === 2 ? 0.15 : 0)
+    { const near = Math.max(0, 1 - (env.seaDist ?? 200) / 60); ramp(beds.sea, env.onWall ? 0.06 + 0.3 * near : 0.035 * near ** 2) }   // the sea is behind the wall: a murmur in the streets by it, the surf only from the top
+    muffle.frequency.setTargetAtTime(env.indoor ? 700 : 18000, t, 0.25); outside.gain.setTargetAtTime(env.indoor ? 0.6 : 1, t, 0.25)
+    splashG.gain.setTargetAtTime(0.12 * Math.max(0, 1 - fountainDist / 18) ** 2, t, 0.3)
+    windF.frequency.setTargetAtTime(220 + speed * 55, t, 0.15); windG.gain.setTargetAtTime(0.008 + Math.min(0.5, (speed / 14) ** 2 * 0.5), t, 0.2)
+    if (env.pos) {
+      const L = ctx.listener, [px, py, pz] = env.pos, [fx, fy, fz] = env.fwd
+      if (L.positionX) { L.positionX.value = px; L.positionY.value = py; L.positionZ.value = pz; L.forwardX.value = fx; L.forwardY.value = fy; L.forwardZ.value = fz; L.upX.value = 0; L.upY.value = 1; L.upZ.value = 0 }
+      vendors.forEach((v, k) => { const s = env.vendors?.[k]; if (s) { v.p.positionX.value = s[0]; v.p.positionY.value = s[1]; v.p.positionZ.value = s[2] } ramp(v.g, s && tod !== 3 ? 0.9 : 0, 0.8) })
+    }
+    if (walking && speed > 0.5) { stepAcc += speed * dt; if (stepAcc > (run ? 1.15 : 0.75)) { stepAcc = 0; step(run, env.indoor) } } else stepAcc = 0.5
+  }
+  return { start, update, stats: () => ({ steps: steps.length, beds: Object.keys(beds).length, vendors: vendors.length, decoded: Object.keys(buffers).length }) }
+})()
+if (params.has('soundtest')) { sound.start(); setTimeout(() => console.log('SOUND ' + JSON.stringify(sound.stats())), 8000) }
+addEventListener('pointerdown', () => sound.start()); addEventListener('keydown', () => sound.start())
+
+// ---------- touch: left thumb is a joystick, right thumb drags the view; two buttons for time and a new town ----------
+const stick = { on: false, x: 0, y: 0, id: null, ox: 0, oy: 0 }
+if (MOBILE) {
+  const btn = (label, right, fn) => { const b = document.createElement('button'); b.textContent = label
+    b.style.cssText = `position:fixed;top:12px;${right}px;width:46px;height:46px;border-radius:23px;border:0;background:#0006;color:#fff;font-size:22px;z-index:2`
+    b.addEventListener('touchstart', e => { e.stopPropagation(); e.preventDefault(); sound.start(); fn() }); document.body.appendChild(b) }
+  btn('☀', 'right:12', () => setTime((ti + 1) % TIMES.length)); btn('✦', 'right:66', () => { build(seed + 1); setTime(ti) })
+  let look = null
+  canvas.addEventListener('touchstart', e => { sound.start(); for (const t of e.changedTouches) {
+    if (t.clientX < innerWidth / 2 && stick.id === null) Object.assign(stick, { id: t.identifier, ox: t.clientX, oy: t.clientY, on: true, x: 0, y: 0 })
+    else if (!look) look = { id: t.identifier, x: t.clientX, y: t.clientY } } e.preventDefault() }, { passive: false })
+  canvas.addEventListener('touchmove', e => { for (const t of e.changedTouches) {
+    if (t.identifier === stick.id) { stick.x = Math.max(-1, Math.min(1, (t.clientX - stick.ox) / 60)); stick.y = Math.max(-1, Math.min(1, (t.clientY - stick.oy) / 60)) }
+    else if (look && t.identifier === look.id) { yaw -= (t.clientX - look.x) * 0.005; pitch = Math.max(-1.5, Math.min(1.5, pitch - (t.clientY - look.y) * 0.004)); look.x = t.clientX; look.y = t.clientY } } e.preventDefault() }, { passive: false })
+  const end = e => { for (const t of e.changedTouches) { if (t.identifier === stick.id) Object.assign(stick, { id: null, on: false, x: 0, y: 0 }); if (look && t.identifier === look.id) look = null } }
+  canvas.addEventListener('touchend', end); canvas.addEventListener('touchcancel', end)
+}
+
+const composer = new EffectComposer(renderer)
+composer.addPass(new RenderPass(scene, camera))
+const ao = new GTAOPass(scene, camera, innerWidth, innerHeight); ao.updateGtaoMaterial({ radius: 1.2, distanceFallOff: 1, thickness: 1.5 }); ao.blendIntensity = 0.85
+if (params.get('ao') !== '0' && !MOBILE) composer.addPass(ao)
+composer.addPass(new OutputPass())
+addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); composer.setSize(innerWidth, innerHeight) })
+
+progress('build', 0.05, 'raising the walls…'); await nextFrame()
+build(seed); setTime(ti); progress('build', 1); mark('build')
+await Promise.all(texWaits); mark('textures')
+// ---------- the game layer (Noche de Ahogados): everything it needs from the town, handed over in one object ----------
+function walkGrid(cell = 1) {   // 1 m cells over the walled town: streets and plazas walkable, houses, wall and street furniture not
+  const [wx, wy, ww, wh] = town.wall.rect, m = 14, x0 = wx - m, y0 = wy - m, nx = Math.ceil((ww + 2 * m) / cell), ny = Math.ceil((wh + 2 * m) / cell)
+  const walk = new Uint8Array(nx * ny).fill(1)
+  const fill = (ax, ay, bx, by, test) => { for (let j = Math.max(0, Math.floor((ay - y0) / cell)); j <= Math.min(ny - 1, Math.floor((by - y0) / cell)); j++) for (let i = Math.max(0, Math.floor((ax - x0) / cell)); i <= Math.min(nx - 1, Math.floor((bx - x0) / cell)); i++) if (!test || test(x0 + (i + 0.5) * cell, y0 + (j + 0.5) * cell)) walk[j * nx + i] = 0 }
+  for (const h of houses) {
+    const W = h.w0 / 2 + 0.15, Y0 = -h.d / 2 - kit.wall - 0.15, Y1 = h.d / 2 + 0.15, cs = [[-W, Y0], [W, Y0], [W, Y1], [-W, Y1]].map(([a, b]) => world(h, a, b))
+    fill(Math.min(...cs.map(c => c[0])), Math.min(...cs.map(c => c[1])), Math.max(...cs.map(c => c[0])), Math.max(...cs.map(c => c[1])), (x, y) => { const [lx, ly] = local(h, x, y); return lx > -W && lx < W && ly > Y0 && ly < Y1 })
+  }
+  for (const [x, y, hx, hy, , kind] of colliders) if (kind !== 'top') fill(x - hx, y - hy, x + hx, y + hy)
+  const seen = new Uint8Array(nx * ny), st = [], i0 = Math.floor((me.x - x0) / cell), j0 = Math.floor((-me.z - y0) / cell)
+  let s0 = j0 * nx + i0; if (!walk[s0]) for (let r = 1; r < 8 && !walk[s0]; r++) for (let d = -r; d <= r; d++) if (walk[(j0 + r) * nx + i0 + d]) { s0 = (j0 + r) * nx + i0 + d; break }
+  st.push(s0); seen[s0] = 1
+  while (st.length) { const c = st.pop(), i = c % nx, j = (c - i) / nx; for (const [a, b] of [[i + 1, j], [i - 1, j], [i, j + 1], [i, j - 1]]) { if (a < 0 || b < 0 || a >= nx || b >= ny) continue; const n = b * nx + a; if (walk[n] && !seen[n]) { seen[n] = 1; st.push(n) } } }
+  for (let c = 0; c < walk.length; c++) if (!seen[c]) walk[c] = 0   // pockets the street can't reach (outside the wall, courtyards of furniture)
+  return { x0, y0, nx, ny, cell, walk }
+}
+function gameApi() {
+  const { p: wp } = townMod.warp(town), [wx, wy, ww, wh] = town.wall.rect, t = town.wall.thick, P = lastPlacements
+  const lamps = P.modules.filter(p => p.mesh === 'deco_lantern').map(p => { const L = Math.hypot(p.bx, p.by) || 1, ox = -p.bx / L, oy = -p.by / L; return { x: p.x - p.bx * 0.55, y: p.y - p.by * 0.55, gx: p.x + ox * 1.7, gy: p.y + oy * 1.7 } })
+  const doorsOf = h => h ? h.building.rows[0].map((m, i) => /^g_door|g_shop/.test(m) ? world(h, -h.w0 / 2 + (i + 0.5) * kit.bay, -h.d / 2 - kit.wall - 0.9) : null).filter(Boolean) : []
+  scene.add(camera)   // the viewmodel rides on the camera
+  return {
+    THREE, GLTFLoader, cloneSkinned, scene, plan, camera, renderer, canvas, keys, me, town, townMod, kit, seed, houses, local, world, wp, MOBILE, params, load, partUrl,
+    get yaw() { return yaw }, get pitch() { return pitch }, look(dYaw, dPitch) { yaw += dYaw; pitch = Math.max(-1.5, Math.min(1.5, pitch + dPitch)) },
+    get onGround() { return onGround }, indoor: () => indoorNow, doors: () => doorsOf(indoorHouse), doorsOf,
+    lamps, transformers: P.poles.filter(q => q.transformer).map(q => ({ x: q.x, y: q.y, h: q.h })), quarters: P.quarters, wall: { wx, wy, ww, wh, t, height: town.wall.height },
+    walkGrid, TIMES, applySky, setLanternOn(mask) { lanternOn = mask; if (glowPools) mask.forEach((v, i) => { if (v !== glowPools.on?.[i]) glowPools.set(i, !!v) }); if (glowPools) glowPools.on = Array.from(mask) },
+    sound,
+  }
+}
+if (GAME) { progress('shaders', 0.02, 'the tide is coming in…'); game = await (await load('noche')).attach(gameApi()); mark('game') }
+progress('shaders', 0.05, 'lighting the lanterns…'); await nextFrame()
+await renderer.compileAsync(scene, camera); progress('shaders', 1); mark('compile')
+document.getElementById('load').remove()
+if (PEOPLE) people.init().then(() => people.setTown(lastPlacements?.spots ?? []))   // NPCs off until we have characters that belong here
+loadFurnAssets()
+
+const timer = new THREE.Timer(), prevPos = new THREE.Vector3()
+window.__three = { renderer, scene, camera }
+window.__dbgH = () => { const px = me.x, py = -me.z; return houses.map(h => ({ k: h.k, d: Math.hypot(h.x - px, h.y - py), int: !!h.interior, no: !!h.noInterior, open: h.open, plan: !!h.plan })).sort((a, b) => a.d - b.d).slice(0, 3).concat([{ q: buildQueue.length, indoor: indoorNow, me: [px, py] }]) }
+window.__resto = () => houses.filter(h => h.program === 'restaurante').map(h => ({ k: h.k, cut: h.sideCut, plan: h.plan?.sideDoors, back: h.plan?.cells[0][2].map(c => c.type) }))
+if (params.has('perf')) setTimeout(() => { renderer.info.autoReset = false; renderer.info.reset(); composer.render(); renderer.info.autoReset = true; const r = renderer.info.render, m = renderer.info.memory; console.log(`PERF calls=${r.calls} tris=${r.triangles} geoms=${m.geometries} textures=${m.textures} programs=${renderer.info.programs.length} meshes=${(() => { let n = 0, inst = 0; scene.traverse(o => { if (o.isMesh) { n++; if (o.isInstancedMesh) inst += o.count } }); return n + ' instances=' + inst })()}`) }, 4000)
+window.__dbg = () => ({ sunPos: sun.position.toArray().map(Math.round), target: sun.target.position.toArray().map(Math.round), cast: sun.castShadow, map: !!sun.shadow.map, me: me.toArray().map(Math.round) })
+renderer.setAnimationLoop(t => {
+  timer.update(t); const dt = Math.min(0.05, timer.getDelta())
+  if (mapOpen) { if (paperMap) { paperMap.setPin(me.x, -me.z); renderer.render(paperMap.scene, paperMap.camera) } return }   // the papercraft map
+  const fwd = new THREE.Vector3(-Math.sin(yaw), 0, -Math.cos(yaw)), right = new THREE.Vector3(-fwd.z, 0, fwd.x)
+  const feet = me.y - 1.7, flying = fly, v = (game?.frozen ? 0 : keys.has('ShiftLeft') || keys.has('ShiftRight') ? (flying ? 50 : GAME ? 6.4 : 10) : (flying ? 16 : GAME ? 3.9 : 4)) * dt
+  const move = new THREE.Vector3()
+  if (keys.has('KeyW') || keys.has('ArrowUp')) move.add(fwd); if (keys.has('KeyS') || keys.has('ArrowDown')) move.sub(fwd)
+  if (keys.has('KeyD') || keys.has('ArrowRight')) move.add(right); if (keys.has('KeyA') || keys.has('ArrowLeft')) move.sub(right)
+  if (stick.on) move.addScaledVector(fwd, -stick.y).addScaledVector(right, stick.x)   // touch joystick
+  if (move.lengthSq()) me.addScaledVector(move.normalize(), v)
+  if (!GAME && (keys.has('Space') || keys.has('KeyE'))) { fly = true; me.y += Math.max(v, 6 * dt) * 1.5 }
+  if (fly && (keys.has('KeyQ') || keys.has('ControlLeft'))) me.y -= Math.max(v, 6 * dt) * 1.5
+  stream(t)
+  if (assetsDirty) rebuildAssets()
+  if (fans.ims.length) { fanAngle += dt * 5.5; const m = new THREE.Matrix4(), r = new THREE.Matrix4()
+    fans.base.forEach((b, i) => { m.copy(b).multiply(r.makeRotationZ(fanAngle + i * 1.3)); for (const im of fans.ims) im.setMatrixAt(i, m) })
+    for (const im of fans.ims) im.instanceMatrix.needsUpdate = true }
+  people.update(dt, t)
+  collide(me); collideHouses(me, me.y - 1.7)
+  const floor = floorUnder(me, me.y - 1.7)
+  if (fly && !GAME) { if (me.y - 1.7 <= floor + 0.02) { fly = false; me.y = floor + 1.7 } }
+  else if (GAME) { const target = floor + 1.7; vz -= 16 * dt; me.y += vz * dt; if (me.y <= target) { if (target - me.y < 0.75 || vz < 0) { me.y = target; vz = 0 } onGround = true } else onGround = me.y - target < 0.05 }   // jump and gravity
+  else { const target = floor + 1.7; me.y = target > me.y ? target : Math.max(target, me.y - 9 * dt) }  // step up, fall down
+  { const sp = dt > 0 ? Math.hypot(me.x - prevPos.x, me.y - prevPos.y, me.z - prevPos.z) / dt : 0; prevPos.copy(me)
+    const fd = waterAt.reduce((d, f) => Math.min(d, Math.hypot(f.x - me.x, f.y + me.z)), Infinity)
+    sound.update(sp, !fly, keys.has('ShiftLeft') || keys.has('ShiftRight'), dt, skyNow.el < 0, fd, soundEnv()) }
+  if (birds) { const T = t / 1000, day = skyNow.el > 0; birds.mesh.visible = day
+    if (day) birds.list.forEach((b, i) => { const a = b.ph + T * b.sp, x = b.c[0] + Math.cos(a) * b.r, y = b.c[1] + Math.sin(a) * b.r * 0.8, z = b.h + Math.sin(T * 0.7 + b.ph) * 2
+      const f = Math.sin(T * 11 + b.flap) * 0.5 + 0.6; birds.mesh.setMatrixAt(i, M4.compose(V.set(x, y, z), Q.setFromAxisAngle(Z, a + Math.PI), S.set(1, 1, f)))
+    }); birds.mesh.instanceMatrix.needsUpdate = true }
+  camera.position.copy(me); camera.rotation.set(pitch, yaw, 0, 'YXZ')
+  { const step = (SHADOW_HALF * 2) / sun.shadow.mapSize.x, c = new THREE.Vector3(Math.round(me.x / step) * step, 0, Math.round(me.z / step) * step)
+    sun.target.position.copy(c); sun.position.copy(c).addScaledVector(sunDir, 300) }
+  lanternMix += ((indoorNow ? 0 : 1) - lanternMix) * Math.min(1, dt * 4)
+  if (game) game.update(dt, t)
+  if (skyNow.lit > 1 && lanterns.length) { // the nearest lanterns cast real light at night, faded in by rank
+    const cx = me.x, cy = -me.z, base = 18 * skyNow.lit * lanternMix   // street light doesn't come through the walls indoors
+    const ds = lanterns.map((l, i) => [i, lanternOn && !lanternOn[i] ? 1e9 : Math.hypot(l[0] - cx, l[1] - cy)]).sort((a, b) => a[1] - b[1]), cut = ds[near.length]?.[1] ?? 1e9
+    near.forEach((L, k) => { const d = ds[k]; if (!d || d[1] > 1e8) { L.intensity = 0; return } L.position.set(...lanterns[d[0]]); L.intensity = base * Math.min(1, Math.max(0, (cut - d[1]) / 4)) })
+  } else for (const L of near) L.intensity = 0
+  composer.render()
+  if (params.has('dbg') && !window.__logged && t > 3000) { window.__logged = 1; console.log('DBG ' + JSON.stringify(window.__dbg())) }
+})
+</script>
+</body>
+</html>

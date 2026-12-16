@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greywater</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; overflow: hidden; background: #303833; color: #e8e4d6; font: 14px/1.45 system-ui,sans-serif; }
+  canvas { display: block; }
+  body > canvas { position: fixed; inset: 0; touch-action: none; }
+  header { position: fixed; z-index: 2; inset: 22px auto auto 24px; padding: 14px 20px 15px; background: #202925e6; border: 1px solid #c6cbb454; pointer-events: none; }
+  h1 { font: 400 34px/1.05 Georgia,serif; margin: 0 0 6px; }
+  p { margin: 0; }
+  #outskirts { display:inline-block; margin-top:8px; color:#e9dfbb; pointer-events:auto; }
+  #visited { color: #b9c2b3; font-size: 12px; margin-top: 4px; }
+  #controls { position: fixed; z-index: 2; left: 24px; bottom: 20px; margin: 0; padding: 7px 11px; color: #e8e4d6; background: #202925e6; }
+  button { color: #eee9dc; background: #27322d; border: 1px solid #a7b09a; padding: 9px 14px; font: inherit; cursor: pointer; }
+  button:hover,button:focus-visible { background: #3d4b42; }
+  #inventory-button { position: fixed; z-index: 2; right: 111px; top: 22px; }
+  #inventory { position: fixed; z-index: 2; right: 24px; top: 69px; width: 220px; padding: 14px 18px; background: #202925f5; border: 1px solid #a7b09a; }
+  #inventory p, #inventory ul { margin: 6px 0 0; }
+  #inventory ul:empty { display: none; }
+  #crosshair { position: fixed; z-index: 1; left: 50%; top: 50%; width: 3px; height: 3px; background: #f2eddf; border-radius: 50%; box-shadow: 0 0 2px 1px #292b25; transform: translate(-50%, -50%); pointer-events: none; }
+  #pickup-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #map-button { position: fixed; z-index: 2; right: 24px; top: 22px; }
+  #map { position: fixed; z-index: 2; right: 24px; top: 69px; max-width: calc(100vw - 48px); height: auto; border: 1px solid #a7b09a; }
+  #use { z-index: 2; position: fixed; bottom: 66px; left: 50%; transform: translateX(-50%); }
+  #loading { position: fixed; z-index: 1; inset: 0; display: grid; place-items: center; color: #cdd0c4; }
+  [hidden] { display: none !important; }
+</style>
+<script type="importmap">
+{"imports":{"three":"../../node_modules/three/build/three.module.js","three/addons/":"../../node_modules/three/examples/jsm/","@dimforge/rapier3d-compat":"../../node_modules/@dimforge/rapier3d-compat/dist/rapier.mjs"}}
+</script>
+</head>
+<body>
+<header><h1>Greywater</h1><p id="status" role="status">Loading river district</p><p id="visited"></p><a id="outskirts" href="./infinite.html">Explore the Outskirts</a></header>
+<button id="map-button" type="button" aria-controls="map" aria-expanded="false">Map [M]</button>
+<button id="inventory-button" type="button" aria-controls="inventory" aria-expanded="false">Inventory (0) [I]</button>
+<aside id="inventory" aria-label="Inventory" hidden><strong>Inventory</strong><p id="inventory-empty">Empty</p><ul id="inventory-items"></ul></aside>
+<span id="crosshair" aria-hidden="true"></span>
+<p id="pickup-status" role="status"></p>
+<canvas id="map" width="320" height="222" aria-label="Town map with buildings and player position" hidden></canvas>
+<p id="controls">WASD walk · Click to capture mouse · E use</p>
+<button id="use" type="button" hidden></button>
+<div id="loading" aria-hidden="true"></div>
+<script type="module" src="./town.js"></script>
+</body>
+</html>

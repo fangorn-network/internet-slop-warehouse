@@ -1,13 +1,14 @@
 {
   "flow": {},
+  "lint": null,
   "errors": [],
-  "shots": 24,
+  "shots": 1,
   "stats": {
-    "colliders": 428,
-    "interact": 129,
-    "drawCalls": 1264,
-    "textures": 449,
-    "programs": 111,
-    "triangles": 1384560
+    "colliders": 476,
+    "interact": 211,
+    "drawCalls": 234,
+    "textures": 423,
+    "programs": 146,
+    "triangles": 204842
   }
 }

@@ -1,0 +1,2312 @@
+[
+  {
+    "type": "source",
+    "id": "tjs-game-skills-license",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/LICENSE",
+    "title": "tjs-game-skills: LICENSE",
+    "description": "The licence that goes with every copy of majidmanzarpour/threejs-game-skills files. Mirrored unchanged at 8286774.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-agents-md",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/AGENTS.md",
+    "title": "tjs-game-skills: AGENTS.md",
+    "description": "AGENTS.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "AGENTS.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-readme-md",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/README.md",
+    "title": "tjs-game-skills: README.md",
+    "description": "README.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "README.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-3d-generator-mm-agents-openai-yaml",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-3d-generator/agents/openai.yaml",
+    "title": "tjs-game-skills: agents/openai.yaml",
+    "description": "skills/threejs-3d-generator/agents/openai.yaml from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-3d-generator/agents/openai.yaml"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-3d-generator-mm-references-api-notes-md",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-3d-generator/references/api-notes.md",
+    "title": "tjs-game-skills: references/api-notes.md",
+    "description": "skills/threejs-3d-generator/references/api-notes.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-3d-generator/references/api-notes.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-3d-generator-mm-references-image-4c9099",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-3d-generator/references/image-generator-workflows.md",
+    "title": "tjs-game-skills: references/image-generator-workflows.md",
+    "description": "skills/threejs-3d-generator/references/image-generator-workflows.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-3d-generator/references/image-generator-workflows.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-3d-generator-mm-references-threej-59245d",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-3d-generator/references/threejs-integration.md",
+    "title": "tjs-game-skills: references/threejs-integration.md",
+    "description": "skills/threejs-3d-generator/references/threejs-integration.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-3d-generator/references/threejs-integration.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-3d-generator-mm-scripts-threejs-3-3036d7",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-3d-generator/scripts/threejs_3d_asset.py",
+    "title": "tjs-game-skills: scripts/threejs_3d_asset.py",
+    "description": "skills/threejs-3d-generator/scripts/threejs_3d_asset.py from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-3d-generator/scripts/threejs_3d_asset.py"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-aaa-graphics-builder-mm-agents-op-49dabd",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-aaa-graphics-builder/agents/openai.yaml",
+    "title": "tjs-game-skills: agents/openai.yaml",
+    "description": "skills/threejs-aaa-graphics-builder/agents/openai.yaml from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-aaa-graphics-builder/agents/openai.yaml"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "asset",
+    "id": "tjs-game-skills-threejs-aaa-graphics-builder-mm-assets-sc-ceca92",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-1.jpg",
+    "title": "tjs-game-skills: assets/scorecard-anchors/scene-1.jpg",
+    "description": "skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-1.jpg from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-1.jpg"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "tjs-game-skills-threejs-aaa-graphics-builder-mm-assets-sc-b18ebb",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-2.jpg",
+    "title": "tjs-game-skills: assets/scorecard-anchors/scene-2.jpg",
+    "description": "skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-2.jpg from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-2.jpg"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "tjs-game-skills-threejs-aaa-graphics-builder-mm-assets-sc-ea73a2",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-3.jpg",
+    "title": "tjs-game-skills: assets/scorecard-anchors/scene-3.jpg",
+    "description": "skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-3.jpg from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-aaa-graphics-builder/assets/scorecard-anchors/scene-3.jpg"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-aaa-graphics-builder-mm-reference-0bb3eb",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-aaa-graphics-builder/references/authoring-recipes.md",
+    "title": "tjs-game-skills: references/authoring-recipes.md",
+    "description": "skills/threejs-aaa-graphics-builder/references/authoring-recipes.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-aaa-graphics-builder/references/authoring-recipes.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-aaa-graphics-builder-mm-reference-c28065",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-aaa-graphics-builder/references/shader-cookbook.md",
+    "title": "tjs-game-skills: references/shader-cookbook.md",
+    "description": "skills/threejs-aaa-graphics-builder/references/shader-cookbook.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-aaa-graphics-builder/references/shader-cookbook.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-aaa-graphics-builder-mm-reference-002b12",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-aaa-graphics-builder/references/technical-art.md",
+    "title": "tjs-game-skills: references/technical-art.md",
+    "description": "skills/threejs-aaa-graphics-builder/references/technical-art.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-aaa-graphics-builder/references/technical-art.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-aaa-graphics-builder-mm-reference-fdc341",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-aaa-graphics-builder/references/visual-scorecard.md",
+    "title": "tjs-game-skills: references/visual-scorecard.md",
+    "description": "skills/threejs-aaa-graphics-builder/references/visual-scorecard.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-aaa-graphics-builder/references/visual-scorecard.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-audio-generator-mm-agents-openai-yaml",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-audio-generator/agents/openai.yaml",
+    "title": "tjs-game-skills: agents/openai.yaml",
+    "description": "skills/threejs-audio-generator/agents/openai.yaml from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-audio-generator/agents/openai.yaml"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-audio-generator-mm-references-aud-a399e4",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-audio-generator/references/audio-workflows.md",
+    "title": "tjs-game-skills: references/audio-workflows.md",
+    "description": "skills/threejs-audio-generator/references/audio-workflows.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-audio-generator/references/audio-workflows.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-audio-generator-mm-scripts-threej-c023a1",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-audio-generator/scripts/threejs_audio_asset.py",
+    "title": "tjs-game-skills: scripts/threejs_audio_asset.py",
+    "description": "skills/threejs-audio-generator/scripts/threejs_audio_asset.py from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-audio-generator/scripts/threejs_audio_asset.py"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-debug-profiler-mm-agents-openai-yaml",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-debug-profiler/agents/openai.yaml",
+    "title": "tjs-game-skills: agents/openai.yaml",
+    "description": "skills/threejs-debug-profiler/agents/openai.yaml from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-debug-profiler/agents/openai.yaml"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-debug-profiler-mm-references-debu-e3abbf",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-debug-profiler/references/debug-playbook.md",
+    "title": "tjs-game-skills: references/debug-playbook.md",
+    "description": "skills/threejs-debug-profiler/references/debug-playbook.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-debug-profiler/references/debug-playbook.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-game-director-mm-agents-openai-yaml",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-game-director/agents/openai.yaml",
+    "title": "tjs-game-skills: agents/openai.yaml",
+    "description": "skills/threejs-game-director/agents/openai.yaml from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-game-director/agents/openai.yaml"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-game-director-mm-references-asset-337db1",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-game-director/references/asset-recovery.md",
+    "title": "tjs-game-skills: references/asset-recovery.md",
+    "description": "skills/threejs-game-director/references/asset-recovery.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-game-director/references/asset-recovery.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-game-director-mm-references-evide-ca4cee",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-game-director/references/evidence-manifest.md",
+    "title": "tjs-game-skills: references/evidence-manifest.md",
+    "description": "skills/threejs-game-director/references/evidence-manifest.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-game-director/references/evidence-manifest.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-game-director-mm-references-workf-b94633",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-game-director/references/workflow-evaluations.md",
+    "title": "tjs-game-skills: references/workflow-evaluations.md",
+    "description": "skills/threejs-game-director/references/workflow-evaluations.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-game-director/references/workflow-evaluations.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-game-director-mm-scripts-check-ev-f76335",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-game-director/scripts/check_evidence.py",
+    "title": "tjs-game-skills: scripts/check_evidence.py",
+    "description": "skills/threejs-game-director/scripts/check_evidence.py from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-game-director/scripts/check_evidence.py"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-game-director-mm-scripts-probe-as-9abe6b",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-game-director/scripts/probe_asset_credentials.sh",
+    "title": "tjs-game-skills: scripts/probe_asset_credentials.sh",
+    "description": "skills/threejs-game-director/scripts/probe_asset_credentials.sh from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-game-director/scripts/probe_asset_credentials.sh"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-game-ui-designer-mm-agents-openai-yaml",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-game-ui-designer/agents/openai.yaml",
+    "title": "tjs-game-skills: agents/openai.yaml",
+    "description": "skills/threejs-game-ui-designer/agents/openai.yaml from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-game-ui-designer/agents/openai.yaml"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-game-ui-designer-mm-references-ui-fe272c",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-game-ui-designer/references/ui-patterns.md",
+    "title": "tjs-game-skills: references/ui-patterns.md",
+    "description": "skills/threejs-game-ui-designer/references/ui-patterns.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-game-ui-designer/references/ui-patterns.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-agents-openai-yaml",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/agents/openai.yaml",
+    "title": "tjs-game-skills: agents/openai.yaml",
+    "description": "skills/threejs-gameplay-systems/agents/openai.yaml from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/agents/openai.yaml"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-02b0dc",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/.gitignore",
+    "title": "tjs-game-skills: assets/threejs-vite-game/.gitignore",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/.gitignore from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/.gitignore"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-a60b6b",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/index.html",
+    "title": "tjs-game-skills: assets/threejs-vite-game/index.html",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/index.html from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/index.html"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-f9855e",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/package-lock.json",
+    "title": "tjs-game-skills: assets/threejs-vite-game/package-lock.json",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/package-lock.json from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/package-lock.json"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-6ef044",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/package.json",
+    "title": "tjs-game-skills: assets/threejs-vite-game/package.json",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/package.json from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/package.json"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-e5f855",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/playwright.config.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/playwright.config.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/playwright.config.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/playwright.config.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-e8b8d6",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/scripts/inspect-threejs-canvas.mjs",
+    "title": "tjs-game-skills: assets/threejs-vite-game/scripts/inspect-threejs-canvas.mjs",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/scripts/inspect-threejs-canvas.mjs from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/scripts/inspect-threejs-canvas.mjs"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-13f46b",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/InputController.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/core/InputController.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/InputController.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/InputController.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-dfc88e",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/Loop.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/core/Loop.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/Loop.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/Loop.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-4b0414",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/Renderer.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/core/Renderer.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/Renderer.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/core/Renderer.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-ae2866",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/entities/Pickup.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/entities/Pickup.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/entities/Pickup.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/entities/Pickup.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-0ecda6",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/entities/Player.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/entities/Player.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/entities/Player.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/entities/Player.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-d55d1d",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/game/Game.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/game/Game.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/game/Game.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/game/Game.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-02528a",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/main.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/main.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/main.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/main.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-8e17ac",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/styles.css",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/styles.css",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/styles.css from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/styles.css"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-a867e8",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/AudioSystem.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/systems/AudioSystem.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/AudioSystem.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/AudioSystem.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-0e88f2",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/CameraRig.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/systems/CameraRig.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/CameraRig.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/CameraRig.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-8b28a4",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/CollisionSystem.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/systems/CollisionSystem.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/CollisionSystem.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/CollisionSystem.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-5aa251",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/DebugTools.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/systems/DebugTools.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/DebugTools.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/DebugTools.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-9f6e90",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/Hud.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/systems/Hud.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/Hud.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/systems/Hud.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-6dec94",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/utils/dispose.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/utils/dispose.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/utils/dispose.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/utils/dispose.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-b3026e",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/utils/random.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/utils/random.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/utils/random.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/utils/random.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-9fe488",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/src/vite-env.d.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/src/vite-env.d.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/vite-env.d.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/src/vite-env.d.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-beada9",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/bot-playtest.template.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/tests/bot-playtest.template.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/bot-playtest.template.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/bot-playtest.template.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-6b7e26",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/visual-regression.template.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/tests/visual-regression.template.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/visual-regression.template.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/visual-regression.template.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-83dc53",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/visual.spec.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/tests/visual.spec.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/visual.spec.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tests/visual.spec.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-888a28",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/tsconfig.json",
+    "title": "tjs-game-skills: assets/threejs-vite-game/tsconfig.json",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tsconfig.json from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/tsconfig.json"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-22fb66",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/assets/threejs-vite-game/vite.config.ts",
+    "title": "tjs-game-skills: assets/threejs-vite-game/vite.config.ts",
+    "description": "skills/threejs-gameplay-systems/assets/threejs-vite-game/vite.config.ts from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/assets/threejs-vite-game/vite.config.ts"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-references-ga-6cdec9",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/references/game-feel.md",
+    "title": "tjs-game-skills: references/game-feel.md",
+    "description": "skills/threejs-gameplay-systems/references/game-feel.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/references/game-feel.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-references-ge-a4f18d",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/references/genre-design.md",
+    "title": "tjs-game-skills: references/genre-design.md",
+    "description": "skills/threejs-gameplay-systems/references/genre-design.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/references/genre-design.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-references-ph-0b7475",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/references/physics-engine-selection.md",
+    "title": "tjs-game-skills: references/physics-engine-selection.md",
+    "description": "skills/threejs-gameplay-systems/references/physics-engine-selection.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/references/physics-engine-selection.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-gameplay-systems-mm-scripts-creat-ea15da",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/scripts/create_threejs_game.py",
+    "title": "tjs-game-skills: scripts/create_threejs_game.py",
+    "description": "skills/threejs-gameplay-systems/scripts/create_threejs_game.py from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/scripts/create_threejs_game.py"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-image-generator-mm-agents-openai-yaml",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-image-generator/agents/openai.yaml",
+    "title": "tjs-game-skills: agents/openai.yaml",
+    "description": "skills/threejs-image-generator/agents/openai.yaml from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-image-generator/agents/openai.yaml"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-image-generator-mm-scripts-genera-8a5e62",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-image-generator/scripts/generate_image.py",
+    "title": "tjs-game-skills: scripts/generate_image.py",
+    "description": "skills/threejs-image-generator/scripts/generate_image.py from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-image-generator/scripts/generate_image.py"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-qa-release-mm-agents-openai-yaml",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-qa-release/agents/openai.yaml",
+    "title": "tjs-game-skills: agents/openai.yaml",
+    "description": "skills/threejs-qa-release/agents/openai.yaml from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-qa-release/agents/openai.yaml"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-qa-release-mm-references-playtest-bot-md",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-qa-release/references/playtest-bot.md",
+    "title": "tjs-game-skills: references/playtest-bot.md",
+    "description": "skills/threejs-qa-release/references/playtest-bot.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-qa-release/references/playtest-bot.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-qa-release-mm-references-release-10b9d9",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-qa-release/references/release-checks.md",
+    "title": "tjs-game-skills: references/release-checks.md",
+    "description": "skills/threejs-qa-release/references/release-checks.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-qa-release/references/release-checks.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-qa-release-mm-references-visual-t-f7f48d",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-qa-release/references/visual-test-harness.md",
+    "title": "tjs-game-skills: references/visual-test-harness.md",
+    "description": "skills/threejs-qa-release/references/visual-test-harness.md from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-qa-release/references/visual-test-harness.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tjs-game-skills-threejs-qa-release-mm-scripts-inspect-thr-b03171",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-qa-release/scripts/inspect-threejs-canvas.mjs",
+    "title": "tjs-game-skills: scripts/inspect-threejs-canvas.mjs",
+    "description": "skills/threejs-qa-release/scripts/inspect-threejs-canvas.mjs from majidmanzarpour/threejs-game-skills at 8286774, unchanged. MIT, © Majid Manzarpour.",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-qa-release/scripts/inspect-threejs-canvas.mjs"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "threejs-3d-generator-mm",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-3d-generator/SKILL.md",
+    "title": "Three.js 3D Generator (majidmanzarpour)",
+    "description": "Generate, texture, rig, animate, stylize, convert, and download 3D assets for Three.js games via the Tripo API. Use for text-to-3D, image-to-3D, game-ready GLB/FBX, characters, creatures, buildings, props, weapons, terrain, auto-rigging, animation retargeting, model texturing, voxel/LEGO stylization, and low-poly conversion. Pair with threejs-image-generator for concept and texture references first. By Majid Manzarpour, mirrored unchanged from majidmanzarpour/threejs-game-skills at 8286774 (MIT).",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-3d-generator/SKILL.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "tjs-game-skills-threejs-3d-generator-mm-agents-openai-yaml"
+      },
+      {
+        "path": "references/api-notes.md",
+        "part": "tjs-game-skills-threejs-3d-generator-mm-references-api-notes-md"
+      },
+      {
+        "path": "references/image-generator-workflows.md",
+        "part": "tjs-game-skills-threejs-3d-generator-mm-references-image-4c9099"
+      },
+      {
+        "path": "references/threejs-integration.md",
+        "part": "tjs-game-skills-threejs-3d-generator-mm-references-threej-59245d"
+      },
+      {
+        "path": "scripts/threejs_3d_asset.py",
+        "part": "tjs-game-skills-threejs-3d-generator-mm-scripts-threejs-3-3036d7"
+      },
+      {
+        "path": "references/asset-recovery.md",
+        "part": "tjs-game-skills-threejs-game-director-mm-references-asset-337db1"
+      }
+    ],
+    "assemble": [
+      {
+        "from": "skills/threejs-game-director/references/asset-recovery.md",
+        "to": "references/asset-recovery.md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "threejs-aaa-graphics-builder-mm",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-aaa-graphics-builder/SKILL.md",
+    "title": "Three.js AAA Graphics Builder (majidmanzarpour)",
+    "description": "Upgrade Three.js games from prototype visuals to premium browser graphics: art-direction critique, procedural model building, material and texture libraries, world prop kits, shaders, VFX, lighting and render pipeline, LOD and instancing, render budgets, and a 10-category visual scorecard. Use when screenshots still look basic or the user asks for premium, AAA, high-fidelity, showcase, or less-basic graphics. By Majid Manzarpour, mirrored unchanged from majidmanzarpour/threejs-game-skills at 8286774 (MIT).",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-aaa-graphics-builder/SKILL.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "tjs-game-skills-threejs-aaa-graphics-builder-mm-agents-op-49dabd"
+      },
+      {
+        "path": "assets/scorecard-anchors/scene-1.jpg",
+        "part": "tjs-game-skills-threejs-aaa-graphics-builder-mm-assets-sc-ceca92"
+      },
+      {
+        "path": "assets/scorecard-anchors/scene-2.jpg",
+        "part": "tjs-game-skills-threejs-aaa-graphics-builder-mm-assets-sc-b18ebb"
+      },
+      {
+        "path": "assets/scorecard-anchors/scene-3.jpg",
+        "part": "tjs-game-skills-threejs-aaa-graphics-builder-mm-assets-sc-ea73a2"
+      },
+      {
+        "path": "references/authoring-recipes.md",
+        "part": "tjs-game-skills-threejs-aaa-graphics-builder-mm-reference-0bb3eb"
+      },
+      {
+        "path": "references/shader-cookbook.md",
+        "part": "tjs-game-skills-threejs-aaa-graphics-builder-mm-reference-c28065"
+      },
+      {
+        "path": "references/technical-art.md",
+        "part": "tjs-game-skills-threejs-aaa-graphics-builder-mm-reference-002b12"
+      },
+      {
+        "path": "references/visual-scorecard.md",
+        "part": "tjs-game-skills-threejs-aaa-graphics-builder-mm-reference-fdc341"
+      },
+      {
+        "path": "references/asset-recovery.md",
+        "part": "tjs-game-skills-threejs-game-director-mm-references-asset-337db1"
+      }
+    ],
+    "assemble": [
+      {
+        "from": "skills/threejs-game-director/references/asset-recovery.md",
+        "to": "references/asset-recovery.md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "threejs-audio-generator-mm",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-audio-generator/SKILL.md",
+    "title": "Three.js Audio Generator (majidmanzarpour)",
+    "description": "Generate, convert, clean, and integrate audio for Three.js browser games with ElevenLabs: sound effects, looping ambience, music tracks and loops (menu, gameplay, boss, victory/defeat stingers), UI sounds, impact/weapon/vehicle audio, creature and boss stingers, announcer and dialogue TTS, voice conversion from a scratch performance, voice cleanup, audio manifests, and Web Audio integration. By Majid Manzarpour, mirrored unchanged from majidmanzarpour/threejs-game-skills at 8286774 (MIT).",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-audio-generator/SKILL.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "tjs-game-skills-threejs-audio-generator-mm-agents-openai-yaml"
+      },
+      {
+        "path": "references/audio-workflows.md",
+        "part": "tjs-game-skills-threejs-audio-generator-mm-references-aud-a399e4"
+      },
+      {
+        "path": "scripts/threejs_audio_asset.py",
+        "part": "tjs-game-skills-threejs-audio-generator-mm-scripts-threej-c023a1"
+      },
+      {
+        "path": "references/asset-recovery.md",
+        "part": "tjs-game-skills-threejs-game-director-mm-references-asset-337db1"
+      }
+    ],
+    "assemble": [
+      {
+        "from": "skills/threejs-game-director/references/asset-recovery.md",
+        "to": "references/asset-recovery.md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "threejs-debug-profiler-mm",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-debug-profiler/SKILL.md",
+    "title": "Three.js Debug Profiler (majidmanzarpour)",
+    "description": "Debug and profile Three.js browser games: blank canvases, render and runtime bugs, asset and audio loading, animation, resize, mobile input, plus performance profiling of draw calls, triangles, textures, memory, shader and post-processing cost, and bundle size. By Majid Manzarpour, mirrored unchanged from majidmanzarpour/threejs-game-skills at 8286774 (MIT).",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-debug-profiler/SKILL.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "tjs-game-skills-threejs-debug-profiler-mm-agents-openai-yaml"
+      },
+      {
+        "path": "references/debug-playbook.md",
+        "part": "tjs-game-skills-threejs-debug-profiler-mm-references-debu-e3abbf"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "threejs-game-director-mm",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-game-director/SKILL.md",
+    "title": "Three.js Game Director (majidmanzarpour)",
+    "description": "Entrypoint for building, upgrading, and finishing Three.js browser games. Routes work across the sibling threejs-* skills for gameplay, graphics, UI, 3D/image/audio asset generation, debugging, and release. Use for any request to build, upgrade, polish, or ship a Three.js game as a whole, at any scope from a small arcade prototype to a premium release. By Majid Manzarpour, mirrored unchanged from majidmanzarpour/threejs-game-skills at 8286774 (MIT).",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-game-director/SKILL.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "tjs-game-skills-threejs-game-director-mm-agents-openai-yaml"
+      },
+      {
+        "path": "references/asset-recovery.md",
+        "part": "tjs-game-skills-threejs-game-director-mm-references-asset-337db1"
+      },
+      {
+        "path": "references/evidence-manifest.md",
+        "part": "tjs-game-skills-threejs-game-director-mm-references-evide-ca4cee"
+      },
+      {
+        "path": "references/workflow-evaluations.md",
+        "part": "tjs-game-skills-threejs-game-director-mm-references-workf-b94633"
+      },
+      {
+        "path": "scripts/check_evidence.py",
+        "part": "tjs-game-skills-threejs-game-director-mm-scripts-check-ev-f76335"
+      },
+      {
+        "path": "scripts/probe_asset_credentials.sh",
+        "part": "tjs-game-skills-threejs-game-director-mm-scripts-probe-as-9abe6b"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "threejs-game-ui-designer-mm",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-game-ui-designer/SKILL.md",
+    "title": "Three.js Game UI Designer (majidmanzarpour)",
+    "description": "Design premium Three.js game UI: HUDs, menus, overlays, pause/win/lose screens, settings, icon controls, touch UI, typography, responsive layout, safe areas, text fit, and UI/world cohesion. By Majid Manzarpour, mirrored unchanged from majidmanzarpour/threejs-game-skills at 8286774 (MIT).",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-game-ui-designer/SKILL.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "tjs-game-skills-threejs-game-ui-designer-mm-agents-openai-yaml"
+      },
+      {
+        "path": "references/ui-patterns.md",
+        "part": "tjs-game-skills-threejs-game-ui-designer-mm-references-ui-fe272c"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "threejs-gameplay-systems-mm",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-gameplay-systems/SKILL.md",
+    "title": "Three.js Gameplay Systems (majidmanzarpour)",
+    "description": "Build and iterate playable Three.js game systems: starter scaffold, architecture, design briefs, core loops, level and encounter design, entities, input, camera, collision and physics, scoring, objectives, and game feel. Use for first playable slices, new Vite/TypeScript/Three.js setups, level/arena/track/wave/hole/puzzle design, combat encounters, difficulty tuning, and juice. By Majid Manzarpour, mirrored unchanged from majidmanzarpour/threejs-game-skills at 8286774 (MIT).",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-gameplay-systems/SKILL.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-agents-openai-yaml"
+      },
+      {
+        "path": "assets/threejs-vite-game/.gitignore",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-02b0dc"
+      },
+      {
+        "path": "assets/threejs-vite-game/index.html",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-a60b6b"
+      },
+      {
+        "path": "assets/threejs-vite-game/package-lock.json",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-f9855e"
+      },
+      {
+        "path": "assets/threejs-vite-game/package.json",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-6ef044"
+      },
+      {
+        "path": "assets/threejs-vite-game/playwright.config.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-e5f855"
+      },
+      {
+        "path": "assets/threejs-vite-game/scripts/inspect-threejs-canvas.mjs",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-e8b8d6"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/core/InputController.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-13f46b"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/core/Loop.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-dfc88e"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/core/Renderer.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-4b0414"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/entities/Pickup.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-ae2866"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/entities/Player.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-0ecda6"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/game/Game.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-d55d1d"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/main.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-02528a"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/styles.css",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-8e17ac"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/systems/AudioSystem.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-a867e8"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/systems/CameraRig.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-0e88f2"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/systems/CollisionSystem.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-8b28a4"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/systems/DebugTools.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-5aa251"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/systems/Hud.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-9f6e90"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/utils/dispose.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-6dec94"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/utils/random.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-b3026e"
+      },
+      {
+        "path": "assets/threejs-vite-game/src/vite-env.d.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-9fe488"
+      },
+      {
+        "path": "assets/threejs-vite-game/tests/bot-playtest.template.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-beada9"
+      },
+      {
+        "path": "assets/threejs-vite-game/tests/visual-regression.template.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-6b7e26"
+      },
+      {
+        "path": "assets/threejs-vite-game/tests/visual.spec.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-83dc53"
+      },
+      {
+        "path": "assets/threejs-vite-game/tsconfig.json",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-888a28"
+      },
+      {
+        "path": "assets/threejs-vite-game/vite.config.ts",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-assets-threej-22fb66"
+      },
+      {
+        "path": "references/game-feel.md",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-references-ga-6cdec9"
+      },
+      {
+        "path": "references/genre-design.md",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-references-ge-a4f18d"
+      },
+      {
+        "path": "references/physics-engine-selection.md",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-references-ph-0b7475"
+      },
+      {
+        "path": "scripts/create_threejs_game.py",
+        "part": "tjs-game-skills-threejs-gameplay-systems-mm-scripts-creat-ea15da"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "threejs-image-generator-mm",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-image-generator/SKILL.md",
+    "title": "Three.js Image Generator (majidmanzarpour)",
+    "description": "Generate and edit 2D image assets for Three.js games with Google's Gemini image API: concept sheets, image-to-3D inputs, texture and material references, sky and background plates, decals, logos, icons, GUI art, title and menu art, and marketing stills. Also use for direct image editing when the user supplies an image path. By Majid Manzarpour, mirrored unchanged from majidmanzarpour/threejs-game-skills at 8286774 (MIT).",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-image-generator/SKILL.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "tjs-game-skills-threejs-image-generator-mm-agents-openai-yaml"
+      },
+      {
+        "path": "scripts/generate_image.py",
+        "part": "tjs-game-skills-threejs-image-generator-mm-scripts-genera-8a5e62"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "threejs-qa-release-mm",
+    "file": "upstream/majidmanzarpour-threejs-game-skills/skills/threejs-qa-release/SKILL.md",
+    "title": "Three.js QA Release (majidmanzarpour)",
+    "description": "Verify and release Three.js browser games: playtest QA, automated bot playtests, mobile and responsive checks, production builds, static-hosting base paths, debug gating, bundle review, screenshots, visual regression baselines, canvas-pixel inspection with measured metrics, and release risk reports. By Majid Manzarpour, mirrored unchanged from majidmanzarpour/threejs-game-skills at 8286774 (MIT).",
+    "tags": [
+      "mirror",
+      "tjs-game-skills",
+      "threejs",
+      "gamedev",
+      "agent-skill",
+      "browser-game"
+    ],
+    "license": "MIT",
+    "author": "Majid Manzarpour",
+    "origin": {
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "commit": "8286774b22a2566bf894dbc825825c16921866af",
+      "path": "skills/threejs-qa-release/SKILL.md"
+    },
+    "notices": [
+      "tjs-game-skills-license"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "tjs-game-skills-threejs-qa-release-mm-agents-openai-yaml"
+      },
+      {
+        "path": "references/playtest-bot.md",
+        "part": "tjs-game-skills-threejs-qa-release-mm-references-playtest-bot-md"
+      },
+      {
+        "path": "references/release-checks.md",
+        "part": "tjs-game-skills-threejs-qa-release-mm-references-release-10b9d9"
+      },
+      {
+        "path": "references/visual-test-harness.md",
+        "part": "tjs-game-skills-threejs-qa-release-mm-references-visual-t-f7f48d"
+      },
+      {
+        "path": "scripts/inspect-threejs-canvas.mjs",
+        "part": "tjs-game-skills-threejs-qa-release-mm-scripts-inspect-thr-b03171"
+      },
+      {
+        "path": "references/evidence-manifest.md",
+        "part": "tjs-game-skills-threejs-game-director-mm-references-evide-ca4cee"
+      }
+    ],
+    "assemble": [
+      {
+        "from": "skills/threejs-game-director/references/evidence-manifest.md",
+        "to": "references/evidence-manifest.md"
+      }
+    ]
+  }
+]

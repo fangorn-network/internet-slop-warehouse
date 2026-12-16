@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Greywater · The Outskirts</title>
+<link rel="stylesheet" href="./outskirts-hud.css">
+<script type="importmap">
+{"imports":{"three":"../../node_modules/three/build/three.module.js","three/addons/":"../../node_modules/three/examples/jsm/","@dimforge/rapier3d-compat":"../../node_modules/@dimforge/rapier3d-compat/dist/rapier.mjs"}}
+</script>
+<body>
+<section id="world-loading" aria-labelledby="world-loading-title">
+  <h1 id="world-loading-title">Greywater</h1>
+  <p id="world-loading-status" role="status">Loading world assets…</p>
+  <p id="world-error-detail" hidden></p>
+  <button id="world-retry" type="button" hidden>Reload game</button>
+</section>
+<aside id="navigation" aria-label="Navigation">
+  <button id="map-toggle" type="button" aria-label="Open exploration map" aria-controls="survey" aria-expanded="false">
+    <canvas id="minimap" width="300" height="300" aria-label="North-up minimap and compass"></canvas>
+    <span>Map <kbd>M</kbd></span>
+  </button>
+  <div id="locator">
+    <p id="district">Surveying the outskirts…</p>
+    <div class="location-readouts"><p id="floor" class="readout"></p><time id="clock" class="readout"></time></div>
+    <p id="tracked-site" hidden></p>
+    <button id="visor-toggle" type="button" aria-pressed="false" title="Toggle helmet camera">Visor <kbd>J</kbd></button>
+  </div>
+</aside>
+<div id="waypoint"><p id="objective"></p><p id="objective-bearing" class="readout" aria-label="Distance to objective"></p><p id="hazard" role="status"></p></div>
+<aside id="vitals" aria-label="Survival">
+  <div id="needs"></div>
+  <p id="supplies"></p>
+  <p id="quick-supplies"></p>
+</aside>
+<ol id="belt" aria-label="Quick slots" hidden></ol>
+<section id="survey" aria-label="Exploration map" hidden>
+  <header><h2>Exploration map</h2><button type="button" data-close>Close <kbd>M</kbd></button></header>
+  <p id="survey-count" class="readout"></p>
+  <div id="quest-list"></div>
+  <button id="duplex-track" type="button" aria-pressed="false" hidden>Track Millworkers’ Duplex</button>
+  <p id="duplex-directions" hidden></p>
+  <canvas width="400" height="360" aria-label="North-up map of explored blocks. Drag to pan."></canvas>
+  <p class="legend"><span>▲ You</span><span style="color:#dfaa65">H Heartland Inn</span><span style="color:#c78b85">A Night Audit</span><span style="color:#73d3bf">C Ciudad Amurallada</span><span style="color:#e3b07b">M Dead Mall</span><span style="color:#7abecf">P Pool Complex</span><span style="color:#c0a5d6">V Municipal Maze</span><span>Q Quiet · S Commercial · W Service · E Echo</span><span>▲ Ridge · ≈ Channel · ● Basin · ~ Flats</span><span>Blue shading · Water</span><span>! Washout · T Surveyed tower</span><span>Dashed outline · Relay target</span></p>
+  <p id="crossing-credits" class="readout" hidden>Siltbank survey · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · USGS 3DEP</p>
+  <div id="tower-travel" hidden></div>
+  <p id="utility-status" hidden></p>
+  <div id="survey-controls">
+  <button id="utility-toggle" type="button" aria-pressed="false">Utilities</button>
+  <button type="button" data-center>Center</button>
+  <button type="button" data-zoom=".7" aria-label="Zoom out">−</button>
+  <button type="button" data-zoom="1.43" aria-label="Zoom in">+</button>
+  </div>
+</section>
+<section id="provisions" role="dialog" aria-modal="true" aria-labelledby="provision-title" aria-describedby="provision-note" hidden>
+  <h2 id="provision-title"></h2><p id="provision-note"></p>
+  <ul id="provision-items" hidden></ul>
+  <div id="provision-actions"></div>
+</section>
+<section id="receiver" role="dialog" aria-modal="true" aria-labelledby="receiver-title" hidden>
+  <button id="radio-antenna" type="button"><span></span></button>
+  <div id="radio-dial" role="slider" aria-label="Tuning dial" aria-orientation="horizontal" aria-valuemin="144" aria-valuemax="148" tabindex="0"><span>Drag to tune</span></div>
+  <div class="receiver-readout">
+    <h2 id="receiver-title">Field radio</h2>
+    <output id="radio-frequency"></output><meter id="radio-strength" min="0" max="1" value="0" aria-label="Signal strength"></meter>
+    <p id="radio-transcript" aria-live="polite"></p>
+    <button id="radio-close" type="button">Close</button>
+  </div>
+</section>
+<section id="conversation" role="dialog" aria-modal="true" aria-labelledby="conversation-speaker" aria-describedby="conversation-line" hidden>
+  <div class="conversation-frame">
+    <div><h2 id="conversation-speaker"></h2><p id="conversation-line"></p></div>
+    <div><div id="conversation-replies" aria-label="Responses"></div><p class="conversation-exit"><kbd>Esc</kbd> Leave</p></div>
+  </div>
+</section>
+<div id="crosshair" aria-hidden="true"></div>
+<p id="controls">Click to look · WASD to move</p>
+<p id="prompt"></p>
+<p id="status" role="status"></p>
+<script type="module">
+  const panel = document.querySelector('#world-loading');
+  const status = document.querySelector('#world-loading-status');
+  const detail = document.querySelector('#world-error-detail');
+  const retry = document.querySelector('#world-retry');
+  const slow = setTimeout(() => {
+    if (!panel.hidden) status.textContent = 'Still loading the world…';
+  }, 12000);
+  addEventListener('greywater-ready', () => {
+    clearTimeout(slow);
+    panel.hidden = true;
+  });
+  function showError(message, description = '') {
+    clearTimeout(slow);
+    panel.hidden = false;
+    status.textContent = message;
+    detail.textContent = description;
+    detail.hidden = !description;
+    retry.hidden = false;
+  }
+  retry.addEventListener('click', () => location.reload());
+  addEventListener('greywater-error', event => showError(event.detail.message, event.detail.description));
+  try {
+    const { startup } = await import('./infinite.js?v=bridge-contact');
+    await startup;
+  } catch (error) {
+    console.error(error);
+    showError(window === window.top
+      ? 'The world could not load. Check that WebGL is enabled and the Greywater files are available, then reload.'
+      : 'This preview could not load the game files. Open Greywater directly.',
+    error.message);
+  }
+</script>
+</body>
+</html>

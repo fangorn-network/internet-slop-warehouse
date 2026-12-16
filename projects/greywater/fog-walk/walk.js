@@ -1,6 +1,10 @@
 import * as THREE from 'three';
 import { createCrossing } from './crossing.js';
 import { placeNames } from './place-names.js';
+import { createPost } from './post.js';
+import { look as tuned } from './look.js';
+import { haze } from './river.js';
+import { fogEnvironment } from './fog-environment.js';
 
 function steps() {
   let context;
@@ -116,7 +120,8 @@ export async function start() {
   const shore = document.querySelector('#shore');
   let renderer;
   try {
-    renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+    // MSAA happens in the post target; the canvas only receives the composited frame.
+    renderer = new THREE.WebGLRenderer({ antialias: false, powerPreference: 'high-performance' });
   } catch {
     throw new Error('WebGL 2 is unavailable. Enable graphics acceleration to open the river walk.');
   }
@@ -129,6 +134,41 @@ export async function start() {
   const world = await createCrossing(scene);
   const { water, lighting } = world;
   lighting.configure(renderer);
+  renderer.info.autoReset = false;
+  const environments = {
+    hdri: scene.environment,
+    fog: fogEnvironment(renderer, { color: haze.mistColor.value, zenith: tuned.environment.zenith,
+      ground: tuned.environment.ground, glow: tuned.environment.glow, sunDirection: lighting.sunDirection() }),
+    apply() {
+      scene.environment = tuned.environment.source === 'fog' ? environments.fog.texture : environments.hdri;
+    },
+  };
+  environments.apply();
+  scene.environmentRotation.y = THREE.MathUtils.degToRad(tuned.environment.rotation);
+  const post = createPost(renderer, scene, camera, tuned);
+  const frames = { rendered: 0, continuous: false };
+  const debug = {
+    open: null,
+    async toggle() {
+      if (!debug.open) {
+        const { openLookPanel } = await import('./look-panel.js');
+        debug.open = openLookPanel({ renderer, scene, camera, lighting, post, look: tuned, frames, environments, haze,
+          invalidate() { dirty = true; } });
+      } else debug.open.toggle();
+    },
+  };
+  if (new URLSearchParams(location.search).has('debug')) {
+    debug.toggle();
+    window.greywater = { haze, environments, renderer, scene, camera, lighting, post, look: tuned, frames, world,
+      invalidate() { dirty = true; },
+      // Debug camera: place(x, z, eyeY, yaw, pitch) flies; place(null) returns to walking.
+      place(x, z, eye, yaw, pitch) {
+        if (x === null) { delete player.fly; dirty = true; return; }
+        Object.assign(player, { x, z, yaw, pitch, fly: eye });
+        camera.position.y = eye;
+        dirty = true;
+      } };
+  }
   const audio = steps();
   const ambience = new Audio(new URL('./capture/river-bed.ogg', import.meta.url));
   ambience.loop = true;
@@ -158,8 +198,10 @@ export async function start() {
   function resize() {
     camera.aspect = innerWidth / innerHeight;
     camera.updateProjectionMatrix();
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 1.25));
+    renderer.setPixelRatio(Math.min(devicePixelRatio, tuned.renderer.pixelRatio));
     renderer.setSize(innerWidth, innerHeight);
+    const pixels = renderer.getDrawingBufferSize(new THREE.Vector2());
+    post.setSize(pixels.x, pixels.y);
     dirty = true;
   }
   resize();
@@ -196,6 +238,7 @@ export async function start() {
   mapButton.addEventListener('click', showMap);
   closeMap.addEventListener('click', () => { map.hidden = true; });
   window.addEventListener('resize', resize);
+  window.addEventListener('look-resize', resize);
   window.addEventListener('blur', () => {
     if (document.pointerLockElement) document.exitPointerLock();
     pause();
@@ -219,6 +262,12 @@ export async function start() {
     if (active && (dragging || document.pointerLockElement === canvas)) look(event.movementX, event.movementY);
   });
   window.addEventListener('keydown', event => {
+    if (event.code === 'F9' && !event.repeat) {
+      event.preventDefault();
+      if (document.pointerLockElement) document.exitPointerLock();
+      debug.toggle();
+      return;
+    }
     if (event.code === 'KeyM' && !event.repeat) {
       if (map.hidden) showMap();
       else map.hidden = true;
@@ -288,16 +337,18 @@ export async function start() {
     const dt = Math.min(0.058, Math.max(0, (now - lastTime) / 1000));
     lastTime = now;
     if (active) move(dt);
-    const height = player.feet + 1.67 + Math.sin(distance * 8.6) * movement * 0.015;
+    const height = player.fly ?? player.feet + 1.67 + Math.sin(distance * 8.6) * movement * 0.015;
     const smoothing = Math.abs(camera.position.y - height) > 0.004;
-    if (dirty || smoothing || (active && now - lastRender > 115)) {
+    if (dirty || smoothing || frames.continuous || (active && now - lastRender > 115)) {
+      renderer.info.reset();
       camera.position.set(player.x, THREE.MathUtils.damp(camera.position.y, height, 14, dt), player.z);
       camera.rotation.set(player.pitch, player.yaw, 0);
       water.material.uniforms.time.value = now / 1000;
       water.material.uniforms.reflectionEnabled.value = Number(player.x > -31 && player.x < 440);
       lighting.update(camera.position, now / 1000);
       world.roadSurface.update(renderer, camera, water, now);
-      renderer.render(scene, camera);
+      post.render();
+      frames.rendered++;
       dirty = false;
       lastRender = now;
     }

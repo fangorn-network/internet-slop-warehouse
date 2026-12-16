@@ -1,0 +1,31 @@
+[
+  {
+    "id": "cedar-house",
+    "type": "asset",
+    "file": "cedar-house/cedar-house.glb",
+    "mime": "model/gltf-binary",
+    "title": "Cedar House",
+    "description": "Furnished single-storey house with lap siding, divided-light windows, an operable front-door mesh, and a three-step approach. Metres, Y up, front faces negative Z. Pair with cedar-house-collision for walking and door interaction.",
+    "author": "the internet slop warehouse",
+    "license": "MIT",
+    "tags": ["model", "gltf", "architecture", "house", "interior", "blender"],
+    "uses": [
+      "openhouse-3d-archviz-cladding-py",
+      "openhouse-3d-archviz-fenestration-py",
+      "openhouse-3d-archviz-mesh-py",
+      "openhouse-3d-archviz-roofing-py"
+    ]
+  },
+  {
+    "id": "cedar-house-collision",
+    "type": "asset",
+    "file": "cedar-house/house-collision.json",
+    "mime": "application/json",
+    "title": "Cedar House collision",
+    "description": "Wall and furniture footprints, walkable elevations, and door hinge metadata in the Cedar House model's local coordinates.",
+    "author": "the internet slop warehouse",
+    "license": "MIT",
+    "tags": ["architecture", "house", "collision"],
+    "uses": ["cedar-house"]
+  }
+]

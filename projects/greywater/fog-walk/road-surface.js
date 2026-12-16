@@ -14,7 +14,7 @@ function roadLayout(model) {
   const count=2048;
   const data=new Float32Array(count*4);
   for(let i=0;i<count;i++) {
-    const x=THREE.MathUtils.lerp(roadStart,model.roadEnd,i/(count-1));
+    const x=THREE.MathUtils.lerp(model.roadStart,model.roadEnd,i/(count-1));
     const [north,south]=model.roadEdges(x);
     const paint=1-THREE.MathUtils.smoothstep(x,-132,-126)*(1-THREE.MathUtils.smoothstep(x,-84,-78));
     data.set([north,south,paint,1],i*4);
@@ -109,7 +109,7 @@ function paintTexture(crosswalks, crossRoads) {
   return texture;
 }
 
-export function createRoadSurface(scene, crosswalks, asphalt, model) {
+export function createRoadSurface(scene, crosswalks, asphalt, model, offset) {
   const crossRoads=model.roads.slice(7,10).map(({line},i)=>{
     // The first painted segment begins beyond the crossing. Preserve the surveyed heading.
     const [x,z]=i===0 ? line.find(point=>point[1]>=25.9) : line[0];
@@ -120,18 +120,21 @@ export function createRoadSurface(scene, crosswalks, asphalt, model) {
     multisample: 0, textureWidth: 480, textureHeight: 288, clipBias: 0.001,
   });
   mirror.rotation.x = -Math.PI / 2;
-  mirror.position.set(-103, 4.13, 0);
+  mirror.position.set(-103, 4.13, 0).add(offset);
   mirror.updateMatrixWorld(true);
   mirror.visible = false;
   scene.add(mirror);
   const localFromWorld = mirror.matrixWorld.clone().invert();
+  const placeholder = new THREE.DataTexture(new Uint8Array([128, 128, 128, 255]), 1, 1);
+  placeholder.needsUpdate = true;
   const [closeRepairs,farRepairs]=localDamage(model,crossRoads);
   const uniforms = {
     marks: { value: paintTexture(crosswalks,crossRoads) },
     closeRepairs: { value: closeRepairs },
     farRepairs: { value: farRepairs },
     laneLayout: { value: roadLayout(model) },
-    layoutBounds: { value: new THREE.Vector2(roadStart,model.roadEnd-roadStart) },
+    layoutBounds: { value: new THREE.Vector2(model.roadStart,model.roadEnd-model.roadStart) },
+    crossingOffset: { value: offset },
     closeDamageExtent: { value: new THREE.Vector4(nearDamageBounds.x,nearDamageBounds.z,nearDamageBounds.width,nearDamageBounds.depth) },
     farDamageExtent: { value: new THREE.Vector4(farDamageBounds.x,farDamageBounds.z,farDamageBounds.width,farDamageBounds.depth) },
     marksBounds: { value: new THREE.Vector4(bounds.x, bounds.z, bounds.width, bounds.depth) },
@@ -140,8 +143,8 @@ export function createRoadSurface(scene, crosswalks, asphalt, model) {
     reflectionReady: { value: 0 },
     wetTime: { value: 0 },
   };
-  const material = mistMaterial(new THREE.MeshStandardMaterial({ color: 0xa29d94, roughness: 0.96, envMapIntensity: 0.13, ...asphalt, normalScale: new THREE.Vector2(0.32,0.32) }), `
-    vec2 p = vMistWorld.xz;
+  const material = mistMaterial(new THREE.MeshStandardMaterial({ color: 0x86817a, roughness: 1, envMapIntensity: 0.9, ...asphalt, normalScale: new THREE.Vector2(0.32,0.32) }), `
+    vec2 p = vMistWorld.xz-crossingOffset.xz;
     vec2 mapUV = (p - marksBounds.xy) / marksBounds.zw;
     float inside = step(0.0,mapUV.x)*step(mapUV.x,1.0)*step(0.0,mapUV.y)*step(mapUV.y,1.0);
     vec4 marksSample = texture2D(marks,clamp(mapUV,0.0,1.0));
@@ -215,7 +218,7 @@ export function createRoadSurface(scene, crosswalks, asphalt, model) {
     float gloss = pow(1.0-clamp(abs(normalize(cameraPosition-vMistWorld).y),0.0,1.0),4.1);
     vec3 reflected = mistColor * 0.64;
     if (reflectionReady > 0.5 && pool > 0.015) {
-      vec4 q = reflectedFromWorld*vec4(p.x,4.13,p.y,1.0);
+      vec4 q = reflectedFromWorld*vec4(vec3(p.x,4.13,p.y)+crossingOffset,1.0);
       vec2 uv = q.xy / max(q.w,0.001);
       uv += vec2(sin(p.x*12.0+p.y*8.6+wetTime*1.6),cos(p.y*15.0-p.x*7.2+wetTime*1.3))*0.0014;
       if (q.w>0.0 && all(greaterThan(uv,vec2(0.002))) && all(lessThan(uv,vec2(0.998)))) {
@@ -233,6 +236,7 @@ export function createRoadSurface(scene, crosswalks, asphalt, model) {
       uniform sampler2D marks, closeRepairs, farRepairs, laneLayout, reflection;
       uniform vec4 marksBounds, closeDamageExtent, farDamageExtent;
       uniform vec2 layoutBounds;
+      uniform vec3 crossingOffset;
       uniform mat4 reflectedFromWorld;
       uniform float reflectionReady, wetTime;
       ` + shader.fragmentShader.replace('#include <roughnessmap_fragment>', `
@@ -249,17 +253,19 @@ export function createRoadSurface(scene, crosswalks, asphalt, model) {
     material,
     update(renderer, camera, water, now) {
       uniforms.wetTime.value = now / 1000;
-      const { x, y, z } = camera.position;
+      const x=camera.position.x-offset.x, y=camera.position.y-offset.y, z=camera.position.z-offset.z;
       if (x < -144 || x > -46 || Math.abs(z) > 42 || y < 4.25) {
         uniforms.reflectionReady.value = 0;
         return;
       }
-      if (uniforms.reflectionReady.value && lastPosition.distanceToSquared(camera.position) < 0.012 &&
-          lastRotation.angleTo(camera.quaternion) < 0.004) return;
-      if (now - lastCapture < 66) return;
+      if (uniforms.reflectionReady.value && lastPosition.distanceToSquared(camera.position) < .048 &&
+          lastRotation.angleTo(camera.quaternion) < .010) return;
+      if (now - lastCapture < 120) return;
       const waterWasVisible = water.visible;
       water.visible = false;
       uniforms.reflectionReady.value = 0;
+      // The road is in the mirror's view: bind a stand-in while capturing so it never samples the target it draws into.
+      uniforms.reflection.value = placeholder;
       camera.updateMatrixWorld();
       try {
         mirror.onBeforeRender(renderer, scene, camera);
@@ -269,6 +275,7 @@ export function createRoadSurface(scene, crosswalks, asphalt, model) {
         lastPosition.copy(camera.position);
         lastRotation.copy(camera.quaternion);
       } finally {
+        uniforms.reflection.value = mirror.getRenderTarget().texture;
         mirror.visible = false;
         water.visible = waterWasVisible;
       }

@@ -1,0 +1,142 @@
+{
+ "plaster-rough": {
+  "albedo": {
+   "id": "lt-mat-plaster-rough-albedo",
+   "src": "bafkreidwllzeim45cgnpgprsu4y52qzx557otn5utkkp6no7lqln4gljcm",
+   "file": "textures/plaster-rough-albedo.jpg",
+   "license": "MIT"
+  },
+  "normal": {
+   "id": "lt-mat-plaster-rough-normal",
+   "src": "bafkreibe2opjv4os6vq5xexvhfvgm45irlgaiymwgnap2ze7wwhdguamw4",
+   "file": "textures/plaster-rough-normal.jpg",
+   "license": "MIT"
+  },
+  "orm": {
+   "id": "lt-mat-plaster-rough-orm",
+   "src": "bafkreiek5nucswjs4ixrw4qlmcnlujcqwbhggc4yaexseatlzb7qldhxmu",
+   "file": "textures/plaster-rough-orm.jpg",
+   "license": "MIT"
+  }
+ },
+ "roof-tile-clay": {
+  "albedo": {
+   "id": "lt-mat-roof-tile-clay-albedo",
+   "src": "bafkreicsf2o3t5q4nmx66mzbc2bvhnccxerjjr6bu4eape32h7dfysohea",
+   "file": "textures/roof-tile-clay-albedo.jpg",
+   "license": "MIT"
+  },
+  "normal": {
+   "id": "lt-mat-roof-tile-clay-normal",
+   "src": "bafkreiei7fyoxu34nyf35tv7y4nyqqvrrpqgnpq2gzll7fgblhnvikeahu",
+   "file": "textures/roof-tile-clay-normal.jpg",
+   "license": "MIT"
+  },
+  "orm": {
+   "id": "lt-mat-roof-tile-clay-orm",
+   "src": "bafkreibs7cesitf75ymwm6b6xipcjn4cs2s4uq4etbw4gzqin7yjnust64",
+   "file": "textures/roof-tile-clay-orm.jpg",
+   "license": "MIT"
+  }
+ },
+ "wood-weathered": {
+  "albedo": {
+   "id": "lt-mat-wood-weathered-albedo",
+   "src": "bafkreiedqgvh72t7vq3z3jca7y57ejr2y3vf7bpcm2qowahjmzchaunnqy",
+   "file": "textures/wood-weathered-albedo.jpg",
+   "license": "MIT"
+  },
+  "normal": {
+   "id": "lt-mat-wood-weathered-normal",
+   "src": "bafkreibzqxedggsz5gffqw3sdvy7vemxh6d4lkgs4rkojxc5juzxlf5ki4",
+   "file": "textures/wood-weathered-normal.jpg",
+   "license": "MIT"
+  },
+  "orm": {
+   "id": "lt-mat-wood-weathered-orm",
+   "src": "bafkreidi2gm6jbe66en5zcmuf6v2747qohmwzcwm3kcx2azevcieenko5q",
+   "file": "textures/wood-weathered-orm.jpg",
+   "license": "MIT"
+  }
+ },
+ "cobble-granite": {
+  "albedo": {
+   "id": "lt-mat-cobble-granite-albedo",
+   "src": "bafkreifkk6hxicbwk55vkzkpsywfeu4ddycleqcwyzj5lrpurffnuummky",
+   "file": "textures/cobble-granite-albedo.jpg",
+   "license": "MIT"
+  },
+  "normal": {
+   "id": "lt-mat-cobble-granite-normal",
+   "src": "bafkreihoue2t44wxgnebul5l4ag5ytgzjurekjjddqbocfkw3fckypf7vu",
+   "file": "textures/cobble-granite-normal.jpg",
+   "license": "MIT"
+  },
+  "orm": {
+   "id": "lt-mat-cobble-granite-orm",
+   "src": "bafkreie5m64uv5plunkfux3iyx5f3ddyier7dbhdd2n6yuede2puy4bp24",
+   "file": "textures/cobble-granite-orm.jpg",
+   "license": "MIT"
+  }
+ },
+ "ashlar-limestone": {
+  "albedo": {
+   "id": "lt-mat-ashlar-limestone-albedo",
+   "src": "bafkreigbjimmxcnywaggl2oxewbyzwc6pntllw472waonth2aeppvsw6wi",
+   "file": "textures/ashlar-limestone-albedo.jpg",
+   "license": "MIT"
+  },
+  "normal": {
+   "id": "lt-mat-ashlar-limestone-normal",
+   "src": "bafkreiflkt4fijkrq4yewbja773jqyhptfgu46y25nsfbrvpa2fa7d27xi",
+   "file": "textures/ashlar-limestone-normal.jpg",
+   "license": "MIT"
+  },
+  "orm": {
+   "id": "lt-mat-ashlar-limestone-orm",
+   "src": "bafkreif3q3o5ft3bqr2ub3yvqaqg247om4ijvsvp4pd4apjhv4mqebh4li",
+   "file": "textures/ashlar-limestone-orm.jpg",
+   "license": "MIT"
+  }
+ },
+ "stone-rough": {
+  "albedo": {
+   "id": "lt-mat-stone-rough-albedo",
+   "src": "bafkreie72hkxvbdczwgvsfrg2aur7d4j2lnkuinox272lal5qzmack72am",
+   "file": "textures/stone-rough-albedo.jpg",
+   "license": "MIT"
+  },
+  "normal": {
+   "id": "lt-mat-stone-rough-normal",
+   "src": "bafkreibqgip2nsfk4zjn3554oetgy6zzhk25wuusolrz5adrz3mptghz7q",
+   "file": "textures/stone-rough-normal.jpg",
+   "license": "MIT"
+  },
+  "orm": {
+   "id": "lt-mat-stone-rough-orm",
+   "src": "bafkreigzcp37pntbc2pdi3lw46efzqqrnmu73c3qkf4ldxr2uzkb2bvgg4",
+   "file": "textures/stone-rough-orm.jpg",
+   "license": "MIT"
+  }
+ },
+ "terracotta": {
+  "albedo": {
+   "id": "lt-mat-terracotta-albedo",
+   "src": "bafkreidpwwophsnzxzs2ukwswowomlwvphxqbpd5xoj3m2ykxdzcznbuk4",
+   "file": "textures/terracotta-albedo.jpg",
+   "license": "MIT"
+  },
+  "normal": {
+   "id": "lt-mat-terracotta-normal",
+   "src": "bafkreibr3nh2ljg3gbu5hwk55lbd3luog344dsfwecfshncjr3uaz6dsku",
+   "file": "textures/terracotta-normal.jpg",
+   "license": "MIT"
+  },
+  "orm": {
+   "id": "lt-mat-terracotta-orm",
+   "src": "bafkreidt2mubjultjy7nr4ra6ifwqw6jwrdyprev4j4lsutlfb2jqdqh2i",
+   "file": "textures/terracotta-orm.jpg",
+   "license": "MIT"
+  }
+ }
+}

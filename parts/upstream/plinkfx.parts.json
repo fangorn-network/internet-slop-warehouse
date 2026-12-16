@@ -1,0 +1,857 @@
+[
+  {
+    "type": "source",
+    "id": "plinkfx-license",
+    "file": "upstream/maximilianfeix-plinkfx/LICENSE",
+    "title": "plinkfx: LICENSE",
+    "description": "The licence that goes with every copy of maximilianfeix/plinkfx files. Mirrored unchanged at 7e5f6a4.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-license-sounds",
+    "file": "upstream/maximilianfeix-plinkfx/LICENSE-SOUNDS",
+    "title": "plinkfx: LICENSE-SOUNDS",
+    "description": "The licence that goes with every copy of maximilianfeix/plinkfx files from Maximilian Feix. Mirrored unchanged at 7e5f6a4.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural",
+      "license"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "LICENSE-SOUNDS"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-alert-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/alert.ts",
+    "title": "plinkfx: library/alert.ts",
+    "description": "library/alert.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/alert.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-card-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/card.ts",
+    "title": "plinkfx: library/card.ts",
+    "description": "library/card.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/card.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-catalog-gen-json",
+    "file": "upstream/maximilianfeix-plinkfx/library/catalog.gen.json",
+    "title": "plinkfx: library/catalog.gen.json",
+    "description": "library/catalog.gen.json from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/catalog.gen.json"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-creature-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/creature.ts",
+    "title": "plinkfx: library/creature.ts",
+    "description": "library/creature.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/creature.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-def-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/def.ts",
+    "title": "plinkfx: library/def.ts",
+    "description": "library/def.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/def.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-explosion-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/explosion.ts",
+    "title": "plinkfx: library/explosion.ts",
+    "description": "library/explosion.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/explosion.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-farm-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/farm.ts",
+    "title": "plinkfx: library/farm.ts",
+    "description": "library/farm.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/farm.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-footstep-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/footstep.ts",
+    "title": "plinkfx: library/footstep.ts",
+    "description": "library/footstep.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/footstep.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-hit-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/hit.ts",
+    "title": "plinkfx: library/hit.ts",
+    "description": "library/hit.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/hit.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-horror-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/horror.ts",
+    "title": "plinkfx: library/horror.ts",
+    "description": "library/horror.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/horror.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-index-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/index.ts",
+    "title": "plinkfx: library/index.ts",
+    "description": "library/index.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/index.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-jingle-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/jingle.ts",
+    "title": "plinkfx: library/jingle.ts",
+    "description": "library/jingle.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/jingle.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-jump-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/jump.ts",
+    "title": "plinkfx: library/jump.ts",
+    "description": "library/jump.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/jump.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-magic-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/magic.ts",
+    "title": "plinkfx: library/magic.ts",
+    "description": "library/magic.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/magic.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-mechanic-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/mechanic.ts",
+    "title": "plinkfx: library/mechanic.ts",
+    "description": "library/mechanic.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/mechanic.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-nature-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/nature.ts",
+    "title": "plinkfx: library/nature.ts",
+    "description": "library/nature.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/nature.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-pickup-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/pickup.ts",
+    "title": "plinkfx: library/pickup.ts",
+    "description": "library/pickup.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/pickup.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-powerup-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/powerup.ts",
+    "title": "plinkfx: library/powerup.ts",
+    "description": "library/powerup.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/powerup.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-puzzle-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/puzzle.ts",
+    "title": "plinkfx: library/puzzle.ts",
+    "description": "library/puzzle.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/puzzle.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-scifi-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/scifi.ts",
+    "title": "plinkfx: library/scifi.ts",
+    "description": "library/scifi.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/scifi.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-shoot-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/shoot.ts",
+    "title": "plinkfx: library/shoot.ts",
+    "description": "library/shoot.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/shoot.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-ui-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/ui.ts",
+    "title": "plinkfx: library/ui.ts",
+    "description": "library/ui.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/ui.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-vehicle-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/vehicle.ts",
+    "title": "plinkfx: library/vehicle.ts",
+    "description": "library/vehicle.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/vehicle.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-library-world-ts",
+    "file": "upstream/maximilianfeix-plinkfx/library/world.ts",
+    "title": "plinkfx: library/world.ts",
+    "description": "library/world.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "library/world.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-reference-md",
+    "file": "upstream/maximilianfeix-plinkfx/skills/plinkfx/reference.md",
+    "title": "plinkfx: reference.md",
+    "description": "skills/plinkfx/reference.md from maximilianfeix/plinkfx at 7e5f6a4, unchanged. MIT, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural",
+      "skill-file"
+    ],
+    "license": "MIT",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "skills/plinkfx/reference.md"
+    },
+    "notices": [
+      "plinkfx-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-src-core-index-ts",
+    "file": "upstream/maximilianfeix-plinkfx/src/core/index.ts",
+    "title": "plinkfx: src/core/index.ts",
+    "description": "src/core/index.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. MIT, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "MIT",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "src/core/index.ts"
+    },
+    "notices": [
+      "plinkfx-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-src-core-play-ts",
+    "file": "upstream/maximilianfeix-plinkfx/src/core/play.ts",
+    "title": "plinkfx: src/core/play.ts",
+    "description": "src/core/play.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. MIT, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "MIT",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "src/core/play.ts"
+    },
+    "notices": [
+      "plinkfx-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-src-core-synth-ts",
+    "file": "upstream/maximilianfeix-plinkfx/src/core/synth.ts",
+    "title": "plinkfx: src/core/synth.ts",
+    "description": "src/core/synth.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. MIT, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "MIT",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "src/core/synth.ts"
+    },
+    "notices": [
+      "plinkfx-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-src-core-types-ts",
+    "file": "upstream/maximilianfeix-plinkfx/src/core/types.ts",
+    "title": "plinkfx: src/core/types.ts",
+    "description": "src/core/types.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. MIT, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "MIT",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "src/core/types.ts"
+    },
+    "notices": [
+      "plinkfx-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-src-core-wav-ts",
+    "file": "upstream/maximilianfeix-plinkfx/src/core/wav.ts",
+    "title": "plinkfx: src/core/wav.ts",
+    "description": "src/core/wav.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. MIT, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "MIT",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "src/core/wav.ts"
+    },
+    "notices": [
+      "plinkfx-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "plinkfx-src-sounds-gen-ts",
+    "file": "upstream/maximilianfeix-plinkfx/src/sounds.gen.ts",
+    "title": "plinkfx: src/sounds.gen.ts",
+    "description": "src/sounds.gen.ts from maximilianfeix/plinkfx at 7e5f6a4, unchanged. CC0-1.0, © Maximilian Feix.",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "CC0-1.0",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "src/sounds.gen.ts"
+    },
+    "notices": [
+      "plinkfx-license-sounds"
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "plinkfx",
+    "file": "upstream/maximilianfeix-plinkfx/skills/plinkfx/SKILL.md",
+    "title": "plinkfx: sound effects as code",
+    "description": "Design, render and measure game sound effects as code with plinkfx. Use when the user wants a sound effect for a game or UI (\"a heavy door for a dungeon\", \"a softer coin\", \"a laser that sounds like 1985\"), wants to tweak an existing plinkfx sound, or needs WAV/OGG files of game sounds. Produces a plinkfx parameter object plus a WAV, checked against loudness and peak limits. Runs locally through the plinkfx CLI; no network, no AI audio models. By Maximilian Feix, mirrored unchanged from maximilianfeix/plinkfx at 7e5f6a4 (MIT).",
+    "tags": [
+      "mirror",
+      "plinkfx",
+      "audio",
+      "sfx",
+      "web-audio",
+      "procedural"
+    ],
+    "license": "MIT",
+    "author": "Maximilian Feix",
+    "origin": {
+      "repo": "https://github.com/maximilianfeix/plinkfx",
+      "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+      "path": "skills/plinkfx/SKILL.md"
+    },
+    "notices": [
+      "plinkfx-license"
+    ],
+    "files": [
+      {
+        "path": "reference.md",
+        "part": "plinkfx-reference-md"
+      }
+    ]
+  }
+]

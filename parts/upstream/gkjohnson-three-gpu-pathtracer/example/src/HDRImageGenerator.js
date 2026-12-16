@@ -1,0 +1,107 @@
+import { compress, encode, findTextureMinMax } from '@monogrid/gainmap-js/encode';
+import { encodeJPEGMetadata } from '@monogrid/gainmap-js/libultrahdr';
+import { FloatType, LinearSRGBColorSpace, RGBAFormat } from 'three';
+
+// The brightest boost over SDR white the image stores, matching the 16x peak of an XDR display. Viewers
+// scale the boost down by how far it exceeds the display's headroom, so storing the render's brightest
+// pixel would leave most of the image near SDR brightness.
+const MAX_CONTENT_BOOST = 16;
+
+export class HDRImageGenerator {
+
+	constructor( renderer ) {
+
+		this.renderer = renderer;
+
+	}
+
+	async generateBlob( renderTarget ) {
+
+		return new Blob( [ await this.generateArrayBuffer( renderTarget ) ], { type: 'octet/stream' } );
+
+	}
+
+	async generateArrayBuffer( renderTarget ) {
+
+		const renderer = this.renderer;
+		const { width, height } = renderTarget;
+
+		// WebGPU has no synchronous readback
+		const result = await renderer.readRenderTargetPixelsAsync( renderTarget, 0, 0, width, height );
+		const buffer = result instanceof Float32Array ? result : new Float32Array( result.buffer, result.byteOffset, result.byteLength / 4 );
+
+		const imageInformation = {
+			header: {},
+			width,
+			height,
+			data: buffer,
+			format: RGBAFormat,
+			colorSpace: LinearSRGBColorSpace,
+			type: FloatType,
+
+		};
+
+		return encodeHDR( imageInformation );
+
+	}
+
+}
+
+async function encodeHDR( image ) {
+
+	// find RAW RGB Max value of a texture
+	const textureMax = await findTextureMinMax( image );
+
+	// Encode the gainmap
+	const encodingResult = encode( {
+		image,
+		// encode the HDR range up to what displays can show
+		maxContentBoost: Math.min( Math.max.apply( this, textureMax ), MAX_CONTENT_BOOST ) || 1
+	} );
+
+	// obtain the RAW RGBA SDR buffer and create an ImageData
+	const sdrImageData = new ImageData(
+		encodingResult.sdr.toArray(),
+		encodingResult.sdr.width,
+		encodingResult.sdr.height
+	);
+	// obtain the RAW RGBA Gain map buffer and create an ImageData
+	const gainMapImageData = new ImageData(
+		encodingResult.gainMap.toArray(),
+		encodingResult.gainMap.width,
+		encodingResult.gainMap.height
+	);
+
+	// parallel compress the RAW buffers into the specified mimeType
+	const mimeType = 'image/jpeg';
+	const quality = 0.9;
+
+	const [ sdr, gainMap ] = await Promise.all( [
+		compress( {
+			source: sdrImageData,
+			mimeType,
+			quality,
+		} ),
+		compress( {
+			source: gainMapImageData,
+			mimeType,
+			quality,
+		} )
+	] );
+
+	// obtain the metadata which will be embedded into
+	// and XMP tag inside the final JPEG file
+	const metadata = encodingResult.getMetadata();
+
+	// embed the compressed images + metadata into a single
+	// JPEG file
+	const jpegBuffer = await encodeJPEGMetadata( {
+		...encodingResult,
+		...metadata,
+		sdr,
+		gainMap
+	} );
+
+	return jpegBuffer;
+
+}

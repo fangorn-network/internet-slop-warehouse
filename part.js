@@ -10,7 +10,29 @@
 //          Claude Code and Codex load from a skills folder. Stored as { md }. A recipe is a skill tagged
 //          "recipe" whose `uses` pins the parts it builds with.
 //   source content: a code file mirrored from elsewhere, any language, no attach() contract (a framework, a
-//          shader, an example). Needs `origin: { repo, commit, path }` and its upstream `license`. Stored as { code }.
+//          shader, an example). It is always a mirror (below). Stored as { code }.
+//
+// A mirror is someone else's file, copied unchanged. A source part always is one; a skill or an asset is one when
+// it carries `origin`. Credit stays with the people who made it, so a mirror must name them and carry their terms:
+//
+//   origin     { repo, commit, path, url? }: the https repo it was copied from, the full 40-character commit (a branch
+//              moves), and the file's path in that commit. A file the repo builds and publishes rather than tracks (a
+//              GitHub Pages site deployed from that commit, a release asset) adds `url`, where it was fetched from;
+//              path is then where it sits in that published build
+//   license    the upstream licence (an SPDX id), and `author`: who holds the copyright, as their notice names them
+//   role       license | notice: this file IS the upstream LICENSE or NOTICE text that the licence says must go with
+//              every copy (MIT's copyright and permission notice, Apache's LICENSE and NOTICE)
+//   notices    [{ publisher?, id }]: every other mirror pins its repo's licence and notice parts, from the same commit
+//
+// A mirror is never sold and never takes a payout share: it's someone else's free work. Adapting one (a logic
+// part wrapping a mirrored library in attach()) is a new part that `uses` the mirror, so credit follows the graph.
+// To take a mirror down, withdraw.js unpublishes it and asks storage to drop its files.
+//
+// A skill that is a folder (a SKILL.md beside references/, scripts/, assets/) lists the rest as
+//
+//   files      [{ path, part: { publisher?, id } }]: each supporting file, at its path under the skill's folder,
+//              a source or asset part. Every path the SKILL.md mentions under those folders must be one of them,
+//              so an installer that writes each file to its path rebuilds a skill whose links work.
 //
 // Logic is labelled, so search finds it by behaviour and an agent can wire it without reading it. Every label is
 // payload, and the indexer embeds every payload leaf as `path: value` (src/embed.js), so the labels ARE the
@@ -70,7 +92,17 @@ function labels(js, { kind, exports = [], options = [], hooks = [], overrides })
 export function skillOf(md) {
     const head = /^---\r?\n([\s\S]*?)\r?\n---/.exec(md)?.[1];
     if (!head) throw new Error("a skill is a SKILL.md: it starts with --- frontmatter ---");
-    const field = (k) => new RegExp(`^${k}:\\s*(.+)$`, "m").exec(head)?.[1].trim().replace(/^["']|["']$/g, "");
+    // A plain or quoted value, or a YAML block (`description: >-` then indented lines): folded joins them with spaces.
+    const field = (k) => {
+        const m = new RegExp(`^${k}:[ \\t]*(.*)$`, "m").exec(head);
+        if (!m) return undefined;
+        const v = m[1].trim();
+        if (!/^[>|][+-]?$/.test(v)) return v.replace(/^["']|["']$/g, "") || undefined;
+        const block = head.slice(m.index + m[0].length).split(/\r?\n/).slice(1);
+        const end = block.findIndex((l) => l.trim() && !/^\s/.test(l)); // the next unindented key ends the block
+        const lines = (end < 0 ? block : block.slice(0, end)).map((l) => l.trim());
+        return lines.join(v[0] === ">" ? " " : "\n").replace(/\s+$/, "") || undefined;
+    };
     const name = field("name"), description = field("description");
     if (!/^[a-z0-9][a-z0-9-]{0,63}$/.test(name ?? "")) throw new Error("a skill's frontmatter needs name: lowercase-dashed");
     if (!description) throw new Error("a skill's frontmatter needs a description: it's how an agent knows when to use it");
@@ -87,12 +119,44 @@ function madeOf({ method, ai, tool, detail }) {
     return { method, ai, ...(tool && { tool: String(tool).slice(0, 200) }), ...(detail && { detail: String(detail).slice(0, 500) }) };
 }
 
-/** A source part's origin, checked. */
-function originOf({ origin, license }) {
-    const { repo, commit, path } = origin ?? {};
-    if (!repo || !commit || !path) throw new Error("source needs origin: { repo, commit, path }, where it was mirrored from");
-    if (!license) throw new Error("source needs its upstream license");
-    return { origin: { repo: String(repo), commit: String(commit), path: String(path) } };
+export const ROLES = ["license", "notice"];
+export const MIRRORS = ["source", "skill", "asset"]; // the types that can be someone else's file
+/** A relative path inside a repo or a skill folder: no leading slash, no `..`, no backslashes. */
+const safePath = (p) => typeof p === "string" && p.length <= 256 && !/^\/|\\|(^|\/)\.\.?(\/|$)/.test(p) && !p.endsWith("/");
+
+/** A mirror's provenance, checked → { origin, author, role? } for the payload, or null when the part isn't a mirror. */
+function mirrorOf(type, { origin, license, author, role, notices }) {
+    if (!origin) {
+        if (type === "source") throw new Error("source needs origin: { repo, commit, path }, where it was mirrored from");
+        if (role || notices) throw new Error("role and notices are for a mirror: give its origin");
+        return null;
+    }
+    if (!MIRRORS.includes(type)) throw new Error(`only ${MIRRORS.join(", ")} parts can be mirrors: adapt a mirror in a new part that uses it`);
+    const { repo, commit, path, url } = origin;
+    if (!repo || !commit || !path) throw new Error("origin needs { repo, commit, path }, where it was mirrored from");
+    if (!/^https:\/\/[^\s/]+\/\S+$/.test(repo)) throw new Error("origin.repo is the upstream repo's https URL");
+    if (!/^[0-9a-f]{40}$/.test(commit)) throw new Error("origin.commit is the full 40-character commit it was copied at (a branch moves)");
+    if (!safePath(path)) throw new Error("origin.path is the file's path in the repo");
+    if (url !== undefined && !/^https:\/\/[^\s/]+\/\S+$/.test(url)) throw new Error("origin.url is the https address a built file was fetched from");
+    if (!license) throw new Error("a mirror needs its upstream license");
+    if (!author) throw new Error("a mirror needs its author: who holds the copyright, as their licence notice names them");
+    if (role && !ROLES.includes(role)) throw new Error(`role is one of ${ROLES.join(", ")}`);
+    if (role && notices?.length) throw new Error("a licence or notice part is the notice: it doesn't pin others");
+    if (!role && !notices?.length) throw new Error("a mirror pins its upstream licence: notices: [{ id }] of the LICENSE (and NOTICE) parts");
+    return { origin: { repo: String(repo), commit, path, ...(url && { url: String(url) }) }, author: String(author).slice(0, 64), ...(role && { role }) };
+}
+
+/** The paths under the folders a skill bundles that its SKILL.md mentions and none of `files` covers. Other paths
+ *  aren't the skill's to provide: `three/addons/…` in an example, or `assets/sfx` as a command's output folder in a
+ *  skill that ships no assets/, or `assets/player-idle.png` as the argument of a command in a code block. */
+export function missingFiles(md, paths) {
+    const dirs = new Set(paths.filter((p) => p.includes("/")).map((p) => p.split("/")[0]));
+    if (!dirs.size) return [];
+    const at = new RegExp(`(?<![\\w./-])(?:${[...dirs].map((d) => d.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})/[\\w./-]*[\\w-]`, "g");
+    const has = (p) => paths.includes(p) || paths.some((f) => f.startsWith(p.replace(/\/?$/, "/"))); // a folder counts when it holds a file
+    // Paths in commands are the user's files, not the skill's: skip fenced blocks and inline code with spaces in it.
+    const prose = md.replace(/^(```|~~~)[^\n]*\n[\s\S]*?^\1[^\n]*$/gm, " ").replace(/`([^`\n]*)`/g, (span, code) => code.includes(" ") ? " " : span);
+    return [...new Set(prose.match(at) ?? [])].filter((p) => !has(p));
 }
 
 /**
@@ -125,11 +189,25 @@ export async function preparePart(fangorn, part, { owner } = {}) {
         const repo = await repoOf(publisher), cid = repo?.state.get(pid);
         return cid ? fangorn.engine.decodeRecord(pid, cid, repo.head) : null;
     };
-    const pin = async ({ publisher = address, id: pid }) => {
+    // `check(record)` throws when the part exists but is the wrong thing to pin there.
+    const pin = async ({ publisher = address, id: pid }, check) => {
         const rec = await read(publisher, pid);
         if (!rec) throw new Error(`no part ${publisher}/${pid}`);
+        check?.(rec);
         return { publisher: publisher.toLowerCase(), repo: REPO, id: pid, cid: rec.cid, type: rec.type };
     };
+    // Checked before anything is stored, like the asset's measure.
+    const mirror = mirrorOf(type, part);
+    const files = part.files ?? [];
+    if (files.length) {
+        if (type !== "skill") throw new Error("files are a skill folder's supporting files");
+        const paths = files.map((f) => f?.path);
+        if (!paths.every(safePath)) throw new Error("each file's path is relative to the skill's folder, with no .. or leading /");
+        if (new Set(paths).size !== paths.length) throw new Error("each file's path appears once");
+        if (paths.includes("SKILL.md")) throw new Error("SKILL.md is the skill itself, not one of its files");
+        const missing = missingFiles(content, paths);
+        if (missing.length) throw new Error(`the SKILL.md mentions ${missing.join(", ")}, which no file provides`);
+    }
     let logic = {};
     if (type === "logic") {
         logic = labels(content, part);
@@ -140,16 +218,31 @@ export async function preparePart(fangorn, part, { owner } = {}) {
         }
     }
     if (type === "skill") logic = { skill: skillOf(content).name };
-    if (type === "source") logic = originOf(part);
+    // A mirror's notices: the licence and notice parts of the same repo at the same commit, so the terms it carries
+    // are the ones that applied to this copy.
+    const notices = [];
+    for (const n of part.notices ?? []) notices.push(await pin(n, (rec) => {
+        const o = rec.payload?.origin;
+        if (!ROLES.includes(rec.payload?.role)) throw new Error(`${n.id} isn't a licence or notice part (role: license | notice)`);
+        if (o?.repo !== mirror.origin.repo || o?.commit !== mirror.origin.commit) throw new Error(`${n.id} is the licence of ${o?.repo}@${o?.commit?.slice(0, 7)}, not of this file's repo and commit`);
+    }));
+    const bundled = [];
+    for (const f of files) bundled.push({ path: f.path, ...await pin(f.part ?? {}, (rec) => {
+        if (rec.type !== "source" && rec.type !== "asset") throw new Error(`${f.part.id} is a ${rec.type}: a skill's file is a source or asset part`);
+    }) });
+    const storage = fangorn.getStorage();
     const file = type === "asset" ? bytes : new TextEncoder().encode(JSON.stringify({ [STORED[type]]: content }));
     return { id, type, payload: {
         title, description, tags: tags.map(String).filter(Boolean),
-        src: await fangorn.getStorage().putFile(file, type === "asset" ? id : `${id}.json`),
+        src: await storage.putFile(file, type === "asset" ? id : `${id}.json`),
         ...(author && { author: String(author).slice(0, 64) }),
         ...(license && { license: String(license).slice(0, 64) }),
         ...(type === "asset" && mime && { mime }),
         ...checked,
         ...logic,
+        ...mirror,
+        ...(notices.length && { notices }),
+        ...(bundled.length && { files: bundled }),
         ...(parent && { parent: await pin(parent) }),
         ...(uses.length && { uses: await pinAll(uses, pin) }),
     } };

@@ -18,8 +18,12 @@ export function gameHistory(scope) {
     }
     return {
         entry: game => history.get(gameKey(game)) ?? {},
-        played(game) { mark(game, { played: true }); },
+        played(game) { mark(game, { played: true, lastPlayed: Date.now() }); },
         vote(game, vote) { mark(game, { vote }); },
+        save(game, saved) { mark(game, { saved: saved ? Date.now() : 0 }); },
+        // Keys of games played, newest first, and saved, newest first: for "Continue playing" and "Saved".
+        recent() { return [...history].filter(([, e]) => e.lastPlayed).sort(([, a], [, b]) => b.lastPlayed - a.lastPlayed).map(([k]) => k); },
+        saved() { return [...history].filter(([, e]) => e.saved).sort(([, a], [, b]) => b.saved - a.saved).map(([k]) => k); },
     };
 }
 

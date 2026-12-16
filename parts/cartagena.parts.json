@@ -1,0 +1,944 @@
+[
+  {
+    "id": "cartagena-kit",
+    "file": "cartagena/cartagena-kit.glb",
+    "type": "asset",
+    "mime": "model/gltf-binary",
+    "title": "Cartagena facade kit",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code + Blender 4.0",
+      "method": "procedural"
+    },
+    "tags": [
+      "model",
+      "gltf",
+      "kit",
+      "modular",
+      "facade",
+      "colonial",
+      "cartagena",
+      "wfc",
+      "balcony",
+      "door",
+      "architecture"
+    ],
+    "description": "23 colonial street-front modules on a 3.6 m bay grid, modelled by Python script in Blender: square and round-arched masonry portadas with open plank portones and ring pulls, timber rejas with masonry sills and clay tejaroz canopies, iron window grilles, shop front, louvred and panelled shutters, an open white balcony and two enclosed wooden balconies (valance or lattice) with barrel-tile roofs, cornice / balustrade parapet / tiled eave tops, a hex lantern, a bougainvillea spill, a balcony end panel, and corner pieces (cornice, parapet pier, hipped eave, wrapped wooden balconies) for houses that turn a street corner. Origin at each module's front-bottom-left corner; facade faces +z (three.js). Materials by role: paint, plinth and accent are tinted per building. Pair with cartagena-tiles and building-wfc. Approach inspired by zalo's LanternTown (parametric Blender generators). Turned woodwork uses the OpenHouse 3D mesh builder.",
+    "uses": ["openhouse-3d-archviz-mesh-py"]
+  },
+  {
+    "id": "cartagena-kit-lo",
+    "file": "cartagena/cartagena-kit-lo.glb",
+    "type": "asset",
+    "mime": "model/gltf-binary",
+    "title": "Cartagena facade kit (LOD)",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code + Blender 4.0",
+      "method": "procedural"
+    },
+    "uses": [
+      "cartagena-kit"
+    ],
+    "tags": [
+      "model",
+      "gltf",
+      "kit",
+      "lod",
+      "lite",
+      "facade",
+      "cartagena",
+      "mobile"
+    ],
+    "description": "Decimated twins of every cartagena-kit module (same names, materials and origins; \u2264400 triangles each, about 6\u00d7 lighter in total), for chunks far from the player. Exported by the kit's Blender script."
+  },
+  {
+    "id": "cartagena-street",
+    "file": "cartagena/cartagena-street.glb",
+    "type": "asset",
+    "mime": "model/gltf-binary",
+    "title": "Cartagena street furniture kit",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code + Blender 4.0",
+      "method": "procedural"
+    },
+    "tags": [
+      "model",
+      "gltf",
+      "street-furniture",
+      "cafe",
+      "bench",
+      "bollard",
+      "cart",
+      "planter",
+      "cartagena",
+      "kit"
+    ],
+    "description": "Street furniture modelled by Python script in Blender, placed by cartagena-town's streetscape collapse: bistro table and iron-and-wood chair, caf\u00e9 umbrella (tinted canvas), terracotta planter with shrub and bougainvillea, iron-and-wood bench, painted fruit cart with awning, litter bin, and a cannon bollard (an old barrel stood muzzle-down, as on the old city's corners). Origin at each item's footprint centre; materials by role. 2026-11-28: the pic\u00f3 (Caribbean block-party sound system) rebuilt as a lacquered cabinet with 18-inch woofers, chrome horns, a bulb-lit airbrushed name board (roles picoart/lacquer/chrome/cone/bulb; the viewer draws the art atlas, invented names), four variants s_pico, s_pico_1..3."
+  },
+  {
+    "id": "cartagena-furniture",
+    "file": "cartagena/cartagena-furniture.glb",
+    "type": "asset",
+    "mime": "model/gltf-binary",
+    "title": "Cartagena furniture kit",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code + Blender 4.0",
+      "method": "procedural"
+    },
+    "tags": [
+      "model",
+      "gltf",
+      "furniture",
+      "interior",
+      "colonial",
+      "caribbean",
+      "cartagena",
+      "kit",
+      "mecedora",
+      "bistro-chair",
+      "bookcase"
+    ],
+    "description": "Furniture for colonial Caribbean houses, modelled by Python script in Blender and placed by furnish-wfc: carved bed, armario, ba\u00fal, dining table, turned-leg ladder-back chair with cane seat, Thonet-style bentwood bistro chair, zagu\u00e1n bench, bentwood mecedora (rocking chair), cane settee, azulejo-clad kitchen counter (mes\u00f3n) with an enamel four-burner gas top, cast-iron grates and a gas bottle with regulator and hose, kitchen sink counter with a recessed steel basin and gooseneck faucet, tienda counter with sweet jars, stocked shelves, drinks cooler, crates and sacks, desk, bookcase with titled spines (UVs into a 16x4 spine atlas: furniture-mats draws it), aljibe, cast-concrete lavadero with a real basin and scrubbing board, caf\u00e9 table, parasol, toilet, washbasin, ceiling fan. Origin at each piece's footprint centre; backs face +y (the wall); materials by role (wood, bentwood, cane, linen, books; paint and accent take a per-house colour). The hammock is drawn by furniture-mats to each room's span. 2026-11-28: ceiling fan rebuilt (canopy, housing, brass blade irons, tapered pitched blades, glass bowl); tienda shelves stocked with lathe bottles and tins, pillow bags and cartons UV-mapped to a label atlas of invented brands (role label); gingham cortina under the mes\u00f3n as a pleated cloth sheet (role gingham)."
+  },
+  {
+    "id": "cartagena-tiles",
+    "file": "cartagena/cartagena-tiles.json",
+    "type": "asset",
+    "mime": "application/json",
+    "title": "Cartagena facade kit: WFC tile table",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "tags": [
+      "wfc",
+      "tiles",
+      "sockets",
+      "kit",
+      "cartagena",
+      "facade"
+    ],
+    "uses": [
+      "cartagena-kit"
+    ],
+    "description": "The wave function collapse tile table for cartagena-kit: bay and storey sizes, wall depth, plinth height, edge sockets, tinted roles, decorations, the corner piece for each roof and wooden balcony, and one tile per module with row, kind (variant group), vertical sockets (o opening / x solid / g ground edge / k top edge) and weight. Written by the kit's Blender script."
+  },
+  {
+    "id": "building-wfc",
+    "file": "cartagena/building-wfc.js",
+    "type": "logic",
+    "kind": "rule",
+    "title": "Facades by wave function collapse",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code + Blender 4.0",
+      "method": "procedural"
+    },
+    "uses": [
+      "worldgen"
+    ],
+    "tags": [
+      "wfc",
+      "facade",
+      "building",
+      "procedural",
+      "kit",
+      "colonial",
+      "reusable"
+    ],
+    "description": "Renderer-free facades from a modular kit's tile table: every bay an opening column from street to roof, one design variant per kind per house, a pinned street door, and a style per storey (all windows, one continuous wooden balcony, a balcony in every bay, or one over the door) so each floor reads as designed; a 2D collapse fills the ground row and checks the vertical sockets. A facade's styles and designs can be reused for a second front of the same house. row() fills a street side exactly with 2\u20134-bay houses in a palette (Cartagena: saturated paint, red-oxide plinths, contrasting woodwork). Inject worldgen.",
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, { seed, length, kit, worldgen }) \u2192 { buildings, update(), dispose() }",
+        "does": "A street side of houses as data."
+      },
+      {
+        "name": "facade",
+        "signature": "facade({ seed, bays, uppers, kit, worldgen, roof?, balconyRow? }) \u2192 { rows, roof }",
+        "does": "Mesh ids bottom-up: ground, uppers, top."
+      },
+      {
+        "name": "row",
+        "signature": "row({ seed, length, kit, worldgen, uppers? }) \u2192 buildings[]",
+        "does": "Houses along one street side with facade rows, paint, plinth, accent, lanterns and blooms."
+      },
+      {
+        "name": "rowHeights",
+        "signature": "rowHeights(kit, uppers) \u2192 { h, total }",
+        "does": "Row heights in metres."
+      },
+      {
+        "name": "PAINT",
+        "signature": "string[] (sRGB hex)",
+        "does": "Wall paint palette."
+      },
+      {
+        "name": "PLINTH",
+        "signature": "string[] (sRGB hex)",
+        "does": "Plinth band palette."
+      },
+      {
+        "name": "ACCENT",
+        "signature": "string[] (sRGB hex)",
+        "does": "Doors, shutters and balcony wood palette."
+      }
+    ]
+  },
+  {
+    "id": "cartagena-town",
+    "file": "cartagena/cartagena-town.js",
+    "type": "logic",
+    "kind": "rule",
+    "title": "Walled colonial town",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code + Blender 4.0",
+      "method": "procedural"
+    },
+    "uses": [
+      "worldgen",
+      "building-wfc"
+    ],
+    "tags": [
+      "wfc",
+      "town",
+      "city",
+      "procedural",
+      "colonial",
+      "cartagena",
+      "streets",
+      "plaza",
+      "reusable"
+    ],
+    "description": "Renderer-free walled town as a function of a seed: uneven blocks with narrow streets, power and water networks and plazas by WFC on the street lattice, row houses lining every block edge around courtyards, a city wall and the sea; a warp that bends every street; placements() turns it into module instances, house bodies, wires, poles, fountains, downpipes and WFC street life (quarters: Centro and Barrio; caf\u00e9s, plastic chairs at tiendas, fritos and raspao stalls, umbrella canopies, pic\u00f3s, fruit carts, planters, benches, bollards, corner name plaques, plaza gardens of palms, almendros and flamboyanes, and spots where people belong). building-wfc is bundled in. Inject worldgen and a kit tile table.",
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, { seed, kit, worldgen }) \u2192 { town, placements, warp, update(), dispose() }",
+        "does": "A whole town, its placements and warp, as data."
+      },
+      {
+        "name": "generate",
+        "signature": "generate({ seed, kit, worldgen, cols?, rows?, street?, sidewalk? }) \u2192 town",
+        "does": "Blocks, buildings (with facade rows), trees, wall, sea."
+      },
+      {
+        "name": "placements",
+        "signature": "placements(town, kit) \u2192 { modules, bodies }",
+        "does": "Warped module instances and house bodies."
+      },
+      {
+        "name": "warp",
+        "signature": "warp(town) \u2192 { p(x, y), turn(x, y, dx, dy) }",
+        "does": "The street-bending displacement and its local rotation."
+      },
+      {
+        "name": "utilities",
+        "signature": "utilities({ seed, cols, rows, worldgen }) \u2192 { block, fountain, live, data }",
+        "does": "Power and water networks and block kinds by WFC on the street lattice."
+      },
+      {
+        "name": "blockMap",
+        "signature": "blockMap(town, rect) \u2192 (x, y) \u2192 [x, y]",
+        "does": "Where a block's points land once the streets bend (bilinear between warped corners)."
+      },
+      {
+        "name": "services",
+        "signature": "services(town, kit, mapOf) \u2192 { wires, poles, manholes, fountains, drains }",
+        "does": "What the utility collapse looks like on the street."
+      },
+      {
+        "name": "streetscape",
+        "signature": "streetscape(town, kit, mapOf) \u2192 { street, plaques, blockers }",
+        "does": "Street furniture by a direction-aware WFC: caf\u00e9s at shops, planters, plaza benches, fruit carts, bins, bollards, corner name plaques."
+      },
+      {
+        "name": "STREET_NAMES",
+        "signature": "string[]",
+        "does": "Street names for the corner plaques (Cartagena's, as inspiration)."
+      }
+    ]
+  },
+  {
+    "id": "house-wfc",
+    "file": "cartagena/house-wfc.js",
+    "type": "logic",
+    "kind": "rule",
+    "title": "Colonial house floor plans",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code + Blender 4.0",
+      "method": "procedural"
+    },
+    "uses": [
+      "worldgen"
+    ],
+    "tags": [
+      "wfc",
+      "interior",
+      "floor-plan",
+      "house",
+      "rooms",
+      "stairs",
+      "patio",
+      "procedural",
+      "reusable"
+    ],
+    "description": "Renderer-free floor plans behind a facade, after Cartagena's colonial typology (PEMP): one column per bay, four rows deep, one level per storey. Front cruj\u00eda with the zagu\u00e1n behind the street door, the sal\u00f3n (up to two bays) and the shop behind a shop front; a patio up to three bays by two rows open to the sky, entered from the zagu\u00e1n, with arcades onto the comedor and corredor; a side cruj\u00eda of corredor and alcobas; a back cruj\u00eda of comedor, cocina and ba\u00f1o. Upper floors ring the light well with a gallery walkway. A masonry switchback stair in a two-cell well stacks on every floor up to an azotea hut, so every floor is walkable; a spanning tree places doorways so every room is reachable. Restaurant program for plaza houses. Exports plan, house, reachable, attach. Pure data, inject worldgen.",
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, { seed, building, kit, worldgen }) \u2192 { plan, update(), dispose() }",
+        "does": "A house's reachable floor plan as data."
+      },
+      {
+        "name": "house",
+        "signature": "house({ seed, building, kit, worldgen }) \u2192 plan | null",
+        "does": "A plan proven reachable (null: no street door or shop)."
+      },
+      {
+        "name": "plan",
+        "signature": "plan({ seed, building, kit, worldgen, rows?, maxFlights? }) \u2192 plan | null",
+        "does": "One attempt."
+      },
+      {
+        "name": "reachable",
+        "signature": "reachable(plan) \u2192 { ok, reached, total }",
+        "does": "Flood from the entrance through doorways and stairs."
+      }
+    ]
+  },
+  {
+    "id": "interior-view",
+    "file": "cartagena/interior-view.js",
+    "type": "logic",
+    "kind": "effect",
+    "title": "House interiors for three.js",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code + Blender 4.0",
+      "method": "procedural"
+    },
+    "uses": [
+      "house-wfc"
+    ],
+    "tags": [
+      "three.js",
+      "interior",
+      "rooms",
+      "stairs",
+      "colliders",
+      "procedural",
+      "reusable"
+    ],
+    "description": "Builds a house-wfc plan in three.js in the house's local frame: tiled floors and slabs, plaster walls with 1.25 x 2.6 m doorways and door leaves, patio arcades, gallery walkways and rails round a multi-cell light well, a stacked switchback stair with half landings and a newel wall, all trimmed to stay inside the house's shell. Returns colliders, a floorAt(x, y, feet) for stairs and floors, and per-room light positions with each room's reach.",
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, { plan, THREE, boxGeo, mats }) \u2192 { update(dt), dispose(), colliders, floorAt, lights }",
+        "does": "Build a plan's interior into object; dispose() removes it."
+      },
+      {
+        "name": "buildInterior",
+        "signature": "buildInterior(plan, { THREE, boxGeo, mats }) \u2192 { group, colliders, floorAt(x, y, feet), lights }",
+        "does": "Geometry, colliders, floor heights and room light spots."
+      }
+    ]
+  },
+  {
+    "id": "ciudad-amurallada",
+    "file": "cartagena/ciudad-amurallada.html",
+    "type": "game",
+    "title": "Ciudad Amurallada",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0 AND MIT",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code + Blender 4.0",
+      "method": "procedural"
+    },
+    "uses": [
+      "worldgen",
+      "cartagena-town",
+      "building-wfc",
+      "house-wfc",
+      "interior-view",
+      "cartagena-kit",
+      "cartagena-street",
+      "cartagena-kit-lo",
+      "cartagena-tiles",
+      "ph-white-plaster-02-color",
+      "ph-white-plaster-02-normal",
+      "ph-white-plaster-02-orm",
+      "ph-rough-plasterbrick-05-color",
+      "ph-rough-plasterbrick-05-normal",
+      "ph-rough-plasterbrick-05-orm",
+      "ph-wood-peeling-paint-weathered-color",
+      "ph-wood-peeling-paint-weathered-normal",
+      "ph-wood-peeling-paint-weathered-orm",
+      "ph-weathered-planks-color",
+      "ph-weathered-planks-normal",
+      "ph-weathered-planks-orm",
+      "ph-clay-roof-tiles-02-color",
+      "ph-clay-roof-tiles-02-normal",
+      "ph-clay-roof-tiles-02-orm",
+      "ph-cobblestone-floor-04-color",
+      "ph-cobblestone-floor-04-normal",
+      "ph-cobblestone-floor-04-orm",
+      "ph-pavement-02-color",
+      "ph-pavement-02-normal",
+      "ph-pavement-02-orm",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/lt-mat-terracotta-albedo",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/lt-mat-terracotta-normal",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/lt-mat-terracotta-orm",
+      "papercraft-kit",
+      "paper-map",
+      "freesound-729130",
+      "freesound-729131",
+      "freesound-424757",
+      "freesound-494606",
+      "freesound-619307",
+      "freesound-424756",
+      "freesound-796627",
+      "freesound-639298",
+      "freesound-846445",
+      "freesound-637555",
+      "freesound-813622",
+      "freesound-757207",
+      "furnish-wfc",
+      "roof-wfc",
+      "furniture-mats",
+      "cartagena-furniture",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/qt-thrift-casual",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/qt-thrift-manager",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/qt-thrift-cashier",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-hotel-lawn-color",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-hotel-lawn-normal",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-gothiccommode-01",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-woodentable-01",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-sofa-02",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-side-table-01",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-wall-clock",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-boombox",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-plastic-monobloc-chair-01",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-cashregister-01",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/g3-upright-freezer-lite",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-wooden-crate-01",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-wooden-stool-01",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-armchair-01-lite",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/hotel-toilet",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/hotel-vanity",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-painted-wooden-cabinet-02",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-pot-enamel-01",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-vintage-electric-kettle",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-potted-plant-01-lite",
+      "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-potted-plant-02-lite"
+    ],
+    "tags": [
+      "3d",
+      "exploration",
+      "walking-town",
+      "procedural",
+      "wfc",
+      "colonial",
+      "cartagena",
+      "interiors",
+      "photoreal",
+      "pbr",
+      "time-of-day",
+      "mobile"
+    ],
+    "description": "Wander a walled Caribbean colonial town generated from a seed, inspired by Cartagena, Colombia: bending streets of saturated row houses with wooden balconies, arched doors, lanterns and bougainvillea, plazas with fountains, overhead power lines that follow the town's generated grid, rooms you can see through the windows, haze, and synthesized sound (wind with speed, footsteps, birds, fountains), roof downpipes, flocks over the plazas, touch controls on phones, the city wall and the sea. Walk in through any open door: entrance halls, patios with galleries, rooms and stairs to the upper floors, generated as you approach. T cycles golden hour, midday, dusk and night; N builds a new town. Corner plaques name the streets; caf\u00e9s, planters, benches, fruit carts and cannon bollards come from a streetscape collapse. Chunked, batched and level-of-detail rendering keeps a whole town around 3M triangles a frame. Textures: Poly Haven scans (CC0) by Rob Tuytel, Dimitrios Savva, Dario Barresi, Amal Kumar and Charlotte Baglioni; terracotta from zalo's LanternTown (MIT); three.js (MIT). Sound: CC0 field recordings from Colombia's Caribbean coast (Santa Marta dawn and street, Cartagena caf\u00e9, a Palenque night, the sea, vendors' calls) and stone footsteps, by jaime_enrique, kintana24, nicotep, guanescape, fran_marenco, kyles, SecureSubset and HenKonen. M opens a papercraft map of the town (paper look: xikhar's papercraft kit, MIT). Barrio streets get plastic chairs, fritos and raspao stalls, umbrella canopies and pic\u00f3s; plazas get gardens of royal palms, almendros and flamboyanes. Houses are furnished by a room collapse: bentwood mecedoras, hammocks, carved beds and ceiling fans, with Poly Haven and Grab3D pieces (CC0: commode, sofa, armchair, side and low tables, wall clock, boombox, crates, stools, cash register, drinks freezer), laid out after the city's own house typology (zagu\u00e1n and sal\u00f3n on the street, alcobas round the patio, comedor and kitchen at the back; aljibes and mecedoras in the patios, stocked shelves only in shops, books only in studies). Roofs are working azoteas from a roof collapse: black, blue and fibre-cement water tanks on stands, laundry lines and satellite dishes in the barrio, plunge pools with loungers and parasols and pergola terraces in Centro; patios open to the sky through light wells. Houses on the plazas are restaurants: caf\u00e9 tables on marble, a bar, parasol tables in the patio, kitchen and ba\u00f1os at the back, and neighbouring restaurants joined by service doors through the party walls. Floors and ceilings per room: procedurally drawn baldosas hidr\u00e1ulicas (cement tiles), marble checkerboards, terracotta, boards upstairs, timber vigas or lime plaster overhead. Facades are textured in world space (no seams between modules), lime-wash fades in clouds, and humid exponential haze layers the roofscape. No people for now (?people=1 brings back the placeholder Quaternius characters). Plaza beds and courtyards are Poly Haven sparse grass (CC0)."
+  },
+  {
+    "id": "wfc-building-kit-skill",
+    "file": "skills/wfc-building-kit/SKILL.md",
+    "type": "skill",
+    "title": "WFC building kit: enterable towns from a Blender facade kit",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "uses": [
+      "worldgen",
+      "building-wfc",
+      "cartagena-town",
+      "house-wfc",
+      "interior-view",
+      "cartagena-kit",
+      "cartagena-tiles",
+      "ciudad-amurallada"
+    ],
+    "tags": [
+      "skill",
+      "recipe",
+      "wfc",
+      "blender",
+      "kit",
+      "facade",
+      "interiors",
+      "town",
+      "procedural",
+      "three.js"
+    ],
+    "description": "Agent skill: build towns of believable, enterable buildings: model a facade kit by Python script in Blender (bay grid, role materials, variants, bevels, origin pitfalls), export a WFC tile table, collapse facades with per-house variant and door pins, generate floor plans with patios, galleries and switchback stairs proven reachable, stream interiors, bend streets with a warp field, and keep the look out of 1998 (2K PBR, anti-tiling, following shadows)."
+  },
+  {
+    "id": "freesound-729130",
+    "file": "cartagena/audio/fs-729130.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Santa Marta at 6 am (take 2)",
+    "author": "jaime_enrique",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "colombia"
+    ],
+    "description": "Dawn in Santa Marta on Colombia's Caribbean coast: birds, first voices, a street waking up. Used as the golden-hour bed. Field recording by jaime_enrique, CC0, from https://freesound.org/s/729130/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-729131",
+    "file": "cartagena/audio/fs-729131.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Santa Marta at 6 am (take 3)",
+    "author": "jaime_enrique",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "colombia"
+    ],
+    "description": "A second dawn take from Santa Marta, stacked with take 2 at a random offset so the morning never repeats. Field recording by jaime_enrique, CC0, from https://freesound.org/s/729131/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-424757",
+    "file": "cartagena/audio/fs-424757.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Street in Santa Marta, Colombia",
+    "author": "jaime_enrique",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "colombia"
+    ],
+    "description": "A street in Santa Marta by day. Used as the midday street bed. Field recording by jaime_enrique, CC0, from https://freesound.org/s/424757/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-494606",
+    "file": "cartagena/audio/fs-494606.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "People eating in a restaurant (titled Cartagena)",
+    "author": "kintana24",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "colombia"
+    ],
+    "description": "Voices and cutlery in a restaurant, titled Cartagena. Used as the caf\u00e9 and plaza chatter bed. Field recording by kintana24, CC0, from https://freesound.org/s/494606/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-619307",
+    "file": "cartagena/audio/fs-619307.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Night in Palenque",
+    "author": "nicotep",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "colombia"
+    ],
+    "description": "Insects and a quiet night, titled noche Palenque. Used as the night bed. Field recording by nicotep, CC0, from https://freesound.org/s/619307/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-424756",
+    "file": "cartagena/audio/fs-424756.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Ocean 01",
+    "author": "jaime_enrique",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "colombia"
+    ],
+    "description": "Surf on the Colombian Caribbean coast. Heard more as you near the city wall. Field recording by jaime_enrique, CC0, from https://freesound.org/s/424756/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-796627",
+    "file": "cartagena/audio/fs-796627.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Distant Sea",
+    "author": "fran_marenco",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "colombia"
+    ],
+    "description": "Distant surf, stacked with Ocean 01 behind the wall. Field recording by fran_marenco, CC0, from https://freesound.org/s/796627/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-639298",
+    "file": "cartagena/audio/fs-639298.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Street vendor calling",
+    "author": "guanescape",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "colombia"
+    ],
+    "description": "A street vendor calling his wares (bolsas de aseo). A positional voice at the town's vendor and palenquera spots. Field recording by guanescape, CC0, from https://freesound.org/s/639298/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-846445",
+    "file": "cartagena/audio/fs-846445.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Mango seller's call, Bogot\u00e1",
+    "author": "nicotep",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "colombia"
+    ],
+    "description": "A mango seller calling on Carrera 7, Bogot\u00e1 (mango por 2000). The second positional vendor voice. Field recording by nicotep, CC0, from https://freesound.org/s/846445/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-637555",
+    "file": "cartagena/audio/fs-637555.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Footsteps on a stone patio",
+    "author": "kyles",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "footsteps"
+    ],
+    "description": "Hard shoes on stone. Cut at runtime into single steps. Field recording by kyles, CC0, from https://freesound.org/s/637555/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-813622",
+    "file": "cartagena/audio/fs-813622.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Footsteps on stone and concrete",
+    "author": "SecureSubset",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "footsteps"
+    ],
+    "description": "Footsteps on stone, rock and concrete. Cut at runtime into single steps. Field recording by SecureSubset, CC0, from https://freesound.org/s/813622/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "freesound-757207",
+    "file": "cartagena/audio/fs-757207.mp3",
+    "type": "asset",
+    "mime": "audio/mpeg",
+    "title": "Footsteps on a stone floor",
+    "author": "HenKonen",
+    "license": "CC0-1.0",
+    "tags": [
+      "sound",
+      "audio",
+      "field-recording",
+      "cc0",
+      "freesound",
+      "footsteps"
+    ],
+    "description": "Footsteps on a stone floor. Cut at runtime into single steps. Field recording by HenKonen, CC0, from https://freesound.org/s/757207/ (Freesound's 128\u2013192 kbps preview, trimmed at an MP3 frame boundary to a loop; the game crossfades the seam)."
+  },
+  {
+    "id": "papercraft-kit",
+    "file": "cartagena/papercraft-kit.js",
+    "type": "logic",
+    "kind": "effect",
+    "title": "Papercraft kit for three.js (bundled)",
+    "author": "Shikhar (xikhar)",
+    "license": "MIT",
+    "uses": [
+      "papercraft-assets-lib-paperkit-3d-js",
+      "papercraft-assets-lib-paperkit-2d-js",
+      "papercraft-assets-lib-paper-motion-js",
+      "papercraft-license"
+    ],
+    "tags": [
+      "papercraft",
+      "paper",
+      "three.js",
+      "material",
+      "lighting",
+      "mirror",
+      "bundle"
+    ],
+    "description": "xikhar's papercraft three.js kit (paperkit-3d with paperkit-2d and paper-motion), MIT, \u00a9 Shikhar (xikhar), mirrored unchanged from github.com/xikhar/papercraft at 5eea4eb and bundled into one module ('three' stays a bare import). Matte wrap-lit paper material with a shadow leak, procedural paper textures, folded and cut card constructors, key/fill/sky paper lights, soft shadows and a macro-lens post chain. attach() is a small wrapper added for the warehouse.",
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, { renderer, color }) \u2192 { textures, update(), dispose() }",
+        "does": "Paper textures for a renderer (wrapper)."
+      },
+      {
+        "name": "paperTextures",
+        "signature": "paperTextures(renderer, { color, seed, size, unitsPerTile, \u2026 }) \u2192 { map, normalMap }",
+        "does": "Procedural card-stock colour and normal maps."
+      },
+      {
+        "name": "paperMaterial",
+        "signature": "paperMaterial({ color, map, normalMap, vertexColors, side, \u2026 }) \u2192 Material",
+        "does": "Dead-matte paper: wrap light, warm shadow leak, translucency."
+      },
+      {
+        "name": "paperLights",
+        "signature": "paperLights(scene, { target, distance, shadowExtent, mapSize, \u2026 }) \u2192 { key, fill, sky }",
+        "does": "Key / fill / sky paper light rig."
+      },
+      {
+        "name": "prismFold",
+        "signature": "prismFold(footprint, { h, roof, paints, \u2026 }) \u2192 Group",
+        "does": "A footprint folded into a printed paper building."
+      }
+    ]
+  },
+  {
+    "id": "paper-map",
+    "file": "cartagena/paper-map.js",
+    "type": "logic",
+    "kind": "effect",
+    "title": "Papercraft town map",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code",
+      "method": "procedural"
+    },
+    "uses": [
+      "papercraft-kit",
+      "cartagena-town"
+    ],
+    "tags": [
+      "map",
+      "papercraft",
+      "diorama",
+      "three.js",
+      "town",
+      "ui"
+    ],
+    "description": "A town as a papercraft diorama for an in-game map, built from cartagena-town data: folded card houses in their paint with terracotta or lime roofs, green card plazas with crossed-card trees, a kraft city wall, the sea in blue card with a wavy cut edge, street names on paper tabs, a red pin for the player. Paper look from papercraft-kit.",
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, opts) \u2192 { scene, camera, setPin, orbit, zoom, resize, update(), dispose() }",
+        "does": "Build the diorama."
+      },
+      {
+        "name": "buildPaperMap",
+        "signature": "buildPaperMap({ THREE, paperkit, town, placements, blockMap, names, atlas, renderer, merge }) \u2192 { scene, camera, setPin(x, y), orbit(dx, dy), zoom(k), resize(w, h), dispose() }",
+        "does": "The diorama scene, its camera and controls."
+      }
+    ]
+  },
+  {
+    "id": "furnish-wfc",
+    "file": "cartagena/furnish-wfc.js",
+    "type": "logic",
+    "kind": "rule",
+    "title": "Room furniture by wave function collapse",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code",
+      "method": "procedural"
+    },
+    "uses": [
+      "worldgen",
+      "house-wfc",
+      "cartagena-furniture"
+    ],
+    "tags": [
+      "collision",
+      "furniture",
+      "interior",
+      "layout",
+      "pathfinding",
+      "procedural",
+      "reusable",
+      "rooms",
+      "solver",
+      "wfc"
+    ],
+    "description": "Renderer-free furniture for a house-wfc plan, in two stages. A wave function collapse proposes: each room's solid wall runs become ~1.2 m slots collapsed as one strip with tiles weighted by the room's programme (packs per house programme: casa, restaurante; two-slot pieces as A\u2192B pairs). A footprint solver disposes: each piece's real bounding box (measured from the renderer's models when it passes boxes) is rasterised on a 10 cm grid and accepted only inside the room, clear of other pieces, of every doorway's approach and of the windows (low pieces only under ground-floor windows, nothing before balcony doors); chairs tuck under their own table. Centre groups follow (dining table and chairs, caf\u00e9 tables with bistro chairs, the sala's coffee table and armchair, a hammock slung between two solid walls 2.6\u20134.2 m apart). Last a walkthrough: a pathfinder with a person's clearance must connect every doorway and reach the front of every bed, chair, cupboard and stove; blockers are removed newest first. Returns items, solid colliders for every piece, and a report.",
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, { plan, worldgen, seed, shell }) \u2192 { items, colliders, update(), dispose() }",
+        "does": "Furniture for a plan, as data."
+      },
+      {
+        "name": "furnish",
+        "signature": "furnish(plan, { worldgen, seed, shell }) \u2192 { items: [{ mesh, x, y, z, rot }], colliders }",
+        "does": "Wall-slot collapse per room plus centre pieces."
+      }
+    ]
+  },
+  {
+    "id": "roof-wfc",
+    "file": "cartagena/roof-wfc.js",
+    "type": "logic",
+    "kind": "rule",
+    "title": "Rooftops (azoteas) by wave function collapse",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code",
+      "method": "procedural"
+    },
+    "uses": [
+      "worldgen"
+    ],
+    "tags": [
+      "wfc",
+      "roof",
+      "rooftop",
+      "water-tank",
+      "pool",
+      "laundry",
+      "cartagena",
+      "caribbean",
+      "procedural",
+      "reusable"
+    ],
+    "description": "Renderer-free furniture for a flat Caribbean roof on the house-wfc grid (one column per bay, three rows, patio cell left open as a light well): water tanks (black or blue polyethylene, old grey fibre-cement; steel or block stands; one or two; every house keeps at least one), raised plunge pools, loungers with a parasol, pergola terraces, laundry lines and satellite dishes. Weights by quarter (Centro boutique roofs vs working barrio roofs), adjacency rules (no laundry by the pool), caps per house. Returns items in the house's local frame.",
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, opts) \u2192 { items, update(), dispose() }",
+        "does": "A roof's furniture as data."
+      },
+      {
+        "name": "roofscape",
+        "signature": "roofscape({ bays, rows, cellW, cellD, patio, quarter, seed, worldgen }) \u2192 [{ kind, x, y, rot, v, stand?, size? }]",
+        "does": "The roof collapse for one house."
+      }
+    ]
+  },
+  {
+    "id": "furniture-mats",
+    "file": "cartagena/furniture-mats.js",
+    "type": "logic",
+    "kind": "effect",
+    "title": "Procedural furniture surfaces (wood, cane, fabric, books, hammock)",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "ai": "code",
+      "tool": "Claude Code",
+      "method": "procedural"
+    },
+    "uses": [],
+    "tags": [
+      "azulejo",
+      "bark",
+      "books",
+      "cane",
+      "fabric",
+      "furniture",
+      "hammock",
+      "material",
+      "procedural",
+      "reusable",
+      "texture",
+      "three",
+      "tiles",
+      "wood"
+    ],
+    "description": "Tileable furniture textures generated on the fly in a canvas, each with a normal map from its height field: varnished cabinet wood (warped growth rings, pores), painted wood (brush streaks, tinted by vertex colour), Viennese six-way cane weave, plain-weave fabric, a 16x4 book-spine atlas with gilt bands and titles, striped hammock cloth, bark (fissured plates, lichen) and glazed azulejo tiles; plus steel, enamel and dark materials. Plus hammockGeometry(span): a sagging cloth body that curls up at its edges, a fan of cords to each hook, hooks; sized to the span between two walls. UVs: 2 m per unit (cube-projected kit).",
+    "exports": [
+      {
+        "name": "makeFurnitureMats",
+        "signature": "(THREE, { anisotropy }) \u2192 { wood, bentwood, accent, paint, linen, cane, books, woodFacade, hammock(seed) }",
+        "does": "MeshStandardMaterials with procedural maps"
+      },
+      {
+        "name": "hammockGeometry",
+        "signature": "(THREE, span, { hookZ, low, arm }) \u2192 { cloth, cords[], hooks[] }",
+        "does": "a hammock slung between hooks at \u00b1span/2"
+      },
+      {
+        "name": "attach",
+        "signature": "(object, { THREE, anisotropy }) \u2192 { mats, update(), dispose() }",
+        "does": "makes the materials once; dispose frees their textures"
+      }
+    ]
+  }
+]

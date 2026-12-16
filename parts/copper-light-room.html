@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Copper Light Room</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#191817;color:#fff2de;font:14px system-ui}canvas{display:block;width:100vw;height:100dvh;touch-action:none}aside{position:fixed;left:18px;top:18px;background:#201a16dd;padding:12px 16px;border-radius:8px;pointer-events:none}strong{display:block;font-size:19px}nav{position:fixed;bottom:14px;left:14px;display:none;gap:6px}button{background:#231c17e8;color:white;border:1px solid #9c8b7d;border-radius:8px;width:46px;height:46px;touch-action:none}@media(pointer:coarse){nav{display:flex}}
+</style>
+<canvas aria-label="Walkable room"></canvas>
+<aside><strong>Copper Light Room</strong><span id="status">Loading renderer…</span></aside>
+<nav aria-label="Walk"><button data-key="KeyA" aria-label="Left">←</button><button data-key="KeyW" aria-label="Forward">↑</button><button data-key="KeyS" aria-label="Back">↓</button><button data-key="KeyD" aria-label="Right">→</button></nav>
+<script type="module">
+const parts = {/*PARTS*/};
+const canvas = document.querySelector('canvas');
+const status = document.querySelector('#status');
+const gl = canvas.getContext('webgl2');
+const vertexId = 'erichlof-pathtracing-shaders-common-pathtracing-vertex-glsl';
+const copyId = 'erichlof-pathtracing-shaders-screencopy-fragment-glsl';
+const read = async id => {
+    const response = await fetch(parts[id]);
+    if (!response.ok) throw Error('Could not load renderer source');
+    return (await response.json()).code;
+};
+const room = `#version 300 es
+precision highp float;
+out vec4 color;
+uniform vec3 eye;
+uniform vec2 angles, size;
+const vec3 orb = vec3(0., .90, -1.5);
+const vec3 lamp = vec3(-1.8, 3.1, -2.8);
+struct Hit { float d; vec3 n; vec3 paint; int kind; };
+void plane(inout Hit h, vec3 ro, vec3 rd, vec3 n, float offset, vec3 paint, int kind) {
+    float denom = dot(n, rd);
+    if (denom >= -.0001) return;
+    float d = (offset - dot(n, ro)) / denom;
+    if (d > .001 && d < h.d) h = Hit(d, n, paint, kind);
+}
+Hit trace(vec3 ro, vec3 rd) {
+    Hit h = Hit(100., vec3(0), vec3(0), 0);
+    plane(h,ro,rd,vec3(1,0,0),-4.,vec3(.50,.16,.075),0);
+    plane(h,ro,rd,vec3(-1,0,0),-4.,vec3(.14,.32,.36),0);
+    plane(h,ro,rd,vec3(0,0,1),-5.,vec3(.68,.57,.42),0);
+    plane(h,ro,rd,vec3(0,0,-1),-5.,vec3(.51,.43,.33),0);
+    plane(h,ro,rd,vec3(0,1,0),0.,vec3(.44,.32,.24),1);
+    plane(h,ro,rd,vec3(0,-1,0),-3.4,vec3(.76,.68,.55),2);
+    vec3 rel = ro-orb;
+    float b = dot(rel,rd), disc = b*b-dot(rel,rel)+.81;
+    if (disc >= 0.) {
+        float d = -b-sqrt(disc);
+        if(d > .001 && d < h.d) h = Hit(d, normalize(rel+rd*d), vec3(.95,.57,.29),3);
+    }
+    return h;
+}
+vec3 shade(Hit h, vec3 p) {
+    if (h.kind == 2 && all(lessThan(abs(p.xz-lamp.xz),vec2(.8,.42)))) return vec3(3.,2.2,1.32);
+    vec3 paint = h.paint;
+    if (h.kind == 1) {
+        vec2 joint = abs(fract(p.xz + .5)-.5);
+        paint *= mix(.65, 1., smoothstep(.005,.025,min(joint.x,joint.y)));
+    }
+    vec3 direct = vec3(0);
+    for (int i=0; i<6; i++) {
+        vec2 delta = vec2(float(i%3)-1.,float(i/3)-.5)*vec2(.56,.45);
+        vec3 toLight = lamp + vec3(delta.x,0,delta.y)-p;
+        float d = length(toLight);
+        vec3 l = toLight/d;
+        if (trace(p + h.n*.003,l).d >= d-.01) direct += vec3(1.,.78,.54)*max(0.,dot(h.n,l))*3./(1.+d*d);
+    }
+    return paint*(vec3(.17,.15,.14)+direct);
+}
+void main() {
+    vec2 uv = (2.*gl_FragCoord.xy-size)/size.y;
+    vec3 forward = vec3(sin(angles.x)*cos(angles.y),sin(angles.y),-cos(angles.x)*cos(angles.y));
+    vec3 right = vec3(cos(angles.x),0.,sin(angles.x));
+    vec3 rd = normalize(forward + .57*(uv.x*right + uv.y*cross(right,forward)));
+    Hit h = trace(eye,rd);
+    vec3 p = eye+rd*h.d;
+    vec3 light = shade(h,p);
+    if (h.kind == 3) {
+        vec3 reflected = reflect(rd,h.n);
+        vec3 start = p+h.n*.003;
+        Hit bounce = trace(start,reflected);
+        light = .18*light + h.paint*shade(bounce,start+reflected*bounce.d);
+    }
+    color = vec4(pow(light/(light+vec3(.7)),vec3(.4545)),1.);
+}`;
+try {
+    if (!gl) throw Error('This room requires WebGL 2.');
+    const [vertex, copy] = await Promise.all([read(vertexId), read(copyId)]);
+    function program(fragment) {
+        const result = gl.createProgram();
+        for (const [type, source] of [[gl.VERTEX_SHADER, '#version 300 es\nin vec3 position;\n'+vertex], [gl.FRAGMENT_SHADER,fragment]]) {
+            const shader = gl.createShader(type);
+            gl.shaderSource(shader,source); gl.compileShader(shader);
+            if (!gl.getShaderParameter(shader,gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(shader));
+            gl.attachShader(result,shader); gl.deleteShader(shader);
+        }
+        gl.bindAttribLocation(result,0,'position'); gl.linkProgram(result);
+        if (!gl.getProgramParameter(result,gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(result));
+        return result;
+    }
+    const draw = program(room);
+    const blit = program('#version 300 es\nprecision highp float;\nout vec4 pc_fragColor;\n'+copy);
+    const triangle = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER,triangle);
+    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,0,3,-1,0,-1,3,0]),gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0,3,gl.FLOAT,false,0,0);
+    const target = gl.createFramebuffer(), image = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D,image);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);
+    gl.bindFramebuffer(gl.FRAMEBUFFER,target);
+    gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,image,0);
+    const uniforms = Object.fromEntries(['eye','angles','size'].map(name=>[name,gl.getUniformLocation(draw,name)]));
+    const keys = new Set();
+    const touch = matchMedia('(pointer:coarse)').matches;
+    status.textContent = touch ? 'Drag to look · Arrows to walk' : 'Drag to look · WASD or arrows to walk';
+    addEventListener('keydown',e=>{
+        if (/^(Key[WASD]|Arrow(Up|Down|Left|Right))$/.test(e.code)) { e.preventDefault(); keys.add(e.code); }
+    });
+    addEventListener('keyup',e=>keys.delete(e.code));
+    addEventListener('blur',()=>keys.clear());
+    for (const button of document.querySelectorAll('button')) {
+        button.onpointerdown = e => { button.setPointerCapture(e.pointerId); keys.add(button.dataset.key); };
+        button.onlostpointercapture = () => keys.delete(button.dataset.key);
+    }
+    let x=0,z=3.6,yaw=0,pitch=-.07,drag=null,last=0;
+    const clamp=(n,lo,hi)=>Math.min(hi,Math.max(lo,n));
+    canvas.onpointerdown=e=>{ canvas.setPointerCapture(e.pointerId); drag=[e.clientX,e.clientY]; };
+    canvas.onlostpointercapture=()=>{drag=null;};
+    canvas.onpointermove=e=>{
+        if (!drag) return;
+        yaw+=(e.clientX-drag[0])*.006;
+        pitch=clamp(pitch+(drag[1]-e.clientY)*.006,-1.35,1.35);
+        drag=[e.clientX,e.clientY];
+    };
+    let changed = true;
+    function frame(now) {
+        const dt=Math.min((now-last)*.001,.05); last=now;
+        const forward=Number(keys.has('KeyW')||keys.has('ArrowUp'))-Number(keys.has('KeyS')||keys.has('ArrowDown'));
+        const side=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
+        if (forward || side) {
+            const speed=2.6*dt/Math.hypot(forward,side);
+            const nx=clamp(x+(Math.sin(yaw)*forward+Math.cos(yaw)*side)*speed,-3.75,3.75);
+            const nz=clamp(z+(-Math.cos(yaw)*forward+Math.sin(yaw)*side)*speed,-4.75,4.75);
+            if (Math.hypot(nx,nz+1.5)>1.1) { x=nx; z=nz; }
+            changed=true;
+        }
+        if (drag) changed=true;
+        const scale=Math.min(1,680/Math.max(canvas.clientWidth,canvas.clientHeight));
+        const w=Math.max(1,Math.round(canvas.clientWidth*scale)),h=Math.max(1,Math.round(canvas.clientHeight*scale));
+        if (canvas.width!==w||canvas.height!==h||!lastSize) {
+            canvas.width=w;canvas.height=h;
+            gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);
+            gl.viewport(0,0,w,h);lastSize=true;changed=true;
+        }
+        if (changed) {
+            gl.bindFramebuffer(gl.FRAMEBUFFER,target);gl.useProgram(draw);
+            gl.uniform3f(uniforms.eye,x,1.58,z); gl.uniform2f(uniforms.angles,yaw,pitch); gl.uniform2f(uniforms.size,w,h);
+            gl.drawArrays(gl.TRIANGLES,0,3);
+            changed=false;
+        }
+        gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.useProgram(blit);gl.drawArrays(gl.TRIANGLES,0,3);
+        requestAnimationFrame(frame);
+    }
+    let lastSize=false;
+    requestAnimationFrame(frame);
+} catch (error) { status.textContent=error.message; console.error(error); }
+</script>
+</html>

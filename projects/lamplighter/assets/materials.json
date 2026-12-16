@@ -1,0 +1,672 @@
+{
+  "ashlar_limestone": {
+    "kind": "baked",
+    "tile": [
+      2,
+      2
+    ],
+    "tintable": false,
+    "family": "masonry",
+    "generator": "materials/ashlar_limestone.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.465
+  },
+  "bark": {
+    "kind": "baked",
+    "tile": [
+      0.6,
+      1.2
+    ],
+    "tintable": false,
+    "family": "wood",
+    "generator": "materials/bark.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.107
+  },
+  "brass": {
+    "kind": "baked",
+    "tile": [
+      0.4,
+      0.4
+    ],
+    "tintable": true,
+    "family": "metal",
+    "generator": "materials/brass.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.402
+  },
+  "brick_ochre": {
+    "kind": "baked",
+    "tile": [
+      0.9,
+      0.9
+    ],
+    "tintable": false,
+    "family": "masonry",
+    "generator": "materials/brick_ochre.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.237
+  },
+  "brick_red": {
+    "kind": "baked",
+    "tile": [
+      0.9,
+      0.9
+    ],
+    "tintable": false,
+    "family": "masonry",
+    "generator": "materials/brick_red.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.193
+  },
+  "bronze_aged": {
+    "kind": "baked",
+    "tile": [
+      0.6,
+      0.6
+    ],
+    "tintable": false,
+    "family": "metal",
+    "generator": "materials/bronze_aged.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.031
+  },
+  "burlap": {
+    "kind": "baked",
+    "tile": [
+      0.15,
+      0.15
+    ],
+    "tintable": true,
+    "family": "fabric",
+    "generator": "materials/burlap.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.202
+  },
+  "canvas": {
+    "kind": "baked",
+    "tile": [
+      0.25,
+      0.25
+    ],
+    "tintable": true,
+    "family": "fabric",
+    "generator": "materials/canvas.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.552
+  },
+  "ceramic_glazed": {
+    "kind": "baked",
+    "tile": [
+      0.4,
+      0.4
+    ],
+    "tintable": true,
+    "family": "ceramic",
+    "generator": "materials/ceramic_glazed.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.66
+  },
+  "cobble_granite": {
+    "kind": "baked",
+    "tile": [
+      1.6,
+      1.6
+    ],
+    "albedo": 0.186,
+    "tintable": false,
+    "family": "ground",
+    "generator": "materials/cobble_granite.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ]
+  },
+  "copper_patina": {
+    "kind": "baked",
+    "tile": [
+      1.2,
+      1.2
+    ],
+    "tintable": false,
+    "family": "roof",
+    "generator": "materials/copper_patina.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.11
+  },
+  "emissive": {
+    "kind": "shader"
+  },
+  "glass_clear": {
+    "kind": "shader"
+  },
+  "glass_frosted": {
+    "kind": "shader"
+  },
+  "glass_lantern": {
+    "kind": "shader"
+  },
+  "gravel": {
+    "kind": "baked",
+    "tile": [
+      1,
+      1
+    ],
+    "tintable": false,
+    "family": "ground",
+    "generator": "materials/gravel.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.153
+  },
+  "hedge": {
+    "kind": "baked",
+    "tile": [
+      0.6,
+      0.6
+    ],
+    "tintable": true,
+    "family": "plant",
+    "generator": "materials/hedge.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.065
+  },
+  "iron_painted": {
+    "kind": "baked",
+    "tile": [
+      0.6,
+      0.6
+    ],
+    "tintable": true,
+    "family": "metal",
+    "generator": "materials/iron_painted.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.529
+  },
+  "iron_rusty": {
+    "kind": "baked",
+    "tile": [
+      0.6,
+      0.6
+    ],
+    "tintable": false,
+    "family": "metal",
+    "generator": "materials/iron_rusty.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.066
+  },
+  "iron_wrought": {
+    "kind": "baked",
+    "tile": [
+      0.5,
+      0.5
+    ],
+    "tintable": false,
+    "family": "metal",
+    "generator": "materials/iron_wrought.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.049
+  },
+  "lead": {
+    "kind": "baked",
+    "tile": [
+      0.5,
+      0.5
+    ],
+    "tintable": false,
+    "family": "metal",
+    "generator": "materials/lead.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.208
+  },
+  "leaf": {
+    "kind": "baked",
+    "tile": [
+      0.25,
+      0.25
+    ],
+    "tintable": true,
+    "family": "plant",
+    "generator": "materials/leaf.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.097
+  },
+  "leather": {
+    "kind": "baked",
+    "tile": [
+      0.4,
+      0.4
+    ],
+    "tintable": true,
+    "family": "fabric",
+    "generator": "materials/leather.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.087
+  },
+  "metal_plain": {
+    "kind": "shader"
+  },
+  "mortar": {
+    "kind": "baked",
+    "tile": [
+      0.8,
+      0.8
+    ],
+    "tintable": true,
+    "family": "stone",
+    "generator": "materials/mortar.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.351
+  },
+  "moss": {
+    "kind": "baked",
+    "tile": [
+      0.5,
+      0.5
+    ],
+    "tintable": false,
+    "family": "plant",
+    "generator": "materials/moss.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.084
+  },
+  "neon": {
+    "kind": "shader"
+  },
+  "paper": {
+    "kind": "baked",
+    "tile": [
+      0.5,
+      0.5
+    ],
+    "tintable": true,
+    "family": "fabric",
+    "generator": "materials/paper.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.55
+  },
+  "plain": {
+    "kind": "shader"
+  },
+  "plaster_lime": {
+    "kind": "baked",
+    "tile": [
+      2,
+      2
+    ],
+    "tintable": true,
+    "family": "plaster",
+    "generator": "materials/plaster_lime.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.633
+  },
+  "plaster_rough": {
+    "kind": "baked",
+    "tile": [
+      2,
+      2
+    ],
+    "tintable": true,
+    "family": "plaster",
+    "generator": "materials/plaster_rough.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.515
+  },
+  "roof_slate": {
+    "kind": "baked",
+    "tile": [
+      1.5,
+      1.2
+    ],
+    "tintable": false,
+    "family": "roof",
+    "generator": "materials/roof_slate.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.086
+  },
+  "roof_tile_clay": {
+    "kind": "baked",
+    "tile": [
+      1.2,
+      1.2
+    ],
+    "tintable": false,
+    "family": "roof",
+    "generator": "materials/roof_tile_clay.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.094
+  },
+  "rope": {
+    "kind": "baked",
+    "tile": [
+      0.06,
+      0.03
+    ],
+    "tintable": true,
+    "family": "fabric",
+    "generator": "materials/rope.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.232
+  },
+  "rubble_fieldstone": {
+    "kind": "baked",
+    "tile": [
+      2,
+      2
+    ],
+    "tintable": false,
+    "family": "masonry",
+    "generator": "materials/rubble_fieldstone.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.203
+  },
+  "slate": {
+    "kind": "baked",
+    "tile": [
+      0.8,
+      0.8
+    ],
+    "tintable": true,
+    "family": "stone",
+    "generator": "materials/slate.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.063
+  },
+  "soil": {
+    "kind": "baked",
+    "tile": [
+      0.6,
+      0.6
+    ],
+    "tintable": false,
+    "family": "ground",
+    "generator": "materials/soil.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.039
+  },
+  "stone_rough": {
+    "kind": "baked",
+    "tile": [
+      1,
+      1
+    ],
+    "tintable": true,
+    "family": "stone",
+    "generator": "materials/stone_rough.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.357
+  },
+  "stone_smooth": {
+    "kind": "baked",
+    "tile": [
+      1,
+      1
+    ],
+    "tintable": true,
+    "family": "stone",
+    "generator": "materials/stone_smooth.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.45
+  },
+  "terracotta": {
+    "kind": "baked",
+    "tile": [
+      0.5,
+      0.5
+    ],
+    "tintable": true,
+    "family": "ceramic",
+    "generator": "materials/terracotta.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.25
+  },
+  "water": {
+    "kind": "shader"
+  },
+  "wax": {
+    "kind": "baked",
+    "tile": [
+      0.3,
+      0.3
+    ],
+    "tintable": true,
+    "family": "misc",
+    "generator": "materials/wax.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.63
+  },
+  "window_dark": {
+    "kind": "shader"
+  },
+  "window_lit": {
+    "kind": "shader"
+  },
+  "wood_endgrain": {
+    "kind": "baked",
+    "tile": [
+      0.3,
+      0.3
+    ],
+    "tintable": true,
+    "family": "wood",
+    "generator": "materials/wood_endgrain.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.172
+  },
+  "wood_oak": {
+    "kind": "baked",
+    "tile": [
+      1.2,
+      0.6
+    ],
+    "tintable": true,
+    "family": "wood",
+    "generator": "materials/wood_oak.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.16
+  },
+  "wood_painted": {
+    "kind": "baked",
+    "tile": [
+      1.2,
+      0.6
+    ],
+    "tintable": true,
+    "family": "wood",
+    "generator": "materials/wood_painted.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.545
+  },
+  "wood_planks": {
+    "kind": "baked",
+    "tile": [
+      1.6,
+      1
+    ],
+    "tintable": true,
+    "family": "wood",
+    "generator": "materials/wood_planks.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.155
+  },
+  "wood_weathered": {
+    "kind": "baked",
+    "tile": [
+      1.2,
+      0.6
+    ],
+    "tintable": true,
+    "family": "wood",
+    "generator": "materials/wood_weathered.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.245
+  },
+  "zinc": {
+    "kind": "baked",
+    "tile": [
+      0.6,
+      0.6
+    ],
+    "tintable": false,
+    "family": "metal",
+    "generator": "materials/zinc.py",
+    "maps": [
+      "albedo",
+      "normal",
+      "orm"
+    ],
+    "albedo": 0.442
+  }
+}

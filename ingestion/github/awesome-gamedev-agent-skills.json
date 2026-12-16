@@ -1,0 +1,164 @@
+{
+  "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+  "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+  "prefix": "gamedev",
+  "license": "Apache-2.0",
+  "author": "Abhishek Barali and contributors",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "role": "license"
+    },
+    {
+      "path": "NOTICE",
+      "role": "notice"
+    }
+  ],
+  "include": [
+    "skills/disciplines",
+    "skills/genres",
+    "skills/workflows",
+    "skills/web-engines/threejs-gltf-loading",
+    "skills/web-engines/threejs-materials-lighting",
+    "skills/web-engines/threejs-scene-setup",
+    "README.md"
+  ],
+  "skills": [
+    {
+      "root": "skills/disciplines/ai-behavior-trees-utility-ai",
+      "id": "gamedev-ai-behavior-trees-utility-ai"
+    },
+    {
+      "root": "skills/disciplines/audio-design",
+      "id": "gamedev-audio-design"
+    },
+    {
+      "root": "skills/disciplines/camera-systems",
+      "id": "gamedev-camera-systems"
+    },
+    {
+      "root": "skills/disciplines/create-game-assets",
+      "id": "gamedev-create-game-assets"
+    },
+    {
+      "root": "skills/disciplines/dialogue-systems",
+      "id": "gamedev-dialogue-systems"
+    },
+    {
+      "root": "skills/disciplines/game-ai",
+      "id": "gamedev-game-ai"
+    },
+    {
+      "root": "skills/disciplines/game-feel",
+      "id": "gamedev-game-feel"
+    },
+    {
+      "root": "skills/disciplines/game-ui-ux",
+      "id": "gamedev-game-ui-ux"
+    },
+    {
+      "root": "skills/disciplines/input-systems",
+      "id": "gamedev-input-systems"
+    },
+    {
+      "root": "skills/disciplines/level-design",
+      "id": "gamedev-level-design"
+    },
+    {
+      "root": "skills/disciplines/performance-optimization",
+      "id": "gamedev-performance-optimization"
+    },
+    {
+      "root": "skills/disciplines/physics-tuning",
+      "id": "gamedev-physics-tuning"
+    },
+    {
+      "root": "skills/disciplines/procedural-gen",
+      "id": "gamedev-procedural-gen"
+    },
+    {
+      "root": "skills/disciplines/save-systems",
+      "id": "gamedev-save-systems"
+    },
+    {
+      "root": "skills/disciplines/shader-programming",
+      "id": "gamedev-shader-programming"
+    },
+    {
+      "root": "skills/genres/card-game",
+      "id": "gamedev-card-game"
+    },
+    {
+      "root": "skills/genres/fps-shooter",
+      "id": "gamedev-fps-shooter"
+    },
+    {
+      "root": "skills/genres/platformer",
+      "id": "gamedev-platformer"
+    },
+    {
+      "root": "skills/genres/puzzle",
+      "id": "gamedev-puzzle"
+    },
+    {
+      "root": "skills/genres/roguelike",
+      "id": "gamedev-roguelike"
+    },
+    {
+      "root": "skills/genres/rpg",
+      "id": "gamedev-rpg"
+    },
+    {
+      "root": "skills/genres/survival-crafting",
+      "id": "gamedev-survival-crafting"
+    },
+    {
+      "root": "skills/genres/tower-defense",
+      "id": "gamedev-tower-defense"
+    },
+    {
+      "root": "skills/genres/visual-novel",
+      "id": "gamedev-visual-novel"
+    },
+    {
+      "root": "skills/web-engines/threejs-gltf-loading",
+      "id": "gamedev-threejs-gltf-loading"
+    },
+    {
+      "root": "skills/web-engines/threejs-materials-lighting",
+      "id": "gamedev-threejs-materials-lighting"
+    },
+    {
+      "root": "skills/web-engines/threejs-scene-setup",
+      "id": "gamedev-threejs-scene-setup"
+    },
+    {
+      "root": "skills/workflows/game-docs",
+      "id": "gamedev-game-docs"
+    },
+    {
+      "root": "skills/workflows/game-jam",
+      "id": "gamedev-game-jam"
+    },
+    {
+      "root": "skills/workflows/itch-publish",
+      "id": "gamedev-itch-publish"
+    },
+    {
+      "root": "skills/workflows/prototype-fast",
+      "id": "gamedev-prototype-fast"
+    },
+    {
+      "root": "skills/workflows/steam-publish",
+      "id": "gamedev-steam-publish"
+    }
+  ],
+  "tags": [
+    "gamedev",
+    "godot",
+    "unity",
+    "unreal",
+    "phaser",
+    "multi-engine"
+  ]
+}

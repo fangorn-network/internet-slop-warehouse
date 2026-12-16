@@ -1,0 +1,3733 @@
+[
+  {
+    "type": "source",
+    "id": "handcast-license",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/LICENSE",
+    "title": "handcast: LICENSE",
+    "description": "The licence that goes with every copy of achrefelouafi/HandCastAbilityThreeJS files. Mirrored unchanged at 3431252.",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "handcast-readme-md",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/README.md",
+    "title": "handcast: README.md",
+    "description": "README.md from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "README.md"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "asset",
+    "id": "handcast-docs-screenshots-editor-jpg",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/docs/screenshots/editor.jpg",
+    "title": "handcast: docs/screenshots/editor.jpg",
+    "description": "docs/screenshots/editor.jpg from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "docs/screenshots/editor.jpg"
+    },
+    "notices": [
+      "handcast-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "handcast-docs-screenshots-flux-jpg",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/docs/screenshots/flux.jpg",
+    "title": "handcast: docs/screenshots/flux.jpg",
+    "description": "docs/screenshots/flux.jpg from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "docs/screenshots/flux.jpg"
+    },
+    "notices": [
+      "handcast-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "handcast-docs-screenshots-glacial-prison-jpg",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/docs/screenshots/glacial-prison.jpg",
+    "title": "handcast: docs/screenshots/glacial-prison.jpg",
+    "description": "docs/screenshots/glacial-prison.jpg from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "docs/screenshots/glacial-prison.jpg"
+    },
+    "notices": [
+      "handcast-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "handcast-docs-screenshots-glacial-shard-storm-jpg",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/docs/screenshots/glacial-shard-storm.jpg",
+    "title": "handcast: docs/screenshots/glacial-shard-storm.jpg",
+    "description": "docs/screenshots/glacial-shard-storm.jpg from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "docs/screenshots/glacial-shard-storm.jpg"
+    },
+    "notices": [
+      "handcast-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "handcast-docs-screenshots-shard-jpg",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/docs/screenshots/shard.jpg",
+    "title": "handcast: docs/screenshots/shard.jpg",
+    "description": "docs/screenshots/shard.jpg from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "docs/screenshots/shard.jpg"
+    },
+    "notices": [
+      "handcast-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "handcast-docs-screenshots-toxic-shield-shatter-jpg",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/docs/screenshots/toxic-shield-shatter.jpg",
+    "title": "handcast: docs/screenshots/toxic-shield-shatter.jpg",
+    "description": "docs/screenshots/toxic-shield-shatter.jpg from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "docs/screenshots/toxic-shield-shatter.jpg"
+    },
+    "notices": [
+      "handcast-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "handcast-docs-screenshots-toxic-shield-jpg",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/docs/screenshots/toxic-shield.jpg",
+    "title": "handcast: docs/screenshots/toxic-shield.jpg",
+    "description": "docs/screenshots/toxic-shield.jpg from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "docs/screenshots/toxic-shield.jpg"
+    },
+    "notices": [
+      "handcast-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "handcast-docs-screenshots-void-slash-jpg",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/docs/screenshots/void-slash.jpg",
+    "title": "handcast: docs/screenshots/void-slash.jpg",
+    "description": "docs/screenshots/void-slash.jpg from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "docs/screenshots/void-slash.jpg"
+    },
+    "notices": [
+      "handcast-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "source",
+    "id": "handcast-index-html",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/index.html",
+    "title": "handcast: index.html",
+    "description": "index.html from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "index.html"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-package-json",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/package.json",
+    "title": "handcast: package.json",
+    "description": "package.json from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "package.json"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-phone-html",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/phone.html",
+    "title": "handcast: phone.html",
+    "description": "phone.html from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "phone.html"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-ability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/Ability.js",
+    "title": "handcast: src/abilities/Ability.js",
+    "description": "src/abilities/Ability.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/Ability.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-abilitymanager-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/AbilityManager.js",
+    "title": "handcast: src/abilities/AbilityManager.js",
+    "description": "src/abilities/AbilityManager.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/AbilityManager.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-corruptedshardability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/CorruptedShardAbility.js",
+    "title": "handcast: src/abilities/CorruptedShardAbility.js",
+    "description": "src/abilities/CorruptedShardAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/CorruptedShardAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-droneability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/DroneAbility.js",
+    "title": "handcast: src/abilities/DroneAbility.js",
+    "description": "src/abilities/DroneAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/DroneAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-glacialprisonability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/GlacialPrisonAbility.js",
+    "title": "handcast: src/abilities/GlacialPrisonAbility.js",
+    "description": "src/abilities/GlacialPrisonAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/GlacialPrisonAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-glacialshardstormability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/GlacialShardStormAbility.js",
+    "title": "handcast: src/abilities/GlacialShardStormAbility.js",
+    "description": "src/abilities/GlacialShardStormAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/GlacialShardStormAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-monowheelability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/MonowheelAbility.js",
+    "title": "handcast: src/abilities/MonowheelAbility.js",
+    "description": "src/abilities/MonowheelAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/MonowheelAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-phoenixability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/PhoenixAbility.js",
+    "title": "handcast: src/abilities/PhoenixAbility.js",
+    "description": "src/abilities/PhoenixAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/PhoenixAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-shimmeringfluxability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/ShimmeringFluxAbility.js",
+    "title": "handcast: src/abilities/ShimmeringFluxAbility.js",
+    "description": "src/abilities/ShimmeringFluxAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/ShimmeringFluxAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-toxicshieldability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/ToxicShieldAbility.js",
+    "title": "handcast: src/abilities/ToxicShieldAbility.js",
+    "description": "src/abilities/ToxicShieldAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/ToxicShieldAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-abilities-voidslashability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/abilities/VoidSlashAbility.js",
+    "title": "handcast: src/abilities/VoidSlashAbility.js",
+    "description": "src/abilities/VoidSlashAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/abilities/VoidSlashAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-animation-charactercontroller-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/animation/CharacterController.js",
+    "title": "handcast: src/animation/CharacterController.js",
+    "description": "src/animation/CharacterController.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/animation/CharacterController.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-readme-md",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/README.md",
+    "title": "handcast: src/archive/README.md",
+    "description": "src/archive/README.md from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/README.md"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-abilities-ability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/abilities/Ability.js",
+    "title": "handcast: src/archive/abilities/Ability.js",
+    "description": "src/archive/abilities/Ability.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/abilities/Ability.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-abilities-earthability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/abilities/EarthAbility.js",
+    "title": "handcast: src/archive/abilities/EarthAbility.js",
+    "description": "src/archive/abilities/EarthAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/abilities/EarthAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-abilities-fireability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/abilities/FireAbility.js",
+    "title": "handcast: src/archive/abilities/FireAbility.js",
+    "description": "src/archive/abilities/FireAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/abilities/FireAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-abilities-waterability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/abilities/WaterAbility.js",
+    "title": "handcast: src/archive/abilities/WaterAbility.js",
+    "description": "src/archive/abilities/WaterAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/abilities/WaterAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-abilities-windability-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/abilities/WindAbility.js",
+    "title": "handcast: src/archive/abilities/WindAbility.js",
+    "description": "src/archive/abilities/WindAbility.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/abilities/WindAbility.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-animation-walkcontroller-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/animation/WalkController.js",
+    "title": "handcast: src/archive/animation/WalkController.js",
+    "description": "src/archive/animation/WalkController.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/animation/WalkController.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-assets-proceduralgeometry-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/assets/ProceduralGeometry.js",
+    "title": "handcast: src/archive/assets/ProceduralGeometry.js",
+    "description": "src/archive/assets/ProceduralGeometry.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/assets/ProceduralGeometry.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-config-legacysettings-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/config/legacySettings.js",
+    "title": "handcast: src/archive/config/legacySettings.js",
+    "description": "src/archive/config/legacySettings.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/config/legacySettings.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-effects-airscooter-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/effects/AirScooter.js",
+    "title": "handcast: src/archive/effects/AirScooter.js",
+    "description": "src/archive/effects/AirScooter.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/effects/AirScooter.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-effects-pathtrail-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/effects/PathTrail.js",
+    "title": "handcast: src/archive/effects/PathTrail.js",
+    "description": "src/archive/effects/PathTrail.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/effects/PathTrail.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-input-pathdrawer-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/input/PathDrawer.js",
+    "title": "handcast: src/archive/input/PathDrawer.js",
+    "description": "src/archive/input/PathDrawer.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/input/PathDrawer.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-materials-airscootermaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/materials/AirScooterMaterial.js",
+    "title": "handcast: src/archive/materials/AirScooterMaterial.js",
+    "description": "src/archive/materials/AirScooterMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/materials/AirScooterMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-materials-distortionmaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/materials/DistortionMaterial.js",
+    "title": "handcast: src/archive/materials/DistortionMaterial.js",
+    "description": "src/archive/materials/DistortionMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/materials/DistortionMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-materials-oceanwatermaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/materials/OceanWaterMaterial.js",
+    "title": "handcast: src/archive/materials/OceanWaterMaterial.js",
+    "description": "src/archive/materials/OceanWaterMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/materials/OceanWaterMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-materials-rockmaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/materials/RockMaterial.js",
+    "title": "handcast: src/archive/materials/RockMaterial.js",
+    "description": "src/archive/materials/RockMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/materials/RockMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-materials-trailmaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/materials/TrailMaterial.js",
+    "title": "handcast: src/archive/materials/TrailMaterial.js",
+    "description": "src/archive/materials/TrailMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/materials/TrailMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-materials-volumetricfirematerial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/materials/VolumetricFireMaterial.js",
+    "title": "handcast: src/archive/materials/VolumetricFireMaterial.js",
+    "description": "src/archive/materials/VolumetricFireMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/materials/VolumetricFireMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-archive-materials-windmaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/archive/materials/WindMaterial.js",
+    "title": "handcast: src/archive/materials/WindMaterial.js",
+    "description": "src/archive/materials/WindMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/archive/materials/WindMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-assets-dronerig-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/assets/DroneRig.js",
+    "title": "handcast: src/assets/DroneRig.js",
+    "description": "src/assets/DroneRig.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/assets/DroneRig.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-assets-fluxgeometry-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/assets/FluxGeometry.js",
+    "title": "handcast: src/assets/FluxGeometry.js",
+    "description": "src/assets/FluxGeometry.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/assets/FluxGeometry.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-assets-glacialgeometry-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/assets/GlacialGeometry.js",
+    "title": "handcast: src/assets/GlacialGeometry.js",
+    "description": "src/assets/GlacialGeometry.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/assets/GlacialGeometry.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-assets-growthgeometry-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/assets/GrowthGeometry.js",
+    "title": "handcast: src/assets/GrowthGeometry.js",
+    "description": "src/assets/GrowthGeometry.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/assets/GrowthGeometry.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-assets-monowheelrig-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/assets/MonowheelRig.js",
+    "title": "handcast: src/assets/MonowheelRig.js",
+    "description": "src/assets/MonowheelRig.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/assets/MonowheelRig.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-assets-phoenixrig-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/assets/PhoenixRig.js",
+    "title": "handcast: src/assets/PhoenixRig.js",
+    "description": "src/assets/PhoenixRig.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/assets/PhoenixRig.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-assets-proceduralgeometry-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/assets/ProceduralGeometry.js",
+    "title": "handcast: src/assets/ProceduralGeometry.js",
+    "description": "src/assets/ProceduralGeometry.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/assets/ProceduralGeometry.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-assets-shattergeometry-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/assets/ShatterGeometry.js",
+    "title": "handcast: src/assets/ShatterGeometry.js",
+    "description": "src/assets/ShatterGeometry.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/assets/ShatterGeometry.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-assets-twilightgeometry-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/assets/TwilightGeometry.js",
+    "title": "handcast: src/assets/TwilightGeometry.js",
+    "description": "src/assets/TwilightGeometry.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/assets/TwilightGeometry.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-assets-voidgeometry-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/assets/VoidGeometry.js",
+    "title": "handcast: src/assets/VoidGeometry.js",
+    "description": "src/assets/VoidGeometry.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/assets/VoidGeometry.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-combat-dummy-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/combat/Dummy.js",
+    "title": "handcast: src/combat/Dummy.js",
+    "description": "src/combat/Dummy.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/combat/Dummy.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-combat-dummyfield-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/combat/DummyField.js",
+    "title": "handcast: src/combat/DummyField.js",
+    "description": "src/combat/DummyField.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/combat/DummyField.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-combat-ragdoll-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/combat/Ragdoll.js",
+    "title": "handcast: src/combat/Ragdoll.js",
+    "description": "src/combat/Ragdoll.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/combat/Ragdoll.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-config-settings-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/config/settings.js",
+    "title": "handcast: src/config/settings.js",
+    "description": "src/config/settings.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/config/settings.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-core-app-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/core/App.js",
+    "title": "handcast: src/core/App.js",
+    "description": "src/core/App.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/core/App.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-core-camerarig-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/core/CameraRig.js",
+    "title": "handcast: src/core/CameraRig.js",
+    "description": "src/core/CameraRig.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/core/CameraRig.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-core-frameuniforms-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/core/FrameUniforms.js",
+    "title": "handcast: src/core/FrameUniforms.js",
+    "description": "src/core/FrameUniforms.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/core/FrameUniforms.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-core-layers-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/core/Layers.js",
+    "title": "handcast: src/core/Layers.js",
+    "description": "src/core/Layers.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/core/Layers.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-core-renderer-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/core/Renderer.js",
+    "title": "handcast: src/core/Renderer.js",
+    "description": "src/core/Renderer.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/core/Renderer.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-core-time-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/core/Time.js",
+    "title": "handcast: src/core/Time.js",
+    "description": "src/core/Time.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/core/Time.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-effects-aimindicator-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/effects/AimIndicator.js",
+    "title": "handcast: src/effects/AimIndicator.js",
+    "description": "src/effects/AimIndicator.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/effects/AimIndicator.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-effects-burstsphere-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/effects/BurstSphere.js",
+    "title": "handcast: src/effects/BurstSphere.js",
+    "description": "src/effects/BurstSphere.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/effects/BurstSphere.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-effects-camerashake-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/effects/CameraShake.js",
+    "title": "handcast: src/effects/CameraShake.js",
+    "description": "src/effects/CameraShake.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/effects/CameraShake.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-effects-grounddecals-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/effects/GroundDecals.js",
+    "title": "handcast: src/effects/GroundDecals.js",
+    "description": "src/effects/GroundDecals.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/effects/GroundDecals.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-effects-icestatue-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/effects/IceStatue.js",
+    "title": "handcast: src/effects/IceStatue.js",
+    "description": "src/effects/IceStatue.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/effects/IceStatue.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-effects-lightpool-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/effects/LightPool.js",
+    "title": "handcast: src/effects/LightPool.js",
+    "description": "src/effects/LightPool.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/effects/LightPool.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-effects-screenflash-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/effects/ScreenFlash.js",
+    "title": "handcast: src/effects/ScreenFlash.js",
+    "description": "src/effects/ScreenFlash.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/effects/ScreenFlash.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-effects-zoneindicator-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/effects/ZoneIndicator.js",
+    "title": "handcast: src/effects/ZoneIndicator.js",
+    "description": "src/effects/ZoneIndicator.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/effects/ZoneIndicator.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-input-aimcontroller-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/input/AimController.js",
+    "title": "handcast: src/input/AimController.js",
+    "description": "src/input/AimController.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/input/AimController.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-input-handinput-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/input/HandInput.js",
+    "title": "handcast: src/input/HandInput.js",
+    "description": "src/input/HandInput.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/input/HandInput.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-input-inputmanager-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/input/InputManager.js",
+    "title": "handcast: src/input/InputManager.js",
+    "description": "src/input/InputManager.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/input/InputManager.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-input-phonecamera-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/input/PhoneCamera.js",
+    "title": "handcast: src/input/PhoneCamera.js",
+    "description": "src/input/PhoneCamera.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/input/PhoneCamera.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-input-phonesignal-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/input/PhoneSignal.js",
+    "title": "handcast: src/input/PhoneSignal.js",
+    "description": "src/input/PhoneSignal.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/input/PhoneSignal.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-loaders-assetloader-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/loaders/AssetLoader.js",
+    "title": "handcast: src/loaders/AssetLoader.js",
+    "description": "src/loaders/AssetLoader.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/loaders/AssetLoader.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-loaders-stonetextures-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/loaders/StoneTextures.js",
+    "title": "handcast: src/loaders/StoneTextures.js",
+    "description": "src/loaders/StoneTextures.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/loaders/StoneTextures.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-main-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/main.js",
+    "title": "handcast: src/main.js",
+    "description": "src/main.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/main.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-bloodligamentmaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/BloodLigamentMaterial.js",
+    "title": "handcast: src/materials/BloodLigamentMaterial.js",
+    "description": "src/materials/BloodLigamentMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/BloodLigamentMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-chaosribbonmaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/ChaosRibbonMaterial.js",
+    "title": "handcast: src/materials/ChaosRibbonMaterial.js",
+    "description": "src/materials/ChaosRibbonMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/ChaosRibbonMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-dronematerials-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/DroneMaterials.js",
+    "title": "handcast: src/materials/DroneMaterials.js",
+    "description": "src/materials/DroneMaterials.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/DroneMaterials.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-fluxconematerial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/FluxConeMaterial.js",
+    "title": "handcast: src/materials/FluxConeMaterial.js",
+    "description": "src/materials/FluxConeMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/FluxConeMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-fluxspine-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/FluxSpine.js",
+    "title": "handcast: src/materials/FluxSpine.js",
+    "description": "src/materials/FluxSpine.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/FluxSpine.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-fluxwarpmaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/FluxWarpMaterial.js",
+    "title": "handcast: src/materials/FluxWarpMaterial.js",
+    "description": "src/materials/FluxWarpMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/FluxWarpMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-glacialmaterials-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/GlacialMaterials.js",
+    "title": "handcast: src/materials/GlacialMaterials.js",
+    "description": "src/materials/GlacialMaterials.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/GlacialMaterials.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-glacialshardstormmaterials-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/GlacialShardStormMaterials.js",
+    "title": "handcast: src/materials/GlacialShardStormMaterials.js",
+    "description": "src/materials/GlacialShardStormMaterials.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/GlacialShardStormMaterials.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-glacialspine-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/GlacialSpine.js",
+    "title": "handcast: src/materials/GlacialSpine.js",
+    "description": "src/materials/GlacialSpine.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/GlacialSpine.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-monolithstonematerial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/MonolithStoneMaterial.js",
+    "title": "handcast: src/materials/MonolithStoneMaterial.js",
+    "description": "src/materials/MonolithStoneMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/MonolithStoneMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-phoenixmaterials-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/PhoenixMaterials.js",
+    "title": "handcast: src/materials/PhoenixMaterials.js",
+    "description": "src/materials/PhoenixMaterials.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/PhoenixMaterials.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-puffcloudmaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/PuffCloudMaterial.js",
+    "title": "handcast: src/materials/PuffCloudMaterial.js",
+    "description": "src/materials/PuffCloudMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/PuffCloudMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-shardbeammaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/ShardBeamMaterial.js",
+    "title": "handcast: src/materials/ShardBeamMaterial.js",
+    "description": "src/materials/ShardBeamMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/ShardBeamMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-shardcrystalmaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/ShardCrystalMaterial.js",
+    "title": "handcast: src/materials/ShardCrystalMaterial.js",
+    "description": "src/materials/ShardCrystalMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/ShardCrystalMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-shardflarematerial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/ShardFlareMaterial.js",
+    "title": "handcast: src/materials/ShardFlareMaterial.js",
+    "description": "src/materials/ShardFlareMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/ShardFlareMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-shardrunematerial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/ShardRuneMaterial.js",
+    "title": "handcast: src/materials/ShardRuneMaterial.js",
+    "description": "src/materials/ShardRuneMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/ShardRuneMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-shardsplashmaterial-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/ShardSplashMaterial.js",
+    "title": "handcast: src/materials/ShardSplashMaterial.js",
+    "description": "src/materials/ShardSplashMaterial.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/ShardSplashMaterial.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-toxicshieldmaterials-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/ToxicShieldMaterials.js",
+    "title": "handcast: src/materials/ToxicShieldMaterials.js",
+    "description": "src/materials/ToxicShieldMaterials.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/ToxicShieldMaterials.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-voidslashmaterials-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/VoidSlashMaterials.js",
+    "title": "handcast: src/materials/VoidSlashMaterials.js",
+    "description": "src/materials/VoidSlashMaterials.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/VoidSlashMaterials.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-materials-voidspine-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/materials/VoidSpine.js",
+    "title": "handcast: src/materials/VoidSpine.js",
+    "description": "src/materials/VoidSpine.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/materials/VoidSpine.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-particles-particleengine-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/particles/ParticleEngine.js",
+    "title": "handcast: src/particles/ParticleEngine.js",
+    "description": "src/particles/ParticleEngine.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/particles/ParticleEngine.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-particles-particlesystem-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/particles/ParticleSystem.js",
+    "title": "handcast: src/particles/ParticleSystem.js",
+    "description": "src/particles/ParticleSystem.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/particles/ParticleSystem.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-phone-main-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/phone/main.js",
+    "title": "handcast: src/phone/main.js",
+    "description": "src/phone/main.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/phone/main.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-phone-phone-css",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/phone/phone.css",
+    "title": "handcast: src/phone/phone.css",
+    "description": "src/phone/phone.css from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/phone/phone.css"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-postprocessing-distortionshader-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/postprocessing/DistortionShader.js",
+    "title": "handcast: src/postprocessing/DistortionShader.js",
+    "description": "src/postprocessing/DistortionShader.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/postprocessing/DistortionShader.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-postprocessing-gradeshader-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/postprocessing/GradeShader.js",
+    "title": "handcast: src/postprocessing/GradeShader.js",
+    "description": "src/postprocessing/GradeShader.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/postprocessing/GradeShader.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-postprocessing-postprocessing-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/postprocessing/PostProcessing.js",
+    "title": "handcast: src/postprocessing/PostProcessing.js",
+    "description": "src/postprocessing/PostProcessing.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/postprocessing/PostProcessing.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-shaders-lib-common-glsl-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/shaders/lib/common.glsl.js",
+    "title": "handcast: src/shaders/lib/common.glsl.js",
+    "description": "src/shaders/lib/common.glsl.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/shaders/lib/common.glsl.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-shaders-lib-noise-glsl-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/shaders/lib/noise.glsl.js",
+    "title": "handcast: src/shaders/lib/noise.glsl.js",
+    "description": "src/shaders/lib/noise.glsl.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/shaders/lib/noise.glsl.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-camerapanel-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/CameraPanel.js",
+    "title": "handcast: src/ui/CameraPanel.js",
+    "description": "src/ui/CameraPanel.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/CameraPanel.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-dronecontrols-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/DroneControls.js",
+    "title": "handcast: src/ui/DroneControls.js",
+    "description": "src/ui/DroneControls.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/DroneControls.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-editor-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/Editor.js",
+    "title": "handcast: src/ui/Editor.js",
+    "description": "src/ui/Editor.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/Editor.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-hud-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/HUD.js",
+    "title": "handcast: src/ui/HUD.js",
+    "description": "src/ui/HUD.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/HUD.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-phonepairing-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/PhonePairing.js",
+    "title": "handcast: src/ui/PhonePairing.js",
+    "description": "src/ui/PhonePairing.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/PhonePairing.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-presetmanager-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/PresetManager.js",
+    "title": "handcast: src/ui/PresetManager.js",
+    "description": "src/ui/PresetManager.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/PresetManager.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-targetboxes-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/TargetBoxes.js",
+    "title": "handcast: src/ui/TargetBoxes.js",
+    "description": "src/ui/TargetBoxes.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/TargetBoxes.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-contact-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/contact.js",
+    "title": "handcast: src/ui/contact.js",
+    "description": "src/ui/contact.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/contact.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-gestures-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/gestures.js",
+    "title": "handcast: src/ui/gestures.js",
+    "description": "src/ui/gestures.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/gestures.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-glyphs-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/glyphs.js",
+    "title": "handcast: src/ui/glyphs.js",
+    "description": "src/ui/glyphs.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/glyphs.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-ui-styles-css",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/ui/styles.css",
+    "title": "handcast: src/ui/styles.css",
+    "description": "src/ui/styles.css from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/ui/styles.css"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-utils-eventemitter-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/utils/EventEmitter.js",
+    "title": "handcast: src/utils/EventEmitter.js",
+    "description": "src/utils/EventEmitter.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/utils/EventEmitter.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-utils-objectpool-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/utils/ObjectPool.js",
+    "title": "handcast: src/utils/ObjectPool.js",
+    "description": "src/utils/ObjectPool.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/utils/ObjectPool.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-utils-oneeuro-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/utils/OneEuro.js",
+    "title": "handcast: src/utils/OneEuro.js",
+    "description": "src/utils/OneEuro.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/utils/OneEuro.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-utils-color-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/utils/color.js",
+    "title": "handcast: src/utils/color.js",
+    "description": "src/utils/color.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/utils/color.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-utils-dispose-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/utils/dispose.js",
+    "title": "handcast: src/utils/dispose.js",
+    "description": "src/utils/dispose.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/utils/dispose.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-utils-math-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/utils/math.js",
+    "title": "handcast: src/utils/math.js",
+    "description": "src/utils/math.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/utils/math.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-utils-shaderpatch-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/utils/shaderPatch.js",
+    "title": "handcast: src/utils/shaderPatch.js",
+    "description": "src/utils/shaderPatch.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/utils/shaderPatch.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-world-contactshadows-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/world/ContactShadows.js",
+    "title": "handcast: src/world/ContactShadows.js",
+    "description": "src/world/ContactShadows.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/world/ContactShadows.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-world-dustmotes-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/world/DustMotes.js",
+    "title": "handcast: src/world/DustMotes.js",
+    "description": "src/world/DustMotes.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/world/DustMotes.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-world-environment-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/world/Environment.js",
+    "title": "handcast: src/world/Environment.js",
+    "description": "src/world/Environment.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/world/Environment.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-src-world-ground-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/src/world/Ground.js",
+    "title": "handcast: src/world/Ground.js",
+    "description": "src/world/Ground.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "src/world/Ground.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-tools-vite-plugin-phone-camera-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/tools/vite-plugin-phone-camera.js",
+    "title": "handcast: tools/vite-plugin-phone-camera.js",
+    "description": "tools/vite-plugin-phone-camera.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "tools/vite-plugin-phone-camera.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "handcast-vite-config-js",
+    "file": "upstream/achrefelouafi-HandCastAbilityThreeJS/vite.config.js",
+    "title": "handcast: vite.config.js",
+    "description": "vite.config.js from achrefelouafi/HandCastAbilityThreeJS at 3431252, unchanged. MIT, © Mohamed Achref Elouafi (achrefelouafi).",
+    "tags": [
+      "mirror",
+      "handcast",
+      "threejs",
+      "vfx",
+      "glsl",
+      "abilities",
+      "spells",
+      "particles",
+      "moba"
+    ],
+    "license": "MIT",
+    "author": "Mohamed Achref Elouafi (achrefelouafi)",
+    "origin": {
+      "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+      "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+      "path": "vite.config.js"
+    },
+    "notices": [
+      "handcast-license"
+    ]
+  }
+]

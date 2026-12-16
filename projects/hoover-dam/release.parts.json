@@ -1,0 +1,209 @@
+[
+  {
+    "id": "hoover-dam-core-heights",
+    "file": "../projects/hoover-dam/data/core.json",
+    "type": "asset",
+    "mime": "application/json",
+    "title": "Hoover Dam terrain, 1 km at 1 m",
+    "author": "the internet slop warehouse",
+    "license": "Public domain",
+    "tags": [
+      "gis",
+      "hoover-dam",
+      "real-world",
+      "terrain",
+      "heightmap",
+      "dem",
+      "usgs"
+    ],
+    "description": "Real ground heights around Hoover Dam: a 1 km square with one sample every 1 m, from the USGS 3D Elevation Program (public domain). The file says how to decode it: gzipped 16-bit heights in base64."
+  },
+  {
+    "id": "hoover-dam-core-photo",
+    "file": "../projects/hoover-dam/data/core.jpg",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "title": "Hoover Dam aerial photo, 1 km",
+    "author": "the internet slop warehouse",
+    "license": "Public domain",
+    "tags": [
+      "gis",
+      "hoover-dam",
+      "real-world",
+      "aerial",
+      "imagery",
+      "texture"
+    ],
+    "description": "Aerial photo of a 1 km square around Hoover Dam, lined up with hoover-dam-core-heights. USDA NAIP aerial photos, with the Nevada side color-matched to Arizona's and shadows lifted (public domain)."
+  },
+  {
+    "id": "hoover-dam-mid-heights",
+    "file": "../projects/hoover-dam/data/mid.json",
+    "type": "asset",
+    "mime": "application/json",
+    "title": "Hoover Dam terrain, 3 km at 4 m",
+    "author": "the internet slop warehouse",
+    "license": "Public domain",
+    "tags": [
+      "gis",
+      "hoover-dam",
+      "real-world",
+      "terrain",
+      "heightmap",
+      "dem",
+      "usgs"
+    ],
+    "description": "Real ground heights around Hoover Dam: a 3 km square with one sample every 4 m, from the USGS 3D Elevation Program (public domain). The file says how to decode it: gzipped 16-bit heights in base64."
+  },
+  {
+    "id": "hoover-dam-mid-photo",
+    "file": "../projects/hoover-dam/data/mid.jpg",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "title": "Hoover Dam aerial photo, 3 km",
+    "author": "the internet slop warehouse",
+    "license": "Public domain",
+    "tags": [
+      "gis",
+      "hoover-dam",
+      "real-world",
+      "aerial",
+      "imagery",
+      "texture"
+    ],
+    "description": "Aerial photo of a 3 km square around Hoover Dam, lined up with hoover-dam-mid-heights. USDA NAIP aerial photos, with the Nevada side color-matched to Arizona's and shadows lifted (public domain)."
+  },
+  {
+    "id": "hoover-dam-far-heights",
+    "file": "../projects/hoover-dam/data/far.json",
+    "type": "asset",
+    "mime": "application/json",
+    "title": "Hoover Dam terrain, 12 km at 24 m",
+    "author": "the internet slop warehouse",
+    "license": "Public domain",
+    "tags": [
+      "gis",
+      "hoover-dam",
+      "real-world",
+      "terrain",
+      "heightmap",
+      "dem",
+      "usgs"
+    ],
+    "description": "Real ground heights around Hoover Dam: a 12 km square with one sample every 24 m, from the USGS 3D Elevation Program (public domain). The file says how to decode it: gzipped 16-bit heights in base64."
+  },
+  {
+    "id": "hoover-dam-far-photo",
+    "file": "../projects/hoover-dam/data/far.jpg",
+    "type": "asset",
+    "mime": "image/jpeg",
+    "title": "Hoover Dam aerial photo, 12 km",
+    "author": "the internet slop warehouse",
+    "license": "Public domain",
+    "tags": [
+      "gis",
+      "hoover-dam",
+      "real-world",
+      "aerial",
+      "imagery",
+      "texture"
+    ],
+    "description": "Aerial photo of a 12 km square around Hoover Dam, lined up with hoover-dam-far-heights. USGS National Map imagery (public domain)."
+  },
+  {
+    "id": "hoover-dam-mask",
+    "file": "../projects/hoover-dam/data/mask.png",
+    "type": "asset",
+    "mime": "image/png",
+    "title": "Hoover Dam surface mask",
+    "author": "the internet slop warehouse",
+    "license": "ODbL-1.0",
+    "tags": [
+      "gis",
+      "hoover-dam",
+      "real-world",
+      "mask",
+      "roads",
+      "openstreetmap"
+    ],
+    "description": "Where the roads (red), concrete (green) and sidewalks (blue) are in the 1 km square around Hoover Dam. Derived from © OpenStreetMap contributors' data, ODbL 1.0."
+  },
+  {
+    "id": "hoover-dam-world",
+    "file": "../projects/hoover-dam/data/world.json",
+    "type": "asset",
+    "mime": "application/json",
+    "title": "Hoover Dam buildings, bridge and power lines",
+    "author": "the internet slop warehouse",
+    "license": "ODbL-1.0",
+    "tags": [
+      "gis",
+      "hoover-dam",
+      "real-world",
+      "buildings",
+      "bridge",
+      "openstreetmap",
+      "lidar"
+    ],
+    "description": "Buildings, roads, crest walls, intake towers, the memorial bridge, pylons and power lines at Hoover Dam, in meters from 36.0145, -114.7395. Shapes © OpenStreetMap contributors, ODbL 1.0; most heights measured from USGS lidar."
+  },
+  {
+    "id": "hoover-dam-plants",
+    "file": "../projects/hoover-dam/data/plants.json",
+    "type": "asset",
+    "mime": "application/json",
+    "title": "Hoover Dam generators",
+    "author": "the internet slop warehouse",
+    "license": "Public domain",
+    "tags": [
+      "gis",
+      "hoover-dam",
+      "real-world",
+      "energy",
+      "eia",
+      "generators",
+      "fangorn"
+    ],
+    "description": "The 19 generators at Hoover Dam with start years and capacity, copied from the plant-154 and plant-8902 records (EIA-860M) in Fangorn's eia-generators repo, with their record CIDs. The game's fallback when it can't read them live."
+  },
+  {
+    "id": "hoover-dam",
+    "file": "../projects/hoover-dam/dist/hoover-dam.html",
+    "type": "game",
+    "title": "Hoover Dam",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "method": "mixed",
+      "ai": "code",
+      "tool": "Claude Code"
+    },
+    "uses": [
+      "hoover-dam-core-heights",
+      "hoover-dam-core-photo",
+      "hoover-dam-mid-heights",
+      "hoover-dam-mid-photo",
+      "hoover-dam-far-heights",
+      "hoover-dam-far-photo",
+      "hoover-dam-mask",
+      "hoover-dam-world",
+      "hoover-dam-plants",
+      "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028/heightfield-controller"
+    ],
+    "tags": [
+      "3d",
+      "exploration",
+      "walking",
+      "gis",
+      "real-world",
+      "hoover-dam",
+      "terrain",
+      "simulation",
+      "energy",
+      "weather",
+      "usgs",
+      "fangorn"
+    ],
+    "description": "Walk Hoover Dam at full scale, built from real GIS data: the crest, the memorial bridge 270 m above the Colorado, the intake towers and the powerhouse roofs. All 19 generators are marked, read live from the eia-generators repo on Fangorn, and a year slider shows which of today's units were running since 1936. Live weather sets the sky. WASD to walk, Shift to run, Space to jump, drag to look, 1-6 to jump between places, G to hide the generators. Needs a keyboard. Elevation and lidar: USGS 3DEP. Imagery: USDA NAIP and USGS. Map © OpenStreetMap contributors (ODbL). Textures: Poly Haven (CC0). Weather: Faceabot. Approximate: each unit's position along its powerhouse, column details on the bridge, and the lake level, which is from when the elevation was surveyed."
+  }
+]

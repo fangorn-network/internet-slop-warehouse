@@ -1,0 +1,43 @@
+{
+  "repo": "https://github.com/yunfanye/openhouse-3d",
+  "commit": "b6e5d9b40b9f1d2c12775d8fd5e6a370897cb907",
+  "fetched": "2026-12-02T05:09:44.291Z",
+  "license": "MIT",
+  "author": "Yunfan Ye and contributors",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "8e0a95ea887a0fd169977160a2a8731875374295cde5fc48f2c9dfcb91472812"
+  },
+  "files": [
+    {
+      "path": "archviz/cladding.py",
+      "sha256": "fe5718fb3cb8254ee5ba9c530058aed60efbcdc033e070a31ddee6a3fb200f1f",
+      "bytes": 8914
+    },
+    {
+      "path": "archviz/fenestration.py",
+      "sha256": "7eaeae154802d69872fe34cdfdefa8eeb9a90c7fb2ebeb97ced145a97f6fdfc2",
+      "bytes": 15437
+    },
+    {
+      "path": "archviz/mesh.py",
+      "sha256": "c446f744118cf1c1bc482956de079e1e5c4aa12601d4a97721800e6ebe87ea97",
+      "bytes": 21281
+    },
+    {
+      "path": "archviz/roofing.py",
+      "sha256": "492adf6d27c38690a5eb7244080e0d2dcabc1a2f6468a8ee5d26133857382eb2",
+      "bytes": 7598
+    },
+    {
+      "path": "ASSET_LICENSES.md",
+      "sha256": "c610351f0fe38f0364006dc34031334eba9bd149c09776d5039c31f0ef3d0e75",
+      "bytes": 3477
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "8e0a95ea887a0fd169977160a2a8731875374295cde5fc48f2c9dfcb91472812",
+      "bytes": 1083
+    }
+  ]
+}

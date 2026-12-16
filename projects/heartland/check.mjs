@@ -11,7 +11,8 @@ const types = { '.mjs': 'text/javascript', '.html': 'text/html', '.js': 'text/ja
 const server = createServer(async (req, res) => {
   const file = resolve(root, '.' + decodeURIComponent(new URL(req.url, 'http://x').pathname));
   if (relative(root, file).startsWith('..')) return res.writeHead(403).end();
-  try { res.writeHead(200, { 'Content-Type': types[extname(file)] ?? 'application/octet-stream' }).end(await readFile(file)); } catch { res.writeHead(404).end(); }
+  let body; try { body = await readFile(file); } catch { console.log('404', req.url); return res.writeHead(404).end(); }
+  res.writeHead(200, { 'Content-Type': types[extname(file)] ?? 'application/octet-stream' }).end(body);
 });
 await new Promise(r => server.listen(0, '127.0.0.1', r));
 const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
@@ -56,10 +57,10 @@ try {
   result.east = east;
   if (!(east[0] > 140 && east[1] > 46 && east[1] < 49.6)) throw Error('the car did not drive east on the road: ' + east);
   await sleep(2500); await shot('3-frontage-road');
-  // Steer into the trees: it stops at the edge of the road.
+  // Steer off the road: onto the grass, where it bogs down, and the guard rail (BOUNDS) holds it.
   const off = await drive(3, 1, -1);
   result.offRoad = off;
-  if (off[1] > 53.1 || off[1] < 45.9) throw Error('the car left the road: ' + off);
+  if (off[1] > 60 || off[2] > 9.5) throw Error('off the road, the car was not held or slowed: ' + off);
   // Route V, then the lot.
   await H(() => { const c = __heartland.ctx.caves.car; c.object.position.set(266, 0, -40); c.heading = Math.PI; c.speed = 0; c.camInit = false; });
   await drive(1, 0, -1);

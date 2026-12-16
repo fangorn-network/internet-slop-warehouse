@@ -1,6 +1,9 @@
 // The page's own Worker: static files from site/, plus likes/dislikes in D1 at /api/votes.
 // Votes aren't on Fangorn: they're opinions about records, not records.
 // ponytail: one vote per part per IP (hashed); NAT'd households share one. Turnstile if stuffing shows up.
+import { castRoute } from "./cast.js";
+export { CastRoom } from "./cast.js";
+
 const PART = /^0x[0-9a-f]{40}\/[\w.-]{1,100}$/i;
 
 async function voter(req, env) {
@@ -23,6 +26,7 @@ async function tallies(db, who) {
 export default {
     async fetch(req, env) {
         const url = new URL(req.url);
+        if (url.pathname.startsWith("/api/cast/")) return castRoute(req, env, url);
         if (url.pathname !== "/api/votes") return env.ASSETS.fetch(req);
         const db = env.VOTES, who = await voter(req, env);
         if (req.method === "POST") {

@@ -1,2 +1,5 @@
-capture/
+capture/*
+!capture/wet-walk.webp
+!capture/bridge-parapet.webp
+!capture/trail-fence.webp
 __pycache__/

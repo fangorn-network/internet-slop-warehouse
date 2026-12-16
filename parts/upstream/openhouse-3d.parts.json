@@ -1,0 +1,145 @@
+[
+  {
+    "type": "source",
+    "id": "openhouse-3d-license",
+    "file": "upstream/yunfanye-openhouse-3d/LICENSE",
+    "title": "openhouse-3d: LICENSE",
+    "description": "The licence that goes with every copy of yunfanye/openhouse-3d files. Mirrored unchanged at b6e5d9b.",
+    "tags": [
+      "mirror",
+      "openhouse-3d",
+      "architecture",
+      "blender",
+      "procedural-modeling",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Yunfan Ye and contributors",
+    "origin": {
+      "repo": "https://github.com/yunfanye/openhouse-3d",
+      "commit": "b6e5d9b40b9f1d2c12775d8fd5e6a370897cb907",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "openhouse-3d-asset-licenses-md",
+    "file": "upstream/yunfanye-openhouse-3d/ASSET_LICENSES.md",
+    "title": "openhouse-3d: ASSET_LICENSES.md",
+    "description": "ASSET_LICENSES.md from yunfanye/openhouse-3d at b6e5d9b, unchanged. MIT, © Yunfan Ye and contributors.",
+    "tags": [
+      "mirror",
+      "openhouse-3d",
+      "architecture",
+      "blender",
+      "procedural-modeling"
+    ],
+    "license": "MIT",
+    "author": "Yunfan Ye and contributors",
+    "origin": {
+      "repo": "https://github.com/yunfanye/openhouse-3d",
+      "commit": "b6e5d9b40b9f1d2c12775d8fd5e6a370897cb907",
+      "path": "ASSET_LICENSES.md"
+    },
+    "notices": [
+      "openhouse-3d-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "openhouse-3d-archviz-cladding-py",
+    "file": "upstream/yunfanye-openhouse-3d/archviz/cladding.py",
+    "title": "openhouse-3d: archviz/cladding.py",
+    "description": "archviz/cladding.py from yunfanye/openhouse-3d at b6e5d9b, unchanged. MIT, © Yunfan Ye and contributors.",
+    "tags": [
+      "mirror",
+      "openhouse-3d",
+      "architecture",
+      "blender",
+      "procedural-modeling"
+    ],
+    "license": "MIT",
+    "author": "Yunfan Ye and contributors",
+    "origin": {
+      "repo": "https://github.com/yunfanye/openhouse-3d",
+      "commit": "b6e5d9b40b9f1d2c12775d8fd5e6a370897cb907",
+      "path": "archviz/cladding.py"
+    },
+    "notices": [
+      "openhouse-3d-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "openhouse-3d-archviz-fenestration-py",
+    "file": "upstream/yunfanye-openhouse-3d/archviz/fenestration.py",
+    "title": "openhouse-3d: archviz/fenestration.py",
+    "description": "archviz/fenestration.py from yunfanye/openhouse-3d at b6e5d9b, unchanged. MIT, © Yunfan Ye and contributors.",
+    "tags": [
+      "mirror",
+      "openhouse-3d",
+      "architecture",
+      "blender",
+      "procedural-modeling"
+    ],
+    "license": "MIT",
+    "author": "Yunfan Ye and contributors",
+    "origin": {
+      "repo": "https://github.com/yunfanye/openhouse-3d",
+      "commit": "b6e5d9b40b9f1d2c12775d8fd5e6a370897cb907",
+      "path": "archviz/fenestration.py"
+    },
+    "notices": [
+      "openhouse-3d-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "openhouse-3d-archviz-mesh-py",
+    "file": "upstream/yunfanye-openhouse-3d/archviz/mesh.py",
+    "title": "openhouse-3d: archviz/mesh.py",
+    "description": "archviz/mesh.py from yunfanye/openhouse-3d at b6e5d9b, unchanged. MIT, © Yunfan Ye and contributors.",
+    "tags": [
+      "mirror",
+      "openhouse-3d",
+      "architecture",
+      "blender",
+      "procedural-modeling"
+    ],
+    "license": "MIT",
+    "author": "Yunfan Ye and contributors",
+    "origin": {
+      "repo": "https://github.com/yunfanye/openhouse-3d",
+      "commit": "b6e5d9b40b9f1d2c12775d8fd5e6a370897cb907",
+      "path": "archviz/mesh.py"
+    },
+    "notices": [
+      "openhouse-3d-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "openhouse-3d-archviz-roofing-py",
+    "file": "upstream/yunfanye-openhouse-3d/archviz/roofing.py",
+    "title": "openhouse-3d: archviz/roofing.py",
+    "description": "archviz/roofing.py from yunfanye/openhouse-3d at b6e5d9b, unchanged. MIT, © Yunfan Ye and contributors.",
+    "tags": [
+      "mirror",
+      "openhouse-3d",
+      "architecture",
+      "blender",
+      "procedural-modeling"
+    ],
+    "license": "MIT",
+    "author": "Yunfan Ye and contributors",
+    "origin": {
+      "repo": "https://github.com/yunfanye/openhouse-3d",
+      "commit": "b6e5d9b40b9f1d2c12775d8fd5e6a370897cb907",
+      "path": "archviz/roofing.py"
+    },
+    "notices": [
+      "openhouse-3d-license"
+    ]
+  }
+]

@@ -1,0 +1,391 @@
+[
+  {
+    "type": "source",
+    "id": "ctrljs-license",
+    "file": "upstream/zalo-ctrl.js/LICENSE",
+    "title": "ctrljs: LICENSE",
+    "description": "The licence that goes with every copy of zalo/ctrl.js files. Mirrored unchanged at de4f6b7.",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-readme-md",
+    "file": "upstream/zalo-ctrl.js/README.md",
+    "title": "ctrljs: README.md",
+    "description": "README.md from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "README.md"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-bookmarklet-js",
+    "file": "upstream/zalo-ctrl.js/bookmarklet.js",
+    "title": "ctrljs: bookmarklet.js",
+    "description": "bookmarklet.js from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "bookmarklet.js"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-ctrl-html",
+    "file": "upstream/zalo-ctrl.js/ctrl.html",
+    "title": "ctrljs: ctrl.html",
+    "description": "ctrl.html from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "ctrl.html"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-index-html",
+    "file": "upstream/zalo-ctrl.js/index.html",
+    "title": "ctrljs: index.html",
+    "description": "index.html from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "index.html"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-src-bookmarklet-injector-js",
+    "file": "upstream/zalo-ctrl.js/src/bookmarklet/injector.js",
+    "title": "ctrljs: src/bookmarklet/injector.js",
+    "description": "src/bookmarklet/injector.js from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "src/bookmarklet/injector.js"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-src-bookmarklet-touch-injector-js",
+    "file": "upstream/zalo-ctrl.js/src/bookmarklet/touch_injector.js",
+    "title": "ctrljs: src/bookmarklet/touch_injector.js",
+    "description": "src/bookmarklet/touch_injector.js from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "src/bookmarklet/touch_injector.js"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-src-controller-controller-js",
+    "file": "upstream/zalo-ctrl.js/src/controller/controller.js",
+    "title": "ctrljs: src/controller/controller.js",
+    "description": "src/controller/controller.js from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "src/controller/controller.js"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-src-controller-controllerconnection-js",
+    "file": "upstream/zalo-ctrl.js/src/controller/controllerConnection.js",
+    "title": "ctrljs: src/controller/controllerConnection.js",
+    "description": "src/controller/controllerConnection.js from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "src/controller/controllerConnection.js"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-src-standalone-readme-md",
+    "file": "upstream/zalo-ctrl.js/src/standalone/README.md",
+    "title": "ctrljs: src/standalone/README.md",
+    "description": "src/standalone/README.md from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "src/standalone/README.md"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-src-standalone-app-css",
+    "file": "upstream/zalo-ctrl.js/src/standalone/app.css",
+    "title": "ctrljs: src/standalone/app.css",
+    "description": "src/standalone/app.css from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "src/standalone/app.css"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-src-standalone-app-html",
+    "file": "upstream/zalo-ctrl.js/src/standalone/app.html",
+    "title": "ctrljs: src/standalone/app.html",
+    "description": "src/standalone/app.html from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "src/standalone/app.html"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-src-standalone-fakepeerjs-js",
+    "file": "upstream/zalo-ctrl.js/src/standalone/fakepeerjs.js",
+    "title": "ctrljs: src/standalone/fakepeerjs.js",
+    "description": "src/standalone/fakepeerjs.js from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "src/standalone/fakepeerjs.js"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-src-standalone-main-js",
+    "file": "upstream/zalo-ctrl.js/src/standalone/main.js",
+    "title": "ctrljs: src/standalone/main.js",
+    "description": "src/standalone/main.js from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "src/standalone/main.js"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "ctrljs-touch-bookmarklet-js",
+    "file": "upstream/zalo-ctrl.js/touch_bookmarklet.js",
+    "title": "ctrljs: touch_bookmarklet.js",
+    "description": "touch_bookmarklet.js from zalo/ctrl.js at de4f6b7, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "ctrljs",
+      "input",
+      "controller",
+      "multiplayer",
+      "phone",
+      "webrtc"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/ctrl.js",
+      "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+      "path": "touch_bookmarklet.js"
+    },
+    "notices": [
+      "ctrljs-license"
+    ]
+  }
+]

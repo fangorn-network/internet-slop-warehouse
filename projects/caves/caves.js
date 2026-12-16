@@ -23,8 +23,9 @@ const ROAD_X = 266, LOT = [242, 290, -162, -132];                               
 const MOUTH = new T.Vector3(266, 0, -176);                                         // the cave's mouth in the hill
 const CAVE_Y = -100, CELL = 4, CAVE_H = 3.2;                                        // the cave is drawn under everything, like the audit floors
 const TICKET = 14;
-// Where the car may go: the hotel lot, the frontage road (both lanes: a wagon needs them to turn onto it) east to
-// Route V, the flared junction, Route V, the caverns' lot.
+// The paved places, where the wagon goes at road speed (anywhere else in BOUNDS is grass: slow): the hotel lot, the frontage
+// road east to Route V, the flared junction, Route V, the caverns' lot. BOUNDS stops at the interstate's guard rail.
+export const BOUNDS = [-300, 420, -260, 60];
 export const AREAS = [[-45, 50, 10.6, 46], [-45, ROAD_X + 6, 46, 53], [ROAD_X - 10, ROAD_X + 5, 39, 53], [ROAD_X - 4, ROAD_X + 4, LOT[3] - 1, 53], LOT];
 // The way, for the heading shown while you drive: out of the lot, left (east) on the frontage road, left onto Route V.
 const WAY = [
@@ -83,10 +84,15 @@ export function prebuild({ scene, lib, world }, { seed }) {
   const mouthSign = F.sign('ONYX CAVERNS\nWATCH YOUR HEAD', { w: 1.6, h: 0.6, bg: '#5a3a1e', fg: '#f3e6c4', font: 'bold 44px Georgia, serif' }); mouthSign.position.set(MOUTH.x, 3.45, MOUTH.z + 0.7); g.add(mouthSign);
   // Clear the trees off the road and the lot: Route V was cut through them.
   const keepOff = (x, z) => (Math.abs(x - ROAD_X) < 8 && z > LOT[2] - 40 && z < 56) || (x > LOT[0] - 6 && x < LOT[1] + 6 && z > LOT[2] - 30 && z < LOT[3] + 6) || (z > 44 && z < 56 && x > 40 && x < ROAD_X + 10);
-  const m4 = new T.Matrix4(), v = new T.Vector3(), zero = new T.Matrix4().makeScale(0, 0, 0);
+  const m4 = new T.Matrix4(), v = new T.Vector3(), sc = new T.Vector3(), zero = new T.Matrix4().makeScale(0, 0, 0);
+  const trees = [];   // the trunks that stay: what the wagon hits off the road
   scene.traverse(o => {
     if (!o.isInstancedMesh || o.count < 100 || !(o.geometry.type === 'CylinderGeometry' || o.geometry.type === 'IcosahedronGeometry')) return;
-    for (let i = 0; i < o.count; i++) { o.getMatrixAt(i, m4); v.setFromMatrixPosition(m4); if (keepOff(v.x, v.z)) o.setMatrixAt(i, zero); }
+    for (let i = 0; i < o.count; i++) {
+      o.getMatrixAt(i, m4); v.setFromMatrixPosition(m4);
+      if (keepOff(v.x, v.z)) { o.setMatrixAt(i, zero); continue; }
+      if (o.geometry.type === 'CylinderGeometry') { sc.setFromMatrixScale(m4); const r = 0.3 * sc.x + 0.1; trees.push({ x0: v.x - r, x1: v.x + r, z0: v.z - r, z1: v.z + r }); }
+    }
     o.instanceMatrix.needsUpdate = true;
   });
   scene.add(g);
@@ -94,7 +100,7 @@ export function prebuild({ scene, lib, world }, { seed }) {
   // ---------- the cave: a winding tour path of 4 m cells under the hill, down to a chamber ----------
   const cave = buildCave({ scene, lib, world, solid, r });
   world.zones.push(cave.zone); world.sees[cave.zone.id] = [];
-  return { cave, hut: HUT, mouth: MOUTH };
+  return { cave, hut: HUT, mouth: MOUTH, trees };
 }
 
 function buildCave({ scene, lib, world, solid, r }) {
@@ -179,7 +185,7 @@ function install(ctx) {
   c.showParked(false); wagon.visible = true;   // the real wagon all along, so it's the same car (backed in) every scene
   // what the car can hit: low outdoor boxes, minus the one that stood for your own car
   const boxes = world.colliders.filter(b => !b.on && b.y0 < 1 && b.y1 > 0.4 && b.y0 > -1 && !(CAR_SPOT.x > b.x0 && CAR_SPOT.x < b.x1 && CAR_SPOT.z > b.z0 && CAR_SPOT.z < b.z1));
-  c.car = createCar(wagon, { areas: AREAS, boxes, synth: ctx.sound.synth, onHit: s => { game.sound.thud(); if (s > 8) game.say('The wagon bangs into it. Something in the back slides over.'); } });
+  c.car = createCar(wagon, { bounds: BOUNDS, roads: AREAS, boxes: boxes.concat(B.trees), synth: ctx.sound.synth, onHit: s => { game.sound.thud(); if (s > 6) game.say(c.car.object.position.z > BOUNDS[3] - 3 ? 'The guard rail. The interstate is on the other side of it; the caverns aren’t.' : 'The wagon bangs into it. Something in the back slides over.', 3); } });
   c.wagon = wagon;
   const inLot = () => { const p = wagon.position; return p.x > LOT[0] && p.x < LOT[1] && p.z > LOT[2] && p.z < LOT[3]; };
   const drive = () => {

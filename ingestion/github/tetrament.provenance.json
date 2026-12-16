@@ -1,0 +1,198 @@
+{
+  "repo": "https://github.com/zalo/Tetrament",
+  "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+  "fetched": "2026-11-25T16:24:31.283Z",
+  "license": "MIT",
+  "author": "Johnathon Selstad (zalo)",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "f8a8d63ddc76f79656067f2391e0e96ded16aaade20d4b2ebca75e2cc4bf50fa"
+  },
+  "files": [
+    {
+      "path": "CLAUDE.md",
+      "sha256": "d2cb876c17897b63535a1a2e52e1089a9f13e5808473ac23e8a5559c1718eaf9",
+      "bytes": 3095
+    },
+    {
+      "path": "examples/app/app.js",
+      "sha256": "bd5b4ccf8f18bd65ffaeac17ded5d849185ca6a55f90cdb8e4163f02a6842b01",
+      "bytes": 6663
+    },
+    {
+      "path": "examples/app/lib/env.js",
+      "sha256": "6c410bdd0bea3085af69daa120c7cfebb429ac21b3ee8815b588a34d3068f4b8",
+      "bytes": 7559
+    },
+    {
+      "path": "examples/app/scenes/softbody.js",
+      "sha256": "70954cca057d8fe14c6af834b5e5afd2262567c4d34edfd75efb4b0430ab9e73",
+      "bytes": 7911
+    },
+    {
+      "path": "examples/app/styles.css",
+      "sha256": "5882a8c46bb42bb7fe4ebdd99bfd98eb1cc165932dc347b1353ad6c6d8b8d020",
+      "bytes": 4294
+    },
+    {
+      "path": "examples/softbody-basic/index.html",
+      "sha256": "dbeb6099d54128ed4266fd2f40b38b3ecd952b38b8cdadeb74d996efa0e64c0d",
+      "bytes": 20709
+    },
+    {
+      "path": "examples/tetrahedralization/index.html",
+      "sha256": "3eb6bb87624f3716019e41d9f9feb4a6d48c0ea956ff319ed04156cb7d578ba1",
+      "bytes": 9740
+    },
+    {
+      "path": "index.html",
+      "sha256": "bb3c782e536b1e287a2ef9000d0c8fedf87882baf3ee499fe783648ab193f4f1",
+      "bytes": 2854
+    },
+    {
+      "path": "lib/colliders/BoxCollider.js",
+      "sha256": "44c48907f597d4a6753bc5100a1feb7f2586f4e5ea0c9a1379fdc782d789bb17",
+      "bytes": 4149
+    },
+    {
+      "path": "lib/colliders/CapsuleCollider.js",
+      "sha256": "f33f2b71896d9761dccfc4fbc48c8ce27cbbc726bf09aa87369cd8ffb2532507",
+      "bytes": 3191
+    },
+    {
+      "path": "lib/colliders/MeshCollider.js",
+      "sha256": "f9ec73390af11ff298f666c0ac7e74d3b7922d356444fd76009c6b6c4fc7d5d8",
+      "bytes": 5276
+    },
+    {
+      "path": "lib/colliders/PlaneCollider.js",
+      "sha256": "b42af8f04adfb7c20a47a37bbe69fb9bf56b655842ad8dd27a9cde17eb950a95",
+      "bytes": 994
+    },
+    {
+      "path": "lib/colliders/SDFCollider.js",
+      "sha256": "6a9ee0d33b18dae13ca3ef1e679fe92a95990d3d43d091d7041022d4e21045a8",
+      "bytes": 5539
+    },
+    {
+      "path": "lib/colliders/SphereCollider.js",
+      "sha256": "c0751193f21b1ad6e4d074557442848c01c1c2977e1a9a8d487566306c7346b8",
+      "bytes": 2597
+    },
+    {
+      "path": "lib/controls/AnchorControl.js",
+      "sha256": "37af75c82165c5a29cf00dc4cb2612666a4804d1555ae0e1fc698b70c84345d6",
+      "bytes": 7202
+    },
+    {
+      "path": "lib/controls/DragControl.js",
+      "sha256": "c1bab4692608fa1ecc4585cdd7a00b9926e2984eb236ada9241eee479c2a36d7",
+      "bytes": 10436
+    },
+    {
+      "path": "lib/core/Grid.js",
+      "sha256": "ccd9be3f083e8b4efa1b6a6a1fa2c01f1e83835710e3f49b16c657af5e35a2c0",
+      "bytes": 3413
+    },
+    {
+      "path": "lib/core/shaderMath.js",
+      "sha256": "398d0c833ae47467185fcdf8c7416054dd45fcc69595c9e44cddfc07c56698d1",
+      "bytes": 4605
+    },
+    {
+      "path": "lib/core/SoftbodyGeometry.js",
+      "sha256": "f346ac1edaec042415abde8fac82f709688c586cd4f6972026b42b58147f7cfa",
+      "bytes": 7567
+    },
+    {
+      "path": "lib/core/SoftbodyInstance.js",
+      "sha256": "1c0c853d0f920439f1bf5deaf63619dc28dc0a4382e9e9f6e647e1b532150e91",
+      "bytes": 3117
+    },
+    {
+      "path": "lib/core/SoftbodySimulation.js",
+      "sha256": "aa2f3111b968e67f39eaa2e0594c56061c0fd43b26be502570d4d0fa23709bbf",
+      "bytes": 44233
+    },
+    {
+      "path": "lib/core/StructuredArray.js",
+      "sha256": "5c3444076477a56f5846ef9da79b199af1c47c9db8a732742e3e5a1d012f6eaa",
+      "bytes": 5696
+    },
+    {
+      "path": "lib/debug/StrainVisualizer.js",
+      "sha256": "7630a7376128d3f4fc38d9429537ee48bf205ce08d4e2d9b1035c70144fdbfee",
+      "bytes": 7801
+    },
+    {
+      "path": "lib/debug/TetVisualizer.js",
+      "sha256": "d4eaca8260978a75e9e50f44e26f68d26bf6d96f9d367c5eac95298fcfcfde06",
+      "bytes": 23527
+    },
+    {
+      "path": "lib/geometry/BoxGenerator.js",
+      "sha256": "ae59c517cdfeb4c0ad073aa790c8b4b26440041b6f33182a758535c23a8ad84d",
+      "bytes": 3683
+    },
+    {
+      "path": "lib/geometry/ModelProcessor.js",
+      "sha256": "7727312aeada3c1050e4a37cfcf67e8dc8e861034db274da839350ad75a6a43d",
+      "bytes": 9308
+    },
+    {
+      "path": "lib/geometry/SphereGenerator.js",
+      "sha256": "251e8b5630b8c5d7dac21f85e2c0aa658029ffa604da124ff30dc31ed97d526f",
+      "bytes": 4512
+    },
+    {
+      "path": "lib/geometry/TorusGenerator.js",
+      "sha256": "2a060beb991da0fccd34abd13d7095415bf4c5f7b97aa844296d67bdb6124eb6",
+      "bytes": 6431
+    },
+    {
+      "path": "lib/geometry/TubeGenerator.js",
+      "sha256": "8dd504df3562190c31916f01cc6fab6ee0ab208a0e1f03bf9aefcc992a9bd3de",
+      "bytes": 3445
+    },
+    {
+      "path": "lib/index.d.ts",
+      "sha256": "90efd26776b4afc6d82fb9338287b5c0e24adfecc02ade6653dd39fea3dd8cd1",
+      "bytes": 13348
+    },
+    {
+      "path": "lib/index.js",
+      "sha256": "bb108a4594ac1af70ee7759f75df88bea64ffea0f827649da845c186812bb00f",
+      "bytes": 2025
+    },
+    {
+      "path": "lib/tetrahedralize/tetrahedralize.js",
+      "sha256": "5562dbd5820ece4a88eccaf0fd729a207f033c050e10dc865eaa466acffb510c",
+      "bytes": 1546
+    },
+    {
+      "path": "lib/tetrahedralize/Tetrahedralizer.js",
+      "sha256": "8e0d4f11b039c88a728e80a6dd74097d812f77b3de53c2c2929cad56dc95d94f",
+      "bytes": 21230
+    },
+    {
+      "path": "lib/utils/math.js",
+      "sha256": "167c97070774c81de4a06105b1f0ec5833fa333940f009b405042162c8a2bb0e",
+      "bytes": 6808
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "f8a8d63ddc76f79656067f2391e0e96ded16aaade20d4b2ebca75e2cc4bf50fa",
+      "bytes": 1074
+    },
+    {
+      "path": "package.json",
+      "sha256": "dd5a336809952acf9d1a67b88a7be0a34b83d0ce125bc92758232f60c4b4a191",
+      "bytes": 1915
+    },
+    {
+      "path": "README.md",
+      "sha256": "da7d9be68d4857cc748169853a3d54101d2aab4ba1f8ce59fc1ba42c31a6681a",
+      "bytes": 6513
+    }
+  ]
+}

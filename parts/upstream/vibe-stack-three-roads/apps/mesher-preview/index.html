@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Road Mesher Preview</title>
+  </head>
+  <body>
+    <canvas id="preview"></canvas>
+    <header class="case-toolbar" aria-label="Road case navigation">
+      <button id="previous-case" class="icon-button" type="button" title="Previous case" aria-label="Previous case">&#8249;</button>
+      <label class="case-picker">
+        <span class="sr-only">Road case</span>
+        <select id="case-select" aria-label="Road case"></select>
+      </label>
+      <output id="case-counter" class="case-counter"></output>
+      <button id="next-case" class="icon-button" type="button" title="Next case" aria-label="Next case">&#8250;</button>
+      <span class="toolbar-divider" aria-hidden="true"></span>
+      <button id="reset-camera" class="icon-button reset-button" type="button" title="Reset camera" aria-label="Reset camera">&#8634;</button>
+    </header>
+    <div class="camera-mode-control" role="group" aria-label="Camera mode">
+      <button class="camera-mode-button is-active" type="button" data-camera-mode="orbit" aria-pressed="true">Orbit</button>
+      <button class="camera-mode-button" type="button" data-camera-mode="fly" aria-pressed="false" title="Fly with mouse look and WASD">Fly</button>
+    </div>
+    <div id="loading-state" class="loading-state" role="status" aria-live="polite">Compiling road model</div>
+    <div id="error-state" class="error-state" role="alert" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

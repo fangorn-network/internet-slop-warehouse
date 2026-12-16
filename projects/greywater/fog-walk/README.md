@@ -2,6 +2,12 @@
 
 [Open the playable Greywater crossing](http://127.0.0.1:8094/projects/greywater/fog-walk/). The starting point is on the Lyon Park river path. Follow the shoreline under the bridge, continue to the land-side connector, and take it to the sidewalk. The sidewalk follows the expressway’s grade onto the bridge. Press M to see the route. Use WASD to move, Shift to move faster, and Esc to pause.
 
+## Look and rendering
+
+The frame renders once into a 4× MSAA half-float target. GTAO reads that target's depth and rebuilds normals from it, so it adds no second scene pass. A single composite pass fades the occlusion with the fog, applies AgX tone mapping, a light grade and vignette, and dithers the fog's gradients. Image-based light comes from a procedural fog dome (`fog-environment.js`) whose horizon is the fog colour, so a surface reads as its albedo against the veil. Misty Pines remains available as `environment.source: 'hdri'`. The fog keeps its density past a soft clear radius of about 5.5 m. Paving and soil read damp. Untextured materials share a micro-roughness map.
+
+All tuned values live in `look.js`. Press **F9**, or open with `?debug=1`, for the look-dev panel, which covers tone mapping and exposure, environment, sun, fog, damp surfaces, AO, grade, and a frame and draw-call readout. **Copy config JSON** outputs a replacement `look.js` object.
+
 ## Region and scale
 
 The playable layout uses an OpenStreetMap survey of the Ahdawagam trail, East Riverview Expressway, 2nd Avenue South and the west-bank paths. The mapped deck is 411.85 m long. The terrain grid samples the public USGS 3DEP bare-earth DEM at 2 m in a coordinate frame aligned with the bridge. Mapped footpaths, island positions and building footprints retain metre scale. Deck elevations interpolate between the adjoining grades. Bridge cross sections, parapets, piers, signals and fences are approximate meshes interpreted from the recordings and aerial reference.
@@ -55,7 +61,7 @@ python3 projects/greywater/fog-walk/prepare-capture.py "$capture_zip"
 python3 -m http.server 8094 --bind 127.0.0.1
 ```
 
-The OSM extract covers `-89.8393,44.38145,-89.8317,44.38685`. The 320 × 320 GeoTIFF was requested in EPSG:4326 using the bounds `-89.8391,44.3816,-89.8322,44.3865`. The builder reads the tiepoint and pixel scale recorded by the GeoTIFF. Capture-derived assets live in the ignored `capture/` directory.
+The OSM extract covers `-89.8393,44.38145,-89.8317,44.38685`. The 320 × 320 GeoTIFF was requested in EPSG:4326 using the bounds `-89.8391,44.3816,-89.8322,44.3865`. The builder reads the tiepoint and pixel scale recorded by the GeoTIFF. Capture-derived assets live in `capture/`. The three surface tiles shared with the Outskirts are included in its local game package.
 
 [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapped Riverview bridge](https://www.openstreetmap.org/way/116421383) · [City GIS](https://www.wirapids.gov/379/MapsGIS) · [USGS 3DEP elevation service](https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer)
 

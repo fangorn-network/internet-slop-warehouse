@@ -98,7 +98,7 @@ def lens(name,x,z,r,y,length,mat,root):
         face.use_smooth=True
 
 
-def visor(z,r,y,depth,root):
+def visor(z,r,y,depth,root,mat=None):
     vertices=[]
     for width in (r,r+.016):
         for side in (0,1):
@@ -110,7 +110,7 @@ def visor(z,r,y,depth,root):
     for i in range(16):
         faces.extend([(i+1,i,i+17,i+18),(i+34,i+35,i+52,i+51),
             (i+17,i+51,i+52,i+18),(i,i+1,i+35,i+34)])
-    obj=poly("Tunnel visor",vertices,faces,aged,root)
+    obj=poly("Tunnel visor",vertices,faces,mat or aged,root)
     for f in obj.data.polygons:
         f.use_smooth=True
 
@@ -146,66 +146,205 @@ def base_and_pole(root,height,sizes):
     box("Handhole cover",(.53*sizes[0],-sizes[0]-.014,.62),(.097,.018,.205),steel,root,.010)
 
 
-mast=group("Signal mast")
-base_and_pole(mast,5.98,(.153,.079))
-box("Mast saddle",(.025,-.026,5.49),(.286,.28,.26),aged,mast,.026)
+# --- Signal hardware v2: construction detail + weathered materials baked to PBR (weathering.py). ---
+import sys
+sys.path.insert(0, str(OUT))
+from weathering import weathered, bake_component
 
-arm=group("Signal mast arm")
-# +X is the span. Its one metre authored length stretches to the surveyed span.
-sections=[(0,.108),(.11,.100),(.60,.078),(1,.054)]
-vertices=[(x,r*cos(i*pi/8),r*sin(i*pi/8)+x*.08) for x,r in sections for i in range(16)]
-faces=[]
-for row in range(3):
-    for i in range(16):
-        a=row*16+i
-        b=row*16+(i+1)%16
-        faces.append((a,b,b+16,a+16))
-tube=poly("Tapered steel mast tube",vertices,faces,steel,arm)
-for face in tube.data.polygons: face.use_smooth=True
+zinc = weathered("Weathered galvanizing", (.40, .40, .385), metal=.85, rough=.42, spangle=.35,
+                 fade=(.52, .52, .50), fade_amount=.55, streaks=.55, grime=.75, chip=(.16, .075, .035),
+                 chip_amount=.12, chip_rough=.9, bump=.18)
+zinc_dark = weathered("Dull zinc fittings", (.25, .25, .24), metal=.8, rough=.55, fade=(.4, .4, .38),
+                      fade_amount=.5, chip=(.15, .07, .03), chip_amount=.35, chip_rough=.92, bump=.3)
+bolt_rust = weathered("Rusted hardware", (.17, .075, .035), rough=.88, fade=(.25, .14, .07), fade_amount=.7,
+                      chip=(.32, .31, .29), chip_amount=.2, chip_metal=.8, chip_rough=.45, bump=.5)
+footing = weathered("Weathered footing concrete", (.33, .31, .28), rough=.93, fade=(.42, .40, .36),
+                    fade_amount=.6, grime=1.0, ground=(-.15, .25), chip=(.45, .43, .40), chip_amount=.15,
+                    chip_rough=.96, bump=.6)
+housing = weathered("Faded federal yellow polycarbonate", (.50, .34, .045), rough=.5, fade=(.56, .47, .27),
+                    fade_amount=.75, streaks=.6, grime=.3, ground=(-.6, .1), dust=.6,
+                    chip=(.08, .075, .065), chip_amount=.08, chip_rough=.7, bump=.25)
+backplate = weathered("Chalked black aluminium backplate", (.022, .022, .021), rough=.55,
+                      fade=(.085, .085, .08), fade_amount=.8, streaks=.5, grime=.2, ground=(-.7, .1), dust=.5,
+                      chip=(.45, .45, .44), chip_amount=.2, chip_metal=.9, chip_rough=.4, bump=.2)
+reflective = weathered("Worn retroreflective border", (.62, .46, .03), rough=.35, fade=(.45, .4, .25),
+                       fade_amount=.5, grime=.2, ground=(-.7, .1), chip=(.03, .03, .03), chip_amount=.4,
+                       chip_rough=.6, bump=.15)
+gasket = weathered("Perished black rubber", (.025, .025, .024), rough=.85, fade=(.07, .07, .068),
+                   fade_amount=.6, bump=.35)
+lens_red = weathered("Dead red LED lens", (.10, .018, .012), rough=.22, grime=.25, ground=(-.6, .1),
+                     dots=260.0, emissive_dots=(.16, .03, .02), bump=.35)
+lens_amber = weathered("Dead amber LED lens", (.12, .055, .01), rough=.22, grime=.25, ground=(-.6, .1),
+                       dots=260.0, emissive_dots=(.2, .1, .02), bump=.35)
+lens_green = weathered("Dead green LED lens", (.012, .06, .045), rough=.22, grime=.25, ground=(-.6, .1),
+                       dots=260.0, emissive_dots=(.03, .11, .08), bump=.35)
+ped_face = weathered("Dark pedestrian lens", (.018, .018, .017), rough=.25, grime=.3, ground=(2.4, 2.9),
+                     dots=420.0, emissive_dots=(.05, .045, .04), bump=.3)
+enamel = weathered("Weathered white sign sheeting", (.62, .62, .58), rough=.45, fade=(.55, .54, .48),
+                   fade_amount=.5, streaks=.5, grime=.2, ground=(.9, 1.1), chip=(.4, .4, .4), chip_amount=.1,
+                   chip_metal=.8, bump=.15)
+ink = weathered("Sign legend", (.03, .03, .03), rough=.5, fade=(.12, .12, .115), fade_amount=.5, bump=.1)
+cabinet_skin = weathered("Weathered aluminium cabinet", (.46, .46, .44), metal=.7, rough=.48,
+                         fade=(.55, .55, .52), fade_amount=.6, streaks=.8, grime=1.0, ground=(.0, .55),
+                         chip=(.3, .3, .29), chip_amount=.1, chip_metal=.9, chip_rough=.35, bump=.25, dust=.4)
 
-head=group("Three aspect head")
-box("Sectional cast metal housing",(0,0,0),(.332,.235,.946),traffic,head,.036)
-box("Rounded backplate",(0,.047,0),(.49,.055,1.11),aged,head,.023)
-box("Hanger bracket",(0,.07,.50),(.112,.13,.20),steel,head,.013)
-for z,color in [(.29,red),(0,yellow),(-.29,green)]:
-    box("Lens door",(0,-.113,z),(.302,.051,.284),traffic,head,.013)
-    lens("Recess and seal",0,z,.119,-.144,.023,rubber,head)
-    lens("Unpowered ribbed lens",0,z,.098,-.157,.021,color,head)
-    for i in range(-4,5):
-        rib=box("Fresnel rib",(0,-.166,z+i*.018),
-                (.17*(1-abs(i)*.115),.007,.004),color,head,.001)
-    visor(z,.112,-.139,.21,head)
-    for x in [-.151,.151]:
-        box("Door hinge",(x,-.129,z-.024),(.021,.027,.086),aged,head,.003)
 
-ped=group("Pedestrian assembly")
-base_and_pole(ped,2.83,(.055,.042))
-box("Aluminum signal housing",(0,-.035,2.67),(.368,.226,.367),aged,ped,.026)
-box("Raised gasket",(0,-.147,2.67),(.317,.044,.316),rubber,ped,.011)
-box("Dark LED face",(0,-.172,2.67),(.291,.016,.287),glass,ped,.008)
-for x in [-.159,.159]:
-    box("Side baffle",(x,-.220,2.684),(.019,.133,.315),aged,ped,.006)
-roof=box("Rain hood",(0,-.214,2.837),(.35,.167,.021),aged,ped,.008)
-roof.rotation_euler[0]=-.18
-box("Button casting",(0,.070,1.04),(.127,.118,.16),aged,ped,.015)
-lens("Button elastomer",0,1.04,.034,.139,.012,rubber,ped)
-button=box("Side arrow insert",(0,.138,1.04),(.039,.012,.016),sign,ped,.003)
-plate=box("Press for crossing enamel plaque",(0,.064,1.32),(.21,.022,.245),sign,ped,.012)
-for z,words in [(1.375,"PUSH BUTTON"),(1.332,"FOR"),(1.287,"WALK SIGNAL")]:
-    glyph=text("Plaque lettering",words,0,.077,z,.026,black,ped)
-    bpy.context.view_layer.objects.active.update_tag()
-    bpy.context.view_layer.objects.active.rotation_euler[2]=pi
+def ring(name, z, r, height, mat, root, sides=24, x=0, y=0):
+    return cyl(name, x, y, [(z, r), (z + height, r)], mat, root, sides)
 
-cab=group("Signal controller cabinet")
-box("Concrete controller pad",(0,0,.035),(.88,.69,.17),foundation,cab,.029)
-box("Cabinet base",(0,0,.22),(.65,.48,.28),aged,cab,.015)
-box("Aluminum NEMA enclosure",(0,0,.86),(.65,.50,1.18),steel,cab,.022)
-box("Door seam",(0,-.254,.87),(.596,.018,1.084),aged,cab,.018)
-box("Door skin",(0,-.271,.87),(.568,.018,1.056),steel,cab,.016)
-for x in (-.22,-.145,-.070,.005,.08,.155,.23):
-    box("Stamped ventilation louver",(x,-.282,1.26),(.047,.015,.012),aged,cab,.002)
-box("Latch plate",(.213,-.286,.76),(.047,.022,.136),aged,cab,.008)
-cyl("Conduit stub",.29,.215,[(.0,.036),(.41,.033)],rust,cab,10)
+
+def bolt(name, x, y, z, root, axis="z", length=.05, r=.013):
+    if axis == "z":
+        cyl(name + " shank", x, y, [(z, r * .8), (z + length, r * .8)], bolt_rust, root, 8)
+        cyl(name + " nut", x, y, [(z + length * .45, r * 1.7), (z + length * .45 + r * 1.4, r * 1.7)],
+            bolt_rust, root, 6)
+    else:
+        b = box(name, (x, y, z), (r * 2.6, length, r * 2.6), bolt_rust, root, .003)
+
+
+def footing_and_base(root, plate, bolt_circle, pole_r, pad_r):
+    # Cast-in-place footing standing 15 cm proud of grade with a chamfered top, grout, and a slip base plate.
+    cyl("Footing", 0, 0, [(-.30, pad_r), (.10, pad_r), (.14, pad_r - .035), (.15, pad_r - .04)], footing, root, 28)
+    box("Grout bed", (0, 0, .162), (plate * .92, plate * .92, .024), footing, root, .01)
+    box("Base plate", (0, 0, .195), (plate, plate, .038), zinc_dark, root, .006)
+    for x in (-1, 1):
+        for y in (-1, 1):
+            bx, by = x * bolt_circle, y * bolt_circle
+            cyl("Anchor rod", bx, by, [(.14, .012), (.31, .012)], bolt_rust, root, 8)
+            cyl("Leveling nut", bx, by, [(.15, .022), (.172, .022)], bolt_rust, root, 6)
+            cyl("Washer", bx, by, [(.214, .026), (.22, .026)], zinc_dark, root, 12)
+            cyl("Top nut", bx, by, [(.22, .022), (.245, .022)], bolt_rust, root, 6)
+            cyl("Nut cap", bx, by, [(.245, .02), (.262, .016), (.27, .008)], zinc_dark, root, 10)
+    cyl("Pole fillet weld", 0, 0, [(.214, pole_r + .018), (.235, pole_r + .003)], zinc_dark, root, 24)
+
+
+def tapered_pole(root, height, r0, r1, sides=28, pieces=4):
+    # Built as stacked sections so the unwrap packs as several short islands instead of one long strip.
+    radius = lambda z: r0 + (r1 - r0) * (z - .21) / (height - .21)
+    cuts = [.21 + (height - .21) * k / pieces for k in range(pieces + 1)]
+    for a, b in zip(cuts, cuts[1:]):
+        cyl("Tapered pole section", 0, 0, [(a, radius(a)), (b, radius(b))], zinc, root, sides)
+    cyl("Pole cap", 0, 0, [(height, r1 * 1.08), (height + .03, r1 * 1.08), (height + .06, r1 * .8),
+                           (height + .075, r1 * .2)], zinc_dark, root, 20)
+
+
+def handhole(root, r, z):
+    box("Handhole frame", (0, -r - .004, z), (.15, .03, .27), zinc_dark, root, .012)
+    box("Handhole cover", (0, -r - .021, z), (.128, .012, .245), zinc, root, .01)
+    for dz in (-.095, .095):
+        box("Cover screw", (0, -r - .03, z + dz), (.018, .01, .018), bolt_rust, root, .003)
+    box("Ground lug boss", (.03, -r - .01, z - .2), (.03, .02, .03), bolt_rust, root, .004)
+
+
+mast = group("Signal mast")
+footing_and_base(mast, .50, .165, .155, .36)
+tapered_pole(mast, 6.25, .155, .092)
+handhole(mast, .152, .62)
+box("Pole ID tag", (0, -.149, 1.75), (.075, .006, .11), enamel, mast, .003)
+text("Pole number", "S-14", 0, -.153, 1.76, .028, ink, mast)
+# Arm connection: pole-side clamp plate and the arm's flange plate, six high-strength bolts.
+box("Pole clamp plate", (.112, 0, 5.49), (.03, .30, .36), zinc_dark, mast, .01)
+box("Clamp shoulder", (.07, 0, 5.49), (.07, .22, .34), zinc_dark, mast, .02)
+for y in (-.11, .11):
+    for z in (-.14, 0, .14):
+        box("Flange bolt head", (.137, y, 5.49 + z), (.022, .034, .034), bolt_rust, mast, .004)
+cyl("Wire inlet grommet", -.095, 0, [(5.2, .022), (5.25, .022)], gasket, mast, 10)
+
+ARM = 11.0
+arm = group("Signal mast arm")
+# +X is the span: 11 m authored; the assembly scales X to the surveyed reach. Upswept, tapered, end-capped.
+sections = []
+for i in range(9):
+    t = i / 8
+    sections.append((t * ARM, .118 - .058 * t, .25 * t * t + .05 * t))
+sides = 22
+for row in range(len(sections) - 1):
+    pair = sections[row:row + 2]
+    vertices = [(x + .148, r * cos(j * 2 * pi / sides), r * sin(j * 2 * pi / sides) + rise)
+                for x, r, rise in pair for j in range(sides)]
+    faces = [(j, (j + 1) % sides, (j + 1) % sides + sides, j + sides) for j in range(sides)]
+    tube = poly("Upswept mast arm section", vertices, faces, zinc, arm)
+    for face in tube.data.polygons:
+        face.use_smooth = True
+box("Arm flange plate", (.137, 0, 0), (.026, .30, .36), zinc_dark, arm, .01)
+box("Arm end cap", (ARM + .148, 0, .30), (.016, .13, .13), zinc_dark, arm, .02)
+for x in (ARM * .58, ARM * .98):
+    rise = .25 * (x / ARM) ** 2 + .05 * (x / ARM)
+    r = .118 - .058 * x / ARM
+    box("Hanger clamp band", (x + .148, 0, rise), (.05, r * 2.25, r * 2.25), zinc_dark, arm, .015)
+
+head = group("Three aspect head")
+# 12 in. three-section polycarbonate head with tunnel visors and a louvered backplate with a reflective border.
+box("Backplate", (0, .062, 0), (.66, .028, 1.22), backplate, head, .03)
+for z in (-.5, .5):
+    box("Backplate louver band", (0, .046, z), (.6, .006, .05), backplate, head, .004)
+for side in (-1, 1):
+    box("Reflective border", (side * .307, .046, 0), (.046, .005, 1.18), reflective, head, .004)
+for side in (-1, 1):
+    box("Reflective border", (0, .046, side * .587), (.66, .005, .046), reflective, head, .004)
+for z, lens_mat in [(.355, lens_red), (0, lens_amber), (-.355, lens_green)]:
+    box("Section body", (0, 0, z), (.36, .24, .345), housing, head, .03)
+    for side in (-1, 1):
+        for k in range(4):
+            box("Moulded side rib", (side * .184, .04 - k * .045, z), (.01, .014, .3), housing, head, .003)
+    box("Lens door", (0, -.128, z), (.33, .028, .33), housing, head, .02)
+    lens("Lens gasket", 0, z, .147, -.142, .012, gasket, head)
+    lens("LED lens", 0, z, .138, -.15, .016, lens_mat, head)
+    visor(z, .152, -.146, .26, head, housing)
+    box("Wing latch", (.172, -.13, z - .02), (.025, .03, .06), bolt_rust, head, .005)
+    for zz in (z - .11, z + .11):
+        box("Door hinge pin", (-.172, -.13, zz), (.02, .03, .045), zinc_dark, head, .004)
+cyl("Top mounting tube", 0, 0, [(.52, .03), (.71, .03)], zinc_dark, head, 14)
+box("Top hub", (0, 0, .535), (.14, .14, .05), housing, head, .012)
+box("Bottom hub", (0, 0, -.535), (.14, .14, .05), housing, head, .012)
+cyl("Astro clamp", 0, 0, [(.66, .045), (.71, .045)], zinc_dark, head, 14)
+
+ped = group("Pedestrian assembly")
+footing_and_base(ped, .30, .095, .062, .22)
+tapered_pole(ped, 2.95, .062, .052, 20)
+handhole(ped, .061, .5)
+box("Countdown housing", (0, -.04, 2.67), (.40, .24, .40), housing, ped, .03)
+box("Clamshell bracket", (0, .1, 2.67), (.12, .06, .3), zinc_dark, ped, .01)
+box("Face gasket", (0, -.162, 2.67), (.355, .012, .355), gasket, ped, .008)
+box("Dark pedestrian face", (0, -.17, 2.67), (.33, .01, .33), ped_face, ped, .006)
+box("Egg-crate visor top", (0, -.25, 2.86), (.38, .17, .014), housing, ped, .004)
+for x in (-.19, .19):
+    box("Egg-crate visor side", (x, -.25, 2.67), (.014, .17, .39), housing, ped, .004)
+for z in (2.57, 2.67, 2.77):
+    box("Visor slat", (0, -.25, z), (.37, .16, .006), housing, ped, .002)
+# Accessible push button station with tactile arrow and speaker grille, and the R10-3e plaque above it.
+box("APS housing", (0, .085, 1.07), (.13, .07, .25), cabinet_skin, ped, .02)
+lens("Push button", 0, 1.03, .026, .126, .012, cabinet_skin, ped)
+box("Tactile arrow", (0, .128, 1.1), (.05, .01, .014), bolt_rust, ped, .003)
+for k in range(5):
+    box("Speaker slot", (0, .122, 1.15 + k * .012), (.06, .006, .004), gasket, ped, .001)
+box("Plaque", (0, .07, 1.36), (.23, .016, .3), enamel, ped, .01)
+for z, words, size in [(1.45, "PUSH", .034), (1.40, "BUTTON", .03), (1.355, "FOR", .024), (1.31, "WALK", .03)]:
+    glyph = text("Plaque legend", words, 0, .079, z, size, ink, ped)
+    bpy.context.view_layer.objects.active.rotation_euler[2] = pi
+for z in (1.235, 1.485):
+    box("Plaque strap", (0, .064, z), (.08, .022, .02), zinc_dark, ped, .003)
+
+cab = group("Signal controller cabinet")
+box("Concrete controller pad", (0, 0, .03), (1.05, .82, .2), footing, cab, .03)
+box("Pad apron", (0, 0, -.06), (1.12, .9, .04), footing, cab, .02)
+box("Cabinet plinth", (0, 0, .2), (.72, .54, .14), cabinet_skin, cab, .012)
+box("NEMA enclosure", (0, 0, .87), (.72, .54, 1.2), cabinet_skin, cab, .018)
+box("Drip roof", (0, 0, 1.49), (.76, .58, .03), cabinet_skin, cab, .01)
+box("Door", (0, -.279, .86), (.64, .02, 1.08), cabinet_skin, cab, .012)
+box("Police panel door", (.17, -.292, 1.08), (.18, .008, .22), cabinet_skin, cab, .006)
+for z in (.5, 1.2):
+    box("Hinge", (-.33, -.285, z), (.02, .03, .12), zinc_dark, cab, .004)
+box("Handle", (.27, -.30, .82), (.03, .03, .16), zinc_dark, cab, .008)
+box("Lock cylinder", (.27, -.31, .93), (.025, .01, .025), bolt_rust, cab, .004)
+for k in range(9):
+    box("Louver", (0, -.294, .42 + k * .02), (.42, .012, .006), cabinet_skin, cab, .002)
+for k in range(9):
+    box("Upper louver", (0, -.294, 1.24 + k * .02), (.42, .012, .006), cabinet_skin, cab, .002)
+box("Warning decal", (-.12, -.291, 1.02), (.16, .004, .1), enamel, cab, .002)
+text("Decal text", "DANGER 120V", -.12, -.294, 1.02, .016, ink, cab)
+cyl("Conduit sweep", .3, .2, [(-.05, .035), (.24, .033)], bolt_rust, cab, 12)
+cyl("Ground rod clamp", -.38, .3, [(.05, .012), (.2, .012)], bolt_rust, cab, 8)
 
 grate=group("Gutter grate")
 box("Cast frame",(0,0,.004),(.61,.38,.035),aged,grate,.012)
@@ -307,6 +446,10 @@ box("Bottom return",(.5,.014,-.038),(1,.073,.025),aged,rail,.005)
 
 roots=[mast,arm,head,ped,cab,grate,way,bench,table,grill,shelter,rail_post,rail]
 for i,root in enumerate(roots):
-    root.location.x=5*i
+    root.location.x=5*i if i<2 else 5*i+12
+bpy.context.view_layer.update()
+for root, size in [(mast, 2048), (arm, 1024), (head, 1024), (ped, 1024), (cab, 1024)]:
+    bake_component(root, OUT, size)
 bpy.ops.wm.save_as_mainfile(filepath=str(OUT/'street-infrastructure.blend'))
-bpy.ops.export_scene.gltf(filepath=str(OUT/'street-infrastructure.glb'),export_format="GLB",export_apply=True)
+bpy.ops.export_scene.gltf(filepath=str(OUT/'street-infrastructure.glb'),export_format="GLB",export_apply=True,
+    export_tangents=True,export_image_format='JPEG',export_image_quality=88)

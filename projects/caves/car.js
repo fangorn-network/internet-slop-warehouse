@@ -1,18 +1,20 @@
 // SPDX-License-Identifier: CC0-1.0
-// Your car, driven: a bicycle model (steer the front wheels, the rear follows) on flat ground, kept on the drivable
-// areas you give it, stopped by box colliders. W/S throttle and brake (and reverse from a stop), A/D steer, from the
+// Your car, driven: a bicycle model (steer the front wheels, the rear follows) on flat ground, inside a boundary,
+// stopped by box colliders (buildings, cars, trees). Roads are fast; off them (grass) it's slow and drags. W/S throttle and brake (and reverse from a stop), A/D steer, from the
 // hotel's input (controls.input is turned by the look yaw, so the raw keys are recovered from it).
 //
-//   const car = createCar(object, { areas, boxes, synth });   car.update(dt, controls.input);   car.speed
+//   const car = createCar(object, { bounds, roads, boxes, synth });   car.update(dt, controls.input);   car.speed
 import * as T from 'three';
 
+const GRASS = 9;   // m/s you can keep up off the road
 const WHEELBASE = 2.75, MAX_STEER = 0.52, TOP = 22, REVERSE = 5, ACCEL = 4.8, BRAKE = 10, DRAG = 0.35, ROLL = 1.2;
 const HALF = [0.92, 2.35];   // half the wagon's width and length (Grab3D 1990s station wagon)
 
-/** areas: [[x0, x1, z0, z1]] the car may be on; boxes: { x0, x1, z0, z1 } it can hit (outdoor colliders, low enough to). */
-export function createCar(object, { areas, boxes, synth, onHit = () => {} }) {
-  const c = { object, speed: 0, steer: 0, heading: object.rotation.y, engine: null };
-  const inside = (x, z) => areas.some(([x0, x1, z0, z1]) => x >= x0 && x <= x1 && z >= z0 && z <= z1);
+/** bounds: [x0, x1, z0, z1] it can't leave; roads: [[x0, x1, z0, z1]] paved (anywhere else is grass); boxes: { x0, x1, z0, z1 } it can hit. */
+export function createCar(object, { bounds, roads, boxes, synth, onHit = () => {} }) {
+  const c = { object, speed: 0, steer: 0, heading: object.rotation.y, engine: null, paved: true };
+  const inside = (x, z) => x >= bounds[0] && x <= bounds[1] && z >= bounds[2] && z <= bounds[3];
+  const onRoad = (x, z) => roads.some(([x0, x1, z0, z1]) => x >= x0 && x <= x1 && z >= z0 && z <= z1);
   const corners = (x, z, h) => {   // the four corners of the body and the middle of each side
     const f = [Math.sin(h), Math.cos(h)], r = [Math.cos(h), -Math.sin(h)], out = [];
     for (const [a, b] of [[1, 1], [1, -1], [-1, 1], [-1, -1], [0, 1], [0, -1], [1, 0], [-1, 0]]) out.push([x + f[0] * HALF[1] * a + r[0] * HALF[0] * b, z + f[1] * HALF[1] * a + r[1] * HALF[0] * b]);
@@ -48,6 +50,8 @@ export function createCar(object, { areas, boxes, synth, onHit = () => {} }) {
     if (Z > 0.1) c.speed += (c.speed < 0 ? BRAKE : ACCEL * (1 - c.speed / TOP)) * dt;
     else if (Z < -0.1) c.speed -= (c.speed > 0.2 ? BRAKE : ACCEL * 0.6) * dt;
     else c.speed -= Math.sign(c.speed) * Math.min(Math.abs(c.speed), (ROLL + DRAG * Math.abs(c.speed)) * dt);
+    c.paved = onRoad(object.position.x, object.position.z);
+    if (!c.paved && Math.abs(c.speed) > GRASS) c.speed -= Math.sign(c.speed) * Math.min(Math.abs(c.speed) - GRASS, 9 * dt);   // grass: it bogs down to a crawl's worth of speed
     c.speed = Math.max(-REVERSE, Math.min(TOP, c.speed));
     const want = -X * MAX_STEER * (1 - 0.55 * Math.min(1, Math.abs(c.speed) / TOP));   // less lock at speed
     c.steer += (want - c.steer) * Math.min(1, dt * 5);
@@ -56,7 +60,15 @@ export function createCar(object, { areas, boxes, synth, onHit = () => {} }) {
     const nx = p.x + Math.sin(h) * c.speed * dt, nz = p.z + Math.cos(h) * c.speed * dt;
     if (free(nx, nz, h)) { p.x = nx; p.z = nz; c.heading = h; }
     else if (free(p.x, p.z, h) && Math.abs(c.speed) < 1) c.heading = h;   // turning on the spot against a kerb is allowed at a crawl
-    else { if (Math.abs(c.speed) > 3) onHit(Math.abs(c.speed)); c.speed *= -0.15; }
+    else {
+      if (Math.abs(c.speed) > 3 && !(c.hitT > 0)) { onHit(Math.abs(c.speed)); c.hitT = 0.8; }
+      // Scrape along it: keep whichever half of the move is free, losing speed. Stopping dead left you pinned nose-first
+      // on the guard rail after overshooting the frontage road, where only reversing (which nobody guesses) got you off.
+      if (free(nx, p.z, h)) { p.x = nx; c.heading = h; c.speed *= 1 - 3 * dt; }
+      else if (free(p.x, nz, h)) { p.z = nz; c.heading = h; c.speed *= 1 - 3 * dt; }
+      else c.speed *= -0.15;
+    }
+    c.hitT = (c.hitT ?? 0) - dt;
     object.rotation.y = c.heading;
     if (c.engine && synth.ctx) {
       const t = synth.ctx.currentTime, rpm = 1 + Math.abs(c.speed) / TOP * 3.2 + (Z > 0.1 ? 0.25 : 0);

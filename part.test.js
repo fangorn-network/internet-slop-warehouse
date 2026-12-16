@@ -1,7 +1,7 @@
 // skill and source parts: checked, stored under their key, and every seed skill parses.
 import { test, expect } from "vitest";
 import { readFileSync } from "node:fs";
-import { preparePart, skillOf } from "./part.js";
+import { preparePart, skillOf, missingFiles } from "./part.js";
 import { measure } from "./site/measure.js";
 
 const stored = new Map();
@@ -16,16 +16,90 @@ test("a skill is a SKILL.md with a name and description", async () => {
     await expect(preparePart(fangorn, { type: "skill", id: "x", title: "X", content: "# no frontmatter" })).rejects.toThrow(/frontmatter/);
     expect(() => skillOf("---\nname: Bad Name\ndescription: d\n---")).toThrow(/lowercase/);
     expect(() => skillOf("---\nname: ok\n---")).toThrow(/description/);
+    expect(skillOf("---\nname: ok\ndescription: >-\n  Builds paper\n  worlds.\nlicense: MIT\n---").description).toBe("Builds paper worlds.");
+    expect(skillOf("---\nname: ok\ndescription: |\n  one\n  two\n---").description).toBe("one\ntwo");
+    expect(() => skillOf("---\nname: ok\ndescription: >-\nlicense: MIT\n---")).toThrow(/description/);
 });
 
-test("source needs its origin and license", async () => {
-    const part = { type: "source", id: "lerp", title: "Lerp", content: "export const lerp = (a, b, t) => a + (b - a) * t;" };
-    await expect(preparePart(fangorn, { ...part, license: "MIT" })).rejects.toThrow(/origin/);
-    const origin = { repo: "https://github.com/mrdoob/three.js", commit: "abc123", path: "src/math/MathUtils.js" };
-    await expect(preparePart(fangorn, { ...part, origin })).rejects.toThrow(/license/);
-    const r = await preparePart(fangorn, { ...part, origin, license: "MIT" });
-    expect(r.payload.origin).toEqual(origin);
-    expect(stored.get("lerp.json")).toEqual({ code: part.content });
+// A repo whose parts are already published, for pinning notices and files.
+const COMMIT = "5eea4eb004727f03492cfb40309224e150475002", REPO_URL = "https://github.com/xikhar/papercraft";
+const at = (path, commit = COMMIT, repo = REPO_URL) => ({ repo, commit, path });
+function published(records) {
+    const state = new Map(Object.keys(records).map((id) => [id, `cid-${id}`]));
+    return { ...fangorn, engine: { readRecord: async () => null, resolveHeadCommit: async () => "head", stateAt: async () => ({ state }),
+        decodeRecord: async (id, cid) => ({ id, cid, ...records[id] }) } };
+}
+const upstream = published({
+    "pc-license": { type: "source", payload: { role: "license", origin: at("LICENSE") } },
+    "old-license": { type: "source", payload: { role: "license", origin: at("LICENSE", "0".repeat(40)) } },
+    "pc-look": { type: "source", payload: { origin: at("skills/papercraft/references/look.md") } },
+    "pc-snow": { type: "asset", payload: { origin: at("skills/papercraft/assets/gallery/snow.jpg") } },
+    "a-game": { type: "game", payload: {} },
+});
+const lerp = { type: "source", id: "lerp", title: "Lerp", content: "export const lerp = (a, b, t) => a + (b - a) * t;", license: "MIT", author: "Shikhar" };
+
+test("a mirror can be a built file the repo publishes from that commit: origin.url says where it was fetched", async () => {
+    const origin = { ...at("out/web/town.glb"), url: "https://example.github.io/town/out/web/town.glb" };
+    const glb = { type: "asset", id: "built-town", title: "Town", license: "MIT", author: "Someone", bytes: new Uint8Array(4), notices: [{ id: "pc-license" }] };
+    await expect(preparePart(upstream, { ...glb, origin: { ...origin, url: "ftp://nope" } })).rejects.toThrow(/origin.url/);
+    expect((await preparePart(upstream, { ...glb, origin })).payload.origin.url).toBe(origin.url);
+});
+
+test("a source is a mirror: origin pinned to a commit, licence, author, and its upstream licence part", async () => {
+    await expect(preparePart(upstream, { ...lerp, notices: [{ id: "pc-license" }] })).rejects.toThrow(/origin/);
+    const origin = at("src/lerp.js");
+    for (const [bad, why] of [[{ commit: "main" }, /40-character/], [{ repo: "github.com/x/y" }, /https/], [{ path: "../etc" }, /path/]])
+        await expect(preparePart(upstream, { ...lerp, origin: { ...origin, ...bad }, notices: [{ id: "pc-license" }] })).rejects.toThrow(why);
+    await expect(preparePart(upstream, { ...lerp, origin, license: undefined, notices: [{ id: "pc-license" }] })).rejects.toThrow(/license/);
+    await expect(preparePart(upstream, { ...lerp, origin, author: undefined, notices: [{ id: "pc-license" }] })).rejects.toThrow(/author/);
+    await expect(preparePart(upstream, { ...lerp, origin })).rejects.toThrow(/pins its upstream licence/);
+    const r = await preparePart(upstream, { ...lerp, origin, notices: [{ id: "pc-license" }] });
+    expect(r.payload).toMatchObject({ origin, author: "Shikhar", license: "MIT", notices: [{ id: "pc-license", cid: "cid-pc-license", type: "source" }] });
+    expect(stored.get("lerp.json")).toEqual({ code: lerp.content });
+});
+
+test("a mirror's notices are its own repo's licence, at the same commit", async () => {
+    const origin = at("src/lerp.js");
+    await expect(preparePart(upstream, { ...lerp, origin, notices: [{ id: "pc-look" }] })).rejects.toThrow(/isn't a licence/);
+    await expect(preparePart(upstream, { ...lerp, origin, notices: [{ id: "old-license" }] })).rejects.toThrow(/not of this file's repo and commit/);
+    await expect(preparePart(upstream, { ...lerp, origin: at("x.js", COMMIT, "https://github.com/other/repo"), notices: [{ id: "pc-license" }] })).rejects.toThrow(/not of this file's repo/);
+    const license = await preparePart(upstream, { ...lerp, id: "lic", content: "MIT License…", origin: at("LICENSE"), role: "license" });
+    expect(license.payload.role).toBe("license");
+    await expect(preparePart(upstream, { ...lerp, origin: at("LICENSE"), role: "license", notices: [{ id: "pc-license" }] })).rejects.toThrow(/doesn't pin others/);
+    await expect(preparePart(upstream, { ...lerp, origin, role: "readme" })).rejects.toThrow(/role/);
+});
+
+test("only sources, skills and assets are mirrors; role and notices need an origin", async () => {
+    await expect(preparePart(upstream, { type: "logic", id: "l", title: "L", content: "export function attach(){}", kind: "rule",
+        exports: [{ name: "attach", signature: "attach()", does: "x" }], origin: at("a.js"), license: "MIT", author: "S", notices: [{ id: "pc-license" }] })).rejects.toThrow(/adapt a mirror/);
+    await expect(preparePart(upstream, { type: "skill", id: "s", title: "S", content: md, notices: [{ id: "pc-license" }] })).rejects.toThrow(/give its origin/);
+});
+
+const folder = "---\nname: papercraft\ndescription: Paper.\n---\nRead `references/look.md` and see assets/gallery/ for the bar.\n";
+const skill = { type: "skill", id: "papercraft", title: "Papercraft", content: folder, license: "MIT", author: "Shikhar",
+    origin: at("skills/papercraft/SKILL.md"), notices: [{ id: "pc-license" }] };
+
+test("a skill folder pins its files at their paths, and every path its SKILL.md mentions is one", async () => {
+    const files = [{ path: "references/look.md", part: { id: "pc-look" } }, { path: "assets/gallery/snow.jpg", part: { id: "pc-snow" } }];
+    const r = await preparePart(upstream, { ...skill, files });
+    expect(r.payload.files).toEqual([
+        { path: "references/look.md", publisher: "0xabc", repo: "internet-slop-warehouse", id: "pc-look", cid: "cid-pc-look", type: "source" },
+        { path: "assets/gallery/snow.jpg", publisher: "0xabc", repo: "internet-slop-warehouse", id: "pc-snow", cid: "cid-pc-snow", type: "asset" }]);
+    await expect(preparePart(upstream, { ...skill, content: folder + "Also assets/gallery/rain.jpg.\n", files })).rejects.toThrow(/mentions assets\/gallery\/rain.jpg, which no file/);
+    await expect(preparePart(upstream, { ...skill, files: [...files, { path: "../x", part: { id: "pc-look" } }] })).rejects.toThrow(/relative/);
+    await expect(preparePart(upstream, { ...skill, files: [...files, files[0]] })).rejects.toThrow(/once/);
+    await expect(preparePart(upstream, { ...skill, files: [...files, { path: "x.html", part: { id: "a-game" } }] })).rejects.toThrow(/source or asset/);
+    await expect(preparePart(upstream, { ...lerp, origin: at("a.js"), notices: [{ id: "pc-license" }], files })).rejects.toThrow(/skill folder/);
+});
+
+test("missingFiles only looks under the folders the skill bundles", () => {
+    expect(missingFiles("see `three/addons/x.js` and references/a.md.", ["references/a.md"])).toEqual([]);
+    expect(missingFiles("see references/b.md and references/", ["references/a.md"])).toEqual(["references/b.md"]);
+    expect(missingFiles("npx plinkfx export assets/sfx", ["reference.md"])).toEqual([]);
+    expect(missingFiles("Copy `assets/a.json`.\n```bash\npython scripts/r.py assets/player.png\n```\nRun `scripts/r.py assets/x.png`.", ["assets/a.json", "scripts/r.py"])).toEqual([]);
+    expect(missingFiles("Copy `assets/b.json`.\n```\nx\n```", ["assets/a.json"])).toEqual(["assets/b.json"]);
+    expect(missingFiles("`x` see assets/c.json then `y`", ["assets/a.json"])).toEqual(["assets/c.json"]);
+    expect(missingFiles("see docs/x.md", ["docs/y.md"])).toEqual(["docs/x.md"]);
 });
 
 test("every seed skill parses", () => {

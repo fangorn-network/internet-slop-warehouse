@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+  "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+  "prefix": "three-terrain",
+  "license": "MIT",
+  "author": "Isaac Sukin",
+  "notices": [{ "path": "LICENSE.txt", "role": "license" }],
+  "include": ["src", "SKILL.md", "README.md"],
+  "groups": [
+    { "include": ["src/noise.js"], "author": "Isaac Sukin; noise: S. Gustavson, P. Eastman, J. Gentle (PD)" },
+    { "include": ["src/weightedBoxBlurGaussian.js"], "author": "Isaac Sukin; blur after Ivan Kutskir (MIT)" }
+  ],
+  "tags": ["terrain", "procedural", "threejs", "heightmap"]
+}

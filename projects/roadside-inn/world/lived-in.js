@@ -160,7 +160,7 @@ export function buildFloorShade({ scene, colliders, updaters }) {
     if (!n.isMesh || n.isSkinnedMesh || [].concat(n.material).some(m => m.transparent)) return;
     for (let p = n; p; p = p.parent) if (p.userData.loose || !p.visible || /elevator/.test(p.name)) return;   // movable things (the car too) carry no baked shade
     // world box from the local chain: frozen statics (matrixWorldAutoUpdate off) still hold an identity matrixWorld here
-    world.identity(); for (let p = n; p; p = p.parent) { if (p.matrixAutoUpdate) p.updateMatrix(); world.premultiply(p.matrix); }
+    world.identity(); for (let p = n; p && p !== scene; p = p.parent) { if (p.matrixAutoUpdate) p.updateMatrix(); world.premultiply(p.matrix); }
     if (n.isInstancedMesh) n.computeBoundingBox(); else n.geometry.boundingBox ?? n.geometry.computeBoundingBox();
     box.copy(n.isInstancedMesh ? n.boundingBox : n.geometry.boundingBox).applyMatrix4(world);
     if (box.min.y > 0.06 || box.min.y < -0.05 || box.max.y < 0.04 || box.max.x < X0 || box.min.x > X1 || box.max.z < Z0 || box.min.z > Z1) return;

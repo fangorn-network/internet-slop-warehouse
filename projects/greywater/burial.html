@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Greywater · The Burial of the Dead</title>
+<link rel="stylesheet" href="./burial.css">
+<script type="importmap">
+{"imports":{"three":"../../node_modules/three/build/three.module.js","three/addons/":"../../node_modules/three/examples/jsm/"}}
+</script>
+</head>
+<body>
+<main id="world" aria-label="Greywater, a role-playing game">
+  <div id="loading" role="status">
+    <p>Greywater</p>
+    <span id="loading-detail">Loading Siltbank…</span>
+  </div>
+  <header id="location">
+    <p>GREYWATER <span>PART I</span></p>
+    <h1>The Burial of the Dead</h1>
+    <p id="place">Siltbank</p>
+  </header>
+  <aside id="field-bag" aria-label="Equipment">
+    <button type="button" id="inventory-button"><kbd>Tab</kbd> Pack</button>
+    <button type="button" id="camera-view" aria-label="Switch camera view"><kbd>C</kbd><span id="view-label">First person</span></button>
+    <p id="carry-status" hidden></p>
+  </aside>
+  <span id="aim" aria-hidden="true"></span>
+  <div id="interactions">
+    <p id="message" role="status"></p>
+    <div id="interaction-menu" hidden>
+      <p id="action-help"></p>
+      <div id="actions" aria-label="Nearby actions"></div>
+    </div>
+  </div>
+  <footer><p><span id="look-hint">Click to look · </span><kbd>WASD</kbd> Move <kbd>Shift</kbd> Run <kbd>E</kbd> Interact</p></footer>
+  <div id="touch-move" aria-label="Move">
+    <button type="button" data-dir="w" aria-label="Up">↑</button>
+    <button type="button" data-dir="a" aria-label="Left">←</button>
+    <button type="button" data-dir="s" aria-label="Down">↓</button>
+    <button type="button" data-dir="d" aria-label="Right">→</button>
+  </div>
+  <dialog id="inspect" aria-labelledby="inspect-title">
+    <button type="button" id="close-sheet" aria-label="Close panel">Close <kbd>Esc</kbd></button>
+    <h2 id="inspect-title"></h2>
+    <div id="inspect-content"></div>
+  </dialog>
+</main>
+<script type="module">
+  try {
+    const { startup } = await import('./burial.js?v=siltbank-dressing-3');
+    await startup;
+  } catch (error) {
+    document.querySelector('#loading-detail').textContent = error.message;
+    console.error(error);
+  }
+</script>
+</body>
+</html>

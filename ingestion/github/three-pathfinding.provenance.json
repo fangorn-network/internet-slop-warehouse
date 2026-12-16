@@ -1,0 +1,133 @@
+{
+  "repo": "https://github.com/donmccurdy/three-pathfinding",
+  "commit": "b55cd7e825c5bd01965083f2543b13048a7d4127",
+  "fetched": "2026-11-26T02:10:21.887Z",
+  "license": "MIT",
+  "author": "Don McCurdy; after PatrolJS by Nick Janssen (MIT)",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "fc62c5b6d81351781b537402cd2fa70b4be9fe8a95e7ee0f51adbb1481b8431c"
+  },
+  "files": [
+    {
+      "path": "demo/assets/level.glb",
+      "sha256": "924b670ad61b6c1b827a73b044e346d02f2d8939c96ab4ca1fdcfdf34b82719f",
+      "bytes": 28748
+    },
+    {
+      "path": "demo/assets/level.nav.glb",
+      "sha256": "b299a4e52fd78ce2e9d7bfbffc44bad622135a28359664a031d6ced37e555b6b",
+      "bytes": 11192
+    },
+    {
+      "path": "demo/assets/tower-big.glb",
+      "sha256": "810e102239158590daf3bd252c3c6be5f93fdfef77303365a8a2e496d6a8dc42",
+      "bytes": 87424
+    },
+    {
+      "path": "demo/assets/tower-middle.glb",
+      "sha256": "4bc8f9cfab3fe2ccd1b040546cbe821daa9829780700a49eb99bf0048fd29a42",
+      "bytes": 42720
+    },
+    {
+      "path": "demo/assets/tower-small.glb",
+      "sha256": "2a59fc4f7fdf34af61773c1b1ae62ca5911772016df423b04f9eddf611428beb",
+      "bytes": 25016
+    },
+    {
+      "path": "demo/components/demo-file.js",
+      "sha256": "0ee4b43e261620067b737247002be50a202db002bdb01258b8015b9db46b62da",
+      "bytes": 2223
+    },
+    {
+      "path": "demo/components/demo-selectnavmesh.js",
+      "sha256": "62357be2acba227841541a36ec972882f35292aece6305ea820e6a089f651293",
+      "bytes": 1134
+    },
+    {
+      "path": "demo/components/demo-sidebar.js",
+      "sha256": "11e1b84c53b439fe5b907c3472c20c6f4f1aaac81e668da1fcab2095e9c722bd",
+      "bytes": 5549
+    },
+    {
+      "path": "demo/index.html",
+      "sha256": "c04393d864725dcfdb5d4483900a63538fdeb26b3832b6c5b1abdebb0807e802",
+      "bytes": 9933
+    },
+    {
+      "path": "demo/style.css",
+      "sha256": "423587f2442d81d609411cebf792c4184fea0f3e3f4f7940dc201314b4b3c8e8",
+      "bytes": 308
+    },
+    {
+      "path": "demo/teleport.html",
+      "sha256": "8f36ebd795b54c955b3c853fba712ba09eb8502144db27516c94bb3cf5f35bfa",
+      "bytes": 6988
+    },
+    {
+      "path": "demo/vite.config.js",
+      "sha256": "77a3aa08c4b3442ac6b0a5aeb4a98f5cc529e30495e98243231ebcca77ba57e3",
+      "bytes": 297
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "fc62c5b6d81351781b537402cd2fa70b4be9fe8a95e7ee0f51adbb1481b8431c",
+      "bytes": 1079
+    },
+    {
+      "path": "package.json",
+      "sha256": "e952fb49fb71955f8dbf331e9d5faadaf55c174cafe64edf02dc7be54709524a",
+      "bytes": 2075
+    },
+    {
+      "path": "README.md",
+      "sha256": "ee82fc35a8c0d8059f66ebc4c3cf4cc5933ad4838ebeef37905b5bdbbf76671e",
+      "bytes": 9541
+    },
+    {
+      "path": "src/AStar.js",
+      "sha256": "e41279372d4598cb3d046316801b8652769dbdede763f1014b03d02d1fa89968",
+      "bytes": 3479
+    },
+    {
+      "path": "src/BinaryHeap.js",
+      "sha256": "f1c958371f8e83e07a98715e7d73aef43aa1d75f97a05b3161c90564f95c967e",
+      "bytes": 3593
+    },
+    {
+      "path": "src/Builder.js",
+      "sha256": "9eea7a1617502f0201095952da0ee0387b8802ed06a13579b0b2766c1e6910d7",
+      "bytes": 6920
+    },
+    {
+      "path": "src/Channel.js",
+      "sha256": "26219d245d209ab47e36b6cf605f0a2296060ea77ac0478112a25937b13995f8",
+      "bytes": 2574
+    },
+    {
+      "path": "src/index.js",
+      "sha256": "d6caa1638be94dd77731dc3fe9cd1d8098153dba163c4d2cbaaa54aefd0cc195",
+      "bytes": 146
+    },
+    {
+      "path": "src/Pathfinding.js",
+      "sha256": "2f220c9bd4b21752f913b4391350bda3255e65336d2863dd790a98fad0230eec",
+      "bytes": 8112
+    },
+    {
+      "path": "src/PathfindingHelper.js",
+      "sha256": "952a9c5100389f526c57a40ef7dd51bc7ce502f0de18a05bb5782759177318ab",
+      "bytes": 3827
+    },
+    {
+      "path": "src/three-pathfinding.d.ts",
+      "sha256": "f7873ab55fdcb6a99cff215b9b2e4b2218ed204fc7fe006d09385f0d140e4491",
+      "bytes": 3302
+    },
+    {
+      "path": "src/Utils.js",
+      "sha256": "8a92f304b5ca71c6eac9de1f47e7a3e8cf4383e9f02a5ad0a538c4f530d67c73",
+      "bytes": 4085
+    }
+  ]
+}

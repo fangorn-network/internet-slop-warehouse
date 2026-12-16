@@ -32,44 +32,7 @@ export function resolveGameLink(link, records) {
     };
 }
 
-export function gameDocument(content, gateway) {
+export function gameDocument(content) {
     if (typeof content?.html === "string") return content.html;
-    const build = content?.unityWeb;
-    if (build?.version !== 1) throw new Error("Missing game entrypoint");
-    const url = new URL(gateway, location.href);
-    if (!["http:", "https:"].includes(url.protocol)) throw new Error("Invalid game gateway");
-    function asset(cid) {
-        if (!CID.test(cid ?? "")) throw new Error("Invalid Unity build file");
-        return `${url.href.replace(/\/+$/, "")}/ipfs/${cid}`;
-    }
-    const config = {
-        dataUrl: asset(build.data),
-        frameworkUrl: asset(build.framework),
-        codeUrl: asset(build.wasm),
-        companyName: "Warehouse",
-        productName: "Unity Web game",
-        productVersion: "1",
-    };
-    const literal = value => JSON.stringify(value).replaceAll("<", "\\u003c");
-    return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<style>body{margin:0;background:#111;color:white;font:16px system-ui}canvas{width:100vw;height:100dvh;display:block}p{position:absolute;inset:1rem;pointer-events:none}</style></head>
-<body><canvas aria-label="Unity game" tabindex="0"></canvas><p role="status">Loading Unity…</p><script>
-const canvas = document.querySelector("canvas");
-const status = document.querySelector("p");
-const loader = document.createElement("script");
-const fail = () => { status.textContent = "Could not start this Unity build."; };
-loader.src = ${literal(asset(build.loader))};
-loader.crossOrigin = "anonymous";
-loader.onerror = fail;
-loader.onload = async () => {
-    try {
-        await createUnityInstance(canvas, ${literal(config)}, progress => {
-            status.textContent = "Loading Unity… " + Math.round(progress * 100) + "%";
-        });
-        status.remove();
-        canvas.focus();
-    } catch { fail(); }
-};
-document.head.append(loader);
-</script></body></html>`;
+    throw new Error("Missing game entrypoint");
 }

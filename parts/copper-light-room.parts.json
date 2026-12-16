@@ -1,0 +1,16 @@
+[
+  {
+    "id": "copper-light-room",
+    "type": "game",
+    "file": "copper-light-room.html",
+    "title": "Copper Light Room",
+    "description": "Walk around a small ray-traced room and see the colored walls reflected in a copper sphere. Drag to look and use WASD, arrow keys, or touch buttons to walk.",
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "tags": ["exploration", "webgl2", "raytracing", "lighting"],
+    "uses": [
+      "erichlof-pathtracing-shaders-common-pathtracing-vertex-glsl",
+      "erichlof-pathtracing-shaders-screencopy-fragment-glsl"
+    ]
+  }
+]

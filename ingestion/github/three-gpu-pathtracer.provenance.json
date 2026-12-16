@@ -1,0 +1,793 @@
+{
+  "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+  "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+  "fetched": "2026-11-28T02:40:15.915Z",
+  "license": "MIT",
+  "author": "Garrett Johnson",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "2df239f3787d174fbd6ead7bc4c748bee526564aa2e67315afcae47e15552e00"
+  },
+  "files": [
+    {
+      "path": "example/areaLight.html",
+      "sha256": "d676ab786be80b06fc9958c1a172ee164a1600b8bdfadcc1e291d3427691a66f",
+      "bytes": 370
+    },
+    {
+      "path": "example/areaLight.js",
+      "sha256": "dbc6048968b7941aaeaa0c97ac9dcaa7afd1833381696c90dd33dea2302ca50c",
+      "bytes": 6208
+    },
+    {
+      "path": "example/basic.html",
+      "sha256": "f2e3015361f6c281457a9a64737cdd99ac34c0a4751991deb69b1b58a3091af3",
+      "bytes": 369
+    },
+    {
+      "path": "example/basic.js",
+      "sha256": "e67c478a3793b9f9bd7cd3a3dbfa1231983576c4066c0054ced4c234d00a54c6",
+      "bytes": 3696
+    },
+    {
+      "path": "example/denoise.html",
+      "sha256": "6fa4e552e4482db0fae1120105db0b2cce35d17dbf8ff76fb15d6d0a9d11b067",
+      "bytes": 733
+    },
+    {
+      "path": "example/denoise.js",
+      "sha256": "100cd5c012bde79c97431474de615e6f83b0b9483d9647e262f51433b96e1662",
+      "bytes": 6065
+    },
+    {
+      "path": "example/depthOfField.html",
+      "sha256": "a9edbe5b123be3735d3b510fd80e4d399a34507cd2fcdfc64e7f0bde2cab96fb",
+      "bytes": 1061
+    },
+    {
+      "path": "example/depthOfField.js",
+      "sha256": "f1811c17ed0061176a91d26703420d702d61b7c7296b2fef1964215113fadbde",
+      "bytes": 8193
+    },
+    {
+      "path": "example/dynamicScene.html",
+      "sha256": "eb00c6fa74b84795f5b7f059fc4568c1a62374406c790678fdec0a8257c9992c",
+      "bytes": 334
+    },
+    {
+      "path": "example/dynamicScene.js",
+      "sha256": "3cac7e54c3fe6f9b11967c28be5ed0998eeb5e4795262aa300fea895b3bc53d8",
+      "bytes": 13177
+    },
+    {
+      "path": "example/equirect.html",
+      "sha256": "78821fcb267097a1ad51578ece28d13b481e9962d47d404683a8a7ce5478bf56",
+      "bytes": 367
+    },
+    {
+      "path": "example/equirect.js",
+      "sha256": "a8f7553d13b8d2e0c5dbb3fbe6c8339f064c5e18a36ca5b1f7d6929416d905ad",
+      "bytes": 6014
+    },
+    {
+      "path": "example/extraScenarios.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "example/furnace_test.html",
+      "sha256": "a8213d55ab5f493d6fe6579a6cd096e4ab2d1bfe309b8075a6280c4073d57e1d",
+      "bytes": 318
+    },
+    {
+      "path": "example/furnace_test.js",
+      "sha256": "aea8ae68b770634a6d4458ca12f2f14478b19770b3a4f6e83a7e42cd60306e76",
+      "bytes": 6610
+    },
+    {
+      "path": "example/graphing.html",
+      "sha256": "917331f4c334f5a4065d1c42a2d0a1fd85ed0389291e01eb0608e5a38654ac0b",
+      "bytes": 1357
+    },
+    {
+      "path": "example/graphing.js",
+      "sha256": "ceeb359ab5a77e8448b2af9406cecb3b91a35975199dea5a5b90db1397b7fd93",
+      "bytes": 7150
+    },
+    {
+      "path": "example/hdr.html",
+      "sha256": "5aeac0928eb0bede18bf5b1eee6176f82000a6ed4afe8b9731130f72c4c591a1",
+      "bytes": 380
+    },
+    {
+      "path": "example/hdr.js",
+      "sha256": "fdcdf77bcdc08a33e5951db9d245d378595df38f884205617a48a5fba6c1643a",
+      "bytes": 6925
+    },
+    {
+      "path": "example/index.html",
+      "sha256": "d55e4f6f1541d5b644bf3bc2a3429d9a78a9fd7de24046d496e7d8aa2796dbc8",
+      "bytes": 1270
+    },
+    {
+      "path": "example/index.js",
+      "sha256": "65e0fa26cbf4452f199cd78a700116203f478723f8b6a8501123b161bee06d28",
+      "bytes": 31605
+    },
+    {
+      "path": "example/lkg.html",
+      "sha256": "abf415be714f60a3e4f9e2cdfc401aaaf6a85b8fa1504f28653c5de5087dd5b6",
+      "bytes": 1357
+    },
+    {
+      "path": "example/lkg.js",
+      "sha256": "f65cd97d3ff63a2b64b16339a27c1af39e1610c8fb27892e6001355d2ecc8af2",
+      "bytes": 15436
+    },
+    {
+      "path": "example/materialOrb.html",
+      "sha256": "d783760b47e05ee0f57917d662c8c846f1739cdea15d141af6f873081aae6d77",
+      "bytes": 1261
+    },
+    {
+      "path": "example/materialOrb.js",
+      "sha256": "f6c23400b9c31956823a773663cdaf0ca83d8bc28ac7464b4715a399cde3d84c",
+      "bytes": 18003
+    },
+    {
+      "path": "example/modelList.js",
+      "sha256": "05088ed2c76368f89b919b4db4c9a54e6324d892b44188c489d3a11de89a50e1",
+      "bytes": 30500
+    },
+    {
+      "path": "example/overlay.html",
+      "sha256": "19f6aab6a50b8af76078fd5f580dd53ce9e58d63bf54ac6d153c3ae3454804d0",
+      "bytes": 365
+    },
+    {
+      "path": "example/overlay.js",
+      "sha256": "79977b5b6812101024ce2c0fe34f9cc9409f271b21be761e5c084a3fc7883753",
+      "bytes": 6130
+    },
+    {
+      "path": "example/primitives.html",
+      "sha256": "c0f90931d0b15477d03e6f99771809439f21c0bc2fb85a754af18bef37ec12ad",
+      "bytes": 1031
+    },
+    {
+      "path": "example/primitives.js",
+      "sha256": "75a4015f689b87687402fae2808afff7b15086fa9ac9eaa002bbaf78f3a68ba6",
+      "bytes": 2469
+    },
+    {
+      "path": "example/renderVideo.html",
+      "sha256": "06361b478efb14249f2ec0db79bed5255e831532039652efdbba932f895e685c",
+      "bytes": 1028
+    },
+    {
+      "path": "example/renderVideo.js",
+      "sha256": "eca3488e725e55e2d764a4993e64204b1147eab8a8bfb3d2ecc75466ec78df71",
+      "bytes": 10766
+    },
+    {
+      "path": "example/screenshotList.html",
+      "sha256": "e16ac9532d1190c23cf98d24c8a0688ab0276d707815365005a426cc3b66b88a",
+      "bytes": 2043
+    },
+    {
+      "path": "example/screenshotList.js",
+      "sha256": "9d1d5af6cab7e01027f97d9c1baa9683d302f98e3b856d5413369308d316afe1",
+      "bytes": 2061
+    },
+    {
+      "path": "example/skinnedMesh.html",
+      "sha256": "c332bc48b9c05eecd3dc3673a904fb9d9426193ce07028886169db503872f09b",
+      "bytes": 371
+    },
+    {
+      "path": "example/skinnedMesh.js",
+      "sha256": "0991bef24a9720290be4a37b132059a153cf38c5dfd7b710ce3a7c34d3026034",
+      "bytes": 6135
+    },
+    {
+      "path": "example/spotLights.html",
+      "sha256": "3c6c092ec7ea59c459fef6f019cc98c049d5abbf2f4da8e2a5ba897c06cbf0f6",
+      "bytes": 377
+    },
+    {
+      "path": "example/spotLights.js",
+      "sha256": "243c1c956e947da909bb639d12bf8b8abfba62321beaba80369945f15662dcaf",
+      "bytes": 9216
+    },
+    {
+      "path": "example/src/Backdrop.js",
+      "sha256": "603b23201c22b73a6c8ae926aa0b3b396a87247e4ed2ce37f6767166bd67d5b4",
+      "bytes": 2644
+    },
+    {
+      "path": "example/src/generateRadialFloorTexture.js",
+      "sha256": "b2d6264bd75ed5066b353c232dfe3e1acd84f143195972095495eb5f35934e43",
+      "bytes": 965
+    },
+    {
+      "path": "example/src/getScaledSettings.js",
+      "sha256": "a3f55697806154878fd8a2fe3a82fc6b14d5be46da4afb99f70f8c83148d44cc",
+      "bytes": 340
+    },
+    {
+      "path": "example/src/HDRImageGenerator.js",
+      "sha256": "28b7957244cff18310b6a4805a48b0df44aa1089a8aa0302b0b27832c429850e",
+      "bytes": 2791
+    },
+    {
+      "path": "example/src/LoaderElement.js",
+      "sha256": "2de5d93c8f41fbc63cad450a4dae01e175cf169871c59dc20e0c1af94943bc7b",
+      "bytes": 5058
+    },
+    {
+      "path": "example/src/MaterialOrbSceneLoader.js",
+      "sha256": "c118c514b2eb3dbfb21995c5f2d6bcd45ac2b65495c96958aa6360d71286d30a",
+      "bytes": 2455
+    },
+    {
+      "path": "example/src/materials/QuiltPreviewNodeMaterial.js",
+      "sha256": "b3b173b35db25b6d248ed17880cde5b89c8759bc6f926597f4fd9e197368a19c",
+      "bytes": 4006
+    },
+    {
+      "path": "example/viewerTest.html",
+      "sha256": "03f852d5d214a342af93cd899b01212340e2638918601e42f949fdc2898aa0a4",
+      "bytes": 1035
+    },
+    {
+      "path": "example/viewerTest.js",
+      "sha256": "a6825b6e7abcf71a661e2d2d28b0e7fb579f709e0edaaadda26763dadf005f54",
+      "bytes": 12381
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "2df239f3787d174fbd6ead7bc4c748bee526564aa2e67315afcae47e15552e00",
+      "bytes": 1072
+    },
+    {
+      "path": "llms.txt",
+      "sha256": "6f7cd804cff2c8bde178bfe1ec1760b8c839c005b0be457aa2be9484e575e917",
+      "bytes": 2595
+    },
+    {
+      "path": "package.json",
+      "sha256": "d84f173754d61bfd44b885402d8dd74900ac32067c620170b305bbe446b818bb",
+      "bytes": 2551
+    },
+    {
+      "path": "README.md",
+      "sha256": "d1621531122187c13e6ba33f814ad40d3f414e7e561e54abc7a9c49c65188b2e",
+      "bytes": 5502
+    },
+    {
+      "path": "src/core/utils/GeometryPreparationUtils.js",
+      "sha256": "405143a62f50f4a080cc09a31bc38545147cacec29f370ed2680e97670c8ff23",
+      "bytes": 1726
+    },
+    {
+      "path": "src/core/utils/sceneUpdateUtils.js",
+      "sha256": "bd60f3b13fa568db9c8a214c88d36fe864a07906d688a99864a698c3a15f0abc",
+      "bytes": 673
+    },
+    {
+      "path": "src/index.d.ts",
+      "sha256": "6487c64d929b6eb1de2dc280cfe42933d95f19b6e8dbaa6be8f0f27920af436c",
+      "bytes": 2173
+    },
+    {
+      "path": "src/index.js",
+      "sha256": "b9767abbbc4de08c1218aac11b2a36a00c2b920249a552ccb7a94389a18e534d",
+      "bytes": 392
+    },
+    {
+      "path": "src/materials/surface/FogVolumeMaterial.js",
+      "sha256": "82ed71da15bac55d4ee7ddf8e9621e0ca0035aee6cacda5bcf0b746540bf0260",
+      "bytes": 452
+    },
+    {
+      "path": "src/objects/EquirectCamera.js",
+      "sha256": "d2da50c598c36a310297b8c3668c20516c8aa780cfbbed4ceca34375414e4e32",
+      "bytes": 148
+    },
+    {
+      "path": "src/objects/PhysicalCamera.js",
+      "sha256": "b1789705289c0587107f1ffdca2e5da4d797666b0467cc1f81a78587af5020bd",
+      "bytes": 740
+    },
+    {
+      "path": "src/objects/PhysicalSpotLight.js",
+      "sha256": "67bae7f571577c03a945f6c3b620be493370e8db1349a60a5ff61b6176e7e849",
+      "bytes": 526
+    },
+    {
+      "path": "src/objects/ShapedAreaLight.js",
+      "sha256": "f9a41e4ff8ff17e934e69c83ac8e23833370dc313a3a1e102a74412aa25d6b06",
+      "bytes": 301
+    },
+    {
+      "path": "src/shader/common/fresnel_functions.glsl.js",
+      "sha256": "53cfefc4c71029cd8315c85e1e887e23e6161cbadf5ca71983c5fa69e23b9d2e",
+      "bytes": 2609
+    },
+    {
+      "path": "src/shader/common/index.js",
+      "sha256": "761aa4c54e7652315b36c59cf20bd6e6c1d1818cdddd9528677dcee86af4041d",
+      "bytes": 237
+    },
+    {
+      "path": "src/shader/common/math_functions.glsl.js",
+      "sha256": "cd5044ba3e23f03fd97ee66a821777d7a7b06f2cdc24110a6948dd0837d6e37a",
+      "bytes": 1431
+    },
+    {
+      "path": "src/shader/common/shape_intersection_functions.glsl.js",
+      "sha256": "82712be5ebe74e151815581ca054e3ddccc941437c197410c9d4e812be0bb5a8",
+      "bytes": 1549
+    },
+    {
+      "path": "src/shader/common/texture_sample_functions.glsl.js",
+      "sha256": "a21d29106e8f71db7b2d71767678fd67f59207fcb6ec0b86a293f483b4abcaf7",
+      "bytes": 633
+    },
+    {
+      "path": "src/shader/common/util_functions.glsl.js",
+      "sha256": "66c6c7693c3c692e6fa75f9291e2c7ff4803f148a513629528f78f90661f75b9",
+      "bytes": 3359
+    },
+    {
+      "path": "src/textures/blueNoise/BlueNoiseGenerator.js",
+      "sha256": "294a24077d3201e3c12607b01953c50120a29d75667da2a58d0cdabf1a0934a8",
+      "bytes": 2577
+    },
+    {
+      "path": "src/textures/blueNoise/BlueNoiseSamples.js",
+      "sha256": "4d3a3207c739f464207d91cd582d096a9d500c2646bed35851686a02382ac729",
+      "bytes": 3893
+    },
+    {
+      "path": "src/textures/blueNoise/utils.js",
+      "sha256": "d8bb06299274b450b911da96df5861b42b51aea3cfb521eb0e60a3c0b2e76d8a",
+      "bytes": 403
+    },
+    {
+      "path": "src/textures/BlueNoiseTexture.js",
+      "sha256": "390450c1ba8276b6da6649344fa8f93ee2792d35030ae13176fb76ac377ac2f9",
+      "bytes": 1593
+    },
+    {
+      "path": "src/textures/GradientEquirectTexture.js",
+      "sha256": "618929c30ea6d411b6fe9317051368ce2bf31dc102b90f1ed9e16e34516cbb7a",
+      "bytes": 795
+    },
+    {
+      "path": "src/textures/ProceduralEquirectTexture.js",
+      "sha256": "253942972eabea6b5b0760deda0bdc795574209994c7c1f4feb972dfb461c394",
+      "bytes": 1536
+    },
+    {
+      "path": "src/textures/turquinMetal.png",
+      "sha256": "a3d10014a51ad2921a1e021690679e4194923b847e5e2253cfb66a3c568af511",
+      "bytes": 764
+    },
+    {
+      "path": "src/uniforms/LightsInfoUniformStruct.js",
+      "sha256": "087cade2c691330f1c72622e1fb28f5aa9db2fdfa793b4fb089abf904cc5a484",
+      "bytes": 6270
+    },
+    {
+      "path": "src/uniforms/MaterialsTexture.js",
+      "sha256": "32be4e99fafaee1b41a56f1e0dfc9c4838904810dbee19612502d4791661410a",
+      "bytes": 411
+    },
+    {
+      "path": "src/utils/bufferToHash.js",
+      "sha256": "62248407ba0873b19c11ce5dee31b2eb30822ab52d0d11ff6393fb50f00bf70f",
+      "bytes": 475
+    },
+    {
+      "path": "src/utils/CubeToEquirectGenerator.js",
+      "sha256": "b28ebbbb7c384e026e3694f911e3f0fcf999a963785b99cb2d5b06b0c110c71d",
+      "bytes": 3601
+    },
+    {
+      "path": "src/utils/FrameWatchdog.js",
+      "sha256": "c511854e6a4312dd3f2979844ef5903ed48bb6a38306df19430558405fd8d309",
+      "bytes": 715
+    },
+    {
+      "path": "src/utils/TextureUtils.js",
+      "sha256": "78a6c0d3ed64cd8afa7666d6cff34cb4e1246a3039d574485668186716d7b852",
+      "bytes": 279
+    },
+    {
+      "path": "src/webgpu/API.md",
+      "sha256": "23063ad1362542056c1e3f5e17bffb9193be5b0f255cc76ac56c0579b2e375d8",
+      "bytes": 19083
+    },
+    {
+      "path": "src/webgpu/AtlasTexture.js",
+      "sha256": "8db8e48b662166ea887f44720970ec1d47b3651a4d91b830e2232c2486ad0db8",
+      "bytes": 11568
+    },
+    {
+      "path": "src/webgpu/BlurredEnvMapGenerator.js",
+      "sha256": "0e302c0b2525293d7606b9db8d9c42ddd6b71de00163735bbbe5dcddcdf7839d",
+      "bytes": 3781
+    },
+    {
+      "path": "src/webgpu/compute/ComputeKernel.js",
+      "sha256": "813bcc3fe0d2a9543503b9705cc5317eb706dc01b7cd7aa46121171540785aba",
+      "bytes": 1970
+    },
+    {
+      "path": "src/webgpu/compute/CopyBufferKernel.js",
+      "sha256": "f74837066bd5059b6b47f5c9cbb08153b5207df0dd458e9c731aaa294e6573c7",
+      "bytes": 1008
+    },
+    {
+      "path": "src/webgpu/compute/PathTracerMegaKernel.js",
+      "sha256": "43d33159f056fb6a79a9e641bbcf6b8fd97854dba17677e6457f9d84693fde24",
+      "bytes": 27028
+    },
+    {
+      "path": "src/webgpu/compute/SampleDebugKernel.js",
+      "sha256": "b170686b4473bc4330fd217fcfa2a6c09f07cc17ad54b17bd9907fe753f22736",
+      "bytes": 1378
+    },
+    {
+      "path": "src/webgpu/compute/TallySampleCountsKernel.js",
+      "sha256": "b420714b8a5c0a052d09e33881bf136d2380ab262862755f3aac1e1aee1d7ec1",
+      "bytes": 3872
+    },
+    {
+      "path": "src/webgpu/compute/targets.js",
+      "sha256": "a365db41191f3a450465201c99cc8533cab75dc24ed591c538da6794f04b3e0c",
+      "bytes": 1811
+    },
+    {
+      "path": "src/webgpu/compute/UnpackAuxKernel.js",
+      "sha256": "8de39419acf230713a3f6a883fe69357423b75f9d9ae8fef646dd3c80f504f04",
+      "bytes": 1413
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/CameraMediumKernel.js",
+      "sha256": "903a23bd2c0a752d710f485dd28a6ecc0f2b3b2ff20bd2b25a889719d8878261",
+      "bytes": 3515
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/CameraRayKernel.js",
+      "sha256": "1e4760f912dad5b7f463b42329e9bb6aa501c3c145d1564c2e8691ad17bfe6bc",
+      "bytes": 6474
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/LogicKernel.js",
+      "sha256": "2559b316f24e3eb94d75a7b45d017672bace05cbf4f59edaed94362a85a6aef3",
+      "bytes": 16743
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/MaterialKernel.js",
+      "sha256": "9d37127ff266b139a99e2515bfbeee633c055b1aa8df201b6facf9b9375850d4",
+      "bytes": 20220
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/PixelQueueRebuildDispatchKernel.js",
+      "sha256": "e5a7f5a6381f36dbd5f19de0a45f7f5c12ae4bbf36cd73d0d244874bde3543a9",
+      "bytes": 2585
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/PopulatePixelIndicesKernel.js",
+      "sha256": "33b3d590167dcef2d353bb7dc898607301e6ca6eb2a8525031c219de2e38531d",
+      "bytes": 2035
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/QueueLengthToDispatchKernel.js",
+      "sha256": "e912e581118865fb89e3afda9c859b34cc5a86a6e8520b772bc0fdd67b475415",
+      "bytes": 1286
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/QueueMediumWalksKernel.js",
+      "sha256": "634aeec698192cc83a9b351d0a1225746ccfec6bede0737949ddaafca6f8ac8c",
+      "bytes": 1432
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/RebuildPixelQueueKernel.js",
+      "sha256": "795abf36ad0412a2725dc15fee8122801267df60605db03204d0aa12534acd1f",
+      "bytes": 2586
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/ResetSlotsKernel.js",
+      "sha256": "493249b0c69d0b348e1a66007d3e54e8ba2d94e79399a7a194bec6613fd4df72",
+      "bytes": 2203
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/structs.js",
+      "sha256": "1f4f71ec32213ce08fb2bac0234e1458392d16e29b873a6303274b04d5a8b537",
+      "bytes": 6175
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/SubsurfaceKernel.js",
+      "sha256": "93b27f17feadfdf3479628d97d435cd7cbfa5c6f993dec200b608cea11f49ffb",
+      "bytes": 4888
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/TraceRayKernel.js",
+      "sha256": "a1851b47d7e5239fed38929e9ee0d5b19a398d3e3fde65b122990120e50a030a",
+      "bytes": 2679
+    },
+    {
+      "path": "src/webgpu/compute/wavefront/TraceShadowRayKernel.js",
+      "sha256": "7a91694ad2e5ba934313b0d9a310fce6e0e057875637f58d8e6a3ce80bcd7254",
+      "bytes": 2608
+    },
+    {
+      "path": "src/webgpu/compute/ZeroOutBufferKernel.js",
+      "sha256": "a72c24102af83504b802e831cdcdc371afe2a44abd5f487bd7c4a1200935aeb4",
+      "bytes": 716
+    },
+    {
+      "path": "src/webgpu/compute/ZeroOutKernel.js",
+      "sha256": "e889a8d651f4b558bbc35fd47351a9e9d26b628fcde3f231903de449ff220e53",
+      "bytes": 869
+    },
+    {
+      "path": "src/webgpu/constants.js",
+      "sha256": "344107c940db69d93a91ecb03a9ea018be094307e5221ca1550f4e5742f1e693",
+      "bytes": 1990
+    },
+    {
+      "path": "src/webgpu/denoise/OIDNDenoiser.js",
+      "sha256": "d464ad1517a7a36e1182dd8b899f88133d7bd9152e4e09394932fbfcb81e41ec",
+      "bytes": 11677
+    },
+    {
+      "path": "src/webgpu/EmissiveTrianglesInfo.js",
+      "sha256": "74822d40c32956699f7cb94baf902c522eff285cea629a72c4167586e55ec33f",
+      "bytes": 14608
+    },
+    {
+      "path": "src/webgpu/EnvironmentCdfTexture.js",
+      "sha256": "ef925eef5fbd983857a0a814df5ffc87516effa1d2d8fb90d5159b85a5dd3ce3",
+      "bytes": 5173
+    },
+    {
+      "path": "src/webgpu/EquirectBackgroundInfo.js",
+      "sha256": "7bc16b1f6fecb64d34b1e3aa1575200aed9e14f513d7ea9e2ec6571719e430b1",
+      "bytes": 1936
+    },
+    {
+      "path": "src/webgpu/EquirectHdrInfoNode.js",
+      "sha256": "2aa42666220f4039adcd0c01792b1e830ff8457d225ebf80ee2cdb445d05b9e5",
+      "bytes": 7107
+    },
+    {
+      "path": "src/webgpu/index.d.ts",
+      "sha256": "a087ef834557e335aaa6f0f4aeabe50dc3b768692a22c176a5bea094b81d72bf",
+      "bytes": 6014
+    },
+    {
+      "path": "src/webgpu/index.js",
+      "sha256": "1a078a790f1c777eef9b1a33a524b543bb5d6708600487e4d13195231c4881c1",
+      "bytes": 504
+    },
+    {
+      "path": "src/webgpu/LightsInfoNode.js",
+      "sha256": "744cd91bf44b73882e5e5d8716ffbc35a2bb27e0f23a90cf856d5e7af2518a39",
+      "bytes": 17908
+    },
+    {
+      "path": "src/webgpu/LightTreeBVH.js",
+      "sha256": "1f104f90e7d2b40dde7af552986f89eee5419b4632e69fecbc67125f3f957cb0",
+      "bytes": 4218
+    },
+    {
+      "path": "src/webgpu/LinearDataTexture.js",
+      "sha256": "22e4319d66ebf547bf5817bd8115b2e87c5c20e197a67679499c136096162ff6",
+      "bytes": 784
+    },
+    {
+      "path": "src/webgpu/materials/debug/AtlasDebugMaterial.js",
+      "sha256": "ed17698ae8d8ad6eb324a1debab95469a6fbfacc858090417983f01bf9c4d69b",
+      "bytes": 944
+    },
+    {
+      "path": "src/webgpu/materials/debug/AuxDebugMaterial.js",
+      "sha256": "dfec7fcbd7936bc177965f0edf9de4162d07d528ece4cf16ebabdf960fc3a743",
+      "bytes": 1497
+    },
+    {
+      "path": "src/webgpu/materials/debug/SampleDensityMaterial.js",
+      "sha256": "2ccd5f163fb1728000bfce40897ea9f5c174165e0764eb338f4aa2e1d50d486f",
+      "bytes": 1628
+    },
+    {
+      "path": "src/webgpu/materials/FogVolumeNodeMaterial.js",
+      "sha256": "156d9ba1878012e4f71c4a8f0bbb7c7e31169c42be8eaeb9351ff57595f51512",
+      "bytes": 2926
+    },
+    {
+      "path": "src/webgpu/materials/GraphMaterial.js",
+      "sha256": "077e1f7536454003dafc4bb5da01e4c64bfdd1dcadd541eb62dc6e7d1813856c",
+      "bytes": 7891
+    },
+    {
+      "path": "src/webgpu/materials/RenderToScreenMaterial.js",
+      "sha256": "4d050792f4f433be23b922cb1f42d8eb65e00df68a4f0ec2f8104e36c4df7a61",
+      "bytes": 6940
+    },
+    {
+      "path": "src/webgpu/MegaKernelPathTracer.js",
+      "sha256": "68fa30dc5a909b30b4c8aa19660fee91e43d0275ee1f0e91a3590cb9863e19c2",
+      "bytes": 4298
+    },
+    {
+      "path": "src/webgpu/nodes/auxiliary.wgsl.js",
+      "sha256": "65751358061120798b3b623233575d872dd682cbccebe0b90ae93d52029d0038",
+      "bytes": 2038
+    },
+    {
+      "path": "src/webgpu/nodes/cdf.wgsl.js",
+      "sha256": "261786ba547a8abbc4c2e9ca524e65ade9b9f0ab66a4368a1c9c19980564fa9b",
+      "bytes": 4170
+    },
+    {
+      "path": "src/webgpu/nodes/debugBounds.wgsl.js",
+      "sha256": "23acbb3a709ff6a80091c147771f834d40b1eb880e030094bd18f0952f38dafc",
+      "bytes": 7253
+    },
+    {
+      "path": "src/webgpu/nodes/DependentStructTypeNode.js",
+      "sha256": "884a8fe768ca151dde506f38481a88feba223ae3471d9a997ece6a4cd0198ee8",
+      "bytes": 660
+    },
+    {
+      "path": "src/webgpu/nodes/eon.wgsl.js",
+      "sha256": "5ba539a3e576d51483bfca78ed22fe08ef40db5dc84927c9de71ec18294e0066",
+      "bytes": 7360
+    },
+    {
+      "path": "src/webgpu/nodes/features.js",
+      "sha256": "70fca01f0c6df5c167c28443e37c6c26214efa1f092cdd1c9a8d2f38c3275ff7",
+      "bytes": 502
+    },
+    {
+      "path": "src/webgpu/nodes/ggx.wgsl.js",
+      "sha256": "050646f8533a243c74de6855bea1958d1da42b080db5f1b8216877de7a90e049",
+      "bytes": 5270
+    },
+    {
+      "path": "src/webgpu/nodes/lights.wgsl.js",
+      "sha256": "756c4d469bb01124e4d2f0e111cc537ef858eaaf423326c82e15cc300f7b721b",
+      "bytes": 8946
+    },
+    {
+      "path": "src/webgpu/nodes/material.wgsl.js",
+      "sha256": "5ac7d18564e8752e9c8d3862395cedb9480bbd106e1f1d6d9a1ac2b4e32d8422",
+      "bytes": 41393
+    },
+    {
+      "path": "src/webgpu/nodes/medium.wgsl.js",
+      "sha256": "184ed01a957eda7f050d2555dd2bcb4af42117ecf9f54e1de83a10bb9badc2f8",
+      "bytes": 18135
+    },
+    {
+      "path": "src/webgpu/nodes/NodeProxyObject.js",
+      "sha256": "bc92ead68739b40329bc4035d6df580299262b0c144809f121320f85ac979dcd",
+      "bytes": 813
+    },
+    {
+      "path": "src/webgpu/nodes/output.wgsl.js",
+      "sha256": "ea80422229f904de905d02935ccecba97bab06c42f5422dca753969be25e00c8",
+      "bytes": 882
+    },
+    {
+      "path": "src/webgpu/nodes/PathtracerBVHComputeData.js",
+      "sha256": "7016af45f04634c8231df1fd254a5f97cfea0096934e911bd91409dd3e8e582d",
+      "bytes": 25234
+    },
+    {
+      "path": "src/webgpu/nodes/rand/bluedither.wgsl.js",
+      "sha256": "b51bb75db8816d74b6f257eb89a70ba814d22c8c2216a4411aded52a13a13788",
+      "bytes": 2975
+    },
+    {
+      "path": "src/webgpu/nodes/rand/pcg.wgsl.js",
+      "sha256": "275588e8494e03e0ddc706b7c49e96dc685ac0c60916f0ba84678468b80391c6",
+      "bytes": 1879
+    },
+    {
+      "path": "src/webgpu/nodes/rand/sobol.wgsl.js",
+      "sha256": "12557c8d054f319b844c5929cba04303ed292abe4f4d0f3de363a959ab0cdeb1",
+      "bytes": 8904
+    },
+    {
+      "path": "src/webgpu/nodes/random.wgsl.js",
+      "sha256": "d2a6124ffbf39934f1f67d03e85a996a9548a54364453f5d1a564a8b03b595e6",
+      "bytes": 1173
+    },
+    {
+      "path": "src/webgpu/nodes/reset.wgsl.js",
+      "sha256": "7817600d533024b3fb01aaf5d9b2190670867cb72167879bcacdbe1ce789d46e",
+      "bytes": 446
+    },
+    {
+      "path": "src/webgpu/nodes/sampling.wgsl.js",
+      "sha256": "cb64014c4a61d46903a03f8518a0c780d9315740214b4fc1d7f7e861b34bf2f1",
+      "bytes": 7428
+    },
+    {
+      "path": "src/webgpu/nodes/sheen.wgsl.js",
+      "sha256": "3b6d36aaf8eb50887963dd3f229a90e8b7874e674b9bebe564f25a37f2a12702",
+      "bytes": 4220
+    },
+    {
+      "path": "src/webgpu/nodes/structs.wgsl.js",
+      "sha256": "b22ba1f3c9f5b678a0d3419e1e538f1c989a87a8103f416b53050fcaf14fca86",
+      "bytes": 7783
+    },
+    {
+      "path": "src/webgpu/nodes/utils.wgsl.js",
+      "sha256": "70c566b0dae77933f4571e11be9df38909f01a18898a95affc1cdc6c11ef5463",
+      "bytes": 11125
+    },
+    {
+      "path": "src/webgpu/PathTracerBackend.js",
+      "sha256": "bcec7636f38f975a5b130c4015fb22ad97da431b070074b81c8fbed4f0c37e45",
+      "bytes": 11653
+    },
+    {
+      "path": "src/webgpu/shadingModels/GLTFShadingModel.js",
+      "sha256": "3e6d80db2e8bad7c7709b94571a8e77f83f0260af95d31afb5c902e2d11e2d3d",
+      "bytes": 39352
+    },
+    {
+      "path": "src/webgpu/shadingModels/ShadingModel.js",
+      "sha256": "0281a5658e6d8f9ac3696dddcede99c942c9a04a17809f09232dd9a5fc276875",
+      "bytes": 15489
+    },
+    {
+      "path": "src/webgpu/shims/ArrayCameraShim.js",
+      "sha256": "18a5407e5c605280b5e1ad1d87dde5332e7cc1d390d065e3083d6b3906ebac6d",
+      "bytes": 2843
+    },
+    {
+      "path": "src/webgpu/shims/EquirectCameraShim.js",
+      "sha256": "b9d28d31d5bc2c3454b5896871fb0758e89dc736621e0d69d4ddad1878475360",
+      "bytes": 1596
+    },
+    {
+      "path": "src/webgpu/shims/nearPlaneBounds.js",
+      "sha256": "e78fd7dd997d810cd835866d35ff8ef54fce5e126a93d541d5524d13d6ce7e28",
+      "bytes": 657
+    },
+    {
+      "path": "src/webgpu/shims/PhysicalCameraShim.js",
+      "sha256": "dee766328e0eb992f85f9a7a246ae3a0ebf70b25ace621b8d1f7b35a71e05dd2",
+      "bytes": 4959
+    },
+    {
+      "path": "src/webgpu/TurquinTexture.js",
+      "sha256": "00302b2e8018a00f3d052b3d2c3cb154271edbce2a76069bce5568641c30a6fd",
+      "bytes": 5654
+    },
+    {
+      "path": "src/webgpu/upscale/FSRUpscaler.js",
+      "sha256": "1d1d1e37c61eaa8a511d8cd9412d8c4fb7ad8747d93d75903e30506b82ba4fb2",
+      "bytes": 2689
+    },
+    {
+      "path": "src/webgpu/WaveFrontPathTracer.js",
+      "sha256": "77754f11e5f26a559f6301c35cb9a27df2053de1c9f9f3be56e1de589351d8fc",
+      "bytes": 24888
+    },
+    {
+      "path": "src/webgpu/WebGPUPathTracer.js",
+      "sha256": "88498bb12e12db948c1a7494c59d5d67261366e5ae8f685d3d02d29d22defb92",
+      "bytes": 60069
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+[
+ {
+  "id": "noche-rules",
+  "file": "cartagena/noche-rules.js",
+  "type": "logic",
+  "kind": "rule",
+  "title": "Noche de Ahogados rules: light against the drowned",
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "ai": "code",
+   "tool": "Claude Code",
+   "method": "hand"
+  },
+  "uses": [],
+  "tags": [
+   "rules",
+   "horror",
+   "survival",
+   "night",
+   "light",
+   "flow-field",
+   "pathfinding",
+   "dijkstra",
+   "enemies",
+   "co-op",
+   "host-authoritative",
+   "cartagena",
+   "reusable"
+  ],
+  "description": "Renderer-free rules for a night of survival in a town: a clock (day, dusk, a 19:00 blackout, night, dawn), faroles lit with kerosene and transformers fixed with a fuse, pickups by day, and the drowned coming over a sea wall. Enemies follow Dijkstra distance fields over a 1 m walk grid; light raises path cost so routes bend around it, slows them and burns them, and the ones that can't reach a player go and drown the nearest light. Flares are thrown light. Commands (light, fuse, hit, shoot, flare, skip) are validated, and snapshot() is small, so a co-op host can run it as is. Pure data; the page supplies the grid.",
+  "exports": [
+   {
+    "name": "attach",
+    "signature": "attach(object, opts) → { world, update(dt), dispose() }",
+    "does": "The warehouse part shape: createWorld(opts), stepped with opts.input() → { players }."
+   },
+   {
+    "name": "createWorld",
+    "signature": "createWorld({ seed, grid, lanterns, transformers, spawns, start, night }) → { state, update(dt, { players }), command(id, cmd), stock(points), setPhase(p), hour(), lights(), lightAt(x, y), player(id), snapshot() }",
+    "does": "The whole night: clock, supplies, faroles, transformers, the drowned, flares; commands validated (co-op host ready)."
+   },
+   {
+    "name": "field",
+    "signature": "field(grid, sources, { maxDist, cost }) → Float32Array",
+    "does": "Dijkstra distance field over the walk grid (typed binary heap, no corner cutting, optional per-cell cost)."
+   },
+   {
+    "name": "descend",
+    "signature": "descend(grid, field, x, y) → [dx, dy] | null",
+    "does": "Steepest-descent direction toward the field's sources."
+   },
+   {
+    "name": "sight",
+    "signature": "sight(grid, ax, ay, bx, by) → boolean",
+    "does": "Line of sight on the grid."
+   },
+   {
+    "name": "cellOf",
+    "signature": "cellOf(grid, x, y) → index | -1",
+    "does": "Grid cell of a plan point."
+   },
+   {
+    "name": "walkable",
+    "signature": "walkable(grid, x, y) → boolean",
+    "does": "Whether a plan point is on a walkable cell."
+   },
+   {
+    "name": "nearestWalk",
+    "signature": "nearestWalk(grid, x, y) → index | -1",
+    "does": "Nearest walkable cell within 6 cells."
+   },
+   {
+    "name": "rng",
+    "signature": "rng(seed) → () → number",
+    "does": "Seeded xorshift."
+   },
+   {
+    "name": "CLOCK",
+    "signature": "{ day, dusk, night, dawn }",
+    "does": "Phase hours and lengths in seconds."
+   },
+   {
+    "name": "PHASES",
+    "signature": "['day', 'dusk', 'night', 'dawn']",
+    "does": "Phase order."
+   },
+   {
+    "name": "TUNING",
+    "signature": "{ lanternRadius, flareRadius, ahogado: {...}, ... }",
+    "does": "Balance numbers (pass your own as tuning)."
+   }
+  ]
+ },
+ {
+  "id": "noche",
+  "file": "cartagena/noche.js",
+  "type": "logic",
+  "kind": "rule",
+  "title": "Noche de Ahogados: game layer for Ciudad Amurallada",
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0",
+  "made": {
+   "ai": "code",
+   "tool": "Claude Code",
+   "method": "hand"
+  },
+  "uses": [
+   "noche-rules",
+   "0xa6bdff4d59d418de726153b53a5bed69dad760b6/firearm-models",
+   "0xa6bdff4d59d418de726153b53a5bed69dad760b6/firearm-viewmodel",
+   "0xa6bdff4d59d418de726153b53a5bed69dad760b6/combat-audio"
+  ],
+  "tags": [
+   "game-layer",
+   "horror",
+   "fps",
+   "survival",
+   "magical-realism",
+   "night",
+   "zombies",
+   "cartagena",
+   "three.js"
+  ],
+  "description": "The view and controls of Noche de Ahogados over the Ciudad Amurallada page (its gameApi()): a sky clock blended between times of day with a blackout at 19:00, flames and glow pools for each lit farol, the drowned (Quaternius characters with a wet sea shader, pale eyes, arms reaching), a machete, a pump shotgun (Escape from Slopov's firearm parts) and a flare gun, a torch, yellow butterflies over pickups, seawater-and-yellow-flower deaths, a dawn rain of tiny yellow flowers, and a HUD whose captions are told in a García Márquez voice. Test hooks on window.__noche (advance, summon, face).",
+  "exports": [
+   {
+    "name": "attach",
+    "signature": "attach(api) → Promise<{ update(dt, t), frozen }>",
+    "does": "Adds the game to the town page; api is the page's gameApi()."
+   }
+  ]
+ },
+ {
+  "id": "noche-de-ahogados",
+  "file": "cartagena/noche-de-ahogados.html",
+  "type": "game",
+  "title": "Noche de Ahogados",
+  "author": "the internet slop warehouse",
+  "license": "CC0-1.0 AND MIT",
+  "made": {
+   "ai": "code",
+   "tool": "Claude Code",
+   "method": "hand"
+  },
+  "parent": {
+   "id": "ciudad-amurallada"
+  },
+  "uses": [
+   "worldgen",
+   "cartagena-town",
+   "building-wfc",
+   "house-wfc",
+   "interior-view",
+   "cartagena-kit",
+   "cartagena-street",
+   "cartagena-kit-lo",
+   "cartagena-tiles",
+   "ph-white-plaster-02-color",
+   "ph-white-plaster-02-normal",
+   "ph-white-plaster-02-orm",
+   "ph-rough-plasterbrick-05-color",
+   "ph-rough-plasterbrick-05-normal",
+   "ph-rough-plasterbrick-05-orm",
+   "ph-wood-peeling-paint-weathered-color",
+   "ph-wood-peeling-paint-weathered-normal",
+   "ph-wood-peeling-paint-weathered-orm",
+   "ph-weathered-planks-color",
+   "ph-weathered-planks-normal",
+   "ph-weathered-planks-orm",
+   "ph-clay-roof-tiles-02-color",
+   "ph-clay-roof-tiles-02-normal",
+   "ph-clay-roof-tiles-02-orm",
+   "ph-cobblestone-floor-04-color",
+   "ph-cobblestone-floor-04-normal",
+   "ph-cobblestone-floor-04-orm",
+   "ph-pavement-02-color",
+   "ph-pavement-02-normal",
+   "ph-pavement-02-orm",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/lt-mat-terracotta-albedo",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/lt-mat-terracotta-normal",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/lt-mat-terracotta-orm",
+   "papercraft-kit",
+   "paper-map",
+   "freesound-729130",
+   "freesound-729131",
+   "freesound-424757",
+   "freesound-494606",
+   "freesound-619307",
+   "freesound-424756",
+   "freesound-796627",
+   "freesound-639298",
+   "freesound-846445",
+   "freesound-637555",
+   "freesound-813622",
+   "freesound-757207",
+   "furnish-wfc",
+   "roof-wfc",
+   "furniture-mats",
+   "cartagena-furniture",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/qt-thrift-casual",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/qt-thrift-manager",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/qt-thrift-cashier",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-hotel-lawn-color",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-hotel-lawn-normal",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-gothiccommode-01",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-woodentable-01",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-sofa-02",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-side-table-01",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-wall-clock",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-boombox",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-plastic-monobloc-chair-01",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-cashregister-01",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/g3-upright-freezer-lite",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-wooden-crate-01",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-wooden-stool-01",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-armchair-01-lite",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/hotel-toilet",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/hotel-vanity",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-painted-wooden-cabinet-02",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-pot-enamel-01",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-vintage-electric-kettle",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-potted-plant-01-lite",
+   "0x7b16387c5a8c514880e48bcacd52782fcf9da936/ph-potted-plant-02-lite",
+   "noche",
+   "noche-rules",
+   "0xa6bdff4d59d418de726153b53a5bed69dad760b6/firearm-models",
+   "0xa6bdff4d59d418de726153b53a5bed69dad760b6/firearm-viewmodel",
+   "0xa6bdff4d59d418de726153b53a5bed69dad760b6/combat-audio"
+  ],
+  "tags": [
+   "3d",
+   "fps",
+   "horror",
+   "survival",
+   "magical-realism",
+   "night",
+   "zombies",
+   "rpg",
+   "cartagena",
+   "single-player",
+   "remix"
+  ],
+  "description": "Every night at seven the power fails in the walled town, the sea fog comes over the wall, and with it the drowned: the crews of the ships sunk in the bay over the centuries. Light holds them back. You are the sereno. By day, gather kerosene, a fuse, shells and flares in the barrio (follow the yellow butterflies); at dusk, light the faroles and fix the transformer; at night, hold the light until dawn with a machete, a pump shotgun, a flare gun and a torch, while the drowned bend their way around the light and drown the faroles they can reach. At dawn it rains tiny yellow flowers. Each night is harder. García Márquez with horror, on Ciudad Amurallada's generated Cartagena. WASD, Shift run, Space jump, click strike or shoot, right aim, 1 2 3 weapons, R reload, F torch, E use, K skip ahead (nights are skippable). Desktop (mouse and keyboard). Firearms and combat audio: Escape from Slopov parts (CC0); characters: Quaternius (CC0); town: Ciudad Amurallada (CC0 and MIT parts, see its credits)."
+ }
+]

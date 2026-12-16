@@ -1,0 +1,27 @@
+{
+  "name": "@three-roads/mesher",
+  "version": "0.1.0",
+  "description": "Typed-array road-surface and infrastructure mesh generation.",
+  "license": "MIT",
+  "publishConfig": { "access": "public" },
+  "engines": { "node": ">=20.19" },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "rm -rf dist && bun build src/index.ts --root src --outdir dist --target node --format esm --external @three-roads/core --external @three-roads/cdt && tsc -p tsconfig.build.json",
+    "prepack": "bun run build",
+    "test": "bun test src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@three-roads/core": "workspace:*",
+    "@three-roads/cdt": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "~6"
+  }
+}

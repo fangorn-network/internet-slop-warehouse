@@ -1,0 +1,4583 @@
+[
+  {
+    "type": "source",
+    "id": "frostwind-license",
+    "file": "upstream/trinity-works-frostwind/LICENSE",
+    "title": "frostwind: LICENSE",
+    "description": "The licence that goes with every copy of trinity-works/frostwind files. Mirrored unchanged at 537ed51.",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-animals-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/animals.md",
+    "title": "frostwind: .claude/rules/animals.md",
+    "description": ".claude/rules/animals.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/animals.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-build-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/build.md",
+    "title": "frostwind: .claude/rules/build.md",
+    "description": ".claude/rules/build.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/build.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-built-form-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/built-form.md",
+    "title": "frostwind: .claude/rules/built-form.md",
+    "description": ".claude/rules/built-form.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/built-form.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-caveman-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/caveman.md",
+    "title": "frostwind: .claude/rules/caveman.md",
+    "description": ".claude/rules/caveman.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/caveman.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-cost-control-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/cost-control.md",
+    "title": "frostwind: .claude/rules/cost-control.md",
+    "description": ".claude/rules/cost-control.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/cost-control.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-desert-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/desert.md",
+    "title": "frostwind: .claude/rules/desert.md",
+    "description": ".claude/rules/desert.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/desert.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-frame-palette-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/frame-palette.md",
+    "title": "frostwind: .claude/rules/frame-palette.md",
+    "description": ".claude/rules/frame-palette.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/frame-palette.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-hollow-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/hollow.md",
+    "title": "frostwind: .claude/rules/hollow.md",
+    "description": ".claude/rules/hollow.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/hollow.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-life-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/life.md",
+    "title": "frostwind: .claude/rules/life.md",
+    "description": ".claude/rules/life.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/life.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-morphology-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/morphology.md",
+    "title": "frostwind: .claude/rules/morphology.md",
+    "description": ".claude/rules/morphology.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/morphology.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-people-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/people.md",
+    "title": "frostwind: .claude/rules/people.md",
+    "description": ".claude/rules/people.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/people.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-pixel-review-gate-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/pixel-review-gate.md",
+    "title": "frostwind: .claude/rules/pixel-review-gate.md",
+    "description": ".claude/rules/pixel-review-gate.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/pixel-review-gate.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-projection-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/projection.md",
+    "title": "frostwind: .claude/rules/projection.md",
+    "description": ".claude/rules/projection.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/projection.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-reporting-language-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/reporting-language.md",
+    "title": "frostwind: .claude/rules/reporting-language.md",
+    "description": ".claude/rules/reporting-language.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/reporting-language.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-spells-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/spells.md",
+    "title": "frostwind: .claude/rules/spells.md",
+    "description": ".claude/rules/spells.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/spells.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-swamp-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/swamp.md",
+    "title": "frostwind: .claude/rules/swamp.md",
+    "description": ".claude/rules/swamp.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/swamp.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-rules-world-md",
+    "file": "upstream/trinity-works-frostwind/.claude/rules/world.md",
+    "title": "frostwind: .claude/rules/world.md",
+    "description": ".claude/rules/world.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/rules/world.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-agents-md",
+    "file": "upstream/trinity-works-frostwind/AGENTS.md",
+    "title": "frostwind: AGENTS.md",
+    "description": "AGENTS.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "AGENTS.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-architecture-md",
+    "file": "upstream/trinity-works-frostwind/ARCHITECTURE.md",
+    "title": "frostwind: ARCHITECTURE.md",
+    "description": "ARCHITECTURE.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "ARCHITECTURE.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-claude-md",
+    "file": "upstream/trinity-works-frostwind/CLAUDE.md",
+    "title": "frostwind: CLAUDE.md",
+    "description": "CLAUDE.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "CLAUDE.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-life-md",
+    "file": "upstream/trinity-works-frostwind/LIFE.md",
+    "title": "frostwind: LIFE.md",
+    "description": "LIFE.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "LIFE.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-pixel-art-md",
+    "file": "upstream/trinity-works-frostwind/PIXEL-ART.md",
+    "title": "frostwind: PIXEL-ART.md",
+    "description": "PIXEL-ART.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "PIXEL-ART.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-projection-md",
+    "file": "upstream/trinity-works-frostwind/PROJECTION.md",
+    "title": "frostwind: PROJECTION.md",
+    "description": "PROJECTION.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "PROJECTION.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-readme-md",
+    "file": "upstream/trinity-works-frostwind/README.md",
+    "title": "frostwind: README.md",
+    "description": "README.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "README.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-roadmap-md",
+    "file": "upstream/trinity-works-frostwind/ROADMAP.md",
+    "title": "frostwind: ROADMAP.md",
+    "description": "ROADMAP.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "ROADMAP.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-vision-md",
+    "file": "upstream/trinity-works-frostwind/VISION.md",
+    "title": "frostwind: VISION.md",
+    "description": "VISION.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "VISION.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-assets-title-frostwood-png",
+    "file": "upstream/trinity-works-frostwind/assets/title/frostwood.png",
+    "title": "frostwind: assets/title/frostwood.png",
+    "description": "assets/title/frostwood.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "assets/title/frostwood.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-assets-title-meadow-png",
+    "file": "upstream/trinity-works-frostwind/assets/title/meadow.png",
+    "title": "frostwind: assets/title/meadow.png",
+    "description": "assets/title/meadow.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "assets/title/meadow.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-assets-title-swamp-png",
+    "file": "upstream/trinity-works-frostwind/assets/title/swamp.png",
+    "title": "frostwind: assets/title/swamp.png",
+    "description": "assets/title/swamp.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "assets/title/swamp.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "source",
+    "id": "frostwind-build-mjs",
+    "file": "upstream/trinity-works-frostwind/build.mjs",
+    "title": "frostwind: build.mjs",
+    "description": "build.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "build.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-canon-md",
+    "file": "upstream/trinity-works-frostwind/docs/CANON.md",
+    "title": "frostwind: docs/CANON.md",
+    "description": "docs/CANON.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/CANON.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-decisions-md",
+    "file": "upstream/trinity-works-frostwind/docs/DECISIONS.md",
+    "title": "frostwind: docs/DECISIONS.md",
+    "description": "docs/DECISIONS.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/DECISIONS.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-desert-md",
+    "file": "upstream/trinity-works-frostwind/docs/DESERT.md",
+    "title": "frostwind: docs/DESERT.md",
+    "description": "docs/DESERT.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/DESERT.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-hollow-md",
+    "file": "upstream/trinity-works-frostwind/docs/HOLLOW.md",
+    "title": "frostwind: docs/HOLLOW.md",
+    "description": "docs/HOLLOW.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/HOLLOW.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-life-md",
+    "file": "upstream/trinity-works-frostwind/docs/LIFE.md",
+    "title": "frostwind: docs/LIFE.md",
+    "description": "docs/LIFE.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/LIFE.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-machines-md",
+    "file": "upstream/trinity-works-frostwind/docs/MACHINES.md",
+    "title": "frostwind: docs/MACHINES.md",
+    "description": "docs/MACHINES.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/MACHINES.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-meadow-md",
+    "file": "upstream/trinity-works-frostwind/docs/MEADOW.md",
+    "title": "frostwind: docs/MEADOW.md",
+    "description": "docs/MEADOW.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/MEADOW.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-prose-sprint-md",
+    "file": "upstream/trinity-works-frostwind/docs/PROSE-SPRINT.md",
+    "title": "frostwind: docs/PROSE-SPRINT.md",
+    "description": "docs/PROSE-SPRINT.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/PROSE-SPRINT.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-swamp-md",
+    "file": "upstream/trinity-works-frostwind/docs/SWAMP.md",
+    "title": "frostwind: docs/SWAMP.md",
+    "description": "docs/SWAMP.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/SWAMP.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-creatures-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/creatures.png",
+    "title": "frostwind: docs/images/creatures.png",
+    "description": "docs/images/creatures.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/creatures.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-desert-storm-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/desert-storm.png",
+    "title": "frostwind: docs/images/desert-storm.png",
+    "description": "docs/images/desert-storm.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/desert-storm.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-desert-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/desert.png",
+    "title": "frostwind: docs/images/desert.png",
+    "description": "docs/images/desert.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/desert.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-frostwood-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/frostwood.png",
+    "title": "frostwind: docs/images/frostwood.png",
+    "description": "docs/images/frostwood.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/frostwood.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-hollow-hall-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/hollow-hall.png",
+    "title": "frostwind: docs/images/hollow-hall.png",
+    "description": "docs/images/hollow-hall.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/hollow-hall.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-hollow-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/hollow.png",
+    "title": "frostwind: docs/images/hollow.png",
+    "description": "docs/images/hollow.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/hollow.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-machines-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/machines.png",
+    "title": "frostwind: docs/images/machines.png",
+    "description": "docs/images/machines.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/machines.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-meadow-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/meadow.png",
+    "title": "frostwind: docs/images/meadow.png",
+    "description": "docs/images/meadow.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/meadow.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-pond-court-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/pond-court.png",
+    "title": "frostwind: docs/images/pond-court.png",
+    "description": "docs/images/pond-court.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/pond-court.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-swamp-lakehouse-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/swamp-lakehouse.png",
+    "title": "frostwind: docs/images/swamp-lakehouse.png",
+    "description": "docs/images/swamp-lakehouse.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/swamp-lakehouse.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-docs-images-swamp-png",
+    "file": "upstream/trinity-works-frostwind/docs/images/swamp.png",
+    "title": "frostwind: docs/images/swamp.png",
+    "description": "docs/images/swamp.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/images/swamp.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-life-boreal-md",
+    "file": "upstream/trinity-works-frostwind/docs/life/BOREAL.md",
+    "title": "frostwind: docs/life/BOREAL.md",
+    "description": "docs/life/BOREAL.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/life/BOREAL.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-life-desert-md",
+    "file": "upstream/trinity-works-frostwind/docs/life/DESERT.md",
+    "title": "frostwind: docs/life/DESERT.md",
+    "description": "docs/life/DESERT.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/life/DESERT.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-life-hollow-md",
+    "file": "upstream/trinity-works-frostwind/docs/life/HOLLOW.md",
+    "title": "frostwind: docs/life/HOLLOW.md",
+    "description": "docs/life/HOLLOW.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/life/HOLLOW.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-life-humans-md",
+    "file": "upstream/trinity-works-frostwind/docs/life/HUMANS.md",
+    "title": "frostwind: docs/life/HUMANS.md",
+    "description": "docs/life/HUMANS.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/life/HUMANS.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-life-meadow-md",
+    "file": "upstream/trinity-works-frostwind/docs/life/MEADOW.md",
+    "title": "frostwind: docs/life/MEADOW.md",
+    "description": "docs/life/MEADOW.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/life/MEADOW.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-docs-life-swamp-md",
+    "file": "upstream/trinity-works-frostwind/docs/life/SWAMP.md",
+    "title": "frostwind: docs/life/SWAMP.md",
+    "description": "docs/life/SWAMP.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "docs/life/SWAMP.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-lab-index-html",
+    "file": "upstream/trinity-works-frostwind/lab/index.html",
+    "title": "frostwind: lab/index.html",
+    "description": "lab/index.html from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "lab/index.html"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-lab-main-js",
+    "file": "upstream/trinity-works-frostwind/lab/main.js",
+    "title": "frostwind: lab/main.js",
+    "description": "lab/main.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "lab/main.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-lab-stage-js",
+    "file": "upstream/trinity-works-frostwind/lab/stage.js",
+    "title": "frostwind: lab/stage.js",
+    "description": "lab/stage.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "lab/stage.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-package-json",
+    "file": "upstream/trinity-works-frostwind/package.json",
+    "title": "frostwind: package.json",
+    "description": "package.json from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "package.json"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-reference-readme-md",
+    "file": "upstream/trinity-works-frostwind/reference/README.md",
+    "title": "frostwind: reference/README.md",
+    "description": "reference/README.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "reference/README.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-reference-captures-retro-cast-png",
+    "file": "upstream/trinity-works-frostwind/reference/captures/retro-cast.png",
+    "title": "frostwind: reference/captures/retro-cast.png",
+    "description": "reference/captures/retro-cast.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "reference/captures/retro-cast.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "asset",
+    "id": "frostwind-reference-captures-v1-cast-png",
+    "file": "upstream/trinity-works-frostwind/reference/captures/v1-cast.png",
+    "title": "frostwind: reference/captures/v1-cast.png",
+    "description": "reference/captures/v1-cast.png from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "reference/captures/v1-cast.png"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "mime": "image/png"
+  },
+  {
+    "type": "source",
+    "id": "frostwind-reference-merchant-load-js",
+    "file": "upstream/trinity-works-frostwind/reference/merchant-load.js",
+    "title": "frostwind: reference/merchant-load.js",
+    "description": "reference/merchant-load.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "reference/merchant-load.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-reference-merchant-load-md",
+    "file": "upstream/trinity-works-frostwind/reference/merchant-load.md",
+    "title": "frostwind: reference/merchant-load.md",
+    "description": "reference/merchant-load.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "reference/merchant-load.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-reference-merchant-load-txt",
+    "file": "upstream/trinity-works-frostwind/reference/merchant-load.txt",
+    "title": "frostwind: reference/merchant-load.txt",
+    "description": "reference/merchant-load.txt from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "reference/merchant-load.txt"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-reference-v1-figure-md",
+    "file": "upstream/trinity-works-frostwind/reference/v1-figure.md",
+    "title": "frostwind: reference/v1-figure.md",
+    "description": "reference/v1-figure.md from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "reference/v1-figure.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-reference-v1-figure-txt",
+    "file": "upstream/trinity-works-frostwind/reference/v1-figure.txt",
+    "title": "frostwind: reference/v1-figure.txt",
+    "description": "reference/v1-figure.txt from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "reference/v1-figure.txt"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-animal-js",
+    "file": "upstream/trinity-works-frostwind/src/animal.js",
+    "title": "frostwind: src/animal.js",
+    "description": "src/animal.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/animal.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-atlas-js",
+    "file": "upstream/trinity-works-frostwind/src/atlas.js",
+    "title": "frostwind: src/atlas.js",
+    "description": "src/atlas.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/atlas.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-attention-js",
+    "file": "upstream/trinity-works-frostwind/src/attention.js",
+    "title": "frostwind: src/attention.js",
+    "description": "src/attention.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/attention.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-basin-js",
+    "file": "upstream/trinity-works-frostwind/src/basin.js",
+    "title": "frostwind: src/basin.js",
+    "description": "src/basin.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/basin.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-behavior-js",
+    "file": "upstream/trinity-works-frostwind/src/behavior.js",
+    "title": "frostwind: src/behavior.js",
+    "description": "src/behavior.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/behavior.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-bestiary-js",
+    "file": "upstream/trinity-works-frostwind/src/bestiary.js",
+    "title": "frostwind: src/bestiary.js",
+    "description": "src/bestiary.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/bestiary.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-biome-js",
+    "file": "upstream/trinity-works-frostwind/src/biome.js",
+    "title": "frostwind: src/biome.js",
+    "description": "src/biome.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/biome.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-body-camel-js",
+    "file": "upstream/trinity-works-frostwind/src/body-camel.js",
+    "title": "frostwind: src/body-camel.js",
+    "description": "src/body-camel.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/body-camel.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-body-deer-js",
+    "file": "upstream/trinity-works-frostwind/src/body-deer.js",
+    "title": "frostwind: src/body-deer.js",
+    "description": "src/body-deer.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/body-deer.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-body-folk-js",
+    "file": "upstream/trinity-works-frostwind/src/body-folk.js",
+    "title": "frostwind: src/body-folk.js",
+    "description": "src/body-folk.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/body-folk.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-body-wolf-js",
+    "file": "upstream/trinity-works-frostwind/src/body-wolf.js",
+    "title": "frostwind: src/body-wolf.js",
+    "description": "src/body-wolf.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/body-wolf.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-cabin-js",
+    "file": "upstream/trinity-works-frostwind/src/cabin.js",
+    "title": "frostwind: src/cabin.js",
+    "description": "src/cabin.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/cabin.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-carbuncle-js",
+    "file": "upstream/trinity-works-frostwind/src/carbuncle.js",
+    "title": "frostwind: src/carbuncle.js",
+    "description": "src/carbuncle.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/carbuncle.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-chunk-worker-source-js",
+    "file": "upstream/trinity-works-frostwind/src/chunk-worker-source.js",
+    "title": "frostwind: src/chunk-worker-source.js",
+    "description": "src/chunk-worker-source.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/chunk-worker-source.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-chunk-worker-js",
+    "file": "upstream/trinity-works-frostwind/src/chunk-worker.js",
+    "title": "frostwind: src/chunk-worker.js",
+    "description": "src/chunk-worker.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/chunk-worker.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-constants-js",
+    "file": "upstream/trinity-works-frostwind/src/constants.js",
+    "title": "frostwind: src/constants.js",
+    "description": "src/constants.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/constants.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-construct-js",
+    "file": "upstream/trinity-works-frostwind/src/construct.js",
+    "title": "frostwind: src/construct.js",
+    "description": "src/construct.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/construct.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-culture-js",
+    "file": "upstream/trinity-works-frostwind/src/culture.js",
+    "title": "frostwind: src/culture.js",
+    "description": "src/culture.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/culture.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-desert-camp-js",
+    "file": "upstream/trinity-works-frostwind/src/desert-camp.js",
+    "title": "frostwind: src/desert-camp.js",
+    "description": "src/desert-camp.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/desert-camp.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-desert-hamlet-js",
+    "file": "upstream/trinity-works-frostwind/src/desert-hamlet.js",
+    "title": "frostwind: src/desert-hamlet.js",
+    "description": "src/desert-hamlet.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/desert-hamlet.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-disturbance-js",
+    "file": "upstream/trinity-works-frostwind/src/disturbance.js",
+    "title": "frostwind: src/disturbance.js",
+    "description": "src/disturbance.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/disturbance.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-driftlantern-js",
+    "file": "upstream/trinity-works-frostwind/src/driftlantern.js",
+    "title": "frostwind: src/driftlantern.js",
+    "description": "src/driftlantern.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/driftlantern.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-fauna-js",
+    "file": "upstream/trinity-works-frostwind/src/fauna.js",
+    "title": "frostwind: src/fauna.js",
+    "description": "src/fauna.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/fauna.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-figure-camel-js",
+    "file": "upstream/trinity-works-frostwind/src/figure-camel.js",
+    "title": "frostwind: src/figure-camel.js",
+    "description": "src/figure-camel.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/figure-camel.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-figure-deer-js",
+    "file": "upstream/trinity-works-frostwind/src/figure-deer.js",
+    "title": "frostwind: src/figure-deer.js",
+    "description": "src/figure-deer.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/figure-deer.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-figure-folk-js",
+    "file": "upstream/trinity-works-frostwind/src/figure-folk.js",
+    "title": "frostwind: src/figure-folk.js",
+    "description": "src/figure-folk.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/figure-folk.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-figure-wolf-js",
+    "file": "upstream/trinity-works-frostwind/src/figure-wolf.js",
+    "title": "frostwind: src/figure-wolf.js",
+    "description": "src/figure-wolf.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/figure-wolf.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-gait-js",
+    "file": "upstream/trinity-works-frostwind/src/gait.js",
+    "title": "frostwind: src/gait.js",
+    "description": "src/gait.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/gait.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-gear-js",
+    "file": "upstream/trinity-works-frostwind/src/gear.js",
+    "title": "frostwind: src/gear.js",
+    "description": "src/gear.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/gear.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-glow-js",
+    "file": "upstream/trinity-works-frostwind/src/glow.js",
+    "title": "frostwind: src/glow.js",
+    "description": "src/glow.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/glow.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-hare-js",
+    "file": "upstream/trinity-works-frostwind/src/hare.js",
+    "title": "frostwind: src/hare.js",
+    "description": "src/hare.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/hare.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-hollow-village-js",
+    "file": "upstream/trinity-works-frostwind/src/hollow-village.js",
+    "title": "frostwind: src/hollow-village.js",
+    "description": "src/hollow-village.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/hollow-village.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-index-html",
+    "file": "upstream/trinity-works-frostwind/src/index.html",
+    "title": "frostwind: src/index.html",
+    "description": "src/index.html from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/index.html"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-kickup-js",
+    "file": "upstream/trinity-works-frostwind/src/kickup.js",
+    "title": "frostwind: src/kickup.js",
+    "description": "src/kickup.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/kickup.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-lampsnail-js",
+    "file": "upstream/trinity-works-frostwind/src/lampsnail.js",
+    "title": "frostwind: src/lampsnail.js",
+    "description": "src/lampsnail.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/lampsnail.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-life-runtime-js",
+    "file": "upstream/trinity-works-frostwind/src/life-runtime.js",
+    "title": "frostwind: src/life-runtime.js",
+    "description": "src/life-runtime.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/life-runtime.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-life-session-js",
+    "file": "upstream/trinity-works-frostwind/src/life-session.js",
+    "title": "frostwind: src/life-session.js",
+    "description": "src/life-session.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/life-session.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-life-js",
+    "file": "upstream/trinity-works-frostwind/src/life.js",
+    "title": "frostwind: src/life.js",
+    "description": "src/life.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/life.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-machine-js",
+    "file": "upstream/trinity-works-frostwind/src/machine.js",
+    "title": "frostwind: src/machine.js",
+    "description": "src/machine.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/machine.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-main-js",
+    "file": "upstream/trinity-works-frostwind/src/main.js",
+    "title": "frostwind: src/main.js",
+    "description": "src/main.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/main.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-math-js",
+    "file": "upstream/trinity-works-frostwind/src/math.js",
+    "title": "frostwind: src/math.js",
+    "description": "src/math.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/math.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-matter-js",
+    "file": "upstream/trinity-works-frostwind/src/matter.js",
+    "title": "frostwind: src/matter.js",
+    "description": "src/matter.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/matter.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-music-js",
+    "file": "upstream/trinity-works-frostwind/src/music.js",
+    "title": "frostwind: src/music.js",
+    "description": "src/music.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/music.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-olm-js",
+    "file": "upstream/trinity-works-frostwind/src/olm.js",
+    "title": "frostwind: src/olm.js",
+    "description": "src/olm.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/olm.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-palette-js",
+    "file": "upstream/trinity-works-frostwind/src/palette.js",
+    "title": "frostwind: src/palette.js",
+    "description": "src/palette.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/palette.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-pavilion-js",
+    "file": "upstream/trinity-works-frostwind/src/pavilion.js",
+    "title": "frostwind: src/pavilion.js",
+    "description": "src/pavilion.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/pavilion.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-people-js",
+    "file": "upstream/trinity-works-frostwind/src/people.js",
+    "title": "frostwind: src/people.js",
+    "description": "src/people.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/people.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-pond-court-js",
+    "file": "upstream/trinity-works-frostwind/src/pond-court.js",
+    "title": "frostwind: src/pond-court.js",
+    "description": "src/pond-court.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/pond-court.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-quadruped-js",
+    "file": "upstream/trinity-works-frostwind/src/quadruped.js",
+    "title": "frostwind: src/quadruped.js",
+    "description": "src/quadruped.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/quadruped.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-render-js",
+    "file": "upstream/trinity-works-frostwind/src/render.js",
+    "title": "frostwind: src/render.js",
+    "description": "src/render.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/render.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-rng-js",
+    "file": "upstream/trinity-works-frostwind/src/rng.js",
+    "title": "frostwind: src/rng.js",
+    "description": "src/rng.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/rng.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-ruins-js",
+    "file": "upstream/trinity-works-frostwind/src/ruins.js",
+    "title": "frostwind: src/ruins.js",
+    "description": "src/ruins.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/ruins.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-scale-js",
+    "file": "upstream/trinity-works-frostwind/src/scale.js",
+    "title": "frostwind: src/scale.js",
+    "description": "src/scale.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/scale.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-scene-js",
+    "file": "upstream/trinity-works-frostwind/src/scene.js",
+    "title": "frostwind: src/scene.js",
+    "description": "src/scene.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/scene.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-shadeguest-js",
+    "file": "upstream/trinity-works-frostwind/src/shadeguest.js",
+    "title": "frostwind: src/shadeguest.js",
+    "description": "src/shadeguest.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/shadeguest.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-shaders-common-js",
+    "file": "upstream/trinity-works-frostwind/src/shaders/common.js",
+    "title": "frostwind: src/shaders/common.js",
+    "description": "src/shaders/common.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/shaders/common.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-shaders-sprite-js",
+    "file": "upstream/trinity-works-frostwind/src/shaders/sprite.js",
+    "title": "frostwind: src/shaders/sprite.js",
+    "description": "src/shaders/sprite.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/shaders/sprite.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-shaders-world-js",
+    "file": "upstream/trinity-works-frostwind/src/shaders/world.js",
+    "title": "frostwind: src/shaders/world.js",
+    "description": "src/shaders/world.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/shaders/world.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-skeleton-js",
+    "file": "upstream/trinity-works-frostwind/src/skeleton.js",
+    "title": "frostwind: src/skeleton.js",
+    "description": "src/skeleton.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/skeleton.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-skimmer-js",
+    "file": "upstream/trinity-works-frostwind/src/skimmer.js",
+    "title": "frostwind: src/skimmer.js",
+    "description": "src/skimmer.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/skimmer.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-species-js",
+    "file": "upstream/trinity-works-frostwind/src/species.js",
+    "title": "frostwind: src/species.js",
+    "description": "src/species.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/species.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-speleo-js",
+    "file": "upstream/trinity-works-frostwind/src/speleo.js",
+    "title": "frostwind: src/speleo.js",
+    "description": "src/speleo.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/speleo.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-spell-js",
+    "file": "upstream/trinity-works-frostwind/src/spell.js",
+    "title": "frostwind: src/spell.js",
+    "description": "src/spell.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/spell.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-sprite-js",
+    "file": "upstream/trinity-works-frostwind/src/sprite.js",
+    "title": "frostwind: src/sprite.js",
+    "description": "src/sprite.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/sprite.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-steading-js",
+    "file": "upstream/trinity-works-frostwind/src/steading.js",
+    "title": "frostwind: src/steading.js",
+    "description": "src/steading.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/steading.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-stork-js",
+    "file": "upstream/trinity-works-frostwind/src/stork.js",
+    "title": "frostwind: src/stork.js",
+    "description": "src/stork.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/stork.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-sunlight-js",
+    "file": "upstream/trinity-works-frostwind/src/sunlight.js",
+    "title": "frostwind: src/sunlight.js",
+    "description": "src/sunlight.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/sunlight.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-surface-js",
+    "file": "upstream/trinity-works-frostwind/src/surface.js",
+    "title": "frostwind: src/surface.js",
+    "description": "src/surface.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/surface.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-swamp-lakehouse-js",
+    "file": "upstream/trinity-works-frostwind/src/swamp-lakehouse.js",
+    "title": "frostwind: src/swamp-lakehouse.js",
+    "description": "src/swamp-lakehouse.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/swamp-lakehouse.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-swamp-settlement-js",
+    "file": "upstream/trinity-works-frostwind/src/swamp-settlement.js",
+    "title": "frostwind: src/swamp-settlement.js",
+    "description": "src/swamp-settlement.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/swamp-settlement.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-weather-js",
+    "file": "upstream/trinity-works-frostwind/src/weather.js",
+    "title": "frostwind: src/weather.js",
+    "description": "src/weather.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/weather.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-clock-js",
+    "file": "upstream/trinity-works-frostwind/src/world-clock.js",
+    "title": "frostwind: src/world-clock.js",
+    "description": "src/world-clock.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world-clock.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-cavern-js",
+    "file": "upstream/trinity-works-frostwind/src/world/cavern.js",
+    "title": "frostwind: src/world/cavern.js",
+    "description": "src/world/cavern.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world/cavern.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-chunk-bake-js",
+    "file": "upstream/trinity-works-frostwind/src/world/chunk-bake.js",
+    "title": "frostwind: src/world/chunk-bake.js",
+    "description": "src/world/chunk-bake.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world/chunk-bake.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-dunes-js",
+    "file": "upstream/trinity-works-frostwind/src/world/dunes.js",
+    "title": "frostwind: src/world/dunes.js",
+    "description": "src/world/dunes.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world/dunes.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-ground-js",
+    "file": "upstream/trinity-works-frostwind/src/world/ground.js",
+    "title": "frostwind: src/world/ground.js",
+    "description": "src/world/ground.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world/ground.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-life-field-js",
+    "file": "upstream/trinity-works-frostwind/src/world/life-field.js",
+    "title": "frostwind: src/world/life-field.js",
+    "description": "src/world/life-field.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world/life-field.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-placement-js",
+    "file": "upstream/trinity-works-frostwind/src/world/placement.js",
+    "title": "frostwind: src/world/placement.js",
+    "description": "src/world/placement.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world/placement.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-siting-js",
+    "file": "upstream/trinity-works-frostwind/src/world/siting.js",
+    "title": "frostwind: src/world/siting.js",
+    "description": "src/world/siting.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world/siting.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-swamp-water-js",
+    "file": "upstream/trinity-works-frostwind/src/world/swamp-water.js",
+    "title": "frostwind: src/world/swamp-water.js",
+    "description": "src/world/swamp-water.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world/swamp-water.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-terrain-js",
+    "file": "upstream/trinity-works-frostwind/src/world/terrain.js",
+    "title": "frostwind: src/world/terrain.js",
+    "description": "src/world/terrain.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world/terrain.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-world-water-js",
+    "file": "upstream/trinity-works-frostwind/src/world/water.js",
+    "title": "frostwind: src/world/water.js",
+    "description": "src/world/water.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/world/water.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-worldgen-js",
+    "file": "upstream/trinity-works-frostwind/src/worldgen.js",
+    "title": "frostwind: src/worldgen.js",
+    "description": "src/worldgen.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/worldgen.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-src-worm-js",
+    "file": "upstream/trinity-works-frostwind/src/worm.js",
+    "title": "frostwind: src/worm.js",
+    "description": "src/worm.js from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "src/worm.js"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-camel-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/camel.mjs",
+    "title": "frostwind: tools/camel.mjs",
+    "description": "tools/camel.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/camel.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-codehash-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/codehash.mjs",
+    "title": "frostwind: tools/codehash.mjs",
+    "description": "tools/codehash.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/codehash.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-context-stats-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/context-stats.mjs",
+    "title": "frostwind: tools/context-stats.mjs",
+    "description": "tools/context-stats.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/context-stats.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-creature-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/creature.mjs",
+    "title": "frostwind: tools/creature.mjs",
+    "description": "tools/creature.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/creature.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-houses-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/houses.mjs",
+    "title": "frostwind: tools/houses.mjs",
+    "description": "tools/houses.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/houses.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-lineup-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/lineup.mjs",
+    "title": "frostwind: tools/lineup.mjs",
+    "description": "tools/lineup.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/lineup.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-lint-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/lint.mjs",
+    "title": "frostwind: tools/lint.mjs",
+    "description": "tools/lint.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/lint.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-person-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/person.mjs",
+    "title": "frostwind: tools/person.mjs",
+    "description": "tools/person.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/person.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-resolve-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/resolve.mjs",
+    "title": "frostwind: tools/resolve.mjs",
+    "description": "tools/resolve.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/resolve.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-review-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/review.mjs",
+    "title": "frostwind: tools/review.mjs",
+    "description": "tools/review.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/review.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-shot-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/shot.mjs",
+    "title": "frostwind: tools/shot.mjs",
+    "description": "tools/shot.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/shot.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-sync-rules-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/sync-rules.mjs",
+    "title": "frostwind: tools/sync-rules.mjs",
+    "description": "tools/sync-rules.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/sync-rules.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "frostwind-tools-trees-mjs",
+    "file": "upstream/trinity-works-frostwind/tools/trees.mjs",
+    "title": "frostwind: tools/trees.mjs",
+    "description": "tools/trees.mjs from trinity-works/frostwind at 537ed51, unchanged. MIT, © Trinity Labs Pte. Ltd..",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": "tools/trees.mjs"
+    },
+    "notices": [
+      "frostwind-license"
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "frostwind-add-character",
+    "file": "upstream/trinity-works-frostwind/.claude/skills/add-character/SKILL.md",
+    "title": "Frostwind: add a character",
+    "description": "Add a person, an animal, a fictional creature or a wearable item to a Frostwind world, as table rows. Use when the task is a new resident, a new species or monster, a new hat, garment or carried kit, or gear for the traveller. By Trinity Labs Pte. Ltd., mirrored unchanged from trinity-works/frostwind at 537ed51 (MIT).",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/skills/add-character/SKILL.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "files": []
+  },
+  {
+    "type": "skill",
+    "id": "frostwind-add-world",
+    "file": "upstream/trinity-works-frostwind/.claude/skills/add-world/SKILL.md",
+    "title": "Frostwind: add a world",
+    "description": "Add a new world (biome) to Frostwind, or extend one, as plan rows and tables. Use when the task is a new biome, a new landform, a new water model, or a new species, surface or settlement for a world. By Trinity Labs Pte. Ltd., mirrored unchanged from trinity-works/frostwind at 537ed51 (MIT).",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/skills/add-world/SKILL.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "files": []
+  },
+  {
+    "type": "skill",
+    "id": "frostwind-frame-check",
+    "file": "upstream/trinity-works-frostwind/.claude/skills/frame-check/SKILL.md",
+    "title": "Frostwind: frame check",
+    "description": "Capture, measure and compare rendered Frostwind frames. Use after any change to drawn output (shaders, ground painters, sprites, ramps, placement), to verify it and to produce before and after evidence. By Trinity Labs Pte. Ltd., mirrored unchanged from trinity-works/frostwind at 537ed51 (MIT).",
+    "tags": [
+      "mirror",
+      "frostwind",
+      "threejs",
+      "pixel-art",
+      "procedural",
+      "world-generation",
+      "deterministic",
+      "2d"
+    ],
+    "license": "MIT",
+    "author": "Trinity Labs Pte. Ltd.",
+    "origin": {
+      "repo": "https://github.com/trinity-works/frostwind",
+      "commit": "537ed51d215096df54ab45770f4f811481a2986b",
+      "path": ".claude/skills/frame-check/SKILL.md"
+    },
+    "notices": [
+      "frostwind-license"
+    ],
+    "files": []
+  }
+]

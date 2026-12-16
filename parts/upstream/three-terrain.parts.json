@@ -1,0 +1,501 @@
+[
+  {
+    "type": "source",
+    "id": "three-terrain-license-txt",
+    "file": "upstream/IceCreamYou-THREE.Terrain/LICENSE.txt",
+    "title": "three-terrain: LICENSE.txt",
+    "description": "The licence that goes with every copy of IceCreamYou/THREE.Terrain files. Mirrored unchanged at f4140c1.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "LICENSE.txt"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-readme-md",
+    "file": "upstream/IceCreamYou-THREE.Terrain/README.md",
+    "title": "three-terrain: README.md",
+    "description": "README.md from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "README.md"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-skill-md",
+    "file": "upstream/IceCreamYou-THREE.Terrain/SKILL.md",
+    "title": "three-terrain: SKILL.md",
+    "description": "SKILL.md from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "SKILL.md"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-analysis-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/analysis.js",
+    "title": "three-terrain: src/analysis.js",
+    "description": "src/analysis.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/analysis.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-brownian-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/brownian.js",
+    "title": "three-terrain: src/brownian.js",
+    "description": "src/brownian.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/brownian.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-core-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/core.js",
+    "title": "three-terrain: src/core.js",
+    "description": "src/core.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/core.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-filters-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/filters.js",
+    "title": "three-terrain: src/filters.js",
+    "description": "src/filters.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/filters.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-gaussian-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/gaussian.js",
+    "title": "three-terrain: src/gaussian.js",
+    "description": "src/gaussian.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/gaussian.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-generators-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/generators.js",
+    "title": "three-terrain: src/generators.js",
+    "description": "src/generators.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/generators.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-grass-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/grass.js",
+    "title": "three-terrain: src/grass.js",
+    "description": "src/grass.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/grass.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-images-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/images.js",
+    "title": "three-terrain: src/images.js",
+    "description": "src/images.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/images.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-index-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/index.js",
+    "title": "three-terrain: src/index.js",
+    "description": "src/index.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/index.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-influences-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/influences.js",
+    "title": "three-terrain: src/influences.js",
+    "description": "src/influences.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/influences.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-materials-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/materials.js",
+    "title": "three-terrain: src/materials.js",
+    "description": "src/materials.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/materials.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-noise-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/noise.js",
+    "title": "three-terrain: src/noise.js",
+    "description": "src/noise.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin; noise: S. Gustavson, P. Eastman, J. Gentle (PD).",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin; noise: S. Gustavson, P. Eastman, J. Gentle (PD)",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/noise.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-random-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/random.js",
+    "title": "three-terrain: src/random.js",
+    "description": "src/random.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/random.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-scatter-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/scatter.js",
+    "title": "three-terrain: src/scatter.js",
+    "description": "src/scatter.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/scatter.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-tint-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/tint.js",
+    "title": "three-terrain: src/tint.js",
+    "description": "src/tint.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/tint.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-weightedboxblurgaussian-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/weightedBoxBlurGaussian.js",
+    "title": "three-terrain: src/weightedBoxBlurGaussian.js",
+    "description": "src/weightedBoxBlurGaussian.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin; blur after Ivan Kutskir (MIT).",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin; blur after Ivan Kutskir (MIT)",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/weightedBoxBlurGaussian.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-terrain-src-worley-js",
+    "file": "upstream/IceCreamYou-THREE.Terrain/src/worley.js",
+    "title": "three-terrain: src/worley.js",
+    "description": "src/worley.js from IceCreamYou/THREE.Terrain at f4140c1, unchanged. MIT, © Isaac Sukin.",
+    "tags": [
+      "mirror",
+      "three-terrain",
+      "terrain",
+      "procedural",
+      "threejs",
+      "heightmap"
+    ],
+    "license": "MIT",
+    "author": "Isaac Sukin",
+    "origin": {
+      "repo": "https://github.com/IceCreamYou/THREE.Terrain",
+      "commit": "f4140c18e6718afa9ba06b69b4a308550af4daed",
+      "path": "src/worley.js"
+    },
+    "notices": [
+      "three-terrain-license-txt"
+    ]
+  }
+]

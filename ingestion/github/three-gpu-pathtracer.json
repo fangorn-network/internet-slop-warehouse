@@ -1,0 +1,48 @@
+{
+  "repo": "https://github.com/gkjohnson/three-gpu-pathtracer",
+  "commit": "9932cd800b48bdcb64397a157d725bf806336b6b",
+  "prefix": "three-gpu-pathtracer",
+  "license": "MIT",
+  "author": "Garrett Johnson",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "role": "license"
+    }
+  ],
+  "include": [
+    "README.md",
+    "llms.txt",
+    "package.json",
+    "src",
+    "example"
+  ],
+  "skip": [
+    "\\.tza$"
+  ],
+  "tags": [
+    "threejs",
+    "webgpu",
+    "path-tracing",
+    "raytracing",
+    "bvh",
+    "rendering",
+    "pbr",
+    "wgsl"
+  ],
+  "groups": [
+    {
+      "include": [
+        "src/webgpu/nodes/rand/sobol.wgsl.js"
+      ],
+      "license": "MIT AND CC-BY-NC-SA-3.0",
+      "author": "Garrett Johnson; Owen-scrambled Sobol after Andrew Helmer, shadertoy.com/view/WtGyDm (no licence stated: Shadertoy default CC BY-NC-SA 3.0), from Burley 2020 supplemental"
+    },
+    {
+      "include": [
+        "src/webgpu/nodes/rand/bluedither.wgsl.js"
+      ],
+      "author": "Garrett Johnson; sampling after hoverinc/ray-tracing-renderer (MIT)"
+    }
+  ]
+}

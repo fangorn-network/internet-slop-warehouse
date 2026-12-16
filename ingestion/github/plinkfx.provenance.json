@@ -1,0 +1,183 @@
+{
+  "repo": "https://github.com/maximilianfeix/plinkfx",
+  "commit": "7e5f6a477037679a29df9c5141e9853b1267e7d8",
+  "fetched": "2026-11-24T00:57:53.881Z",
+  "license": "MIT",
+  "author": "Maximilian Feix",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "606ec717c1e79e3388f53e9d2f3423814c5d26bef01f8a47d78abe4398b8fda8"
+  },
+  "files": [
+    {
+      "path": "library/alert.ts",
+      "sha256": "08190909e36f8353b2a1e8aa01f760a6421b26bd520b76f5dbaff006aede8afa",
+      "bytes": 3487
+    },
+    {
+      "path": "library/card.ts",
+      "sha256": "28eed6d141fc7673e37ff13d0ed65dc2b0b74e5088c54e559cd2b1172bf2f4c6",
+      "bytes": 3990
+    },
+    {
+      "path": "library/catalog.gen.json",
+      "sha256": "c2e85406c2d648274313784c4fb146a9269be6f5d98f40bb5b08872ce9ae76a5",
+      "bytes": 284460
+    },
+    {
+      "path": "library/creature.ts",
+      "sha256": "506deaf7ae3603b863231cfc52b7f8d8d766154c24937ebc5e353a07bf56598c",
+      "bytes": 4417
+    },
+    {
+      "path": "library/def.ts",
+      "sha256": "5ba6145572c88da77e3cd8ae3d1503cf0b39a7887c9fea3571bc61388daa8290",
+      "bytes": 1790
+    },
+    {
+      "path": "library/explosion.ts",
+      "sha256": "93980c48dd18d596ece5fe9fb17e26a0bd77bfb654dca1cfe6875964083a09f7",
+      "bytes": 4199
+    },
+    {
+      "path": "library/farm.ts",
+      "sha256": "73d4b923eff219da98b9f64473e3aaa654acef809e059ec183e9be3d4b61f180",
+      "bytes": 4400
+    },
+    {
+      "path": "library/footstep.ts",
+      "sha256": "c6942c2d4134c596dfebb990bf0e00313c0fdd799659e8e9555638cdea93b032",
+      "bytes": 5012
+    },
+    {
+      "path": "library/hit.ts",
+      "sha256": "3991d7d2fea33bb4bd78ae317b366357bf8084be3b75d0797be51ed10bf83ffe",
+      "bytes": 8943
+    },
+    {
+      "path": "library/horror.ts",
+      "sha256": "42b2c93a5849329e044852806887c13f6b286215baf63773aa17adac7a221ad3",
+      "bytes": 3829
+    },
+    {
+      "path": "library/index.ts",
+      "sha256": "14cbcc2970939e2dda38937a6161ab5ed3dbd58cf4128deaab7ff948a71aeb95",
+      "bytes": 1092
+    },
+    {
+      "path": "library/jingle.ts",
+      "sha256": "1065e13d69e2b46ecb94eba1d7729dc24207773a78f3a48fce13c661e8a18f3f",
+      "bytes": 4724
+    },
+    {
+      "path": "library/jump.ts",
+      "sha256": "d6d086d39e1f816d8a1e11b56bea12976ee84c57dfc963248880416ff22195ad",
+      "bytes": 3991
+    },
+    {
+      "path": "library/magic.ts",
+      "sha256": "3f169fe1514ba12b20741b3b9a17013f55574869ecb7ba584bd3a6e4c65f8982",
+      "bytes": 4722
+    },
+    {
+      "path": "library/mechanic.ts",
+      "sha256": "1225b9c13000ca48374c6d4695c58d88182c3d50f3ebe116d0e2c91a092ee3ab",
+      "bytes": 5672
+    },
+    {
+      "path": "library/nature.ts",
+      "sha256": "1a287567f0de81f0565c9455ca1888ebf04c60a4948eed95a06bf84021c05a21",
+      "bytes": 5655
+    },
+    {
+      "path": "library/pickup.ts",
+      "sha256": "3f693b479263bd45768df634acb81927e48013466fb9b99f52296419386c0e16",
+      "bytes": 8178
+    },
+    {
+      "path": "library/powerup.ts",
+      "sha256": "ae4b6bf4f9a6cff43ba19a90780cd55aa5c4d12929cdf616c56c7fdc18a6548e",
+      "bytes": 3997
+    },
+    {
+      "path": "library/puzzle.ts",
+      "sha256": "fb2d3f2691512fd008826fd98106e463dd06acec73671119c3bd743d8daa30bf",
+      "bytes": 2765
+    },
+    {
+      "path": "library/scifi.ts",
+      "sha256": "c58a504bd7e032838084355dc6ed152b9433ae0d5e4e8a28f1718a22984ca07b",
+      "bytes": 3181
+    },
+    {
+      "path": "library/shoot.ts",
+      "sha256": "b704fb4602848fe33f42fe3cf8c2017573c050143a3d8f80e1e65e96df84f58c",
+      "bytes": 7912
+    },
+    {
+      "path": "library/ui.ts",
+      "sha256": "f02ebe873a93b50105ea9ded1af289b17cbb932b4ea21245cfcbb2cac19d58dd",
+      "bytes": 9252
+    },
+    {
+      "path": "library/vehicle.ts",
+      "sha256": "db2df1ad4302e0d967ec5eb5d7521b7f20788de063f0ef2e87045fc2ccfc7f25",
+      "bytes": 3387
+    },
+    {
+      "path": "library/world.ts",
+      "sha256": "e36115f5ed0483afc7b59ee33025a8a3954f6a954df493d35ea4b4654160946d",
+      "bytes": 8292
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "606ec717c1e79e3388f53e9d2f3423814c5d26bef01f8a47d78abe4398b8fda8",
+      "bytes": 1156
+    },
+    {
+      "path": "LICENSE-SOUNDS",
+      "sha256": "72b1d5ed0774de33ff44487ecc4af62904048a2613eb50c8f7cab5dd402eab8a",
+      "bytes": 7504
+    },
+    {
+      "path": "skills/plinkfx/reference.md",
+      "sha256": "9eec223b60ca7317471a23ed74cbd64a245a35a7011b2613b047b9cfdc6c411f",
+      "bytes": 10631
+    },
+    {
+      "path": "skills/plinkfx/SKILL.md",
+      "sha256": "f49a2313036447a798aa74afe9b320b89d412189d5d9b97f702194172080c53e",
+      "bytes": 6166
+    },
+    {
+      "path": "src/core/index.ts",
+      "sha256": "73f2b215cee76cffa48dcb4de41cb54c21eb31102caf4e7d903599713c17e718",
+      "bytes": 303
+    },
+    {
+      "path": "src/core/play.ts",
+      "sha256": "b9da5673067a71d2e2c9242e2c11ac9933d57e66025d76b56560cc8133d5d251",
+      "bytes": 6769
+    },
+    {
+      "path": "src/core/synth.ts",
+      "sha256": "317598c90ae02ee0e5a112b2ea3fc871fe99f77b1342e3c3244c8fc32fc9abaf",
+      "bytes": 10084
+    },
+    {
+      "path": "src/core/types.ts",
+      "sha256": "03f5044fe41ebb3ba946e4ca22fbc796b476faa1b46bc363253eb014b5486125",
+      "bytes": 4590
+    },
+    {
+      "path": "src/core/wav.ts",
+      "sha256": "d49674c8b44dd6713bf80ec0fd3b127b2f6b5cd0c142d4ad8a615da2aa6ea15d",
+      "bytes": 773
+    },
+    {
+      "path": "src/sounds.gen.ts",
+      "sha256": "b2e5c348c49716016c05e37ceec07f567e4dfd95ed5888881edd3775826cb0ed",
+      "bytes": 136616
+    }
+  ]
+}

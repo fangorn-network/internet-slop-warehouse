@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Strata</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#cfd9e0;font:14px/1.4 system-ui,sans-serif;color:#2a2420;touch-action:none}
+canvas{display:block}
+#ui{position:fixed;top:10px;left:10px;background:#fbf6efe6;border-radius:10px;padding:10px 12px;max-width:290px;box-shadow:0 2px 10px #0002}
+#ui h1{margin:0 0 2px;padding-right:22px;font-size:18px;letter-spacing:.05em}
+#ui p{margin:4px 0;color:#6b5f55;font-size:12.5px}
+#row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+button{font:inherit;border:0;border-radius:7px;padding:7px 11px;background:#3a3029;color:#fbf6ef;cursor:pointer}
+button.alt{background:#e3d8ca;color:#3a3029}
+#stats{font-variant-numeric:tabular-nums;margin-top:6px;font-size:12.5px}
+#beds{display:flex;flex-direction:column-reverse;margin-top:8px;border-radius:4px;overflow:hidden;font-size:11px}
+#beds div{padding:1px 6px;color:#fff;text-shadow:0 1px 1px #0008}
+#hide{position:absolute;top:6px;right:8px;background:none;color:#6b5f55;padding:2px 4px}
+#ui.min>*:not(h1):not(#hide){display:none}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body>
+<div id="ui"><h1>STRATA</h1><button id="hide" title="Hide panel">–</button>
+<p>A canyon wall grown from geology. Soft beds wear back, the hard rock above them is undercut, and it falls.</p>
+<p>Tap a block to knock it loose. Drag to orbit, pinch or scroll to zoom.</p>
+<div id="row"><button id="play">Erode ▶</button><button id="fast" class="alt">×10</button><button id="new" class="alt">New wall</button></div>
+<div id="stats"></div><div id="beds"></div></div>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+const PARTS = {/*PARTS*/};
+const logic = async (id) => import("data:text/javascript;charset=utf-8," + encodeURIComponent((await (await fetch(PARTS[id])).json()).js));
+const strata = await logic("strata-cliff");
+
+const $ = (id) => document.getElementById(id), q = new URLSearchParams(location.search);
+let seed = Number(q.get("seed")) || Math.floor(Math.random() * 1e6);
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xbfd3e2); scene.fog = new THREE.Fog(0xbfd3e2, 60, 160);
+const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 0.1, 400);
+const narrow = innerWidth < innerHeight;
+camera.position.set(narrow ? 18 : 14, narrow ? 9 : 7, narrow ? 44 : 26);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 7, -2); controls.enableDamping = true; controls.maxPolarAngle = Math.PI * 0.49; controls.minDistance = 4; controls.maxDistance = 70;
+
+scene.add(new THREE.HemisphereLight(0xdfeaf5, 0x8a7258, 1.1));
+const sun = new THREE.DirectionalLight(0xfff1dc, 2.4);
+sun.position.set(18, 30, 22); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -30, right: 30, top: 30, bottom: -10, near: 1, far: 90 }); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.03;
+scene.add(sun);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), new THREE.MeshStandardMaterial({ color: 0xb59b78, roughness: 1 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+
+// Rockfall: a burst of filtered noise, louder and lower for bigger falls.
+let audio;
+function rumble(volume) {
+  if (!audio) return;
+  const len = 0.25 + Math.min(1.2, volume * 0.15), buf = audio.createBuffer(1, audio.sampleRate * len, audio.sampleRate), d = buf.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 2) * (Math.random() < 0.02 ? 3 : 1);
+  const src = audio.createBufferSource(), f = audio.createBiquadFilter(), g = audio.createGain();
+  src.buffer = buf; f.type = "lowpass"; f.frequency.value = Math.max(180, 1400 - volume * 120); g.gain.value = Math.min(0.9, 0.15 + volume * 0.05);
+  src.connect(f).connect(g).connect(audio.destination); src.start();
+}
+let falls = 0, pending = 0;
+const cliff = strata.attach(scene, { seed, width: 44, height: 18, erode: 140, onFall: (e) => { falls++; pending += e.volume; } });
+cliff.group.position.z = -2;
+
+function beds() {
+  const st = cliff.state, rows = st.beds.filter((b) => b.top > 0 && b.bottom < st.height);
+  $("beds").innerHTML = rows.map((b) => `<div style="background:#${b.color.toString(16).padStart(6, "0")};height:${Math.max(13, (Math.min(b.top, st.height) - Math.max(b.bottom, 0)) * 7).toFixed(0)}px;line-height:13px">${b.name}</div>`).join("");
+}
+function stats() { $("stats").textContent = `Seed ${cliff.state.seed} · year ${cliff.state.time * 100} · rockfalls ${falls}`; }
+beds(); stats();
+if (innerWidth < 600) { $("ui").classList.add("min"); $("hide").textContent = "+"; }
+
+let speed = 0;
+$("play").onclick = () => { speed = speed ? 0 : 1; $("play").textContent = speed ? "Pause ❚❚" : "Erode ▶"; wake(); };
+$("fast").onclick = () => { cliff.erode(10); stats(); wake(); };
+$("new").onclick = () => { seed = Math.floor(Math.random() * 1e6); falls = 0; cliff.regenerate({ seed }); history.replaceState(null, "", "?seed=" + seed); beds(); stats(); wake(); };
+$("hide").onclick = () => { $("ui").classList.toggle("min"); $("hide").textContent = $("ui").classList.contains("min") ? "+" : "–"; };
+function wake() { if (!audio) { audio = new (window.AudioContext || window.webkitAudioContext)(); } audio.resume?.(); }
+
+// A tap (not a drag) knocks loose the block under the pointer.
+const ray = new THREE.Raycaster(), ptr = new THREE.Vector2();
+let down = null;
+renderer.domElement.addEventListener("pointerdown", (e) => { down = [e.clientX, e.clientY]; wake(); });
+renderer.domElement.addEventListener("pointerup", (e) => {
+  if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
+  ptr.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1); ray.setFromCamera(ptr, camera);
+  const hit = ray.intersectObject(cliff.mesh)[0];
+  if (hit && hit.point.y < cliff.state.height - 0.05) { cliff.knock(hit.point); stats(); }
+});
+
+addEventListener("resize", () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+const clock = new THREE.Clock(); let acc = 0;
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(0.05, clock.getDelta());
+  if (speed) { acc += dt; if (acc > 0.08) { acc = 0; cliff.erode(1); stats(); } }
+  if (pending) { rumble(pending); pending = 0; }
+  cliff.update(dt); controls.update(); renderer.render(scene, camera);
+});
+window.__strata = { cliff, camera, controls };
+</script>
+</body></html>

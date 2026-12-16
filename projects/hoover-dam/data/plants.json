@@ -1,0 +1,3 @@
+{"publisher":"0x1b6170144e5b0f586d706e06d6507999a477b288","repo":"eia-generators","as_of":"October 2026","plants":[
+{"id":"plant-154","cid":"bafyreiars4xrd2mzok3t3px4tgy4pzhxa467x62ln2k5rv5ej6jk5gfmqq","name":"Hoover Dam (NV)","generators":[["N0","1936-09",2.4],["N1","1936-12",130],["N2","1936-10",130],["N3","1937-03",130],["N4","1936-11",130],["N5","1938-06",130],["N6","1938-08",130],["N7","1944-11",127],["N8","1961-12",130]]},
+{"id":"plant-8902","cid":"bafyreidh3yz7fczz5g5nkjwbjiuzit2jbglqcszdet4ewpr2hu3lx5rjte","name":"Hoover Dam (AZ)","generators":[["A0","1936-09",2.4],["A1","1941-10",130],["A2","1942-07",130],["A3","1952-09",130],["A4","1952-05",130],["A5","1943-01",127],["A6","1939-09",130],["A7","1939-06",130],["A8","1937-08",61.5],["A9","1952-04",68.5]]}]}

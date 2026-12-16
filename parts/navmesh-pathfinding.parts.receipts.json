@@ -1,0 +1,29 @@
+[
+  {
+    "id": "navmesh-agent",
+    "publisher": "0x7b16387C5A8c514880E48bcacd52782FCF9Da936",
+    "network": "baseSepolia",
+    "cid": "bafyreidt57cg4u5xs5evwkdwqnx5jgezxnmkfuqai6yfmjgrioupa4cvum",
+    "src": "bafkreidvtg6hqln7geah6j2wafgfiqypn4mnijbk6wqxlcdoslugykjxt4",
+    "url": "https://ipfs-test.fangorn.network/ipfs/bafkreidvtg6hqln7geah6j2wafgfiqypn4mnijbk6wqxlcdoslugykjxt4",
+    "txHash": "0x45cf31c278dea8f720241ebf465bb2bd903d6e3258504eeaf9333e1b1948240f"
+  },
+  {
+    "id": "hollow-run",
+    "publisher": "0x7b16387C5A8c514880E48bcacd52782FCF9Da936",
+    "network": "baseSepolia",
+    "cid": "bafyreieqrvrv3ambttix7jsrnxo3xkfminsalkj72soaxnb2mpaj26r7bi",
+    "src": "bafkreiew4sw3pybqr47dod3aceect2xfiqaaut35ezupr7hdkporgkav6i",
+    "url": "https://ipfs-test.fangorn.network/ipfs/bafkreiew4sw3pybqr47dod3aceect2xfiqaaut35ezupr7hdkporgkav6i",
+    "txHash": "0x6efff530cef0b060030bdecf4669df584bf5688459a75f922af43075d1b1e594"
+  },
+  {
+    "id": "navmesh-pathfinding-skill",
+    "publisher": "0x7b16387C5A8c514880E48bcacd52782FCF9Da936",
+    "network": "baseSepolia",
+    "cid": "bafyreicmufjdphigkhqzlyw53hhtnfxmwndxbjcwvj24ge5dv545sjph2m",
+    "src": "bafkreig5sv3454k3fnehj5ehnrtvbts6ah4qlzupxx3sr6qgf2viatn5vi",
+    "url": "https://ipfs-test.fangorn.network/ipfs/bafkreig5sv3454k3fnehj5ehnrtvbts6ah4qlzupxx3sr6qgf2viatn5vi",
+    "txHash": "0xb52339d02b88b23f6356af057d41bec63bd3a897f81b68459ef5ce7a868a71ec"
+  }
+]

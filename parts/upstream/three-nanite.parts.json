@@ -1,0 +1,760 @@
+[
+  {
+    "type": "source",
+    "id": "three-nanite-license",
+    "file": "upstream/apekshik-three-nanite/LICENSE",
+    "title": "three-nanite: LICENSE",
+    "description": "The licence that goes with every copy of apekshik/three-nanite files. Mirrored unchanged at b730aac.",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-readme-md",
+    "file": "upstream/apekshik-three-nanite/README.md",
+    "title": "three-nanite: README.md",
+    "description": "README.md from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "README.md"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-bin-three-nanite-mjs",
+    "file": "upstream/apekshik-three-nanite/bin/three-nanite.mjs",
+    "title": "three-nanite: bin/three-nanite.mjs",
+    "description": "bin/three-nanite.mjs from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "bin/three-nanite.mjs"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-docs-report-md",
+    "file": "upstream/apekshik-three-nanite/docs/REPORT.md",
+    "title": "three-nanite: docs/REPORT.md",
+    "description": "docs/REPORT.md from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "docs/REPORT.md"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-docs-research-md",
+    "file": "upstream/apekshik-three-nanite/docs/RESEARCH.md",
+    "title": "three-nanite: docs/RESEARCH.md",
+    "description": "docs/RESEARCH.md from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "docs/RESEARCH.md"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "asset",
+    "id": "three-nanite-docs-images-budget-300k-at-11px-jpg",
+    "file": "upstream/apekshik-three-nanite/docs/images/budget_300k_at_11px.jpg",
+    "title": "three-nanite: docs/images/budget_300k_at_11px.jpg",
+    "description": "docs/images/budget_300k_at_11px.jpg from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "docs/images/budget_300k_at_11px.jpg"
+    },
+    "notices": [
+      "three-nanite-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "three-nanite-docs-images-budget-300k-at-8px-jpg",
+    "file": "upstream/apekshik-three-nanite/docs/images/budget_300k_at_8px.jpg",
+    "title": "three-nanite: docs/images/budget_300k_at_8px.jpg",
+    "description": "docs/images/budget_300k_at_8px.jpg from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "docs/images/budget_300k_at_8px.jpg"
+    },
+    "notices": [
+      "three-nanite-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "three-nanite-docs-images-demo-clusters-jpg",
+    "file": "upstream/apekshik-three-nanite/docs/images/demo_clusters.jpg",
+    "title": "three-nanite: docs/images/demo_clusters.jpg",
+    "description": "docs/images/demo_clusters.jpg from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "docs/images/demo_clusters.jpg"
+    },
+    "notices": [
+      "three-nanite-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "three-nanite-docs-images-demo-levels-jpg",
+    "file": "upstream/apekshik-three-nanite/docs/images/demo_levels.jpg",
+    "title": "three-nanite: docs/images/demo_levels.jpg",
+    "description": "docs/images/demo_levels.jpg from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "docs/images/demo_levels.jpg"
+    },
+    "notices": [
+      "three-nanite-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "asset",
+    "id": "three-nanite-docs-images-demo-textured-jpg",
+    "file": "upstream/apekshik-three-nanite/docs/images/demo_textured.jpg",
+    "title": "three-nanite: docs/images/demo_textured.jpg",
+    "description": "docs/images/demo_textured.jpg from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "docs/images/demo_textured.jpg"
+    },
+    "notices": [
+      "three-nanite-license"
+    ],
+    "mime": "image/jpeg"
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-docs-research-browser-capabilities-md",
+    "file": "upstream/apekshik-three-nanite/docs/research/browser-capabilities.md",
+    "title": "three-nanite: docs/research/browser-capabilities.md",
+    "description": "docs/research/browser-capabilities.md from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "docs/research/browser-capabilities.md"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-docs-research-reimplementations-md",
+    "file": "upstream/apekshik-three-nanite/docs/research/reimplementations.md",
+    "title": "three-nanite: docs/research/reimplementations.md",
+    "description": "docs/research/reimplementations.md from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "docs/research/reimplementations.md"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-examples-bench-table-mjs",
+    "file": "upstream/apekshik-three-nanite/examples/bench-table.mjs",
+    "title": "three-nanite: examples/bench-table.mjs",
+    "description": "examples/bench-table.mjs from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "examples/bench-table.mjs"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-examples-index-html",
+    "file": "upstream/apekshik-three-nanite/examples/index.html",
+    "title": "three-nanite: examples/index.html",
+    "description": "examples/index.html from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "examples/index.html"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-examples-main-js",
+    "file": "upstream/apekshik-three-nanite/examples/main.js",
+    "title": "three-nanite: examples/main.js",
+    "description": "examples/main.js from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "examples/main.js"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-examples-make-sample-mjs",
+    "file": "upstream/apekshik-three-nanite/examples/make-sample.mjs",
+    "title": "three-nanite: examples/make-sample.mjs",
+    "description": "examples/make-sample.mjs from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "examples/make-sample.mjs"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-examples-minimal-html",
+    "file": "upstream/apekshik-three-nanite/examples/minimal.html",
+    "title": "three-nanite: examples/minimal.html",
+    "description": "examples/minimal.html from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "examples/minimal.html"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-examples-minimal-js",
+    "file": "upstream/apekshik-three-nanite/examples/minimal.js",
+    "title": "three-nanite: examples/minimal.js",
+    "description": "examples/minimal.js from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "examples/minimal.js"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-examples-prepare-mjs",
+    "file": "upstream/apekshik-three-nanite/examples/prepare.mjs",
+    "title": "three-nanite: examples/prepare.mjs",
+    "description": "examples/prepare.mjs from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "examples/prepare.mjs"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-examples-vite-config-js",
+    "file": "upstream/apekshik-three-nanite/examples/vite.config.js",
+    "title": "three-nanite: examples/vite.config.js",
+    "description": "examples/vite.config.js from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "examples/vite.config.js"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-examples-webgpu-html",
+    "file": "upstream/apekshik-three-nanite/examples/webgpu.html",
+    "title": "three-nanite: examples/webgpu.html",
+    "description": "examples/webgpu.html from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "examples/webgpu.html"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-examples-webgpu-js",
+    "file": "upstream/apekshik-three-nanite/examples/webgpu.js",
+    "title": "three-nanite: examples/webgpu.js",
+    "description": "examples/webgpu.js from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "examples/webgpu.js"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-package-json",
+    "file": "upstream/apekshik-three-nanite/package.json",
+    "title": "three-nanite: package.json",
+    "description": "package.json from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "package.json"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-src-build-d-ts",
+    "file": "upstream/apekshik-three-nanite/src/build.d.ts",
+    "title": "three-nanite: src/build.d.ts",
+    "description": "src/build.d.ts from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "src/build.d.ts"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-src-build-js",
+    "file": "upstream/apekshik-three-nanite/src/build.js",
+    "title": "three-nanite: src/build.js",
+    "description": "src/build.js from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "src/build.js"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-src-clod-js",
+    "file": "upstream/apekshik-three-nanite/src/clod.js",
+    "title": "three-nanite: src/clod.js",
+    "description": "src/clod.js from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "src/clod.js"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-src-index-d-ts",
+    "file": "upstream/apekshik-three-nanite/src/index.d.ts",
+    "title": "three-nanite: src/index.d.ts",
+    "description": "src/index.d.ts from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "src/index.d.ts"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-src-index-js",
+    "file": "upstream/apekshik-three-nanite/src/index.js",
+    "title": "three-nanite: src/index.js",
+    "description": "src/index.js from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "src/index.js"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "three-nanite-src-inspect-js",
+    "file": "upstream/apekshik-three-nanite/src/inspect.js",
+    "title": "three-nanite: src/inspect.js",
+    "description": "src/inspect.js from apekshik/three-nanite at b730aac, unchanged. MIT, © three-nanite contributors (apekshik).",
+    "tags": [
+      "mirror",
+      "three-nanite",
+      "threejs",
+      "lod",
+      "virtual-geometry",
+      "meshoptimizer",
+      "webgl"
+    ],
+    "license": "MIT",
+    "author": "three-nanite contributors (apekshik)",
+    "origin": {
+      "repo": "https://github.com/apekshik/three-nanite",
+      "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+      "path": "src/inspect.js"
+    },
+    "notices": [
+      "three-nanite-license"
+    ]
+  }
+]

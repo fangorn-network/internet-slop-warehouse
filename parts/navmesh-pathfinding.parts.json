@@ -1,0 +1,206 @@
+[
+  {
+    "file": "navmesh-agent.js",
+    "type": "logic",
+    "id": "navmesh-agent",
+    "kind": "ai",
+    "title": "Navmesh agent: walk anything around walls",
+    "description": "Drop-in navmesh movement for three.js on three-pathfinding (Don McCurdy, MIT; pass its Pathfinding class in). navmeshFromGrid() turns any character map (lock-key-dungeon, worldgen, a hand-drawn level) into a walkable floor whose cells connect; createNavmesh() makes one shared navmesh with snap-to-floor, island and random-point helpers and rebuild() for opened doors. attach(object) makes an Object3D an agent: goTo a point (off-mesh goals snapped to the nearest floor), follow an Object3D with timed re-planning and a hold distance, wander, stop, place; it walks at a set speed, turns to face its way, stays on the mesh every frame via clampStep, keeps apart from a crowd, and re-plans when the floor changes. Feet tracked separately from the model (offsetY). Click-to-move players, chasing enemies, patrolling NPCs, RTS units. Original code dedicated to CC0.",
+    "tags": [
+      "ai",
+      "navigation",
+      "pathfinding",
+      "navmesh",
+      "a-star",
+      "enemy-ai",
+      "chase",
+      "wander",
+      "click-to-move",
+      "crowd",
+      "rts",
+      "moba",
+      "three.js",
+      "kit",
+      "cc0"
+    ],
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "method": "hand",
+      "ai": "code",
+      "tool": "Claude Code"
+    },
+    "uses": [
+      "three-pathfinding-src-index-js",
+      "three-pathfinding-src-pathfinding-js"
+    ],
+    "exports": [
+      {
+        "name": "attach",
+        "signature": "attach(object, opts) → { goTo(p), follow(target, within), wander(range), stop(), place(p), path, mode, moving, feet, update(dt), dispose() }",
+        "does": "Make an Object3D walk the navmesh."
+      },
+      {
+        "name": "createNavmesh",
+        "signature": "createNavmesh({ Pathfinding, geometry, zone, tolerance }) → { pathfinding, zone, group(p), snap(p, group, out), randomPoint(near, range, group), rebuild(geometry), version }",
+        "does": "One navmesh shared by every agent on it."
+      },
+      {
+        "name": "navmeshFromGrid",
+        "signature": "navmeshFromGrid(rows, { cell, origin, y, blocked }) → BufferGeometry",
+        "does": "Walkable floor from a character map, a quad per walkable cell with shared corners."
+      }
+    ],
+    "options": [
+      {
+        "name": "nav",
+        "type": "createNavmesh() result",
+        "default": "required",
+        "does": "The navmesh to walk."
+      },
+      {
+        "name": "speed",
+        "type": "number",
+        "default": 3,
+        "does": "Metres per second."
+      },
+      {
+        "name": "arrive",
+        "type": "number",
+        "default": 0.15,
+        "does": "Distance that counts as arrived at the last waypoint."
+      },
+      {
+        "name": "turnRate",
+        "type": "number",
+        "default": 12,
+        "does": "Radians per second to turn toward the way it walks; 0 never turns."
+      },
+      {
+        "name": "yawOffset",
+        "type": "number",
+        "default": 0,
+        "does": "Added to the facing angle, for models that don't face +Z."
+      },
+      {
+        "name": "offsetY",
+        "type": "number",
+        "default": 0,
+        "does": "How far the object's origin sits above its feet."
+      },
+      {
+        "name": "repath",
+        "type": "number",
+        "default": 0.4,
+        "does": "Seconds between re-plans while following."
+      },
+      {
+        "name": "repathDistance",
+        "type": "number",
+        "default": 0.75,
+        "does": "Re-plan sooner if the target moves this far from the path's end."
+      },
+      {
+        "name": "within",
+        "type": "number",
+        "default": 0,
+        "does": "Hold distance while following."
+      },
+      {
+        "name": "crowd",
+        "type": "(Object3D | agent)[]",
+        "default": "[]",
+        "does": "Others to keep apart from (may include itself)."
+      },
+      {
+        "name": "separation",
+        "type": "number",
+        "default": 0.8,
+        "does": "Spacing kept from the crowd."
+      }
+    ],
+    "hooks": [
+      {
+        "name": "onArrive",
+        "default": "none",
+        "does": "(target) when a goTo finishes."
+      },
+      {
+        "name": "onNoPath",
+        "default": "none",
+        "does": "(target) when no path can be found."
+      },
+      {
+        "name": "onWaypoint",
+        "default": "none",
+        "does": "(point) at each corner of the path."
+      }
+    ]
+  },
+  {
+    "file": "hollow-run.html",
+    "type": "game",
+    "id": "hollow-run",
+    "title": "Hollow Run",
+    "description": "Top-down maze chase and the starter for navmesh-agent. Tap or click anywhere and you find your own way round the walls along a dashed path (WASD or arrows also work); pale hollows drift about until they sense you, then turn red and hunt you through the corridors, keeping apart as a pack. Gather every light to open the green exit; each floor is a new lock-key-dungeon layout, bigger, with more lights and more hollows. Three lives. The visible floor is the navmesh itself. Share ?seed= for the same floors. Phones: tap to move.",
+    "tags": [
+      "maze",
+      "chase",
+      "top-down",
+      "3d",
+      "arcade",
+      "procedural",
+      "mobile",
+      "starter",
+      "kit",
+      "seeded",
+      "navmesh",
+      "pathfinding"
+    ],
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "method": "hand",
+      "ai": "code",
+      "tool": "Claude Code"
+    },
+    "uses": [
+      "navmesh-agent",
+      "lock-key-dungeon"
+    ]
+  },
+  {
+    "file": "skills/navmesh-pathfinding/SKILL.md",
+    "type": "skill",
+    "id": "navmesh-pathfinding-skill",
+    "title": "Navmesh pathfinding in a three.js game",
+    "description": "Agent skill: make enemies, NPCs and click-to-move characters walk around walls with a navigation mesh and three-pathfinding (Don McCurdy, MIT; mirrored in the warehouse). Builds the navmesh in code from a grid, tiles or a lock-key-dungeon/worldgen map when there's no Blender export, explains the shared-edge rule, following waypoints, re-pathing, snapping off-mesh targets, islands, wander points, clampStep to keep a player on the floor, the debug helper, and when to reach for recast-navigation-js instead.",
+    "tags": [
+      "skill",
+      "pathfinding",
+      "navmesh",
+      "a-star",
+      "ai",
+      "enemy-ai",
+      "click-to-move",
+      "rts",
+      "moba",
+      "three.js"
+    ],
+    "author": "the internet slop warehouse",
+    "license": "CC0-1.0",
+    "made": {
+      "method": "hand",
+      "ai": "code",
+      "tool": "Claude Code"
+    },
+    "uses": [
+      "navmesh-agent",
+      "hollow-run",
+      "three-pathfinding-src-index-js",
+      "three-pathfinding-src-pathfinding-js",
+      "lock-key-dungeon",
+      "worldgen"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "repo": "https://github.com/zalo/ctrl.js",
+  "commit": "de4f6b7d2a592dda0697d06a14bbcc7b1da62694",
+  "prefix": "ctrljs",
+  "license": "MIT",
+  "author": "Johnathon Selstad (zalo)",
+  "notices": [{ "path": "LICENSE", "role": "license" }],
+  "include": ["README.md", "bookmarklet.js", "touch_bookmarklet.js", "ctrl.html", "index.html",
+    "src/bookmarklet/injector.js", "src/bookmarklet/touch_injector.js",
+    "src/controller/controller.js", "src/controller/controllerConnection.js",
+    "src/standalone/README.md", "src/standalone/app.css", "src/standalone/app.html", "src/standalone/fakepeerjs.js", "src/standalone/main.js"],
+  "tags": ["input", "controller", "multiplayer", "phone", "webrtc"]
+}

@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+  "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+  "prefix": "handcast",
+  "license": "MIT",
+  "author": "Mohamed Achref Elouafi (achrefelouafi)",
+  "notices": [{ "path": "LICENSE", "role": "license" }],
+  "include": ["README.md", "package.json", "index.html", "phone.html", "vite.config.js", "tools", "src", "docs/screenshots"],
+  "exclude": [
+    "docs/screenshots/drone.jpg", "docs/screenshots/monowheel.jpg",
+    "docs/screenshots/phoenix.jpg", "docs/screenshots/phoenix-close.jpg", "docs/screenshots/phoenix-hunt.jpg"
+  ],
+  "tags": ["threejs", "vfx", "glsl", "abilities", "spells", "particles", "moba"]
+}

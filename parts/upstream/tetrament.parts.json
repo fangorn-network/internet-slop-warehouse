@@ -1,0 +1,963 @@
+[
+  {
+    "type": "source",
+    "id": "tetrament-license",
+    "file": "upstream/zalo-Tetrament/LICENSE",
+    "title": "tetrament: LICENSE",
+    "description": "The licence that goes with every copy of zalo/Tetrament files. Mirrored unchanged at cf03edc.",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu",
+      "license"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "tetrament-claude-md",
+    "file": "upstream/zalo-Tetrament/CLAUDE.md",
+    "title": "tetrament: CLAUDE.md",
+    "description": "CLAUDE.md from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "CLAUDE.md"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-readme-md",
+    "file": "upstream/zalo-Tetrament/README.md",
+    "title": "tetrament: README.md",
+    "description": "README.md from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "README.md"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-examples-app-app-js",
+    "file": "upstream/zalo-Tetrament/examples/app/app.js",
+    "title": "tetrament: examples/app/app.js",
+    "description": "examples/app/app.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "examples/app/app.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-examples-app-lib-env-js",
+    "file": "upstream/zalo-Tetrament/examples/app/lib/env.js",
+    "title": "tetrament: examples/app/lib/env.js",
+    "description": "examples/app/lib/env.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "examples/app/lib/env.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-examples-app-scenes-softbody-js",
+    "file": "upstream/zalo-Tetrament/examples/app/scenes/softbody.js",
+    "title": "tetrament: examples/app/scenes/softbody.js",
+    "description": "examples/app/scenes/softbody.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "examples/app/scenes/softbody.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-examples-app-styles-css",
+    "file": "upstream/zalo-Tetrament/examples/app/styles.css",
+    "title": "tetrament: examples/app/styles.css",
+    "description": "examples/app/styles.css from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "examples/app/styles.css"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-examples-softbody-basic-index-html",
+    "file": "upstream/zalo-Tetrament/examples/softbody-basic/index.html",
+    "title": "tetrament: examples/softbody-basic/index.html",
+    "description": "examples/softbody-basic/index.html from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "examples/softbody-basic/index.html"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-examples-tetrahedralization-index-html",
+    "file": "upstream/zalo-Tetrament/examples/tetrahedralization/index.html",
+    "title": "tetrament: examples/tetrahedralization/index.html",
+    "description": "examples/tetrahedralization/index.html from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "examples/tetrahedralization/index.html"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-index-html",
+    "file": "upstream/zalo-Tetrament/index.html",
+    "title": "tetrament: index.html",
+    "description": "index.html from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "index.html"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-colliders-boxcollider-js",
+    "file": "upstream/zalo-Tetrament/lib/colliders/BoxCollider.js",
+    "title": "tetrament: lib/colliders/BoxCollider.js",
+    "description": "lib/colliders/BoxCollider.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/colliders/BoxCollider.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-colliders-capsulecollider-js",
+    "file": "upstream/zalo-Tetrament/lib/colliders/CapsuleCollider.js",
+    "title": "tetrament: lib/colliders/CapsuleCollider.js",
+    "description": "lib/colliders/CapsuleCollider.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/colliders/CapsuleCollider.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-colliders-meshcollider-js",
+    "file": "upstream/zalo-Tetrament/lib/colliders/MeshCollider.js",
+    "title": "tetrament: lib/colliders/MeshCollider.js",
+    "description": "lib/colliders/MeshCollider.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/colliders/MeshCollider.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-colliders-planecollider-js",
+    "file": "upstream/zalo-Tetrament/lib/colliders/PlaneCollider.js",
+    "title": "tetrament: lib/colliders/PlaneCollider.js",
+    "description": "lib/colliders/PlaneCollider.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/colliders/PlaneCollider.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-colliders-sdfcollider-js",
+    "file": "upstream/zalo-Tetrament/lib/colliders/SDFCollider.js",
+    "title": "tetrament: lib/colliders/SDFCollider.js",
+    "description": "lib/colliders/SDFCollider.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/colliders/SDFCollider.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-colliders-spherecollider-js",
+    "file": "upstream/zalo-Tetrament/lib/colliders/SphereCollider.js",
+    "title": "tetrament: lib/colliders/SphereCollider.js",
+    "description": "lib/colliders/SphereCollider.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/colliders/SphereCollider.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-controls-anchorcontrol-js",
+    "file": "upstream/zalo-Tetrament/lib/controls/AnchorControl.js",
+    "title": "tetrament: lib/controls/AnchorControl.js",
+    "description": "lib/controls/AnchorControl.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/controls/AnchorControl.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-controls-dragcontrol-js",
+    "file": "upstream/zalo-Tetrament/lib/controls/DragControl.js",
+    "title": "tetrament: lib/controls/DragControl.js",
+    "description": "lib/controls/DragControl.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/controls/DragControl.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-core-grid-js",
+    "file": "upstream/zalo-Tetrament/lib/core/Grid.js",
+    "title": "tetrament: lib/core/Grid.js",
+    "description": "lib/core/Grid.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/core/Grid.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-core-softbodygeometry-js",
+    "file": "upstream/zalo-Tetrament/lib/core/SoftbodyGeometry.js",
+    "title": "tetrament: lib/core/SoftbodyGeometry.js",
+    "description": "lib/core/SoftbodyGeometry.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/core/SoftbodyGeometry.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-core-softbodyinstance-js",
+    "file": "upstream/zalo-Tetrament/lib/core/SoftbodyInstance.js",
+    "title": "tetrament: lib/core/SoftbodyInstance.js",
+    "description": "lib/core/SoftbodyInstance.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/core/SoftbodyInstance.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-core-softbodysimulation-js",
+    "file": "upstream/zalo-Tetrament/lib/core/SoftbodySimulation.js",
+    "title": "tetrament: lib/core/SoftbodySimulation.js",
+    "description": "lib/core/SoftbodySimulation.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/core/SoftbodySimulation.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-core-structuredarray-js",
+    "file": "upstream/zalo-Tetrament/lib/core/StructuredArray.js",
+    "title": "tetrament: lib/core/StructuredArray.js",
+    "description": "lib/core/StructuredArray.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/core/StructuredArray.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-core-shadermath-js",
+    "file": "upstream/zalo-Tetrament/lib/core/shaderMath.js",
+    "title": "tetrament: lib/core/shaderMath.js",
+    "description": "lib/core/shaderMath.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; TSL sim after holtsetio/softbodies (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/core/shaderMath.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-debug-strainvisualizer-js",
+    "file": "upstream/zalo-Tetrament/lib/debug/StrainVisualizer.js",
+    "title": "tetrament: lib/debug/StrainVisualizer.js",
+    "description": "lib/debug/StrainVisualizer.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/debug/StrainVisualizer.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-debug-tetvisualizer-js",
+    "file": "upstream/zalo-Tetrament/lib/debug/TetVisualizer.js",
+    "title": "tetrament: lib/debug/TetVisualizer.js",
+    "description": "lib/debug/TetVisualizer.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/debug/TetVisualizer.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-geometry-boxgenerator-js",
+    "file": "upstream/zalo-Tetrament/lib/geometry/BoxGenerator.js",
+    "title": "tetrament: lib/geometry/BoxGenerator.js",
+    "description": "lib/geometry/BoxGenerator.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/geometry/BoxGenerator.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-geometry-modelprocessor-js",
+    "file": "upstream/zalo-Tetrament/lib/geometry/ModelProcessor.js",
+    "title": "tetrament: lib/geometry/ModelProcessor.js",
+    "description": "lib/geometry/ModelProcessor.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/geometry/ModelProcessor.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-geometry-spheregenerator-js",
+    "file": "upstream/zalo-Tetrament/lib/geometry/SphereGenerator.js",
+    "title": "tetrament: lib/geometry/SphereGenerator.js",
+    "description": "lib/geometry/SphereGenerator.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/geometry/SphereGenerator.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-geometry-torusgenerator-js",
+    "file": "upstream/zalo-Tetrament/lib/geometry/TorusGenerator.js",
+    "title": "tetrament: lib/geometry/TorusGenerator.js",
+    "description": "lib/geometry/TorusGenerator.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/geometry/TorusGenerator.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-geometry-tubegenerator-js",
+    "file": "upstream/zalo-Tetrament/lib/geometry/TubeGenerator.js",
+    "title": "tetrament: lib/geometry/TubeGenerator.js",
+    "description": "lib/geometry/TubeGenerator.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/geometry/TubeGenerator.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-index-d-ts",
+    "file": "upstream/zalo-Tetrament/lib/index.d.ts",
+    "title": "tetrament: lib/index.d.ts",
+    "description": "lib/index.d.ts from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/index.d.ts"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-index-js",
+    "file": "upstream/zalo-Tetrament/lib/index.js",
+    "title": "tetrament: lib/index.js",
+    "description": "lib/index.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/index.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-tetrahedralize-tetrahedralizer-js",
+    "file": "upstream/zalo-Tetrament/lib/tetrahedralize/Tetrahedralizer.js",
+    "title": "tetrament: lib/tetrahedralize/Tetrahedralizer.js",
+    "description": "lib/tetrahedralize/Tetrahedralizer.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; after Matthias Mueller's TetPlugin (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; after Matthias Mueller's TetPlugin (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/tetrahedralize/Tetrahedralizer.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-tetrahedralize-tetrahedralize-js",
+    "file": "upstream/zalo-Tetrament/lib/tetrahedralize/tetrahedralize.js",
+    "title": "tetrament: lib/tetrahedralize/tetrahedralize.js",
+    "description": "lib/tetrahedralize/tetrahedralize.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad; after Matthias Mueller's TetPlugin (MIT).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad; after Matthias Mueller's TetPlugin (MIT)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/tetrahedralize/tetrahedralize.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-lib-utils-math-js",
+    "file": "upstream/zalo-Tetrament/lib/utils/math.js",
+    "title": "tetrament: lib/utils/math.js",
+    "description": "lib/utils/math.js from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "lib/utils/math.js"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "tetrament-package-json",
+    "file": "upstream/zalo-Tetrament/package.json",
+    "title": "tetrament: package.json",
+    "description": "package.json from zalo/Tetrament at cf03edc, unchanged. MIT, © Johnathon Selstad (zalo).",
+    "tags": [
+      "mirror",
+      "tetrament",
+      "threejs",
+      "physics",
+      "softbody",
+      "fem",
+      "webgpu"
+    ],
+    "license": "MIT",
+    "author": "Johnathon Selstad (zalo)",
+    "origin": {
+      "repo": "https://github.com/zalo/Tetrament",
+      "commit": "cf03edcebbcdca21a3ab3b34b8f04fccdb2e3388",
+      "path": "package.json"
+    },
+    "notices": [
+      "tetrament-license"
+    ]
+  }
+]

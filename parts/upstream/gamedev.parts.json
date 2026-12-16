@@ -1,0 +1,2814 @@
+[
+  {
+    "type": "source",
+    "id": "gamedev-license",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/LICENSE",
+    "title": "gamedev: LICENSE",
+    "description": "The licence that goes with every copy of gamedev-skills/awesome-gamedev-agent-skills files. Mirrored unchanged at c6ca6c4.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "license"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "LICENSE"
+    },
+    "role": "license"
+  },
+  {
+    "type": "source",
+    "id": "gamedev-notice",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/NOTICE",
+    "title": "gamedev: NOTICE",
+    "description": "The notice that goes with every copy of gamedev-skills/awesome-gamedev-agent-skills files. Mirrored unchanged at c6ca6c4.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "notice"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "NOTICE"
+    },
+    "role": "notice"
+  },
+  {
+    "type": "source",
+    "id": "gamedev-readme-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/README.md",
+    "title": "gamedev: README.md",
+    "description": "README.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "README.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-skills-disciplines-readme-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/README.md",
+    "title": "gamedev: skills/disciplines/README.md",
+    "description": "skills/disciplines/README.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/README.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-ai-behavior-trees-utility-ai-references-b-d4e805",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/ai-behavior-trees-utility-ai/references/behavior-tree-core.md",
+    "title": "gamedev: references/behavior-tree-core.md",
+    "description": "skills/disciplines/ai-behavior-trees-utility-ai/references/behavior-tree-core.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/ai-behavior-trees-utility-ai/references/behavior-tree-core.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-ai-behavior-trees-utility-ai-references-b-d8654f",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/ai-behavior-trees-utility-ai/references/best-practices-and-pitfalls.md",
+    "title": "gamedev: references/best-practices-and-pitfalls.md",
+    "description": "skills/disciplines/ai-behavior-trees-utility-ai/references/best-practices-and-pitfalls.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/ai-behavior-trees-utility-ai/references/best-practices-and-pitfalls.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-ai-behavior-trees-utility-ai-references-p-ad0017",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/ai-behavior-trees-utility-ai/references/practical-examples.md",
+    "title": "gamedev: references/practical-examples.md",
+    "description": "skills/disciplines/ai-behavior-trees-utility-ai/references/practical-examples.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/ai-behavior-trees-utility-ai/references/practical-examples.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-ai-behavior-trees-utility-ai-references-u-e4cb14",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/ai-behavior-trees-utility-ai/references/utility-ai-system.md",
+    "title": "gamedev: references/utility-ai-system.md",
+    "description": "skills/disciplines/ai-behavior-trees-utility-ai/references/utility-ai-system.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/ai-behavior-trees-utility-ai/references/utility-ai-system.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-audio-design-references-adaptive-music-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/audio-design/references/adaptive-music.md",
+    "title": "gamedev: references/adaptive-music.md",
+    "description": "skills/disciplines/audio-design/references/adaptive-music.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/audio-design/references/adaptive-music.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-camera-systems-references-follow-and-framing-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/camera-systems/references/follow-and-framing.md",
+    "title": "gamedev: references/follow-and-framing.md",
+    "description": "skills/disciplines/camera-systems/references/follow-and-framing.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/camera-systems/references/follow-and-framing.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-create-game-assets-agents-openai-yaml",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/agents/openai.yaml",
+    "title": "gamedev: agents/openai.yaml",
+    "description": "skills/disciplines/create-game-assets/agents/openai.yaml from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/agents/openai.yaml"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-create-game-assets-assets-art-direction-brief-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/assets/art-direction-brief.md",
+    "title": "gamedev: assets/art-direction-brief.md",
+    "description": "skills/disciplines/create-game-assets/assets/art-direction-brief.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/assets/art-direction-brief.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-create-game-assets-assets-asset-manifest-json",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/assets/asset-manifest.json",
+    "title": "gamedev: assets/asset-manifest.json",
+    "description": "skills/disciplines/create-game-assets/assets/asset-manifest.json from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/assets/asset-manifest.json"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-create-game-assets-references-art-direction-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/references/art-direction.md",
+    "title": "gamedev: references/art-direction.md",
+    "description": "skills/disciplines/create-game-assets/references/art-direction.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/references/art-direction.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-create-game-assets-references-provenance-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/references/provenance.md",
+    "title": "gamedev: references/provenance.md",
+    "description": "skills/disciplines/create-game-assets/references/provenance.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/references/provenance.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-create-game-assets-references-raster-pipeline-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/references/raster-pipeline.md",
+    "title": "gamedev: references/raster-pipeline.md",
+    "description": "skills/disciplines/create-game-assets/references/raster-pipeline.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/references/raster-pipeline.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-create-game-assets-references-three-d-pip-a17942",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/references/three-d-pipeline.md",
+    "title": "gamedev: references/three-d-pipeline.md",
+    "description": "skills/disciplines/create-game-assets/references/three-d-pipeline.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/references/three-d-pipeline.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-create-game-assets-scripts-asset-report-py",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/scripts/asset_report.py",
+    "title": "gamedev: scripts/asset_report.py",
+    "description": "skills/disciplines/create-game-assets/scripts/asset_report.py from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/scripts/asset_report.py"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-create-game-assets-scripts-build-preview-3ef2fe",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/scripts/build_preview_sheet.py",
+    "title": "gamedev: scripts/build_preview_sheet.py",
+    "description": "skills/disciplines/create-game-assets/scripts/build_preview_sheet.py from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/scripts/build_preview_sheet.py"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-create-game-assets-scripts-requirements-txt",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/scripts/requirements.txt",
+    "title": "gamedev: scripts/requirements.txt",
+    "description": "skills/disciplines/create-game-assets/scripts/requirements.txt from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/scripts/requirements.txt"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-dialogue-systems-references-ink-and-yarn-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/dialogue-systems/references/ink-and-yarn.md",
+    "title": "gamedev: references/ink-and-yarn.md",
+    "description": "skills/disciplines/dialogue-systems/references/ink-and-yarn.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/dialogue-systems/references/ink-and-yarn.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-dialogue-systems-references-runner-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/dialogue-systems/references/runner.md",
+    "title": "gamedev: references/runner.md",
+    "description": "skills/disciplines/dialogue-systems/references/runner.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/dialogue-systems/references/runner.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-ai-references-fsm-perception-steering-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-ai/references/fsm-perception-steering.md",
+    "title": "gamedev: references/fsm-perception-steering.md",
+    "description": "skills/disciplines/game-ai/references/fsm-perception-steering.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/game-ai/references/fsm-perception-steering.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-ai-references-pathfinding-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-ai/references/pathfinding.md",
+    "title": "gamedev: references/pathfinding.md",
+    "description": "skills/disciplines/game-ai/references/pathfinding.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/game-ai/references/pathfinding.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-feel-references-feedback-recipes-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-feel/references/feedback-recipes.md",
+    "title": "gamedev: references/feedback-recipes.md",
+    "description": "skills/disciplines/game-feel/references/feedback-recipes.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/game-feel/references/feedback-recipes.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-ui-ux-references-layout-and-flow-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-ui-ux/references/layout-and-flow.md",
+    "title": "gamedev: references/layout-and-flow.md",
+    "description": "skills/disciplines/game-ui-ux/references/layout-and-flow.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/game-ui-ux/references/layout-and-flow.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-input-systems-references-buffering-and-ac-44358c",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/input-systems/references/buffering-and-accessibility.md",
+    "title": "gamedev: references/buffering-and-accessibility.md",
+    "description": "skills/disciplines/input-systems/references/buffering-and-accessibility.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/input-systems/references/buffering-and-accessibility.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-level-design-references-pacing-and-flow-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/level-design/references/pacing-and-flow.md",
+    "title": "gamedev: references/pacing-and-flow.md",
+    "description": "skills/disciplines/level-design/references/pacing-and-flow.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/level-design/references/pacing-and-flow.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-performance-optimization-references-profi-355199",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/performance-optimization/references/profiling-and-budgets.md",
+    "title": "gamedev: references/profiling-and-budgets.md",
+    "description": "skills/disciplines/performance-optimization/references/profiling-and-budgets.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/performance-optimization/references/profiling-and-budgets.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-physics-tuning-references-timestep-and-ccd-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/physics-tuning/references/timestep-and-ccd.md",
+    "title": "gamedev: references/timestep-and-ccd.md",
+    "description": "skills/disciplines/physics-tuning/references/timestep-and-ccd.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/physics-tuning/references/timestep-and-ccd.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-procedural-gen-references-dungeon-generation-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/procedural-gen/references/dungeon-generation.md",
+    "title": "gamedev: references/dungeon-generation.md",
+    "description": "skills/disciplines/procedural-gen/references/dungeon-generation.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/procedural-gen/references/dungeon-generation.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-procedural-gen-references-noise-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/procedural-gen/references/noise.md",
+    "title": "gamedev: references/noise.md",
+    "description": "skills/disciplines/procedural-gen/references/noise.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/procedural-gen/references/noise.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-save-systems-references-versioning-and-mi-d59296",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/save-systems/references/versioning-and-migration.md",
+    "title": "gamedev: references/versioning-and-migration.md",
+    "description": "skills/disciplines/save-systems/references/versioning-and-migration.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/save-systems/references/versioning-and-migration.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-shader-programming-references-effects-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/shader-programming/references/effects.md",
+    "title": "gamedev: references/effects.md",
+    "description": "skills/disciplines/shader-programming/references/effects.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/shader-programming/references/effects.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-skills-genres-readme-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/README.md",
+    "title": "gamedev: skills/genres/README.md",
+    "description": "skills/genres/README.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/README.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-card-game-references-effect-resolution-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/card-game/references/effect-resolution.md",
+    "title": "gamedev: references/effect-resolution.md",
+    "description": "skills/genres/card-game/references/effect-resolution.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/card-game/references/effect-resolution.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-fps-shooter-references-shooting-and-feel-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/fps-shooter/references/shooting-and-feel.md",
+    "title": "gamedev: references/shooting-and-feel.md",
+    "description": "skills/genres/fps-shooter/references/shooting-and-feel.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/fps-shooter/references/shooting-and-feel.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-platformer-references-feel-tuning-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/platformer/references/feel-tuning.md",
+    "title": "gamedev: references/feel-tuning.md",
+    "description": "skills/genres/platformer/references/feel-tuning.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/platformer/references/feel-tuning.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-platformer-scripts-jump-tuner-py",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/platformer/scripts/jump_tuner.py",
+    "title": "gamedev: scripts/jump_tuner.py",
+    "description": "skills/genres/platformer/scripts/jump_tuner.py from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/platformer/scripts/jump_tuner.py"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-puzzle-references-board-and-resolution-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/puzzle/references/board-and-resolution.md",
+    "title": "gamedev: references/board-and-resolution.md",
+    "description": "skills/genres/puzzle/references/board-and-resolution.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/puzzle/references/board-and-resolution.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-roguelike-references-run-seeds-fov-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/roguelike/references/run-seeds-fov.md",
+    "title": "gamedev: references/run-seeds-fov.md",
+    "description": "skills/genres/roguelike/references/run-seeds-fov.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/roguelike/references/run-seeds-fov.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-rpg-references-stats-combat-quests-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/rpg/references/stats-combat-quests.md",
+    "title": "gamedev: references/stats-combat-quests.md",
+    "description": "skills/genres/rpg/references/stats-combat-quests.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/rpg/references/stats-combat-quests.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-survival-crafting-references-needs-and-cr-bd9c6d",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/survival-crafting/references/needs-and-crafting.md",
+    "title": "gamedev: references/needs-and-crafting.md",
+    "description": "skills/genres/survival-crafting/references/needs-and-crafting.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/survival-crafting/references/needs-and-crafting.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-tower-defense-references-balancing-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/tower-defense/references/balancing.md",
+    "title": "gamedev: references/balancing.md",
+    "description": "skills/genres/tower-defense/references/balancing.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/tower-defense/references/balancing.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-tower-defense-scripts-td-curve-check-py",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/tower-defense/scripts/td_curve_check.py",
+    "title": "gamedev: scripts/td_curve_check.py",
+    "description": "skills/genres/tower-defense/scripts/td_curve_check.py from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/tower-defense/scripts/td_curve_check.py"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-visual-novel-references-script-and-flow-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/visual-novel/references/script-and-flow.md",
+    "title": "gamedev: references/script-and-flow.md",
+    "description": "skills/genres/visual-novel/references/script-and-flow.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/visual-novel/references/script-and-flow.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-threejs-gltf-loading-references-loaders-a-9c16ec",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/threejs-gltf-loading/references/loaders-and-animation.md",
+    "title": "gamedev: references/loaders-and-animation.md",
+    "description": "skills/web-engines/threejs-gltf-loading/references/loaders-and-animation.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/web-engines/threejs-gltf-loading/references/loaders-and-animation.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-threejs-materials-lighting-references-mat-29f6ab",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/threejs-materials-lighting/references/materials-lights-table.md",
+    "title": "gamedev: references/materials-lights-table.md",
+    "description": "skills/web-engines/threejs-materials-lighting/references/materials-lights-table.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/web-engines/threejs-materials-lighting/references/materials-lights-table.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-threejs-scene-setup-references-scene-graph-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/threejs-scene-setup/references/scene-graph.md",
+    "title": "gamedev: references/scene-graph.md",
+    "description": "skills/web-engines/threejs-scene-setup/references/scene-graph.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/web-engines/threejs-scene-setup/references/scene-graph.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-skills-workflows-readme-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/README.md",
+    "title": "gamedev: skills/workflows/README.md",
+    "description": "skills/workflows/README.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/README.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-docs-agents-openai-yaml",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-docs/agents/openai.yaml",
+    "title": "gamedev: agents/openai.yaml",
+    "description": "skills/workflows/game-docs/agents/openai.yaml from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/game-docs/agents/openai.yaml"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-docs-references-architecture-template-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-docs/references/architecture-template.md",
+    "title": "gamedev: references/architecture-template.md",
+    "description": "skills/workflows/game-docs/references/architecture-template.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/game-docs/references/architecture-template.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-docs-references-doc-rules-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-docs/references/doc-rules.md",
+    "title": "gamedev: references/doc-rules.md",
+    "description": "skills/workflows/game-docs/references/doc-rules.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/game-docs/references/doc-rules.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-docs-references-feature-templates-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-docs/references/feature-templates.md",
+    "title": "gamedev: references/feature-templates.md",
+    "description": "skills/workflows/game-docs/references/feature-templates.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/game-docs/references/feature-templates.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-docs-references-gdd-template-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-docs/references/gdd-template.md",
+    "title": "gamedev: references/gdd-template.md",
+    "description": "skills/workflows/game-docs/references/gdd-template.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/game-docs/references/gdd-template.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-docs-references-workflow-modes-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-docs/references/workflow-modes.md",
+    "title": "gamedev: references/workflow-modes.md",
+    "description": "skills/workflows/game-docs/references/workflow-modes.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/game-docs/references/workflow-modes.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-game-docs-scripts-check-docs-py",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-docs/scripts/check_docs.py",
+    "title": "gamedev: scripts/check_docs.py",
+    "description": "skills/workflows/game-docs/scripts/check_docs.py from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/game-docs/scripts/check_docs.py"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-itch-publish-references-butler-ci-md",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/itch-publish/references/butler-ci.md",
+    "title": "gamedev: references/butler-ci.md",
+    "description": "skills/workflows/itch-publish/references/butler-ci.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/itch-publish/references/butler-ci.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-steam-publish-references-steampipe-build-5687e4",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/steam-publish/references/steampipe-build-scripts.md",
+    "title": "gamedev: references/steampipe-build-scripts.md",
+    "description": "skills/workflows/steam-publish/references/steampipe-build-scripts.md from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/steam-publish/references/steampipe-build-scripts.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "source",
+    "id": "gamedev-gamedev-steam-publish-scripts-check-steam-build-py",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/steam-publish/scripts/check_steam_build.py",
+    "title": "gamedev: scripts/check_steam_build.py",
+    "description": "skills/workflows/steam-publish/scripts/check_steam_build.py from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4, unchanged. Apache-2.0, © Abhishek Barali and contributors.",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine",
+      "skill-file"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/steam-publish/scripts/check_steam_build.py"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-ai-behavior-trees-utility-ai",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
+    "title": "ai-behavior-trees-utility-ai",
+    "description": "Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring. Use when an enemy keeps chasing after losing sight, restarts its action every frame or flip-flops between choices. Not for FSMs, steering or pathfinding (`game-ai`) or Unreal BT, EQS and StateTree (`unreal-behavior-trees`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/behavior-tree-core.md",
+        "part": "gamedev-gamedev-ai-behavior-trees-utility-ai-references-b-d4e805"
+      },
+      {
+        "path": "references/best-practices-and-pitfalls.md",
+        "part": "gamedev-gamedev-ai-behavior-trees-utility-ai-references-b-d8654f"
+      },
+      {
+        "path": "references/practical-examples.md",
+        "part": "gamedev-gamedev-ai-behavior-trees-utility-ai-references-p-ad0017"
+      },
+      {
+        "path": "references/utility-ai-system.md",
+        "part": "gamedev-gamedev-ai-behavior-trees-utility-ai-references-u-e4cb14"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-audio-design",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/audio-design/SKILL.md",
+    "title": "audio-design",
+    "description": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings. Use when mixing a game, making music react to combat, fixing repetitive footsteps or beat sync, or a mix that clips or pumps. Not for the Godot audio API (`godot-audio`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/audio-design/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/adaptive-music.md",
+        "part": "gamedev-gamedev-audio-design-references-adaptive-music-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-camera-systems",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/camera-systems/SKILL.md",
+    "title": "camera-systems",
+    "description": "Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen. Use when the camera lags, jitters while following, shows past the level edge, clips through walls or changes with frame rate. Not for shake (`game-feel`) or physics timestep jitter (`physics-tuning`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/camera-systems/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/follow-and-framing.md",
+        "part": "gamedev-gamedev-camera-systems-references-follow-and-framing-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-create-game-assets",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/SKILL.md",
+    "title": "create-game-assets",
+    "description": "Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records. Use when making or AI-generating game art, fixing fake transparency, or checking Steam AI disclosure. Not for engine import (`godot-tilemap`, `godot-animation`, `unity-tilemap-2d`), UI layout (`game-ui-ux`) or sound (`audio-design`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/create-game-assets/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "gamedev-gamedev-create-game-assets-agents-openai-yaml"
+      },
+      {
+        "path": "assets/art-direction-brief.md",
+        "part": "gamedev-gamedev-create-game-assets-assets-art-direction-brief-md"
+      },
+      {
+        "path": "assets/asset-manifest.json",
+        "part": "gamedev-gamedev-create-game-assets-assets-asset-manifest-json"
+      },
+      {
+        "path": "references/art-direction.md",
+        "part": "gamedev-gamedev-create-game-assets-references-art-direction-md"
+      },
+      {
+        "path": "references/provenance.md",
+        "part": "gamedev-gamedev-create-game-assets-references-provenance-md"
+      },
+      {
+        "path": "references/raster-pipeline.md",
+        "part": "gamedev-gamedev-create-game-assets-references-raster-pipeline-md"
+      },
+      {
+        "path": "references/three-d-pipeline.md",
+        "part": "gamedev-gamedev-create-game-assets-references-three-d-pip-a17942"
+      },
+      {
+        "path": "scripts/asset_report.py",
+        "part": "gamedev-gamedev-create-game-assets-scripts-asset-report-py"
+      },
+      {
+        "path": "scripts/build_preview_sheet.py",
+        "part": "gamedev-gamedev-create-game-assets-scripts-build-preview-3ef2fe"
+      },
+      {
+        "path": "scripts/requirements.txt",
+        "part": "gamedev-gamedev-create-game-assets-scripts-requirements-txt"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-dialogue-systems",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/dialogue-systems/SKILL.md",
+    "title": "dialogue-systems",
+    "description": "Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines, choices, conditions, variables and localization IDs. Use for NPC conversations, dialogue trees, barks, .ink or .yarn files, or dialogue that dead-ends. Not for visual-novel backlog and skip (`visual-novel`), quests (`rpg`) or text box widgets (`godot-ui-control`, `game-ui-ux`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/dialogue-systems/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/ink-and-yarn.md",
+        "part": "gamedev-gamedev-dialogue-systems-references-ink-and-yarn-md"
+      },
+      {
+        "path": "references/runner.md",
+        "part": "gamedev-gamedev-dialogue-systems-references-runner-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-game-ai",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-ai/SKILL.md",
+    "title": "game-ai",
+    "description": "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. Use for patrol and chase, \"find a path to the player\", agents stuck on corners or AI that sees through walls. Not for BT or utility code (`ai-behavior-trees-utility-ai`), Unreal AI (`unreal-behavior-trees`) or Unity NavMesh (`unity-navmesh`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/game-ai/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/fsm-perception-steering.md",
+        "part": "gamedev-gamedev-game-ai-references-fsm-perception-steering-md"
+      },
+      {
+        "path": "references/pathfinding.md",
+        "part": "gamedev-gamedev-game-ai-references-pathfinding-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-game-feel",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-feel/SKILL.md",
+    "title": "game-feel",
+    "description": "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. Use when the game feels flat, weightless or not punchy, or hits and jumps should feel satisfying. Not for coyote time (`platformer`), input buffering (`input-systems`), camera follow (`camera-systems`) or HUD layout (`game-ui-ux`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/game-feel/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/feedback-recipes.md",
+        "part": "gamedev-gamedev-game-feel-references-feedback-recipes-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-game-ui-ux",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-ui-ux/SKILL.md",
+    "title": "game-ui-ux",
+    "description": "Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility minimums. Use for menus, health bars or inventory screens that break on ultrawide or phones. Pair with `godot-ui-control` or `roblox-ui`. Not for button juice (`game-feel`) or rebinding (`input-systems`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/game-ui-ux/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/layout-and-flow.md",
+        "part": "gamedev-gamedev-game-ui-ux-references-layout-and-flow-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-input-systems",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/input-systems/SKILL.md",
+    "title": "input-systems",
+    "description": "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks. Use for controller support or a rebind menu, or a drifting stick, WASD on AZERTY, or a dropped press. Not for coyote time (`platformer`) or Unity and Unreal input assets (`unity-input-system`, `unreal-enhanced-input`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/input-systems/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/buffering-and-accessibility.md",
+        "part": "gamedev-gamedev-input-systems-references-buffering-and-ac-44358c"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-level-design",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/level-design/SKILL.md",
+    "title": "level-design",
+    "description": "Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing. Use when laying out a level or metroidvania gates, or players get lost or a key sits behind its own door. Not for generation (`procedural-gen`), painting tiles (`godot-tilemap`, `unity-tilemap-2d`) or jump tuning (`platformer`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/level-design/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/pacing-and-flow.md",
+        "part": "gamedev-gamedev-level-design-references-pacing-and-flow-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-performance-optimization",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/performance-optimization/SKILL.md",
+    "title": "performance-optimization",
+    "description": "Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spikes). Use for low FPS, stutter, a first-use hitch, or requests to optimize or profile. Not for build size (`unity-build-size`), physics jitter (`physics-tuning`) or network lag (`roblox-networking`, `godot-multiplayer`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/performance-optimization/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/profiling-and-budgets.md",
+        "part": "gamedev-gamedev-performance-optimization-references-profi-355199"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-physics-tuning",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/physics-tuning/SKILL.md",
+    "title": "physics-tuning",
+    "description": "Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and collision layer matrices. Use when bodies jitter, fast objects pass through walls or physics feels floaty or wrong. Not for engine physics APIs (`godot-physics`, `unity-physics`, `roblox-physics`, `phaser-arcade-physics`) or jump feel (`platformer`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/physics-tuning/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/timestep-and-ccd.md",
+        "part": "gamedev-gamedev-physics-tuning-references-timestep-and-ccd-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-procedural-gen",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/procedural-gen/SKILL.md",
+    "title": "procedural-gen",
+    "description": "Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, wave function collapse, noise terrain and loot tables. Use for a dungeon generator, WFC or Perlin terrain, or seeds that give different maps. Not for roguelike run structure (`roguelike`), deckbuilders (`card-game`) or painting tiles (`godot-tilemap`, `unity-tilemap-2d`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/procedural-gen/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/dungeon-generation.md",
+        "part": "gamedev-gamedev-procedural-gen-references-dungeon-generation-md"
+      },
+      {
+        "path": "references/noise.md",
+        "part": "gamedev-gamedev-procedural-gen-references-noise-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-save-systems",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/save-systems/SKILL.md",
+    "title": "save-systems",
+    "description": "Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. Use for save/load or a continue button, or saves that corrupt after a crash or break after a patch. Not for Roblox DataStores (`roblox-datastores`), data assets (`godot-resources`, `unity-scriptableobjects`) or genre save screens (`rpg`, `visual-novel`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/save-systems/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/versioning-and-migration.md",
+        "part": "gamedev-gamedev-save-systems-references-versioning-and-mi-d59296"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-shader-programming",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/shader-programming/SKILL.md",
+    "title": "shader-programming",
+    "description": "Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and porting GLSL to HLSL. Use when the math of an effect is the question, or for specks or mobile shimmer. To write a shader in one engine, its skill alone is enough (`godot-shaders`, `threejs-materials-lighting`, `pixijs-rendering`). Not for particles (`unreal-niagara`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/disciplines/shader-programming/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/effects.md",
+        "part": "gamedev-gamedev-shader-programming-references-effects-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-card-game",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/card-game/SKILL.md",
+    "title": "card-game",
+    "description": "Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and seeded shuffles. Use for a Slay the Spire- or Balatro-like or a TCG, or cards that duplicate or streaky shuffles. Pair with the engine skill for card data and hand UI (`godot-resources`, `godot-ui-control`, `unity-scriptableobjects`). Not for grid crawlers (`roguelike`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/card-game/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/effect-resolution.md",
+        "part": "gamedev-gamedev-card-game-references-effect-resolution-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-fps-shooter",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/fps-shooter/SKILL.md",
+    "title": "fps-shooter",
+    "description": "Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits. Use for a Doom- or Counter-Strike-like, or guns that feel weak or shots that do not register. Not for the camera rig (`camera-systems`), shake and hit-stop (`game-feel`) or raycast APIs (`godot-physics`, `unity-physics`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/fps-shooter/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/shooting-and-feel.md",
+        "part": "gamedev-gamedev-fps-shooter-references-shooting-and-feel-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-platformer",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/platformer/SKILL.md",
+    "title": "platformer",
+    "description": "Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoints and one-way platforms. Use for a Mario- or Celeste-like, or a jump that feels floaty or laggy. Pair with the engine skill (`godot-2d-movement`, `phaser-arcade-physics`). Not for generic input buffering (`input-systems`) or juice (`game-feel`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/platformer/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/feel-tuning.md",
+        "part": "gamedev-gamedev-platformer-references-feel-tuning-md"
+      },
+      {
+        "path": "scripts/jump_tuner.py",
+        "part": "gamedev-gamedev-platformer-scripts-jump-tuner-py"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-puzzle",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/puzzle/SKILL.md",
+    "title": "puzzle",
+    "description": "Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels. Use for a Candy Crush-like, Sokoban or Picross, or broken cascades, drifting undo or unsolvable levels. Not for physics puzzlers (`platformer`, `physics-tuning`) or card games (`card-game`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/puzzle/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/board-and-resolution.md",
+        "part": "gamedev-gamedev-puzzle-references-board-and-resolution-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-roguelike",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/roguelike/SKILL.md",
+    "title": "roguelike",
+    "description": "Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view. Use for NetHack- or Hades-style games, or runs that feel cheap. Pair with `procedural-gen` for dungeon generation and `save-systems` for run vs meta saves. Not for roguelike deckbuilders (`card-game`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/roguelike/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/run-seeds-fov.md",
+        "part": "gamedev-gamedev-roguelike-references-run-seeds-fov-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-rpg",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/rpg/SKILL.md",
+    "title": "rpg",
+    "description": "Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests. Use for a JRPG or Diablo-style looter, or stats wrong after unequipping. Pair with `save-systems` to save characters and inventory. Not for crafting and carry weight (`survival-crafting`) or dialogue (`dialogue-systems`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/rpg/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/stats-combat-quests.md",
+        "part": "gamedev-gamedev-rpg-references-stats-combat-quests-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-survival-crafting",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/survival-crafting/SKILL.md",
+    "title": "survival-crafting",
+    "description": "Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building. Use for a Minecraft-, Valheim- or Don't Starve-like, or crafting that eats materials or needs that feel like chores. Not for RPG equipment stats (`rpg`), terrain generation (`procedural-gen`) or save files (`save-systems`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/survival-crafting/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/needs-and-crafting.md",
+        "part": "gamedev-gamedev-survival-crafting-references-needs-and-cr-bd9c6d"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-tower-defense",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/tower-defense/SKILL.md",
+    "title": "tower-defense",
+    "description": "Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker. Use for a Bloons- or Kingdom Rush-like, or late waves that are impossible or trivial or a dominant tower. Not for pathfinding (`game-ai`) or survival base building (`survival-crafting`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/tower-defense/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/balancing.md",
+        "part": "gamedev-gamedev-tower-defense-references-balancing-md"
+      },
+      {
+        "path": "scripts/td_curve_check.py",
+        "part": "gamedev-gamedev-tower-defense-scripts-td-curve-check-py"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-visual-novel",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/visual-novel/SKILL.md",
+    "title": "visual-novel",
+    "description": "Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, skip-read-only and typewriter text. Use for a VN or dating sim, or loads at the wrong line, skip running through unread text or an unreachable ending. Not for dialogue in a larger game or Ink and Yarn (`dialogue-systems`) or text box widgets (`godot-ui-control`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/genres/visual-novel/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/script-and-flow.md",
+        "part": "gamedev-gamedev-visual-novel-references-script-and-flow-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-threejs-gltf-loading",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/threejs-gltf-loading/SKILL.md",
+    "title": "threejs-gltf-loading",
+    "description": "Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones. Use when a model is invisible or tiny, decoder files 404, animations never play, or clones share one skeleton. Not for scene setup (`threejs-scene-setup`) or lighting (`threejs-materials-lighting`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/web-engines/threejs-gltf-loading/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/loaders-and-animation.md",
+        "part": "gamedev-gamedev-threejs-gltf-loading-references-loaders-a-9c16ec"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-threejs-materials-lighting",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/threejs-materials-lighting/SKILL.md",
+    "title": "threejs-materials-lighting",
+    "description": "Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. Use when a mesh renders black or washed out, shadows are missing or full of acne, or EffectComposer darkens the image. Not for renderer setup (`threejs-scene-setup`), model loading (`threejs-gltf-loading`) or custom shaders (`shader-programming`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/web-engines/threejs-materials-lighting/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/materials-lights-table.md",
+        "part": "gamedev-gamedev-threejs-materials-lighting-references-mat-29f6ab"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-threejs-scene-setup",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/threejs-scene-setup/SKILL.md",
+    "title": "threejs-scene-setup",
+    "description": "Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. Use on \"Failed to resolve module specifier three\", a black canvas or nothing animating. Not for GLB loading (`threejs-gltf-loading`), materials (`threejs-materials-lighting`) or React Three Fiber. By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/web-engines/threejs-scene-setup/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/scene-graph.md",
+        "part": "gamedev-gamedev-threejs-scene-setup-references-scene-graph-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-game-docs",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-docs/SKILL.md",
+    "title": "game-docs",
+    "description": "Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and status checker. Use for \"draft a GDD\", \"spec out this mechanic\", or updating docs after a playtest or code change. Not for building a game when no docs were asked for (`prototype-fast`, `game-jam`), READMEs or level layouts (`level-design`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/game-docs/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "agents/openai.yaml",
+        "part": "gamedev-gamedev-game-docs-agents-openai-yaml"
+      },
+      {
+        "path": "references/architecture-template.md",
+        "part": "gamedev-gamedev-game-docs-references-architecture-template-md"
+      },
+      {
+        "path": "references/doc-rules.md",
+        "part": "gamedev-gamedev-game-docs-references-doc-rules-md"
+      },
+      {
+        "path": "references/feature-templates.md",
+        "part": "gamedev-gamedev-game-docs-references-feature-templates-md"
+      },
+      {
+        "path": "references/gdd-template.md",
+        "part": "gamedev-gamedev-game-docs-references-gdd-template-md"
+      },
+      {
+        "path": "references/workflow-modes.md",
+        "part": "gamedev-gamedev-game-docs-references-workflow-modes-md"
+      },
+      {
+        "path": "scripts/check_docs.py",
+        "part": "gamedev-gamedev-game-docs-scripts-check-docs-py"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-game-jam",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-jam/SKILL.md",
+    "title": "game-jam",
+    "description": "Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list and checks the build before submitting. Use for Ludum Dare, GMTK, Global Game Jam or any itch.io jam, a 48-hour game, or \"we're behind, what do we cut\". Not for untimed experiments (`prototype-fast`) or upload commands (`itch-publish`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/game-jam/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": []
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-itch-publish",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/itch-publish/SKILL.md",
+    "title": "itch-publish",
+    "description": "Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags, HTML5 builds, --userversion and CI uploads. Use for \"upload to itch\", an HTML5 game that downloads instead of playing, a blank or 403 web build, or \"invalid target\". Not for Steam (`steam-publish`) or jam scope (`game-jam`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/itch-publish/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/butler-ci.md",
+        "part": "gamedev-gamedev-itch-publish-references-butler-ci-md"
+      }
+    ]
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-prototype-fast",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/prototype-fast/SKILL.md",
+    "title": "prototype-fast",
+    "description": "Builds a throwaway playable prototype in about an hour to answer one question, usually \"is this mechanic fun?\": a one-question brief, a greybox, a debug HUD, a playtest and a keep, kill or retune call. Use for \"prototype this\", \"just get something playable\" or whether to keep prototype code. Not for a timed jam (`game-jam`) or level blockouts (`level-design`). By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/prototype-fast/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": []
+  },
+  {
+    "type": "skill",
+    "id": "gamedev-steam-publish",
+    "file": "upstream/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/steam-publish/SKILL.md",
+    "title": "steam-publish",
+    "description": "Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive, store review and Coming Soon. Use for steamcmd, ContentBuilder, \"Failed to get application info\", Steam Deck Verified or \"ship it on Steam\". Not for itch.io (`itch-publish`) or Steamworks SDK calls in game code. By Abhishek Barali and contributors, mirrored unchanged from gamedev-skills/awesome-gamedev-agent-skills at c6ca6c4 (Apache-2.0).",
+    "tags": [
+      "mirror",
+      "gamedev",
+      "godot",
+      "unity",
+      "unreal",
+      "phaser",
+      "multi-engine"
+    ],
+    "license": "Apache-2.0",
+    "author": "Abhishek Barali and contributors",
+    "origin": {
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "path": "skills/workflows/steam-publish/SKILL.md"
+    },
+    "notices": [
+      "gamedev-license",
+      "gamedev-notice"
+    ],
+    "files": [
+      {
+        "path": "references/steampipe-build-scripts.md",
+        "part": "gamedev-gamedev-steam-publish-references-steampipe-build-5687e4"
+      },
+      {
+        "path": "scripts/check_steam_build.py",
+        "part": "gamedev-gamedev-steam-publish-scripts-check-steam-build-py"
+      }
+    ]
+  }
+]

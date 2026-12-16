@@ -1,0 +1,76 @@
+{
+  "repo": "https://github.com/CloudAI-X/threejs-skills",
+  "commit": "0e181866f095b5f06d005133876e926515390d95",
+  "prefix": "cloudai-threejs",
+  "license": "MIT",
+  "author": "CloudAI-X",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "role": "license"
+    }
+  ],
+  "include": [
+    "skills",
+    "README.md"
+  ],
+  "skills": [
+    {
+      "root": "skills/threejs-animation",
+      "id": "threejs-animation-cx"
+    },
+    {
+      "root": "skills/threejs-asset-pipeline",
+      "id": "threejs-asset-pipeline-cx"
+    },
+    {
+      "root": "skills/threejs-fundamentals",
+      "id": "threejs-fundamentals-cx"
+    },
+    {
+      "root": "skills/threejs-geometry",
+      "id": "threejs-geometry-cx"
+    },
+    {
+      "root": "skills/threejs-interaction",
+      "id": "threejs-interaction-cx"
+    },
+    {
+      "root": "skills/threejs-lighting",
+      "id": "threejs-lighting-cx"
+    },
+    {
+      "root": "skills/threejs-loaders",
+      "id": "threejs-loaders-cx"
+    },
+    {
+      "root": "skills/threejs-materials",
+      "id": "threejs-materials-cx"
+    },
+    {
+      "root": "skills/threejs-performance",
+      "id": "threejs-performance-cx"
+    },
+    {
+      "root": "skills/threejs-postprocessing",
+      "id": "threejs-postprocessing-cx"
+    },
+    {
+      "root": "skills/threejs-react-three-fiber",
+      "id": "threejs-react-three-fiber-cx"
+    },
+    {
+      "root": "skills/threejs-shaders",
+      "id": "threejs-shaders-cx"
+    },
+    {
+      "root": "skills/threejs-textures",
+      "id": "threejs-textures-cx"
+    }
+  ],
+  "tags": [
+    "threejs",
+    "agent-skill",
+    "reference"
+  ]
+}

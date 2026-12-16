@@ -1,0 +1,10 @@
+{
+  "repo": "https://github.com/majidmanzarpour/threejs-vfx",
+  "commit": "3d184edec529e5ad8055d8803967ea1f040aede0",
+  "prefix": "threejs-vfx",
+  "license": "MIT",
+  "author": "Mohamed Achref Elouafi; expanded by Majid Manzarpour",
+  "notices": [{ "path": "LICENSE", "role": "license" }],
+  "include": ["README.md", "package.json", "index.html", "vite.config.js", "src"],
+  "tags": ["threejs", "vfx", "glsl", "abilities", "spells", "particles", "moba"]
+}

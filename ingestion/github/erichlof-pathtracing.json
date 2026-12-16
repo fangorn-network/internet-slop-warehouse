@@ -1,0 +1,40 @@
+{
+  "repo": "https://github.com/erichlof/THREE.js-PathTracing-Renderer",
+  "commit": "696eeb5bc0d3411225836c653df05e0abd0a2f4f",
+  "prefix": "erichlof-pathtracing",
+  "license": "CC0-1.0",
+  "author": "Erich Loftis and contributors",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "role": "license"
+    }
+  ],
+  "include": [
+    "Cornell_Box.html",
+    "Geometry_Showcase.html",
+    "Material_Roughness.html",
+    "GameEngine_PathTracer.html",
+    "js/Cornell_Box.js",
+    "js/Geometry_Showcase.js",
+    "js/Material_Roughness.js",
+    "js/GameEngine_PathTracer.js",
+    "shaders/Cornell_Box_Fragment.glsl",
+    "shaders/Geometry_Showcase_Fragment.glsl",
+    "shaders/Material_Roughness_Fragment.glsl",
+    "shaders/GameEngine_PathTracer_Fragment.glsl",
+    "css/default.css",
+    "js/MobileJoystickControls.js",
+    "shaders/common_PathTracing_Vertex.glsl",
+    "shaders/ScreenCopy_Fragment.glsl",
+    "shaders/ScreenOutput_Fragment.glsl"
+  ],
+  "tags": [
+    "threejs",
+    "webgl2",
+    "path-tracing",
+    "raytracing",
+    "rendering",
+    "glsl"
+  ]
+}

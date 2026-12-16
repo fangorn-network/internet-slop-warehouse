@@ -9,13 +9,20 @@ export const houseTypes = {
   box: { width:10.9, depth:8.7, eave:2.73, rise:1.08, base:0.33, siding:4, roof:1, garage:'right' },
 };
 
-export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, seed = 1, terrain = () => y, garage = true }) {
+export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, seed = 1, terrain = () => y, garage = true, walkable = false }) {
   const def = houseTypes[type];
   const w = width ?? def.width, d = depth ?? def.depth;
   const left = -w/2, right = w/2, front = d/2;
   const c = Math.cos(yaw), s = Math.sin(yaw);
   const house = new THREE.Matrix4().makeRotationY(yaw).setPosition(x,y,z);
   const world = (px,pz) => [x + px*c + pz*s, z - px*s + pz*c];
+  const local = (wx,wz) => [(wx-x)*c-(wz-z)*s,(wx-x)*s+(wz-z)*c];
+  const rooms=[], doors=[], solids=[], floors=[];
+  function surface(x0,x1,z0,z1,y1,roomHeight=0,kind='room') {
+    const floor={x0,x1,z0,z1,y0:y1-.14,y1,floor:true};
+    floors.push(floor);
+    if (roomHeight) rooms.push({...floor,top:y1+roomHeight,kind});
+  }
   const random = () => ((seed = Math.imul(seed, 1664525) + 1013904223 >>> 0) / 4294967296);
   const walls = m.siding[seed % 7 === 0 ? 5 : def.siding];
   const roofing = m.roof[def.roof];
@@ -29,7 +36,8 @@ export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, see
     for (let i=0;i<p.count;i++) {
       const up = Math.abs(n.getY(i)) > 0.5;
       const side = Math.abs(n.getX(i)) > 0.5;
-      uv.setXY(i, (side?p.getZ(i)+pz:p.getX(i)+px)*0.74, up?(p.getZ(i)+pz)*0.74:(p.getY(i)+py)*0.57);
+      const [uRepeat,vRepeat]=mat.userData.facadeScan?mat.userData.tileSize:[1/.74,1/(up?.74:.57)];
+      uv.setXY(i,(side?p.getZ(i)+pz:p.getX(i)+px)/uRepeat,(up?p.getZ(i)+pz:p.getY(i)+py)/vRepeat);
     }
     g.rotateY(turn);
     g.translate(px,py,pz);
@@ -41,7 +49,12 @@ export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, see
     for (const i of indices) {
       vertices.push(...points[i]);
       const [vx, vy, vz] = points[i];
-      uv.push(...(uvs ? uvs[i] : [(vx+vz)*0.58, vy*0.53+vz*0.60]));
+      const tile=mat.userData.facadeScan?mat.userData.tileSize:null;
+      if (mat.userData.facadeScan && mat!==roofing) {
+        const side=points.every(([x])=>Math.abs(x-points[0][0])<.01);
+        uv.push((side?vz:vx)/tile[0],vy/tile[1]);
+      } else if (tile && mat===roofing) uv.push(vx/tile[0],(vz+vy*.24)/tile[1]);
+      else uv.push(...(uvs ? uvs[i] : [(vx+vz)*0.58, vy*0.53+vz*0.60]));
     }
     const g = new THREE.BufferGeometry();
     g.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));
@@ -52,27 +65,49 @@ export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, see
   const collisions=[];
   const footprint = (x0,x1,z0,z1) => collisions.push([[x0,z0],[x1,z0],[x1,z1],[x0,z1]].map(([px,pz])=>world(px,pz)));
 
-  function facade(x0,x1,base,top,edge,turn,openings, finish=walls) {
+  function facade(x0,x1,base,top,edge,turn,openings, finish=walls, physical=false) {
     const cs=Math.cos(turn), sn=Math.sin(turn);
     const point=(px,py,offset)=>[px*cs+(edge+offset)*sn,py,-px*sn+(edge+offset)*cs];
     const strip=(lx,rx,ly,hy,mat=finish,offset=0,thickness=0.16)=>{
       box(...point((lx+rx)/2,(ly+hy)/2,offset),rx-lx,hy-ly,thickness,mat,turn);
     };
+    function panel(a,b,bottom,head) {
+      strip(a,b,bottom,head);
+      if (physical && m.plaster) strip(a,b,bottom,head,m.plaster,-.086,.018);
+    }
+    function wall(a,b,bottom,head) {
+      if (!physical || b<=a || head<=bottom) return;
+      const [ax,,az]=point(a,bottom,-.082), [bx,,bz]=point(b,head,.082);
+      const [cx,,cz]=point(a,bottom,.082), [dx,,dz]=point(b,head,-.082);
+      solids.push({x0:Math.min(ax,bx,cx,dx),x1:Math.max(ax,bx,cx,dx),
+        z0:Math.min(az,bz,cz,dz),z1:Math.max(az,bz,cz,dz),y0:bottom,y1:head});
+    }
     let cursor=x0;
-    for (const [px, bottom, ww, hh, style] of openings.toSorted((a,b)=>a[0]-b[0])) {
-      const a=px-ww/2, b=px+ww/2, up=bottom+hh;
-      if(a<cursor+0.03 || b>x1-0.03 || up>top-0.015) continue;
-      strip(cursor,a,base,top);
-      strip(a,b,base,bottom);
-      strip(a,b,up,top);
-      cursor=b;
-      strip(a,b,bottom,up,m.dark,-0.14,0.072);
+    for (const [px, bottom, desired, hh, style] of openings.toSorted((a,b)=>a[0]-b[0])) {
       const door=style==='door' || style==='garage';
+      const ww=physical&&door?Math.min(desired,2*Math.min(px-cursor-.04,x1-px-.04)):desired;
+      const a=px-ww/2, b=px+ww/2, up=bottom+hh;
+      if((physical&&door&&ww<.58) || a<cursor+0.03 || b>x1-0.03 || up>top-0.015) continue;
+      panel(cursor,a,base,top);
+      panel(a,b,base,bottom);
+      panel(a,b,up,top);
+      wall(cursor,a,base,top);
+      wall(a,b,door?up:base,top);
+      cursor=b;
+      if (!physical) strip(a,b,bottom,up,m.dark,-0.14,0.072);
       const condition=door?1:random();
       for(const edge of [a,b]) strip(edge-0.034,edge+0.034,bottom-0.03,up+0.055,m.trim,0.079,0.068);
       strip(a-0.04,b+0.04,up-0.018,up+0.054,m.trim,0.081,0.075);
       strip(a-0.07,b+0.07,bottom-0.07,bottom+0.013,m.trim,0.107,0.16);
-      if (style==='garage') {
+      if (physical && !door) {
+        for(const edge of [a,b]) strip(edge-.037,edge+.037,bottom,up,m.trim,-.101,.043);
+        strip(a-.06,b+.06,bottom-.06,bottom+.017,m.trim,-.114,.133);
+        strip(a-.045,b+.045,up-.013,up+.047,m.trim,-.101,.043);
+      }
+      if (physical && door) {
+        const [doorX,doorY,doorZ]=point(px,bottom,0);
+        doors.push({x:doorX,y:doorY,z:doorZ,width:ww,height:hh,kind:style});
+      } else if (style==='garage') {
         for(let j=0;j<5;j++) {
           const lower=bottom+hh*j/5;
           strip(a+0.018,b-0.018,lower+0.005,lower+hh/5-0.012,m.darkTrim,0.004,0.07);
@@ -89,7 +124,8 @@ export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, see
           strip(a-0.035,b+0.04,low,low+hh/boards-0.015,m.plywood,0.135,0.029);
         }
       } else {
-        if(condition>=0.48) strip(a+0.027,b-0.027,bottom+0.035,up-0.027,m.glass,-0.015,0.03);
+        if(condition>=0.48) strip(a+0.027,b-0.027,bottom+0.035,up-0.027,
+          physical?m.clearGlass??m.glass:m.glass,-0.015,0.03);
         else {
           skin([point(a+0.04,up-0.059,0.014),point(a+0.05,bottom+hh*0.45,0.014),
             point(a+ww*0.50,up-0.055,0.014)],m.shard);
@@ -108,7 +144,8 @@ export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, see
           point(b+0.11,sy,0.086),point(a-0.11,sy,0.086)],m.runoff,[[0,0],[1,0],[1,1],[0,1]]);
       }
     }
-    strip(cursor,x1,base,top);
+    panel(cursor,x1,base,top);
+    wall(cursor,x1,base,top);
   }
 
   function roof(px, z0,z1, span,eave,rise, frontExtension=0) {
@@ -152,15 +189,15 @@ export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, see
     const a=px-xWidth/2,b=px+xWidth/2;
     const start=Math.min(-0.22,...[[a,z0],[b,z0],[a,z1],[b,z1]].map(([tx,tz])=>terrain(...world(tx,tz))-y-0.13));
     box(px,(base+start)/2,(z0+z1)/2,xWidth,base-start,z1-z0,masonry);
-    facade(a,b,base,frontExtension>0?eave-0.13:eave,z1,0,openings,finish);
-    facade(-b,-a,base,eave,-z0,Math.PI,[[(-a-b)/2-0.85,base+0.60,0.64,0.92,'double']],finish);
+    facade(a,b,base,frontExtension>0?eave-0.13:eave,z1,0,openings,finish,walkable);
+    facade(-b,-a,base,eave,-z0,Math.PI,[[(-a-b)/2-0.85,base+0.60,0.64,0.92,'double']],finish,walkable);
     for(const side of [-1,1]) {
       const turn=side*Math.PI/2;
       const mx=-(z0+z1)/2*side;
       const depth=z1-z0;
       const sideEdge = side===1 ? b : -a;
       const windows = depth>4.5 ? [[mx-depth*0.24,base+0.59,0.75,1.18,'double'],[mx+depth*0.26,base+0.74,0.72,1.04,'double']] : [];
-      facade(mx-depth/2,mx+depth/2,base,eave,sideEdge,turn,windows,finish);
+      facade(mx-depth/2,mx+depth/2,base,eave,sideEdge,turn,windows,finish,walkable);
       const back=side>0?z1:z0, ahead=side>0?z0:z1, x=side>0?b:a;
       const mid=(z0+z1)/2;
       const edge=x+side*0.003;
@@ -177,9 +214,33 @@ export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, see
     }
     roof(px,z0,z1,xWidth,eave,rise,frontExtension);
     footprint(a,b,z0,z1);
+    if (walkable) {
+      const isGarage=openings.some(opening=>opening[4]==='garage');
+      surface(a,b,z0,z1,base,eave-base,isGarage?'garage':'room');
+      if (isGarage) {
+        const door=doors.at(-1);
+        if (door?.kind==='garage' && door.z===z1) entry(door.x,z1,base,door.width*.87);
+      }
+    }
   }
 
-  const entry = (px, edge, height) => {
+  const entry = (px, edge, height, width=1.18) => {
+    if (walkable) {
+      let low=terrain(...world(px,edge+1.2))-y;
+      const count=Math.max(4,Math.ceil((height-low)/.146));
+      const run=count*.28;
+      low=Math.min(height,terrain(...world(px,edge+run+.10))-y);
+      const door=doors.find(door=>Math.abs(door.x-px)<.12 && Math.abs(door.z-edge)<.02);
+      if (door) door.approach={x:px,z:edge+run+.11};
+      for(let i=count-1;i>=0;i--) {
+        const z=edge+.14+i*.28;
+        const h=height-(height-low)*i/count;
+        const bed=Math.min(h-.045,terrain(...world(px,z))-y-.07);
+        box(px,(h+bed)/2,z,width,h-bed,.30,m.stone);
+        surface(px-width/2,px+width/2,z-.15,z+.15,h);
+      }
+      return count;
+    }
     const steps=Math.max(1,Math.round(height/0.16));
     for(let i=0;i<steps;i++) {
       const h=height*(i+1)/steps;
@@ -195,10 +256,10 @@ export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, see
     box(0,0.16,(front+edge)/2,h-l,0.85,edge-front,m.block);
     const porchWindows=[[-0.06,0.62,0.93,2.12,'door']];
     for(const px of [-0.36,-0.25,-0.14,0.13,0.24,0.35]) porchWindows.push([px*w,1.51,w*0.095,1.17,'porch']);
-    facade(l,h,0.58,2.80,edge,0,porchWindows);
+    facade(l,h,0.58,2.80,edge,0,porchWindows,walls,walkable);
     for(const side of [-1,1]) {
       const a = side>0 ? -edge : front;
-      facade(a,a+2.16,0.58,2.80,side>0?h:-l,side*Math.PI/2,[[a+1.08,1.51,1.52,1.13,'porch']]);
+      facade(a,a+2.16,0.58,2.80,side>0?h:-l,side*Math.PI/2,[[a+1.08,1.51,1.52,1.13,'porch']],walls,walkable);
       const px=side>0?h:l;
       const frontZ=edge, backZ=front;
       const z0=side>0?frontZ:backZ,z1=side>0?backZ:frontZ;
@@ -215,6 +276,7 @@ export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, see
       parts.queue(rail,m.darkTrim,house);
     }
     footprint(l,h,front,edge);
+    if (walkable) surface(l,h,front,edge,.62,2.18,'porch');
     const dz=front*0.58;
     const dormerBottom=e+r*(1-dz/front)-0.04;
     facade(-1.91,1.91,dormerBottom,dormerBottom+1.39,dz,0,
@@ -271,7 +333,7 @@ export function buildHouse(parts, m, { type, x, y, z, yaw = 0, width, depth, see
     const px=right+2.55, z0=-front-0.14, z1=z0+5.95;
     body(px,4.16,z0,z1,2.62,0.93,0.19,[[px,0.20,2.72,2.11,'garage']],walls);
   }
-  return { footprints:collisions, world };
+  return { footprints:collisions, world, local, rooms, doors, solids, floors };
 }
 
 export function attach(parent, { finishes, ...layout }) {

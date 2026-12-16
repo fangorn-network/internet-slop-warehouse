@@ -1,0 +1,2224 @@
+{
+  "network": "baseSepolia",
+  "records": [
+    {
+      "id": "greywater-black-wolf",
+      "type": "asset",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreifo4dpi7qrrqn46apmy4qdze5h47mzdjlhq7xiwsaqk2e5goyp6mu",
+      "src": "bafybeihjpv5wnqskuoltv7arfobtmlybfmhrbz6vicj55b25iwodmu2kky",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafybeihjpv5wnqskuoltv7arfobtmlybfmhrbz6vicj55b25iwodmu2kky",
+      "txHash": "0x7c81ee47ab427400847d8e9ca2c3796ce178e343d0cf221abbf0914b094e9314"
+    },
+    {
+      "id": "greywater-grey-wolf",
+      "type": "asset",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreihl6xkl7redji2wveupgd2l2zde3b4t6if4yyo2bdkbqid3zcmkra",
+      "src": "bafybeieu4bounlo7yrrggzufzygbvqx2sd2t3qgetihikjmnypt7fwmspq",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafybeieu4bounlo7yrrggzufzygbvqx2sd2t3qgetihikjmnypt7fwmspq",
+      "txHash": "0x7c81ee47ab427400847d8e9ca2c3796ce178e343d0cf221abbf0914b094e9314"
+    },
+    {
+      "id": "greywater-kennel-dog",
+      "type": "asset",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreihrljv7vfurvq3n2ircqmdvqeyendgdmqmcmyi7dnfga3uea4fgei",
+      "src": "bafybeicgekhp3ltz3cqs47y6zaddjddibbxmy7ehlpzryy7e4chqtc5vfq",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafybeicgekhp3ltz3cqs47y6zaddjddibbxmy7ehlpzryy7e4chqtc5vfq",
+      "txHash": "0x7c81ee47ab427400847d8e9ca2c3796ce178e343d0cf221abbf0914b094e9314"
+    },
+    {
+      "id": "greywater-siltbank-crow",
+      "type": "asset",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreicwx73kir6refz5r7x5stpfdnvcfcblaagl63p2krg7cmtnwtqznq",
+      "src": "bafybeidj2zxn3n2wmnco3rtxzv5xxqpweb4z4ezqakwbygyyyc37jgqy2m",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafybeidj2zxn3n2wmnco3rtxzv5xxqpweb4z4ezqakwbygyyyc37jgqy2m",
+      "txHash": "0x7c81ee47ab427400847d8e9ca2c3796ce178e343d0cf221abbf0914b094e9314"
+    },
+    {
+      "id": "greywater-siltbank-dog",
+      "type": "asset",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreifelxelcywjz6qk2dyrjfc7qkf2nv4r24pwb4zhfs5t7bdlrgu3i4",
+      "src": "bafybeicdrcgmp4fajtzh5lyc6z5bbg5jyziw27q3zc2rd7m5eidy3vo764",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafybeicdrcgmp4fajtzh5lyc6z5bbg5jyziw27q3zc2rd7m5eidy3vo764",
+      "txHash": "0x7c81ee47ab427400847d8e9ca2c3796ce178e343d0cf221abbf0914b094e9314"
+    },
+    {
+      "id": "greywater-siltbank-shepherd",
+      "type": "asset",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreidtjflifqbes2aml4ug3w47l2ymir4cndcpqj4rfvnitf7q3wa4zm",
+      "src": "bafybeigrsi3723rz7bpqsszhsnqu5p6ia7wp224hdnj2jm5bsu7ugok4fu",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafybeigrsi3723rz7bpqsszhsnqu5p6ia7wp224hdnj2jm5bsu7ugok4fu",
+      "txHash": "0x7c81ee47ab427400847d8e9ca2c3796ce178e343d0cf221abbf0914b094e9314"
+    },
+    {
+      "id": "greywater-terrain",
+      "type": "logic",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreia6zlavjny5x4snvxxyfg6jsdjmkgjckwsc7by53ssq7tq262z57q",
+      "src": "bafkreifxsrjsiwlfdhps2n46dxf344nxv5o4hbs43fgicrp77sbum2ljty",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafkreifxsrjsiwlfdhps2n46dxf344nxv5o4hbs43fgicrp77sbum2ljty"
+    },
+    {
+      "id": "greywater-survival-rules",
+      "type": "logic",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreiduvniojdjcnxlfhirhjvmlwauymgcqgtvg7dszll3cjtszxlclmq",
+      "src": "bafkreifak3sttfudagbvuwoza5qovb6ojwisiwzm53fuvmmk76zk2nok6a",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafkreifak3sttfudagbvuwoza5qovb6ojwisiwzm53fuvmmk76zk2nok6a"
+    },
+    {
+      "id": "greywater-utility-network",
+      "type": "logic",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreif3aenqol7sf6y7szddtgk44kwlb7ccdb2skgs5uvyvbjutv4h3fq",
+      "src": "bafkreih66dfpjonnwmyqcilsxnl4db7xy3iyfldsyccbt7uvnfregj4ama",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafkreih66dfpjonnwmyqcilsxnl4db7xy3iyfldsyccbt7uvnfregj4ama"
+    },
+    {
+      "id": "greywater-wagon-controller",
+      "type": "logic",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreift644rhtbn5zgljrqpkiusszcsnncumwsynq5htjulwxvasjxo4m",
+      "src": "bafkreifhvh4k774tejg4oaoe3fgnffvhmfqkdbmoax7eads4yfqxxay3ce",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafkreifhvh4k774tejg4oaoe3fgnffvhmfqkdbmoax7eads4yfqxxay3ce"
+    },
+    {
+      "id": "greywater-radio-logic",
+      "type": "logic",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreig72mlqlmrcmhxuyce4nynt7bbic4ole727w5bzpuepy255oz6qc4",
+      "src": "bafkreihunrnytog2ttaqpumr5isy6kujamvnvrtznd24uzp5kxfd5pb3qi",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafkreihunrnytog2ttaqpumr5isy6kujamvnvrtznd24uzp5kxfd5pb3qi"
+    },
+    {
+      "id": "greywater-distant-buildings",
+      "type": "logic",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreiacr2qtsaw5jnrswhvyjoiwrek23w2rg6ist3dfvbsjhugfzm2zo4",
+      "src": "bafkreigdkkdg6barks6m4wgzokyvarzcidpywmtzdb4axsa73febed6tba",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafkreigdkkdg6barks6m4wgzokyvarzcidpywmtzdb4axsa73febed6tba"
+    },
+    {
+      "id": "greywater-source-kit",
+      "type": "asset",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreiauck35lrntjp5huqilvpbwfggioqvmz2empxv6tfshilzferiffq",
+      "src": "bafybeiaaolgvybrkvhmtw72fk3jsigp7cyl3pkpz4juu6uqwtecw6372dq",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafybeiaaolgvybrkvhmtw72fk3jsigp7cyl3pkpz4juu6uqwtecw6372dq",
+      "txHash": "0xe2d91a168eb6349c260dd47d1b8f12d115550be9ef4122f004c0d02e7ecbd95f"
+    },
+    {
+      "id": "greywater-runtime",
+      "type": "logic",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreiftaxapsddwf24krrphgvelsuvt6gk7myaktjdsqa5sobe42hu4ja",
+      "src": "bafybeifcumc55iv6zzcr34dillhz2ttaczcaqbtzb5izgshozdgohfetuq",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafybeifcumc55iv6zzcr34dillhz2ttaczcaqbtzb5izgshozdgohfetuq",
+      "txHash": "0x81902619412a2acfd72f9420e01cafed509d2543ce7ff3731783f86b7ef2a812"
+    },
+    {
+      "id": "greywater-outskirts",
+      "type": "game",
+      "publisher": "0x55Cf6Bd2d2ACd9aa7566Ef80aC3771816e9f4028",
+      "cid": "bafyreih5ncusb4bc2exgw7s4albdv3d22uqo7ab74ku7gd7745pkjkv6n4",
+      "src": "bafkreids7engk2wy3fgf3xiblyekzurv6ycwpyujs4ojsvycvgr5ubigwa",
+      "url": "https://ipfs-test.fangorn.network/ipfs/bafkreids7engk2wy3fgf3xiblyekzurv6ycwpyujs4ojsvycvgr5ubigwa",
+      "txHash": "0x76a4e4ff5b20e2f1b25f70275f63e6b33a7c34b505d12df64d8c05f0073319d9"
+    }
+  ],
+  "media": {
+    "parts/acg/acg-hotel-ceiling-color.jpg": {
+      "id": "acg-hotel-ceiling-color",
+      "cid": "bafyreihszy4xjyz5fyq5qvczsek6jpsj5jywbzzpvcngtq32gzvtsqchfe",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreia2gte5wmjkclcjgzmhkyybg3scdv36okpsoxxzguu22igawm3cba"
+    },
+    "parts/acg/acg-hotel-ceiling-normal.jpg": {
+      "id": "acg-hotel-ceiling-normal",
+      "cid": "bafyreiay4wc5guwwmh56uu45fpg76esgr2pg66b55mosr4vb7b6aiaublu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifk65kuhpyjgmeugijai4llot4y72yjmv4764cv4trykgrwgmeyuq"
+    },
+    "parts/acg/acg-hotel-ceiling-roughness.jpg": {
+      "id": "acg-hotel-ceiling-roughness",
+      "cid": "bafyreigo342lfcyulljhvwd4lcwhs6rhukhm4wjmkrtooehudlbzajrcfm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicel2bzda2rfuy7mxbalmptxudwjpzuxkhicx6dud6svyznopulim"
+    },
+    "parts/acg/acg-lobby-carpet-color.jpg": {
+      "id": "acg-lobby-carpet-color",
+      "cid": "bafyreiegvw7mznbzounhbra56gmvpyckemzsryimbzrlqgfmmr7lncbspe",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifndgs324y7gb73lal425h354yzh542gfwowiwa6ffgfbdol7bxta"
+    },
+    "parts/acg/acg-lobby-carpet-normal.jpg": {
+      "id": "acg-lobby-carpet-normal",
+      "cid": "bafyreigeu3ytfaja3vszf6avpm4rwrux6lok6ksxw5iawxzox5fhk6tof4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeienazkhq6bjlzvgdbhkxqmcv7ydpdvzftabjky4ifj6t3dewcjixq"
+    },
+    "parts/acg/acg-lobby-carpet-roughness.jpg": {
+      "id": "acg-lobby-carpet-roughness",
+      "cid": "bafyreidmhq5jxfirg2fhkgbxf2egqcsvon2vpmxthhtzkintiv44ql4qem",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifr6yye3yujc66dmrp76ea4h3ofc5lfb6olcnq5yaj2hvn2ps7dwu"
+    },
+    "parts/acg/acg-lobby-corridor-color.jpg": {
+      "id": "acg-lobby-corridor-color",
+      "cid": "bafyreidpd5pkhxte6eiazhjvgexuwcga66nxqnd6b2ethduvqxbtipcxwq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeia7rdxb4xbrh7qeky5a4u73ew75uvdn3vik5r5e3eniw5mraybn7a"
+    },
+    "parts/acg/acg-lobby-corridor-normal.jpg": {
+      "id": "acg-lobby-corridor-normal",
+      "cid": "bafyreibvhhqhy7ttatddwlxcumamlyxcyacqpaq3mutud4p6fnir6tadfe",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifn5j7gcccgvpyr7dbo3dcylsybeqfk3j2cixl5lj7alhpksxgdaa"
+    },
+    "parts/acg/acg-lobby-corridor-roughness.jpg": {
+      "id": "acg-lobby-corridor-roughness",
+      "cid": "bafyreiekkjrcqjz66zhwswjoc6rmm6jqqbyu3u4e2hwj5wnf2xygkssyaq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibhvn3idbqpspitk2d3bls4qeqhop22mkqiyofbwbnbz2xne2c2yy"
+    },
+    "parts/dead-air/water-tower.glb": {
+      "id": "municipal-water-tower",
+      "cid": "bafyreifmtnmmcd3i6gh4qce3yqmtqmkrjapdlwizzgqed6ovydworvjjie",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreihuif6ack5b37pawm2woeo5glxddwvkmu53uulkbtsreojxj2qdlq"
+    },
+    "parts/grab3d/g3-1990s-pickup-truck.glb": {
+      "id": "g3-1990s-pickup-truck",
+      "cid": "bafyreidimzfff7ary5agg72j6jbsbob5epzu43neicpsd6uurbbojmsoxy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifjz3hm5tfxcg4fkavy4dley6tr3x5ctea2oplrb6yzrlsuaibp2q"
+    },
+    "parts/grab3d/g3-1990s-station-wagon.glb": {
+      "id": "g3-1990s-station-wagon",
+      "cid": "bafyreiffewmsny5lsi4nsd2emlgrontk6tbvubgaqolub4xspou2mtkmuq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeib7i37h7rc7phtn6goxrly5o6pk7gjdyokh723bltpm2l5dgyitaa"
+    },
+    "parts/grab3d/g3-bollard.glb": {
+      "id": "g3-bollard",
+      "cid": "bafyreiaanegwfiz2ep2v52zqfdlpc2wjsmalfw5ua4b4muy67x6srr2ixi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreicobabvn2uu7uyoomtt2uzij5h2gxamc6pbtlmahqvieceinb3t5u"
+    },
+    "parts/grab3d/g3-cash-register.glb": {
+      "id": "g3-cash-register",
+      "cid": "bafyreibgbzmp6nlg4nnw5p74bbsmi62vfuqlxk3zoqfjr7pr3duklefpxm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeif75d4qvtwsxxnuvz5rnswdbgcojtuwb3sfrez74x2wxgqgi4d5gq"
+    },
+    "parts/grab3d/g3-gas-pump.glb": {
+      "id": "g3-gas-pump",
+      "cid": "bafyreifysgqu2mactt75cmsaxrhleucd3kmo7x2kkz6phqrsyiwxyfuhjm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeia3qq5z2cfv5joiztlny4l2b7667oruvpdvhgm7qzdzo6q2ci57q4"
+    },
+    "parts/grab3d/g3-guard-rail.glb": {
+      "id": "g3-guard-rail",
+      "cid": "bafyreigzgkazfocl2c53d2vphfxjgnugdeig5viad3elqagjypceg4fa4q",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreiehho2rl5cus33w3k3pcnht2w46uljentt2ow6r4nakpjfugu35qy"
+    },
+    "parts/grab3d/g3-newspaper-stand.glb": {
+      "id": "g3-newspaper-stand",
+      "cid": "bafyreibheairxraicosfawzvjk4q2st5yahp5xdopc7ioeu5yybcz3ch5e",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifj5rcbnkdq3jpdjm65ypnrjjhqece3rchqmjnpfw6pmip4pisd7e"
+    },
+    "parts/grab3d/g3-phone-booth.glb": {
+      "id": "g3-phone-booth",
+      "cid": "bafyreibywtrnae3blj543qsjcd3gf2ccae3bkp3wavu466xaswsurair6y",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifh3qqgp5war5gimtvqkgoozidjbhelq5unl2zy2fi6fofnvt2k2a"
+    },
+    "parts/grab3d/g3-street-light.glb": {
+      "id": "g3-street-light",
+      "cid": "bafyreidkdn4djjofkp7yz4ztxalyclnswclyyuhnfrp5oft7asz25l3fle",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiesj4gflokk7ezpj4eurghh5t4ndxe5tgzjp3u5q5droywrz34vd4"
+    },
+    "parts/grab3d/g3-traffic-cone.glb": {
+      "id": "g3-traffic-cone",
+      "cid": "bafyreiahkwozidwcwhoicc2lpkgvpw4q7x32f7uplcc3eimkyy3bwcugj4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreidv4f7entqbx2o3nqbe4z3mmolquotesv5vwggrt5m4bdbswt6tny"
+    },
+    "parts/grab3d/g3-trash-can.glb": {
+      "id": "g3-trash-can",
+      "cid": "bafyreihly4qpcocbh4jw7sgtppact3stofydt4vmcka7nkscvrd7zobjb4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeieinj77xitkrkub354byeta2myoez25hk6ve7upohgmcjxusr6kki"
+    },
+    "parts/haven/cartagena/ph-weathered-planks-color.jpg": {
+      "id": "ph-weathered-planks-color",
+      "cid": "bafyreibgen2ht26vibx5ogcecgaqeetlbrt5vn5d46lyk2arm2ccrpc77a",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeien2ppb3hcftuzicynhot2yra5u276pg5bklivfh3nsquuosbzxny"
+    },
+    "parts/haven/cartagena/ph-weathered-planks-normal.jpg": {
+      "id": "ph-weathered-planks-normal",
+      "cid": "bafyreidcq23zy2r3hwahfa35etn4jbi6fsqjn3rwvzrkzwfsbuvznfu35y",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidri36tyrevmqzxhbdinszgc3eudbl4ydud2bs7kpsyelawtclcma"
+    },
+    "parts/haven/cartagena/ph-white-plaster-02-color.jpg": {
+      "id": "ph-white-plaster-02-color",
+      "cid": "bafyreibyua46doqnljaapkk3yt447vb3j4gfscdj7ftc2zlmk53xdmcpcq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifpyu4kfyxn7b6kqewctvc7inh4mhxye35bseylvb3xixi4xm2lgu"
+    },
+    "parts/haven/cartagena/ph-white-plaster-02-normal.jpg": {
+      "id": "ph-white-plaster-02-normal",
+      "cid": "bafyreibemkvjguugytnr2jllj7gm4h432j5hevuenfcfs6ygfjxr5ig6du",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihhjbfct7ex6moisgjyzpqhnrihleofgc2mze27alv7a6nu4h7zhi"
+    },
+    "parts/haven/cartagena/ph-white-plaster-02-orm.jpg": {
+      "id": "ph-white-plaster-02-orm",
+      "cid": "bafyreiacxeamebxurmzzqpvlvc77gsd7louewyny6ngztcrnfkdvwppv2m",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreiblweivqilrlx6yxpi4liuuuw5uhol5lrdldkukvd3ujpfpl3xlca"
+    },
+    "parts/haven/cartagena/ph-wood-peeling-paint-weathered-color.jpg": {
+      "id": "ph-wood-peeling-paint-weathered-color",
+      "cid": "bafyreic6k6easbq7hdujwoxlbhzxhqsvtfc7wlspa42p67ybts2pj4n4ma",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidrc4l63qaridzjd6tppcsfvbayzvfdo5rjs2rfuziygren6tfl3q"
+    },
+    "parts/haven/cartagena/ph-wood-peeling-paint-weathered-normal.jpg": {
+      "id": "ph-wood-peeling-paint-weathered-normal",
+      "cid": "bafyreidnmybpgu7r4xhrv6irzm5gdnl7ofvsrehdukhf2vcnghva3iaxvi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeickqzejvvnhpsl2sfw72txu7ntw65cnkjtla53e7humnxltifcu2q"
+    },
+    "parts/haven/cartagena/ph-wood-peeling-paint-weathered-orm.jpg": {
+      "id": "ph-wood-peeling-paint-weathered-orm",
+      "cid": "bafyreig7c4cu47yvbbjvf2uazr57n7le54tc635o2in7k2cug6dtjyrlvu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicgovsii6bvebbdfgsiac3dqx7gvpg6vu62ejfwo3rlgccs6qhhd4"
+    },
+    "parts/haven/cc0-ceramic-mug.glb": {
+      "id": "cc0-ceramic-mug",
+      "cid": "bafyreicjqgvvka4bqoppkqdrtxcmlaq6fbo2o3e4vhud6qhl3gxk5ezgd4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreic3s6qzbzl7c3lf5olveowkxwcehfdfegc63ljuhmabmjpeb4vqfu"
+    },
+    "parts/haven/forest-ground.jpg": {
+      "id": "forest-ground-texture",
+      "cid": "bafyreiatb7zkm7q4kej36zynjidmcxhy7fl3kbghjdqhubdybvvxcjm44u",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidjlqgtwmhoy4hjkskxgreaug2x2kg6f6vmwtt3powbhemzzw33ua"
+    },
+    "parts/haven/mossy-rocks.glb": {
+      "id": "mossy-rocks",
+      "cid": "bafyreib5bb2fgnhddoblo2k4t6emyz3a5txvt6m4as5pc3vym5f4vygdmi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihpw3wzbwhzj7w4em5zpart4camqcvz6bxcnhu7s52f5sf73c42kq"
+    },
+    "parts/haven/ph-cashregister-01.glb": {
+      "id": "ph-cashregister-01",
+      "cid": "bafyreiaqyyg3riomfwlzjw5s5ayansyujaipbgg25dtsinkwaebasusev4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiha6fd5gw4lekd3id42ecp3txkza5elng2f5nnzcgo6odpjvsochi"
+    },
+    "parts/haven/ph-coffee-table-round-01.glb": {
+      "id": "ph-coffee-table-round-01",
+      "cid": "bafyreiaiz5ctjpplcer34zgdkmeapuvxwm7k6aybo6tcqxgfosx227d54u",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeif4hhtbmgqa3pzrmd3pherhv4eafcfu6cz5v2alw6q474aos7d27u"
+    },
+    "parts/haven/ph-fire-alarm.glb": {
+      "id": "ph-fire-alarm",
+      "cid": "bafyreifv3g3ei5ntfrgahpftxnxth4ukt5qnmosks5sdylp22dgmivopaa",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihbn6vbh7brhgly4mo2gsphzdhzlq2jb74qtcl64ubqzmrlamvweq"
+    },
+    "parts/haven/ph-hotel-bath-tile-color.jpg": {
+      "id": "ph-hotel-bath-tile-color",
+      "cid": "bafyreifoc5ppjzwksvfqirgu5vrot6wdttwyvihzcmpckofmnfww4ftddm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiaoyit5kbckj5tn4nxp2gxogisabspdwuie4u2oo5hj44qyn4dmz4"
+    },
+    "parts/haven/ph-hotel-bath-tile-normal.jpg": {
+      "id": "ph-hotel-bath-tile-normal",
+      "cid": "bafyreihm3c2h6x2n7qwf3t7hmitxrogfshne3xths5athp2zgkc77agy2i",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidm3wbvd6uuznhcx3hck2qgul55xw5aw2ujhjlaut75bsci7dp2t4"
+    },
+    "parts/haven/ph-hotel-bath-tile-roughness.jpg": {
+      "id": "ph-hotel-bath-tile-roughness",
+      "cid": "bafyreia5djfcyjnkznlzttocabndlanf6idakhde2eljqek3oaivptlmiq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihcvhfggo2efiqabjf5b53r5eg2lp6xfoark4nlljhsyxkr542qni"
+    },
+    "parts/haven/ph-hotel-carpet-color.jpg": {
+      "id": "ph-hotel-carpet-color",
+      "cid": "bafyreicv5zkdpe2pu5zxw7ydpd7td5ptmxw5oqh6ly55tw6fcf2vj2qhdq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifs76f6rap4dgxk5n27roqrx6mu4l52tb34gakuspbuomsb7244tq"
+    },
+    "parts/haven/ph-hotel-carpet-normal.jpg": {
+      "id": "ph-hotel-carpet-normal",
+      "cid": "bafyreihkooxvm5ompwxhsyaqhu6y45sy6gwfaztr45nnaaqwhrwfnmibae",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiey5uariiqfulxyltrzqeozshuw4jefldinogtsru3cnyrv7rw4ou"
+    },
+    "parts/haven/ph-hotel-carpet-roughness.jpg": {
+      "id": "ph-hotel-carpet-roughness",
+      "cid": "bafyreihfgq4oscxw7fkwxwgl3qashvyleyutzrgrzhbogep7rhsjrdewqy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeia674cwhflfkw6bj57pjqyxmq35a24xb2anlgfajndvrmsfvg3gcq"
+    },
+    "parts/haven/ph-hotel-concrete-color.jpg": {
+      "id": "ph-hotel-concrete-color",
+      "cid": "bafyreibiw3iizd7t67icnuqq66edum3zdax5wtax3dndahovfduswfrisa",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicrpyw3hlixgezxro2deeqcvg5sn2z6qcvznbyh32ussfqyhn2e4m"
+    },
+    "parts/haven/ph-hotel-concrete-normal.jpg": {
+      "id": "ph-hotel-concrete-normal",
+      "cid": "bafyreid77got6rdnxbj52usz3jz472rqur3ehe5nmdmqkobeccnswr2zgy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeib3t2vzccba7xajwox3zehgeh5mksps2zodr3kdupn6aeje2vtgxa"
+    },
+    "parts/haven/ph-hotel-concrete-roughness.jpg": {
+      "id": "ph-hotel-concrete-roughness",
+      "cid": "bafyreihse4ktgh7wpcwkuaf7hwjtnysss5xp2et342erw63yp2eih2xsly",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicpdapihnzzoivib5amay74y5lqbr7k2wkynywhvxbbfjcaq5o6wy"
+    },
+    "parts/haven/ph-hotel-gym-rubber-color.jpg": {
+      "id": "ph-hotel-gym-rubber-color",
+      "cid": "bafyreighs3wyjtnl3kdnqi76qqlydi7yb5u2rcibhnrnkahxvgd6vd63yy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihw3lpt6j7lg2ytc3ip455mh5555643hx3sk4na5z5oiaofdhyh64"
+    },
+    "parts/haven/ph-hotel-gym-rubber-normal.jpg": {
+      "id": "ph-hotel-gym-rubber-normal",
+      "cid": "bafyreiagrtgff2wcidva26tmkjaclwyhdjbj4meposcyshnnta3pfrkmt4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidkq34a5g6ait6fgh3nsugbnhx3ny657gs5llvxce3zljzqxn5zve"
+    },
+    "parts/haven/ph-hotel-gym-rubber-roughness.jpg": {
+      "id": "ph-hotel-gym-rubber-roughness",
+      "cid": "bafyreihutrtwar2o24eok2bcq2nqkl7pjgrz333ir3xbj5r6hezqgp2wnq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibjkwe5cj2j6nkjy7b7zunn3ru7ckwbpuon5ok4hes36fczgajj7a"
+    },
+    "parts/haven/ph-hotel-lawn-color.jpg": {
+      "id": "ph-hotel-lawn-color",
+      "cid": "bafyreieo5jziqxw2hodinukkvptjwl5unmmpu2uyop5kaxjnpyk2b6j2rq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeierot7ok55kmcmmfcjg7bmhcpqzehi6ep7c6kx6wfg4w3yuzbnrhu"
+    },
+    "parts/haven/ph-hotel-lawn-normal.jpg": {
+      "id": "ph-hotel-lawn-normal",
+      "cid": "bafyreicj4dhai226lvcpevhaohhghs46fwcxds2rn5ons5bvtg5aok3zn4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeif46ubg4s5per5sybw6qji7dcs34pnd4waigxdh2ae2so4jve4jqu"
+    },
+    "parts/haven/ph-hotel-linen-color.jpg": {
+      "id": "ph-hotel-linen-color",
+      "cid": "bafyreibt5xw4izsd2h7n22rexcgoebz7xh2cpfbgtke5mxveyh7smtght4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicknfoz5utzzl4ndtil2cprj4vj26xxwrfese7icrrjx6ne63wu4m"
+    },
+    "parts/haven/ph-hotel-linen-normal.jpg": {
+      "id": "ph-hotel-linen-normal",
+      "cid": "bafyreieny4gf2z4mcmlbctysztdh3vvceqlotlckiapmlewc43nje7dli4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihd57ca5u4whkqq74vglulmnhv3yko7qut6uxyjt267w6twf3nwti"
+    },
+    "parts/haven/ph-hotel-linen-roughness.jpg": {
+      "id": "ph-hotel-linen-roughness",
+      "cid": "bafyreidrbj3kgeope7dbkvbmmudimqua2ebh2hgkg7kqkk5sc7qxpa5fhi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibx45p6ih7fenkpbafnkll5w7eu252nnxawtfewjl2cphrrsb2v64"
+    },
+    "parts/haven/ph-hotel-oak-color.jpg": {
+      "id": "ph-hotel-oak-color",
+      "cid": "bafyreibnr22652avwvnynfdybeihvpvadvvglrelorawrfbtofcs7j2msm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeighds7ixyjztf4z3nig7cfaenguxh3om6vzn7bzzv3rcp3v7eesry"
+    },
+    "parts/haven/ph-hotel-oak-normal.jpg": {
+      "id": "ph-hotel-oak-normal",
+      "cid": "bafyreid7gaehnjiifa37477pclsmcxqg2xmtnmajluxrt2f76qji6ko4ga",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihuhyh4i5mnwfdg53dobjur4uk6tiiw3tabaw7bsiaumm5aicjbim"
+    },
+    "parts/haven/ph-hotel-oak-roughness.jpg": {
+      "id": "ph-hotel-oak-roughness",
+      "cid": "bafyreidgpklsft75m7jxmwwtxep56eqdgzpoezmwsxhtw6j3r2satzj5fa",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeieh2u5sixchj6wn2ntizep4mefozcd7s75rhbx4cn6ifapcbt42bu"
+    },
+    "parts/haven/ph-hotel-parquet-color.jpg": {
+      "id": "ph-hotel-parquet-color",
+      "cid": "bafyreigcljhkysutqshwhj3ubvqtwr3x45borbeduf6zrksigqs4jqv4vq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibrxldnxta4ae43qloy5jpwhonvvoag63zvzonisctzrgndwfnzau"
+    },
+    "parts/haven/ph-hotel-parquet-normal.jpg": {
+      "id": "ph-hotel-parquet-normal",
+      "cid": "bafyreiheaynaatjsqflb3qbrvrmctr3eyyssqoiwwpctenlhjgluww3yfq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibcci4lf4xojvvacfzwrnd6zy2eg3cwyr4auh2l6ibydrnlkvza2e"
+    },
+    "parts/haven/ph-hotel-parquet-roughness.jpg": {
+      "id": "ph-hotel-parquet-roughness",
+      "cid": "bafyreihamlagbogwlj346jo52cpzckcdwuakxuh7abjjfiletz4iq62igy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeienlqn6zjaeisq5hegt3jdd6ymhvtaamdpi6ghvo3fex2damcism4"
+    },
+    "parts/haven/ph-hotel-pool-tile-color.jpg": {
+      "id": "ph-hotel-pool-tile-color",
+      "cid": "bafyreigl4ur4hoczdpecasnkkjfqjpk4c5ju7ron4fwyfcehe2fw6ltjw4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiabpcaeli25hi4jdbygf62m5qz2sy2fg3eh54tfmjged45fnxmkia"
+    },
+    "parts/haven/ph-hotel-pool-tile-normal.jpg": {
+      "id": "ph-hotel-pool-tile-normal",
+      "cid": "bafyreihesl7nn4boajvbsfiumoik64aufxrmpueap3s3vbikki2msff6iu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifdop7q5akue3oacrx676bobqyyumcaprjpzkiy64afqny5uhxb3q"
+    },
+    "parts/haven/ph-hotel-stone-facade-color.jpg": {
+      "id": "ph-hotel-stone-facade-color",
+      "cid": "bafyreicxy7bze2yap3zgsv7bustaql227spnv4ujfee6uoxltej4scjz5e",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeib32vwwhmryoyaqifgow3fmvfny7p2hozuyhi6fprsacua6oyq63q"
+    },
+    "parts/haven/ph-hotel-stone-facade-normal.jpg": {
+      "id": "ph-hotel-stone-facade-normal",
+      "cid": "bafyreieibg43qiqxkszbxfld2ywsku753uon7kljrhsm5gs3gsq67fmdqq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigu2l5w7c7muhxdpb3k3mlibz7fempdpgpxblusowqts6aejzvgca"
+    },
+    "parts/haven/ph-hotel-stone-facade-roughness.jpg": {
+      "id": "ph-hotel-stone-facade-roughness",
+      "cid": "bafyreibapdxtrhdba7nrfp3qciovnq7rtqgzxu2tejbgpvixpnb3mwvtzm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreic6l6fkfwzxnk54aqy6zasn4tsboywuoemluzvsvx2zkkm6xsehna"
+    },
+    "parts/haven/ph-hotel-wall-plaster-normal.jpg": {
+      "id": "ph-hotel-wall-plaster-normal",
+      "cid": "bafyreihsvax6cko27mcokyuqqjev3nseqemnqh74n6edxbu4cnqb3qvg5u",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreigyea5lsozwm45od6cjbz27wkerszpdxgjubxerig747a6esalvya"
+    },
+    "parts/haven/ph-hotel-wall-plaster-roughness.jpg": {
+      "id": "ph-hotel-wall-plaster-roughness",
+      "cid": "bafyreicxeaztiis7rtmax3mlta7mfu2kzjrzvzo2t7hqwgaidhnsiicmpa",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreigyvmfcgc6fvke4ylb3gv3f3f2p4iagmguoqrk6gz4delvhipoicm"
+    },
+    "parts/haven/ph-hotel-walnut-color.jpg": {
+      "id": "ph-hotel-walnut-color",
+      "cid": "bafyreids6r2bcs62peerfps7ikbinipwpvoawgpka4lg3xuxq4s63x3nyq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifa4g6qdzcjm4jbds2u6gdd52pmvka4vceuo36wmk4o2rcp6z6ybu"
+    },
+    "parts/haven/ph-hotel-walnut-normal.jpg": {
+      "id": "ph-hotel-walnut-normal",
+      "cid": "bafyreiczbvpuagtbpee6xc6hhxpenaovbeeffu2nsv3pi2s3jb3abbtmxu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeic4v2ou4yz4utbtxst3en5tflphsijqo3mtg2zcdlj6q3wyc5qphm"
+    },
+    "parts/haven/ph-hotel-walnut-roughness.jpg": {
+      "id": "ph-hotel-walnut-roughness",
+      "cid": "bafyreicg6bnjdwja6xsv2eotzuc5nhb65p6hyojyeigopfzpqnx74itzd4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibxcqybk3o6dln46gziglk7pzagehnz7xvxdnzm6ixhzyfhmn7mpq"
+    },
+    "parts/haven/ph-lifebuoy.glb": {
+      "id": "ph-lifebuoy",
+      "cid": "bafyreigsd7235ieyqya65ms3w7iwq5igvh2c7wkjmrk6xhrggv5ruxtn4y",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiajnkg7ha27spodzltf55nifyr6khcs5a5g65ta5bwqjrshdnywwq"
+    },
+    "parts/haven/ph-modern-arm-chair-01.glb": {
+      "id": "ph-modern-arm-chair-01",
+      "cid": "bafyreicvgejrdofaqnakya6swt5wor3hhnqsghdsagruqmpr2qtpee2wtq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiggi3qnv7pv7nucsd2w6iixicgfwgcsonumcltrpdcfyyxopcycgm"
+    },
+    "parts/haven/ph-modern-ceiling-lamp-01.glb": {
+      "id": "ph-modern-ceiling-lamp-01",
+      "cid": "bafyreififhbrpyvfui7pbhq6fp5vrkx3l6fx355sp6ptxc7zinjvnlxkvq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifmhrp6lu5sq5pairbb5p46cmwv4f7m7cjafkm4glrgps7wc4ewge"
+    },
+    "parts/haven/ph-modern-coffee-table-01.glb": {
+      "id": "ph-modern-coffee-table-01",
+      "cid": "bafyreictdc3xopg5ncmplxfdlo3hpphscwcrmxjzxx2ayl3jm2ueuin27e",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigzo25d3xbqejae3e5vysuxdqqgshy5kwzrsxsouvkw3wy2ure5di"
+    },
+    "parts/haven/ph-ottoman-01.glb": {
+      "id": "ph-ottoman-01",
+      "cid": "bafyreif7vey6pqmo3xscrteg3vs6tet2wrhjz65l67dkrq6rmb5vsjn7qi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicehegkwhe5z2t5lzhzyvqydfj2nachfh7oo3jv3lnuucksusf4ka"
+    },
+    "parts/haven/ph-painted-wooden-cabinet-02.glb": {
+      "id": "ph-painted-wooden-cabinet-02",
+      "cid": "bafyreigwh5f7why7euvzfz5tuzbrzykzhsbgwxfs3p6usmvs4rjh2clazy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiamr3efattz5u76xhhvagpnl3fkxgedwlavuwisnmgtt6e2z4x64m"
+    },
+    "parts/haven/ph-round-wooden-table-01.glb": {
+      "id": "ph-round-wooden-table-01",
+      "cid": "bafyreibuka52d7b5go3kwzr4zjdeax6745iuwpycm3meyugf57y54mww7i",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiav7lz6eq7xro5peb7atoeqsep2kzltimffjvcxbi7zjx5bqnkgwe"
+    },
+    "parts/haven/ph-shrub-03.glb": {
+      "id": "ph-shrub-03",
+      "cid": "bafyreibi22q3n4unxmfeawyhmjqdzhpi6lakax2f3glj7shi5glt2rmjju",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihe7gucvymqfnearyyopn7berwcg7k7yxixpwrvgo6pb3357ockja"
+    },
+    "parts/haven/ph-side-table-01.glb": {
+      "id": "ph-side-table-01",
+      "cid": "bafyreia32isayijm5hstcetq3tpki37ljexxcvsfynlw2fnj4qxceeibwy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicmlvoz6yrbjnurogi6svjdeimydgyjhcow5ceh3qz5ccaemiaxye"
+    },
+    "parts/haven/ph-sofa-02.glb": {
+      "id": "ph-sofa-02",
+      "cid": "bafyreia7tgaotqti6km6th2ftol6l3ux5dyl6vcjyzxdjcb4ea7vocsjqe",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicgf3siktxj6y3ixsz5t26z5wm3d6chekzvy5ixpaaogwtfqaoc6m"
+    },
+    "parts/haven/ph-store-asphalt-color.jpg": {
+      "id": "ph-store-asphalt-color",
+      "cid": "bafyreid7wsrywcerkz5mokkrbhlqnrqdnflw6on4pvjyakvjqbvhpxxrby",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeib5snde5nmdy7edabpymimo4t26dquyyk4jf4fybhledqtsay46am"
+    },
+    "parts/haven/ph-store-asphalt-normal.jpg": {
+      "id": "ph-store-asphalt-normal",
+      "cid": "bafyreihfynmavunzw4gnpnrau4fjxihooounnqsihccgjduqtamadvtg5e",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiccdlu5tealzakiqfgvsjqutoe5pst276ed2ybxoh4h3i2ugwbhh4"
+    },
+    "parts/haven/ph-store-asphalt-roughness.jpg": {
+      "id": "ph-store-asphalt-roughness",
+      "cid": "bafyreicl3x2k6ebrjiv24onuvzeu2hbdwnd7vg2klileeli6e4p5mjz6q4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibi5s2vbivq6xuye3d7bclae4lcwtdgrjzujtspawl5wlrml3l6su"
+    },
+    "parts/haven/ph-store-floor-color.jpg": {
+      "id": "ph-store-floor-color",
+      "cid": "bafyreia35krwkkickmowlg32v2dlkxks2brfbfjiduaahfzhhghu42t2zq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiczgvzf433jcyrs5b3bv6o2d3smkwg72ptwc4fowfor3h6e5vn4ha"
+    },
+    "parts/haven/ph-store-floor-normal.jpg": {
+      "id": "ph-store-floor-normal",
+      "cid": "bafyreie4i2q46hoo5jg3wrnrve5y4rl7yysqnfbcnyr6rdin2sty5m3ytq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreihpv74wjvlirxks5i5yo3k5vrr773tw3dlsodrqyeoiccksi3k73u"
+    },
+    "parts/haven/ph-store-floor-roughness.jpg": {
+      "id": "ph-store-floor-roughness",
+      "cid": "bafyreigyj25u7tvmn5dhyn6lmpyjkrba6rcaqdil7ayiarccrnyktrzkhu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreie4dglbo6es6iqlz7n4irtv2dguarecz6uawhcxpr54yeagg7xywy"
+    },
+    "parts/haven/ph-thrift-book.glb": {
+      "id": "ph-thrift-book",
+      "cid": "bafyreicp33v3dhfsvwj5q7q2yy6hk4h7cspvtlnkewa2egxgtyirxv6whe",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibxvbbodtyquvesjbxk3guprxl36vvvrlacyhwxq3eqaipfhofbt4"
+    },
+    "parts/haven/ph-vintage-electric-kettle.glb": {
+      "id": "ph-vintage-electric-kettle",
+      "cid": "bafyreifmoppebpos3rwu3uds6jwrixn3xizzlmgdpnidvykrnzsk7u2p7i",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifohbm4tge3diwvuxkp45viwk2f6kosdosnredkcvpfoupsqjqlce"
+    },
+    "parts/haven/ph-wall-clock.glb": {
+      "id": "ph-wall-clock",
+      "cid": "bafyreibz5capcbfi4udqwedd7zuyllg56jonrfhbdettoyvklrg2dfx4xi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiggykacc7bvkyrrch5cx22tdwvaf7ilww4igoz4rbnq4bh7nabgsi"
+    },
+    "parts/haven/ph-wetfloorsign-01.glb": {
+      "id": "ph-wetfloorsign-01",
+      "cid": "bafyreiekwqr47mwmewh7untlqsrcw3tpbg6coew3oipdsczaud5v7tzmgy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeieve3pjqc4ile4b2nihgbvv7znyabjatgnetaffg2zbfsasuznt4m"
+    },
+    "parts/haven/ph-wooden-crate-01.glb": {
+      "id": "ph-wooden-crate-01",
+      "cid": "bafyreidipfewxuax7nqdtmbx2c7snazvxbu3xkpcoz357rhmsrj6gflmd4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihdxbef66b7io3dyibzoh2nfrfzsmhuexvlkfqzmnhpux7xxs5ydu"
+    },
+    "parts/haven/ph-woodentable-01.glb": {
+      "id": "ph-woodentable-01",
+      "cid": "bafyreigbyehwowsu54kquqt3hfbwcodhpx5jnqrltycnpigakbqj6l6x6e",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifggcqvavttu5xp3uatcihhfixl3zut3llievtkfjrh5c52lbnoza"
+    },
+    "parts/haven/planks.jpg": {
+      "id": "planks-texture",
+      "cid": "bafyreiaw33wgqllvw52hhjah6qdxgrvz7jvqy2qn4yoffpzsgaozlqj3ra",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreieuqm763jcoajnjcopxwvzd5kcoj4bfru5vje42phqqcpatgcc6fe"
+    },
+    "parts/haven/rock-face.jpg": {
+      "id": "rock-face-texture",
+      "cid": "bafyreihmiimy5q45keyni7tjml6dvba5ku2ucqpdq2zzco4blxc4wwoq3e",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeie5ivpgfncddvt56ujbqqayn2tfwobcnyep7tbcm326e5rjmzntja"
+    },
+    "parts/hearthwild/hawthorn-shrub.glb": {
+      "id": "hawthorn-shrub",
+      "cid": "bafyreih5e3t2nx4vzo3zc6x5plj2ek4e5iqlbaotupgmn5b6bqxxrr52bu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeieadmtqizwa5jppr2fqk7l3i6aq7e4mruzdxfka632cfyvwtnoe6m"
+    },
+    "parts/hearthwild/norway-spruce.glb": {
+      "id": "norway-spruce",
+      "cid": "bafyreidz4wil3vp33m7r532kcc5v5p2i24hn6xcriba4psr6zt2uim2qfe",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigpkaefk7mv3cdfgodfto652f3vbqcnkiydbytv3pbh5r7muf3dtu"
+    },
+    "parts/hearthwild/silver-birch.glb": {
+      "id": "silver-birch",
+      "cid": "bafyreifnfetix7wjlejbgir7wl6al7dqbduowa7xivvlumyarhefahvgdy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiacxe76bx7m2nagks6dth6owsscx73oc5tq7qeelxaqzt2m2awmoi"
+    },
+    "parts/lite/g3-1990s-hatchback-lite.glb": {
+      "id": "g3-1990s-hatchback-lite",
+      "cid": "bafyreifpjfpshmwlsb6mtdwtt2nfhmbyjotxgaqv5sshyu4e6km5frxsii",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicc54dd2qgivllw72ryr2rkjj54qeu73lwzecd3hjnhfgmrynjxgm"
+    },
+    "parts/lite/g3-1990s-minivan-lite.glb": {
+      "id": "g3-1990s-minivan-lite",
+      "cid": "bafyreicqkmgvbgwagifr5lzkj4tlnt4zvre6pv7q5gkhv4swbjqywoe3zq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicvewreem62tpcwt3yyicy2btmtvlmergl7xr3wgenh7zk7zvno6a"
+    },
+    "parts/lite/g3-1990s-pickup-truck-lite.glb": {
+      "id": "g3-1990s-pickup-truck-lite",
+      "cid": "bafyreibmbcaptcmzy7endg3rerp37u2dsjtrizcsqnfizlrl4xf6pwwfgm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiak52dohospmka6qp6riwtcqjv4wm7pmcroxgiodc2p4ejgdiz3w4"
+    },
+    "parts/lite/g3-1990s-sedan-lite.glb": {
+      "id": "g3-1990s-sedan-lite",
+      "cid": "bafyreics45ddgmwy5jfiggqvlb5rmtmg3mcveycg2ljbhmdwiezgd4wyk4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiaz5i2tompm6pzreulv7m43wrq5z2gz7fxtypsrjee6kas5yt5ioy"
+    },
+    "parts/lite/g3-1990s-station-wagon-lite.glb": {
+      "id": "g3-1990s-station-wagon-lite",
+      "cid": "bafyreifq5w7vxlcokxxwers4nqaymegjjvwzev6oc4te47lscfkpry2ioy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiafyojvrfsqwccm5o3lsqgsunknyz6icsxtb3jiwparyazyumacry"
+    },
+    "parts/lite/g3-1990s-suv-lite.glb": {
+      "id": "g3-1990s-suv-lite",
+      "cid": "bafyreiaxobe3oh6ukugokxffsdafnmtihevtstalmvntnpjtcoznviscfe",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihleahi53si66t5y7rybkiiacnohit3mht6tzdxypnjsno27oazvy"
+    },
+    "parts/lite/g3-coffee-machine-lite.glb": {
+      "id": "g3-coffee-machine-lite",
+      "cid": "bafyreiav7jzj4bi7utj72zqagh6p5iasnyyalxnrplavtjx5mmdt4i2ofq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifabsxknud5upe47uymw4llleyoyj65afj22bg37p2wsktk22o2ki"
+    },
+    "parts/lite/g3-dumpster-lite.glb": {
+      "id": "g3-dumpster-lite",
+      "cid": "bafyreiehyw73an5obae74zgnrdzfhxosqj34vatuwuiuj2phe7drdwjprm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeichamdvz2ydbqvks6drtyxxxegssjqi554qbsigljkfevxraict6u"
+    },
+    "parts/lite/g3-end-cap-display-lite.glb": {
+      "id": "g3-end-cap-display-lite",
+      "cid": "bafyreidk7ihnm526flzgqj6vrz6ymjf5xgutvepnwgppm4ljqhvhr3hzjm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicy7yzsxlnczpi4wy2oz34kvvrgsvbkzvufvnlfkwn6gdea3ukrla"
+    },
+    "parts/lite/g3-fire-hydrant-lite.glb": {
+      "id": "g3-fire-hydrant-lite",
+      "cid": "bafyreiaijofcnstgwajcsd2eaa7bov3df7orxzsfgs62bdrpu3p6wdumd4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihavyu2t5uexwydflnziimxkhglj34n6p6wppduvhcj6vayqnpfeq"
+    },
+    "parts/lite/g3-freezer-chest-lite.glb": {
+      "id": "g3-freezer-chest-lite",
+      "cid": "bafyreigahdpz24ahydte5nem6ujxr2pe6kuv7zdjqbwmcksphjolvbdg6i",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiaa7uygyfdjqs56r6i2q54jlmibd3eaia3r4gv5sxxwexolsxevbe"
+    },
+    "parts/lite/g3-grocery-shelf-lite.glb": {
+      "id": "g3-grocery-shelf-lite",
+      "cid": "bafyreig4o4k6jbdsgo6nvna6pefsrwrh4ujw3fd3sbqbimlesbhp5h352m",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeichzah6ie6bl5ugdzmzkzdaqtjp2jxrg4mkm3erelnmxeo44tilpi"
+    },
+    "parts/lite/g3-semi-truck-lite.glb": {
+      "id": "g3-semi-truck-lite",
+      "cid": "bafyreihql6fcnp4oqgvqkbgqfohupjbqcygwdirii6nluaic3ypjf6tgw4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiey4eiygtdp6jk7k5yrjmtkwgtpaxhdtrdolb4522oe5nz5jhup7y"
+    },
+    "parts/lite/g3-soda-fountain-lite.glb": {
+      "id": "g3-soda-fountain-lite",
+      "cid": "bafyreigzpgge36elvfcwm57kqguwew3agibmwrvpmeuugqresengmu6njq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibchyohkf2d2huinvexm2etng5mknvhvibvtepar5bmkqn5gckuye"
+    },
+    "parts/lite/g3-upright-freezer-lite.glb": {
+      "id": "g3-upright-freezer-lite",
+      "cid": "bafyreigpvhrvupqsymcy4axthvzoqvrtlkvq4af6cig2gbfrcatswdszgy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidi7rylhd4fjgfdr3vogvnesmotl76snxyqulze5v5mad5sy55zje"
+    },
+    "parts/lite/g3-utility-pole-lite.glb": {
+      "id": "g3-utility-pole-lite",
+      "cid": "bafyreiazod2noy7ge3q3glqsxskdedawox4ibhgmyawrq3yxxng7khjwt4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidkw2e3uuzqjme3fmijecdnyyarmdkfojcvsazldrpz6po4msrmdy"
+    },
+    "parts/lite/g3-vending-machine-lite.glb": {
+      "id": "g3-vending-machine-lite",
+      "cid": "bafyreib2t2rsmcyyzr6naoca6cmr6iccd65svusxbcjeuxqdy2efply5hi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifumpksl6ypm3vamr7bjaovz2ngeqru2ktkizdvskpitu2bfqhtpm"
+    },
+    "parts/lite/hotel-king-bed-lite.glb": {
+      "id": "hotel-king-bed-lite",
+      "cid": "bafyreia4d6j3wjsfgoyrnvrbymvyzof3jft3hhcgf3nkxwbun7ilso2wyi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibwtropt7g5bgzhjiuhqnumg44w36jkaakirnqhuiunjt5jl4tooq"
+    },
+    "parts/lite/ph-armchair-01-lite.glb": {
+      "id": "ph-armchair-01-lite",
+      "cid": "bafyreifqphxhg5blfd2dved5uhuqpxbok4kt66tn3jzsyr4tomz36g73h4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicq2usmxs6l3wl6p6gmvg3hgm7plk2h2qih5hamlyoyggfb22ujvm"
+    },
+    "parts/lite/ph-bar-chair-round-01-lite.glb": {
+      "id": "ph-bar-chair-round-01-lite",
+      "cid": "bafyreieol4rfyx4otj4dqgtl4caxmbznt3rgka5bzgu542mxrie7etwhem",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeib7thgnmwrt34q6xhxoedjudp6jkliokliw5xukuaay2ihbuve5oq"
+    },
+    "parts/lite/ph-desk-lamp-arm-01-lite.glb": {
+      "id": "ph-desk-lamp-arm-01-lite",
+      "cid": "bafyreifhhlqeu4zzl2ym2uqeyc6nb6eoybf5trjactyczxxecnwdch5ciy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeie2r6dg6jzwdbcgnrv2bly4gogfiyrrjrm5fygrge6js5gaijgaxa"
+    },
+    "parts/lite/ph-potted-plant-01-lite.glb": {
+      "id": "ph-potted-plant-01-lite",
+      "cid": "bafyreifrbtyt656q33ehfgr7lri2zbuegryd3q6exeweqiixiud4xbr5eq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicuqmmstbyref2rjdjmaoguwc3nhhfkl4iqo3g2kl6cakkrkftzyu"
+    },
+    "parts/lite/ph-potted-plant-02-lite.glb": {
+      "id": "ph-potted-plant-02-lite",
+      "cid": "bafyreib7k57obgzqaijlpqjxfsxpo3aauglxyog2zbv4vw4ikdjwki2xru",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigjdn3usht2dazdncf5hew6h2w2a33mxx2fgrlvts2e4lwytk65ki"
+    },
+    "parts/lite/ph-potted-plant-04-lite.glb": {
+      "id": "ph-potted-plant-04-lite",
+      "cid": "bafyreiax3esjmj7f2tw7otxrae3yfrs5iv4ybf7m7xsueqlgrlpqf2n3b4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeia5hqmqxm2a2euhywnpfwpa35cl5fjb4grp6pvxevt75n4rvrjqe4"
+    },
+    "parts/midwest-town/bark/diff.jpg": {
+      "id": "greywater-ph-willow-bark-02-albedo",
+      "cid": "bafyreicwafzjhdazrb3x7vcsdkzslpigt2b4cmvn7ghl37wlwcgdrqnjwu",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigjgmo5p4uz5wyh6qnhadsrff62msscfibl4fs36hk7mqa6qo6fty"
+    },
+    "parts/midwest-town/bark/nor_gl.jpg": {
+      "id": "greywater-ph-willow-bark-02-normal",
+      "cid": "bafyreia3d5d5ehu3zcffjtv4iarneklzm5vu3jzf6lqer7ct2gjkyb6kem",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiesu6wgkwfwmzukzn46n325fdo7jnrvehsrwesjr5qkdj5wcltz2a"
+    },
+    "parts/midwest-town/bark/rough.jpg": {
+      "id": "greywater-ph-willow-bark-02-roughness",
+      "cid": "bafyreic5v7r37yddtlrct2bakd7urdur5jj7srcrzvesy6a7myvqjh5424",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifo6vrokaeuuqj4acojfr3wbdssjsl43lyneql6aymcxmdh6gznja"
+    },
+    "parts/midwest-town/dry-ground/diff.jpg": {
+      "id": "greywater-ph-dry-ground-rocks-albedo",
+      "cid": "bafyreifeaerof7jx4su6vuyosklndj5vigv2zda544l6ubfusx2p4ffk3m",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifj2g5kygvbctmxti2wk542qujpfrong3eyzbugm6tpeybbgr7x7u"
+    },
+    "parts/midwest-town/dry-ground/nor_gl.jpg": {
+      "id": "greywater-ph-dry-ground-rocks-normal",
+      "cid": "bafyreidbkqk6htg24zwzycbkfvtmxhxvw3oikmyr4xto7rqjds47sazi6e",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibyifsuhgsebwykx7mztpzk7wpc4zgjx7b6war7o2wms5rxp4oywm"
+    },
+    "parts/midwest-town/dry-ground/rough.jpg": {
+      "id": "greywater-ph-dry-ground-rocks-roughness",
+      "cid": "bafyreifqqcis5eiv5adqkmt3ukj6azpzffo53g37r6n2yr6cjafb2op6bm",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeic4hmhnzk33lbfj4hh4in5zyu5bpinbbtdvdpyeucinyawyqvzbsa"
+    },
+    "parts/midwest-town/fixtures/dead-hardwoods-far.glb": {
+      "id": "greywater-midwest-dead-hardwoods-far",
+      "cid": "bafyreigxfdco6ffump7fkyqgoyoa7gx36uxlex6btkbya6ouik3fn5pm2u",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigoqk34dp4h64m42sampkfun7dpqoc3cxcd4vg6plirvbmfl34ru4"
+    },
+    "parts/midwest-town/fixtures/dead-hardwoods.glb": {
+      "id": "greywater-midwest-dead-hardwoods",
+      "cid": "bafyreidkou62sloiird5fg7mrr44h5qcmst45jx5uuw3zo2xc6lxxhcufe",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicpe3t6mhiryq4dwkh3jrht7mzw6a7ymzvovyp7fqd6vtnrmonn3u"
+    },
+    "parts/midwest-town/fixtures/dead-log-lod.glb": {
+      "id": "greywater-midwest-dead-log-lod",
+      "cid": "bafyreihybvfact3mfdrefhupbcbv7i7kafuzjl3k7wnukwxfcc7h4njbaa",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeif4i5ljmkeev6etzixmk6ebdz5x27emab4coj6qydpycufgmtinvi"
+    },
+    "parts/midwest-town/fixtures/roadway-debris.glb": {
+      "id": "greywater-midwest-roadway-debris",
+      "cid": "bafyreianfbalbvgeixq2e433fu5ifsp3cs75g2yrwzg5rr64f4ix3jdlni",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreidr5c3tundofiuyu5wpwq3iwtppfz5gc7qkqbkkluuljffh2gmkby"
+    },
+    "parts/midwest-town/fixtures/roadway-luminaire.glb": {
+      "id": "greywater-midwest-roadway-luminaire",
+      "cid": "bafyreidfizasqf6ywbn3pyu2sdlsruet37u45ztdsul22d655bvsq5pl6m",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreic7vffpb4fbnzpc5tya6rx7j7kvbq5wkihgkofhndlivd6aezxxom"
+    },
+    "parts/midwest-town/fixtures/street-infrastructure.glb": {
+      "id": "greywater-midwest-street-infrastructure",
+      "cid": "bafyreiafnjol2glglloz2npk7efo6bwio2kvzkzixoepdkbcrqnwvva4oy",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeig7mwei7glfmau5reczm6kyemy2lhl22xaqccmcvrr3ga5savgeou"
+    },
+    "parts/northwoods/pine-bark.png": {
+      "id": "winter-pine-bark",
+      "cid": "bafyreidbwamgi5b7rznotlqw7dipqgkxjgixr5bphmmbz45ztrtpf4xvzy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiedolt5byg7qag763feifuh5oin6xl6s6cf4cghfkzfq6gjcolod4"
+    },
+    "projects/cartagena/out/cartagena-kit-lo.glb": {
+      "id": "cartagena-kit-lo",
+      "cid": "bafyreihtrv7zfvouogeuxveezzu3cj33lcmockmvzlp5spyh36r2dklybq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihbhpwpmqbu73wzmfmt6snjtmrn74iu4vw22osnxtq3hd5ol2tt6y"
+    },
+    "projects/cartagena/out/cartagena-tiles.json": {
+      "id": "cartagena-tiles",
+      "cid": "bafyreigvbum6rkdqfhgrm7wgyzcl5gdytr2i65uzwdd3pkhiuagpk5ppoy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreibhc6qnszgdgbowyedc4lvdxjiciuynk473e7c4aslejqpa2tbura"
+    },
+    "projects/cartagena/textures/cobble-granite-albedo.jpg": {
+      "id": "lt-mat-cobble-granite-albedo",
+      "cid": "bafyreid6u44byuoifax32zy3njwbzjbjmctra2f32q3sjbipd42qsyl4ym",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreifkk6hxicbwk55vkzkpsywfeu4ddycleqcwyzj5lrpurffnuummky"
+    },
+    "projects/cartagena/textures/plaster-rough-albedo.jpg": {
+      "id": "lt-mat-plaster-rough-albedo",
+      "cid": "bafyreic3kxk6qkmkecfxwfkfth6wjpgydvvvslkmabckplldnwfes35wqi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreidwllzeim45cgnpgprsu4y52qzx557otn5utkkp6no7lqln4gljcm"
+    },
+    "projects/cartagena/textures/roof-tile-clay-albedo.jpg": {
+      "id": "lt-mat-roof-tile-clay-albedo",
+      "cid": "bafyreig6unll3qvrxlarkydpgwyvrvkgsstkxtmtgowqpz4bdupso55ihy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreicsf2o3t5q4nmx66mzbc2bvhnccxerjjr6bu4eape32h7dfysohea"
+    },
+    "projects/greywater/assets/animals/black-wolf.animal": {
+      "id": "greywater-black-wolf",
+      "cid": "bafyreifo4dpi7qrrqn46apmy4qdze5h47mzdjlhq7xiwsaqk2e5goyp6mu",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihjpv5wnqskuoltv7arfobtmlybfmhrbz6vicj55b25iwodmu2kky"
+    },
+    "projects/greywater/assets/animals/grey-wolf.animal": {
+      "id": "greywater-grey-wolf",
+      "cid": "bafyreihl6xkl7redji2wveupgd2l2zde3b4t6if4yyo2bdkbqid3zcmkra",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeieu4bounlo7yrrggzufzygbvqx2sd2t3qgetihikjmnypt7fwmspq"
+    },
+    "projects/greywater/assets/animals/kennel-dog.animal": {
+      "id": "greywater-kennel-dog",
+      "cid": "bafyreihrljv7vfurvq3n2ircqmdvqeyendgdmqmcmyi7dnfga3uea4fgei",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicgekhp3ltz3cqs47y6zaddjddibbxmy7ehlpzryy7e4chqtc5vfq"
+    },
+    "projects/greywater/assets/animals/siltbank-crow.animal": {
+      "id": "greywater-siltbank-crow",
+      "cid": "bafyreicwx73kir6refz5r7x5stpfdnvcfcblaagl63p2krg7cmtnwtqznq",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidj2zxn3n2wmnco3rtxzv5xxqpweb4z4ezqakwbygyyyc37jgqy2m"
+    },
+    "projects/greywater/assets/animals/siltbank-dog.animal": {
+      "id": "greywater-siltbank-dog",
+      "cid": "bafyreifelxelcywjz6qk2dyrjfc7qkf2nv4r24pwb4zhfs5t7bdlrgu3i4",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicdrcgmp4fajtzh5lyc6z5bbg5jyziw27q3zc2rd7m5eidy3vo764"
+    },
+    "projects/greywater/assets/animals/siltbank-shepherd.animal": {
+      "id": "greywater-siltbank-shepherd",
+      "cid": "bafyreidtjflifqbes2aml4ug3w47l2ymir4cndcpqj4rfvnitf7q3wa4zm",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigrsi3723rz7bpqsszhsnqu5p6ia7wp224hdnj2jm5bsu7ugok4fu"
+    },
+    "projects/greywater/assets/base-four-call.ogg": {
+      "id": "greywater-base-four-call",
+      "cid": "bafyreidcljq7n2sjfffpdrdjwixwbt5camf4jifwgasevvz7oc3n6zvx6e",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiarioxksjsbog4chojawxzeufdech6l2dbczzaj3kz5bx2gbekuia"
+    },
+    "projects/greywater/assets/base-four-message.ogg": {
+      "id": "greywater-base-four-message",
+      "cid": "bafyreibhyqw4lvuwccdvrv4olvgaahjdvl6k43ucaqqctcmkmxb6elczru",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreidjn4h5sh4jdgdxhkq4oaoefyaf3c6gmmjqedo4eaol67jxsoyeju"
+    },
+    "projects/greywater/assets/choir-procession.glb": {
+      "id": "greywater-choir-procession",
+      "cid": "bafyreibgujswpksvao64r64kjlu3afxnx7cuwnqsr6ynrrt4wvd4ts2l2u",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicfrz5iu4vir2cmqreygkmglcj3lmecszq62d27ij6kszrt3y3bhq"
+    },
+    "projects/greywater/assets/dog-bark.ogg": {
+      "id": "greywater-dog-bark",
+      "cid": "bafyreibw5ohpi6rygage3zdwqgpssf5klphoht67dzh2eqca4dpmuhol3m",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreibv3h56e6e3jog5hhz22nkfeaozq2nprdtjndbtchky2eqfc6dpqi"
+    },
+    "projects/greywater/assets/dog-charge.ogg": {
+      "id": "greywater-dog-charge",
+      "cid": "bafyreidndkkv3n6kzj6rjdghvfumvqw5aq6rn66fqthl4ckykxdn3a3ooy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreiccqwettkcokt3yzwnyavuzbwtd4arhn5yjmir3xkxixn2pbwxtfe"
+    },
+    "projects/greywater/assets/dog-snap.ogg": {
+      "id": "greywater-dog-snap",
+      "cid": "bafyreibj66o6hw2pvhxlsgumcwq7tc3ssnpnjwe2zzxn3d5alr2rignayq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreigefcqgscpfzvedhypgseeg3n2wrukgugkiulyadzeeo5vechjtpe"
+    },
+    "projects/greywater/assets/dog-trail-bay.ogg": {
+      "id": "greywater-dog-trail-bay",
+      "cid": "bafyreid4qxrph5yt4sfuuqp6cxkzu3cqfy27up6yzhzcca7mtluyh7bjpi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreifbs3ogksudl6neyioamkukdxn7l66z2kuhywzdflh5s3yq5fdnye"
+    },
+    "projects/greywater/assets/dog-warning.ogg": {
+      "id": "greywater-dog-warning",
+      "cid": "bafyreibmcrvojrpku34dcrmeicekfdebxm262xdtyxoxr4ijssah3herz4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreicbir6cx34sa4zgpjyopxlnscr32vcjg4uuhl6zjlkgfadt5be33m"
+    },
+    "projects/greywater/assets/dog-whine.ogg": {
+      "id": "greywater-dog-whine",
+      "cid": "bafyreih2pza64hclcxneeajqroefm7femjjghct3xbmanlk3uac32kbqnm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreickjng5c7icgrwzutupc5icxxrqj6khlwqc4ts6vkvwqvl2gql5py"
+    },
+    "projects/greywater/assets/facades/brick-wall-09-color.jpg": {
+      "id": "greywater-brick-wall-09-color",
+      "cid": "bafyreicaax33xf3vl335s27tgnocr2glrmvz6c6ihhsnejxw5bj74qv6vi",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeieaai2tlzfm7vvqg3tfflg3b3poks5p632gkw4mtig6esfs2rxipe"
+    },
+    "projects/greywater/assets/facades/brick-wall-09-normal.jpg": {
+      "id": "greywater-brick-wall-09-normal",
+      "cid": "bafyreidirvhhicshjgq6nldo7fa24kdo7xraox3a3vwvxfr6zhxmvonqde",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeia4wmtzjxi25zfjyp3sqvypb2ruw2yignjudsufn6stgy7iwwpwle"
+    },
+    "projects/greywater/assets/facades/brick-wall-09-roughness.jpg": {
+      "id": "greywater-brick-wall-09-roughness",
+      "cid": "bafyreictsciiy6loll3gd32njqi22emem35hkgmrpqryg3lkp5uuicl6im",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiaq54naync6aiksdkwsdwhufqjq46rug7bfp4joq2xncpwvrph6de"
+    },
+    "projects/greywater/assets/facades/concrete-slab-wall-color.jpg": {
+      "id": "greywater-concrete-slab-wall-color",
+      "cid": "bafyreiawszgp3gjma24qn6d4abhggheaxpqwzsn6fq3waptm26nb52soxy",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifqdv4ef3zvu3abt7nnwohyezurcmy67khvbcuezhfe3z6kxxuvbe"
+    },
+    "projects/greywater/assets/facades/concrete-slab-wall-normal.jpg": {
+      "id": "greywater-concrete-slab-wall-normal",
+      "cid": "bafyreideo6xjntp3x6fh7euuvxahmvnz3my5vki7b66zhszzkhvivyrj7q",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihxlsh6mqrjex2cnzxhvgcr3qg3xl7kcguu5thdepb2lbjtm2xoem"
+    },
+    "projects/greywater/assets/facades/concrete-slab-wall-roughness.jpg": {
+      "id": "greywater-concrete-slab-wall-roughness",
+      "cid": "bafyreiay2ip56t3u6brylukxwokim4o5u7leti4asuftuw6ijpze3sfzue",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidcyeuh7awszufhi4ip632xuajku4jmidz3a5crlnat4odbjgrduy"
+    },
+    "projects/greywater/assets/facades/roof-slates-03-color.jpg": {
+      "id": "greywater-roof-slates-03-color",
+      "cid": "bafyreidv2kadtwljmthvr22fzl6bku4zzxawfr4i3ol667ujog5nf5livq",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeici2dtj3ry7or43dezogayhdztjnwhr6ta2cna6fqqznabn7oo6hm"
+    },
+    "projects/greywater/assets/facades/roof-slates-03-normal.jpg": {
+      "id": "greywater-roof-slates-03-normal",
+      "cid": "bafyreibr7t2p7pntneke3qkjgzxfytfg5b2gimakga5sac5ufc5owxu75m",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidrdqezfw5wp53znnj5iw6f4xw3ixcn5523tat3y4k64qp243qyba"
+    },
+    "projects/greywater/assets/facades/roof-slates-03-roughness.jpg": {
+      "id": "greywater-roof-slates-03-roughness",
+      "cid": "bafyreifiuemoqct5o4xe3lq3unz67y5zfwzpxwl3ivbsse6dgbrd372juu",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreid4boqt3vdjkzd6fldp2dn45ncxjf6oqu6ypgq5dwdauyybqmv7r4"
+    },
+    "projects/greywater/assets/facades/weathered-plank-siding-color.jpg": {
+      "id": "greywater-weathered-plank-siding-color",
+      "cid": "bafyreiew5cznoxkvrz2ixgejfuo5bu6k5efwapudjnjsvrxbvr4fbhfyqi",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeig2zyevyurv5fskkazgiqswoltsi2goommb3jdlmqi5zgharmtliu"
+    },
+    "projects/greywater/assets/facades/weathered-plank-siding-normal.jpg": {
+      "id": "greywater-weathered-plank-siding-normal",
+      "cid": "bafyreif2w24zgcmgdcp33ualpsibkvgfmlsp7sskgvkwbttnobi6ouyfky",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicwvkzs4zys43vd43wc7gezpkxmx6ps6pee44iafo3oiaktupxajm"
+    },
+    "projects/greywater/assets/facades/weathered-plank-siding-roughness.jpg": {
+      "id": "greywater-weathered-plank-siding-roughness",
+      "cid": "bafyreifmbowrtd3k7shwah6v4hkedjgf5oajhxa3usyrxirgkmsgb3orve",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibaen3lprcoynvvuv5fa5ggg27zvckzj236nxgalqqp6lyk2ektgq"
+    },
+    "projects/greywater/assets/feral-hound.glb": {
+      "id": "greywater-feral-hound",
+      "cid": "bafyreif6irjpsjz7xsbbgq33vq7uz2dikfg7c4kmzc5bvritr6m7hshhxu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicef56zvinery5yhvx72sct3pfbuf7jlhbj4ecjxvjshyvpsrqzla"
+    },
+    "projects/greywater/assets/heartland-lobby.ogg": {
+      "id": "greywater-heartland-lobby",
+      "cid": "bafyreicxhrq5dbpjmzf4ub2gc5wfjrxdbjkyc3tmzxhjzwrmqwgcaesz3q",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibsjlixt6xaqyetrqolbfdq6pxfeeqvvesvg7d6nkl3tj4y5aquhi"
+    },
+    "projects/greywater/assets/municipal-water-tower.glb": {
+      "id": "greywater-municipal-water-tower",
+      "cid": "bafyreibtwgxyetiinty7n7uhevdrjgisaz2h7r273ydc6mcrkfbwxjtceu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibj24flrskkqrhxhinovp3pvxg5vm3fplftxp5lrtdpptmxda72mi"
+    },
+    "projects/greywater/assets/paving/worn-asphalt-color.jpg": {
+      "id": "greywater-worn-asphalt-color",
+      "cid": "bafyreih4mhdhp65by72iqi6e6pqxpgpgpkiciowsckudc6rgpfoc2nkcci",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihnuizffyg7yhblkf7s2q6rxtfzvsqi7p4te4ln42bjycrcwexpwa"
+    },
+    "projects/greywater/assets/paving/worn-asphalt-normal.jpg": {
+      "id": "greywater-worn-asphalt-normal",
+      "cid": "bafyreiepxsypedv2aljnna2udxtpkyimh3sfccv55qoiuzucbyphy5kl5q",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibxziuegps44fdmnehq5vnzhkoj6bbefnsqhp5ue7zov7fabtvfsq"
+    },
+    "projects/greywater/assets/paving/worn-asphalt-roughness.jpg": {
+      "id": "greywater-worn-asphalt-roughness",
+      "cid": "bafyreibxat5bxlffpzuc6i4nw6gbiclqnb7yfevlukrjm3hxuwidwdxj2u",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeih534zycde7ru7zuuiz3ohffcmq2xq4jrtn4ioupdsxrlbys3mpea"
+    },
+    "projects/greywater/assets/ruth-water-operator.glb": {
+      "id": "greywater-ruth-water-operator",
+      "cid": "bafyreibwcnj4vyjfjolq5mdfmsptds4huxysqcg73zc2i22kageh24cl7y",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeickt7tvhmmuh4jluvt4deect6wlxx6hep4vmghiusmdxcfoumu754"
+    },
+    "projects/greywater/assets/streetlamp.glb": {
+      "id": "greywater-streetlamp",
+      "cid": "bafyreiajp4pkzsjr533ksq54ez7ng74lkk27uu4afviwucrjqjrwo6vigu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeif7jnj2pavd53kqonyx4gh33vzekvsgosuqn7jfzlkt4cgkbib6qq"
+    },
+    "projects/greywater/assets/trail-dog.glb": {
+      "id": "greywater-trail-dog",
+      "cid": "bafyreia5g4tvodmr3f6oidp6tegm5whcxhay6awamokz6xwqqtlseisqq4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiaak36sdgl62usqll3s5ydhphpecttvmqliocgutgmmnyji3p2qau"
+    },
+    "projects/greywater/assets/utilities/blue-metal-plate-color.jpg": {
+      "id": "greywater-blue-metal-plate-color",
+      "cid": "bafyreigc6oat2los3tqwddalkwgcfxx4k5nwpk466khi2r3q6mhs5ogtny",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibmronwvhqa5nenqmhhfae23zzp2zp3i6nsmpeez6cr7hnzzypf4u"
+    },
+    "projects/greywater/assets/utilities/blue-metal-plate-normal.jpg": {
+      "id": "greywater-blue-metal-plate-normal",
+      "cid": "bafyreihjsmtgnldlxddwduxsegx5nkeoakj56p25hvlvwxkw2rwrqws4dm",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreiexb4bhhspc4o2pzazyx7kyukgeco3qvrgrongz3sfbgzzexxsw4y"
+    },
+    "projects/greywater/assets/utilities/blue-metal-plate-roughness.jpg": {
+      "id": "greywater-blue-metal-plate-roughness",
+      "cid": "bafyreig4tw4tgoyfulcfd3sxstznejluyek4uldc2g7i4hkcfotpopi2qi",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigf2xmik5txnho4o7brc4t7ctjvjryygcz4nr4s5ypicmddkhnwqm"
+    },
+    "projects/greywater/assets/utilities/millrace-drum.glb": {
+      "id": "greywater-millrace-drum",
+      "cid": "bafyreidhjnxko7uacwwg23eszlu3wgtlc7bwplbl2ocjyomqikuvkjk554",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihship4q3tbxmbb67gi5sd544ribaiqgnbwk372aep32dbcot63mi"
+    },
+    "projects/greywater/fog-walk/crossing-map.json": {
+      "id": "greywater-crossing-map",
+      "cid": "bafyreigvw6mbhm7hqvkhufxngesru7osx7m6oix7i2iq4i5rg3kzxau32m",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreiem66ocsjh2kikbe46gdtjxyg4jzfyyuvbqpnoyesczil4unwtbou"
+    },
+    "projects/greywater/infinite-roads.json": {
+      "id": "greywater-infinite-roads",
+      "cid": "bafyreiec3gnohbehrmbo3h4wkzn6moozy7ydben6vgqyc7mgsu26dwzg4u",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreia3i6ynjbckxfszrvhyhe67fcd6c24c3wnalg4w33tkbeft7qiiue"
+    },
+    "projects/mairas-dream/assets/foley.json": {
+      "id": "kenney-thrift-foley",
+      "cid": "bafyreifagsdcepqyegodawxh7yi6u7a5xcawnan3dfkxov6kydknpgax2y",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreigpivxcaiwrb3mpff44d233zpaurgeucxkgmpddritmg4sh3oiz7i"
+    },
+    "projects/mercy-moving/assets/town-materials-v2.png": {
+      "id": "greywater-town-materials-v2",
+      "cid": "bafyreictmokwgfppmko3mkcyosofaioq4663qw4ihyqdkwxr2o53owr2ta",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeieytrrvf2wzahyqn5cxlxyqxzvpiwzogzgxzpkbbfii2eqcndlvhi"
+    },
+    "projects/roadside-inn/assets/g3-exercise-bike.glb": {
+      "id": "g3-exercise-bike",
+      "cid": "bafyreicozcnb5i5j3zx62zqwey3vgdgdhcgxjry4qkromwb3aa4lkk6fw4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeid4xjcbcr5mqyl2ihxv7lwamxjnl3jgl6pweshoqog5hp4grbbk4q"
+    },
+    "projects/roadside-inn/assets/g3-treadmill.glb": {
+      "id": "g3-treadmill",
+      "cid": "bafyreie77b7qp2zrituiwzxz5sjl74hiehzd5uyoyhvklz5araimqlswve",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiet7tic32r3qk3mhudnsm6tuiocpmlwubik33dxblw4vqyjymiei4"
+    },
+    "projects/roadside-inn/assets/hotel-accent-chair-mustard.glb": {
+      "id": "hotel-accent-chair-mustard",
+      "cid": "bafyreidqe6bpfqw3nrxtwmgjf4kiv7fuvexncusfszjq7xdlyb6ii2jjcy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeih2ealjzspcboeurqghyfd5p6s5esboyqvpbwwjdan425gvc7ufxe"
+    },
+    "projects/roadside-inn/assets/hotel-area-rug.glb": {
+      "id": "hotel-area-rug",
+      "cid": "bafyreib5caretgwkad6bny3wmo6q6uvmnicbrri5a5p2jdifb7nq2w7jyi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihrdb7ptwxafeoqwww775kuaar4upkeeahscjduqsrpry4mkvlyvi"
+    },
+    "projects/roadside-inn/assets/hotel-bar-stool-mobile.glb": {
+      "id": "hotel-bar-stool-mobile",
+      "cid": "bafyreicevs5xpk54423u7shhlogusn5xcczrvnq4unfhxn75wzdlrzeztq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreidjsew2tynp7eyelzngl3f6mhseeirrspi6z4cfeqnmxw76qmimuq"
+    },
+    "projects/roadside-inn/assets/hotel-bar-stool.glb": {
+      "id": "greywater-hotel-bar-stool",
+      "cid": "bafyreigvrbmyj6ru3k73pqf4hdbrqerglk27oruyznz2b47mzjklfbdhji",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeie7dpit4stbgpuopkfvrgcr6fzyn6aqcdbcwwja2qoo6unpjvnxqm"
+    },
+    "projects/roadside-inn/assets/hotel-blackout-drapes.glb": {
+      "id": "hotel-blackout-drapes",
+      "cid": "bafyreie4aagjygcype4tpmwxnwyytfs5d6fv7zixctaaxd2j6sgva6ydxy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifrjqeussth3agieedrrhluwzbjiaz2ahkh2ga3kuq7axoqktupoq"
+    },
+    "projects/roadside-inn/assets/hotel-breakfast-bar.glb": {
+      "id": "hotel-breakfast-bar",
+      "cid": "bafyreigshak4ve5jnplv7jfcxv6y2fqnguu3vhmc57wil6n7kqne2cyjqq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreihcc3ce5oandg6jccgmmclrkmmbzlkl4uaqms3mcqntosqmmrijga"
+    },
+    "projects/roadside-inn/assets/hotel-brochure-rack.glb": {
+      "id": "hotel-brochure-rack",
+      "cid": "bafyreidycneipfjdtf2juiqn3mcdvmd3r7xmyxssf6qkqmedubzyk4bdui",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiaqwyxenex2zjt4fgayo32k2qj4c2pe3rwkiyfw4ybl3m6s76b4zm"
+    },
+    "projects/roadside-inn/assets/hotel-business-center.glb": {
+      "id": "hotel-business-center",
+      "cid": "bafyreie2hwzzphpiik554kucpsigycjkokl7bouv7c2txrzn2viik2dwb4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidbuka7nmjuuweddehfvjoq2oxwdj7okbis43xnd3nglmbyp7ropq"
+    },
+    "projects/roadside-inn/assets/hotel-checkin-pod.glb": {
+      "id": "hotel-checkin-pod",
+      "cid": "bafyreiakz5jr2jz664vjz6n6ofi2l4vjmtftm57ddrrr4yxika7mwmmwyy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifqlvp56zbmjdliisienkd5ft34lozppbpotqorbj3towcifmgg5m"
+    },
+    "projects/roadside-inn/assets/hotel-closet.glb": {
+      "id": "hotel-closet",
+      "cid": "bafyreicwksq6gavdepv3wdigrdytifjjiya4bsm43say7csvoj2tbxrzam",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihkobituaoh4e4daiogo6mmw5xppnlsvcfzs5g6l75pdfvekeowuq"
+    },
+    "projects/roadside-inn/assets/hotel-coffee-board.glb": {
+      "id": "hotel-coffee-board",
+      "cid": "bafyreied5yk7slhjo2xecdhteo3xfce6qu2egnymtn7mwom4v7lvhuvv7i",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeievkiywhqgtu6plw75lwamare3mtjaauux3orcr5uru2qre2cltia"
+    },
+    "projects/roadside-inn/assets/hotel-coffee-cup.glb": {
+      "id": "hotel-coffee-cup",
+      "cid": "bafyreif7cbvpnmz5pud6jqxjdqx27e34piwlgow6hjpgjbskvpofd3mkg4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreifhg3upv6d4ivch6j2murd6gokpyhxvcdo6cmqbxg3gmouv2guqua"
+    },
+    "projects/roadside-inn/assets/hotel-coffee-station.glb": {
+      "id": "hotel-coffee-station",
+      "cid": "bafyreieezvz66g6rs2x5he52cdgroz2yy2ydpk54ugk3cwwtvgl2lwmiey",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeialpzjbvd63vch3sknv2dahacvl4ppb3lrf7b6b3su3etmkmv5cwu"
+    },
+    "projects/roadside-inn/assets/hotel-coffee-tower.glb": {
+      "id": "hotel-coffee-tower",
+      "cid": "bafyreignj77qqqs5ofs6ycfcijeitaoz7r7ziechdrxwsr2auor2khdi6e",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeib2jmzv7uj36dtjq32jagbfd32yt2rv5nudh3b3u2skuchcndctua"
+    },
+    "projects/roadside-inn/assets/hotel-communal-table.glb": {
+      "id": "hotel-communal-table",
+      "cid": "bafyreif4spf3gt7o72kyngu5qq7bpuozwf4l3cshjwzs54dndhtjsw3nam",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibfdtwbgb5ocoudsjhwfm2ywqtqq36stqnhbysvvlcjgbwany5tdu"
+    },
+    "projects/roadside-inn/assets/hotel-condiment-riser.glb": {
+      "id": "hotel-condiment-riser",
+      "cid": "bafyreidiaki3pqgm3cdxagfw6xzzoqyufc362t6fxcqknqrezhgwelveue",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigm6okpwnvavteqid3jv573ncnf6a3lmrkbio55tn4qo442qvi7gu"
+    },
+    "projects/roadside-inn/assets/hotel-credenza-tv.glb": {
+      "id": "hotel-credenza-tv",
+      "cid": "bafyreiap6kxqumxymddo34ccpcjvwz2wqhur7m4awvgxlmluvke77hyo6y",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiewqzlsssgiznwajnls4e4wiawmqov6dlhs3m7wbucscrwayohvre"
+    },
+    "projects/roadside-inn/assets/hotel-cup-rack.glb": {
+      "id": "hotel-cup-rack",
+      "cid": "bafyreifx7ugffxidomizzxic7ocplxdl4uhy5vcyyuh6h5znaqhiea7p34",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeieb4yqxbv3v3l2v5tcoet6gcn47r3tpbrhojklehfsj5ezjttzi3a"
+    },
+    "projects/roadside-inn/assets/hotel-desk-closed-mobile.glb": {
+      "id": "hotel-desk-closed-mobile",
+      "cid": "bafyreidvvhigzrfnwu2dpwhxs43hd3pjzuah4xoeiezihxtce7jj3wth7m",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihoad2t4c5zs6jms4auima6xgzzbgsgu6724qybtdt3xp624cgmeu"
+    },
+    "projects/roadside-inn/assets/hotel-desk-closed.glb": {
+      "id": "hotel-desk-closed",
+      "cid": "bafyreigtoiodwrenkzomohah7ffmepxrrr5l6jtd6cnam43gfjlt47ra4m",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibefgnwvf4rapydqgm4ibmnsdyjxmldotapidjeqyo7bp2llcfzaa"
+    },
+    "projects/roadside-inn/assets/hotel-desk-items.glb": {
+      "id": "hotel-desk-items",
+      "cid": "bafyreibbuppjvpqeuuteittof6os7t5rslgizqqx7eo22aoi7k76ic3q4u",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigdtrkx3kp3sharca2vtosymtj5lu6mw6d4bsqlova7yy6g26or3i"
+    },
+    "projects/roadside-inn/assets/hotel-desk.glb": {
+      "id": "hotel-desk",
+      "cid": "bafyreienkdj3lwhmbeagrghh7evkmpvnzclxr2kp55lga3d2gjcw2riijy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihghbrtffnnvx4c6eeh372hwnmjyro52zyi42lsnmuxtn62wp53tm"
+    },
+    "projects/roadside-inn/assets/hotel-dumbbell-rack.glb": {
+      "id": "hotel-dumbbell-rack",
+      "cid": "bafyreig3nkhvu46faezpop2ssidcuu4hhrv5jchrgdwde5wedsqgxacbpe",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreig7bxtzbuco6c5lueqfa2cqa2xqsbdpycafl3q3cx6nkci3f3banu"
+    },
+    "projects/roadside-inn/assets/hotel-elevator-car.glb": {
+      "id": "hotel-elevator-car",
+      "cid": "bafyreifeuxy3lbe6dx64xtvfmtzsdjghp4lkl3b47rrf5h4z4hf7mohdpm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeia7whtoqm7wasuh2eicllwaoxqprmekravoxqtjqmmycdtffdg5qa"
+    },
+    "projects/roadside-inn/assets/hotel-entry-mat.glb": {
+      "id": "hotel-entry-mat",
+      "cid": "bafyreigjb44zyesritbbc74iwmqkawawc5reolsc2hub337desdnabkafm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigegwhj6s76etgbkojvzfzs6jm7mvk3dxhkqjw3ujb4uazwfyqhwm"
+    },
+    "projects/roadside-inn/assets/hotel-extinguisher-cabinet.glb": {
+      "id": "hotel-extinguisher-cabinet",
+      "cid": "bafyreiax7n7f76dfqbrwjlsubdkz7jr2nulecepqtu5ea6kysl3lenwoau",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreichz7wj2f3mcylzvbm63vkhfzb4b3my7wqryb563n3ayg7hwv7ba4"
+    },
+    "projects/roadside-inn/assets/hotel-floor-lamp.glb": {
+      "id": "hotel-floor-lamp",
+      "cid": "bafyreib5xg7v7vc5ahjxf4igwaex6hmnb6rkksq2ltjb5hmg4kni7loy5i",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiebnxtoruvhwb23qvmvi2m2za2ijmijr4sy6fe47hiw2wcrm2jdxe"
+    },
+    "projects/roadside-inn/assets/hotel-headboard.glb": {
+      "id": "hotel-headboard",
+      "cid": "bafyreibjbdgfkq72tlptlsfjny4zsfqagpa6ty7yzya7yevw4hw7ywujl4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibsv6qx25q4o7uchocpigr4vdqryqjnh2ifezgd5q3foef64cmc4a"
+    },
+    "projects/roadside-inn/assets/hotel-hot-water-box.glb": {
+      "id": "hotel-hot-water-box",
+      "cid": "bafyreidwhf4otmaa77hlydfybu4djzqmc2dkhhuwzkiohlew65ykaumkfy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreidzc5ot5couzbp34ulekvpvhgecmci6fsle6kijxnyjiqihow6aya"
+    },
+    "projects/roadside-inn/assets/hotel-housekeeping-cart.glb": {
+      "id": "hotel-housekeeping-cart",
+      "cid": "bafyreifo4477jydzaswgzmmzkkkuojihqqytj67vvvawguqohc45uxzmxm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreiabgokeqit6hpoo5qz647gurgdsccukgloe6h7sy4vlpmawazsq2u"
+    },
+    "projects/roadside-inn/assets/hotel-ice-bucket.glb": {
+      "id": "hotel-ice-bucket",
+      "cid": "bafyreib2hxhl2glmaq3nvuk7flnrc237gvjl5fuumkhpnzi3glgd2mqexu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreia7qh7dhzqq3zs3bs4h7ljig6tuoxmwgalspngd2rltwg6pvbboz4"
+    },
+    "projects/roadside-inn/assets/hotel-ice-machine.glb": {
+      "id": "hotel-ice-machine",
+      "cid": "bafyreib6f63xwqgxhjl4prbp6n6ins7vpzhodxd4jibxx55yjypwdgxuwy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreihxyrcro454ekliuywwf5paihjsyapvnouf2elha4b7thckqjxpka"
+    },
+    "projects/roadside-inn/assets/hotel-king-bed.glb": {
+      "id": "hotel-king-bed",
+      "cid": "bafyreian624m55hzsgshy3paocbn7pabnq2fycl3bmqeze3nwuaksxncq4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiazfjiu2orikrb6zhvqicoyrobhpocpy4pxlo744pyppislfrfgfy"
+    },
+    "projects/roadside-inn/assets/hotel-lid-bin.glb": {
+      "id": "hotel-lid-bin",
+      "cid": "bafyreihbwgjrzerlomfneba24yc3sohyygwa3lezjdu5k5m56ioqzgv7yy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreiby6qcotttg4kutlkxmnwlndxbvj4ppknln5qnhlezcaaod2pan5u"
+    },
+    "projects/roadside-inn/assets/hotel-lobby-sofa-2-mobile.glb": {
+      "id": "hotel-lobby-sofa-2-mobile",
+      "cid": "bafyreidryyj6k6grxxqnx6u4lwcwk6mio3gy734mwrjm6dzno6x6vf4fja",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibep5fjuc3nwgizahbat3lwh4es7k5zo7sm62ayzqxx6qkvzznmwy"
+    },
+    "projects/roadside-inn/assets/hotel-lobby-sofa-2.glb": {
+      "id": "hotel-lobby-sofa-2",
+      "cid": "bafyreic3uajuhexkzpx33m4utvu2z5plwxmonyd4knuo45uqsxeostv7qm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeib36pdi2d2q2rhec2pmvapapzkkyocivvwwvj4cmobdr6z6vjop5a"
+    },
+    "projects/roadside-inn/assets/hotel-lobby-sofa.glb": {
+      "id": "hotel-lobby-sofa",
+      "cid": "bafyreigqpbllj7zgkhgywuqflt2u3q2jo26itd42bcz5pjnovthuwels74",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiecyg4iicc4xkt7fcgr5mc5elzexexqtjzcacejeyan4n7wrsezmm"
+    },
+    "projects/roadside-inn/assets/hotel-lounge-chair-navy.glb": {
+      "id": "hotel-lounge-chair-navy",
+      "cid": "bafyreibkoeymc3yesob7yydw4eaquc5llsdguucjfhhapmgh7d7ymgqfx4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiewdcrxfu2znmiegkwx4swmqfwtsttdle4cgizhvq6lgwxhg4cjn4"
+    },
+    "projects/roadside-inn/assets/hotel-luggage-cart-brass-mobile.glb": {
+      "id": "hotel-luggage-cart-brass-mobile",
+      "cid": "bafyreibevexiuqvdbntixrr76pku7lkt2n5ziybayfwq2ng3xup2i77ecu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiayv6gehl6sr22jzdyewty4yrpvb5piffcnel7e7ca3potcywyv3e"
+    },
+    "projects/roadside-inn/assets/hotel-luggage-cart-brass.glb": {
+      "id": "hotel-luggage-cart-brass",
+      "cid": "bafyreifkrocf6fq5pemsgtxhmtoymcc2nqumfvtoqxsmauepxgs6mkqaqu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibf3ttnttun5p3ycnzkn2bcck2gancyoj6yhi423wgsicuqh6rpyi"
+    },
+    "projects/roadside-inn/assets/hotel-map-mural.glb": {
+      "id": "greywater-hotel-map-mural",
+      "cid": "bafyreiarlkpfni6lvl5gbab6i2xayrtqmfpj4izhcr4anx7lcksu2gibiu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifqe7o4niuerpd4po5lkdgrdpv325xwfx2ogproe422dfz6bhis6q"
+    },
+    "projects/roadside-inn/assets/hotel-market-cooler-mobile.glb": {
+      "id": "hotel-market-cooler-mobile",
+      "cid": "bafyreidgeg3vovsc6y2zhxg37gogeeawks4sspcirjmn3va7xilyr2znme",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihbgehwrt2ykyr6puo53k22balzj4jahtiookb5j4rcdblrjn2nvy"
+    },
+    "projects/roadside-inn/assets/hotel-market-cooler.glb": {
+      "id": "hotel-market-cooler",
+      "cid": "bafyreialkoa22jkhpcgaambbdbemyy5kvurj6r6zo6oyq54drlxyqmlrqe",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibglebjbt26k3ltu3s6v2gir2ukprnfetnbm2znqw5vr6pbdeujuu"
+    },
+    "projects/roadside-inn/assets/hotel-market-shelf.glb": {
+      "id": "hotel-market-shelf",
+      "cid": "bafyreihruyqvybyeu2iindba2auuwbwktilw6amnqylnj6xps7xqpfludi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibcl7lvt4aupqdhzyqhtvru4qoltwf7fqwl2vainb4m2ixe3izzve"
+    },
+    "projects/roadside-inn/assets/hotel-microfridge.glb": {
+      "id": "hotel-microfridge",
+      "cid": "bafyreifd2c3ivtjpa7ss7m2jkr7vdtbwrimi3ioisdiaje6dwhzkvrw2v4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidlq6kxmatt6xbmw6qs7srtiu3eavnhadlv4siogbagxcdcnktogi"
+    },
+    "projects/roadside-inn/assets/hotel-newspaper-stack.glb": {
+      "id": "hotel-newspaper-stack",
+      "cid": "bafyreiafksxrxzdqija545op7jcfzqxsz6nkt5hq47vw5glz72sd33aiza",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigokavkugda37lcsxz3j4hzg5sx2zmud6yeqc3fabvbejqiqfkblm"
+    },
+    "projects/roadside-inn/assets/hotel-newspaper.glb": {
+      "id": "hotel-newspaper",
+      "cid": "bafyreibqnhrdha44utg3hjajgwwtak5hgpkhhu3fyrfnp5hlgriwhizfwm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiaiqupsbsfkv4wazgtrf2v42ltvwh32ooejzdmn2p2zj7qv2dxoay"
+    },
+    "projects/roadside-inn/assets/hotel-nightstand.glb": {
+      "id": "hotel-nightstand",
+      "cid": "bafyreic4wmhs2r6bdugtximhnnh5xiimgqe7gnhj5jhrpv7du5e62sp2qu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibpwbc564uozgps4cga7gb3oca4untmm6aitwfbb57ffbbpxffkpq"
+    },
+    "projects/roadside-inn/assets/hotel-outlet.glb": {
+      "id": "hotel-outlet",
+      "cid": "bafyreibr34xjayapm3fnidpaq5y4wvz7fz7wy575fwrd2doi4za2gpvwue",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreiguo2j6qgoqv3n2qw5vamj3hrspupjaxldoksmucygdfnn5llgur4"
+    },
+    "projects/roadside-inn/assets/hotel-phone.glb": {
+      "id": "hotel-phone",
+      "cid": "bafyreid6itpakpw5popddbn3ikuescaotjb2ihck3vilxdgwzqmpalkkne",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiczofxw7wfcmwst7chbkhnhlmqxwpj5o5x4cgz2n7up4hxhgzm5sy"
+    },
+    "projects/roadside-inn/assets/hotel-pool-chaise.glb": {
+      "id": "hotel-pool-chaise",
+      "cid": "bafyreiaymnl7i7qgau3svbktra442cov3gdfgsyyutyrv3tuk2xclpznvq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreig6u52h75ulpmp7y2uhh4xjclpcvjd7ci6ldu6d45ddbgkv3jeywa"
+    },
+    "projects/roadside-inn/assets/hotel-pool-rail.glb": {
+      "id": "hotel-pool-rail",
+      "cid": "bafyreid3osy6atsysqi6eixzi3ploil2g4sjv3c423jpvu5viyvlepwvky",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreica2fsqhb7ksdeex4wkz6fut65mxrzbn6xvmz7qbn22rhzfuu5ig4"
+    },
+    "projects/roadside-inn/assets/hotel-ptac.glb": {
+      "id": "hotel-ptac",
+      "cid": "bafyreidrbw4s2jtaof7zbswpswjhri7t6grcrfylbn36e5eef6usyudn6e",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreia5n4jrvxikpxmrhf2gndfivs7iojed3osjkfyd4yrowov4xdc7jy"
+    },
+    "projects/roadside-inn/assets/hotel-roller-bag.glb": {
+      "id": "hotel-roller-bag",
+      "cid": "bafyreigiw2td6scte5t4tfzr3aeycnmehmbtkrgq4vjaeixl7tlyqqijpu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeig3evuq33qyz5kc3sr4mu7hben76jffkumv2sozb64cg55bniguxa"
+    },
+    "projects/roadside-inn/assets/hotel-room-door.glb": {
+      "id": "hotel-room-door",
+      "cid": "bafyreiehyadn2qar3aay5x2kqo7tki6we5hynk7y7rjsdbmgkt3y3tpr24",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeielcbag6rpt6wly2pnctjls4jicnc6ft6qdv6sxulgo6lzrnivxh4"
+    },
+    "projects/roadside-inn/assets/hotel-room-wastebasket.glb": {
+      "id": "hotel-room-wastebasket",
+      "cid": "bafyreib4uhcuemkpfwamxpfsn45lrxz2w7vzplimfvyltmfki3plw4y2im",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreidkvjk4czuii54mz5dbqqaxtjz3dv4cscl6amcrfkrmmnd4cpmm2y"
+    },
+    "projects/roadside-inn/assets/hotel-sectional-mobile.glb": {
+      "id": "hotel-sectional-mobile",
+      "cid": "bafyreifumrtnaso4dazj2rk7c7ff5sejdporhpqzfernx2qykeea3b7htu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihqpxgm4kkvnv2ppwp2plejipn3qgw6lt3nm3kugdzxbbbuiinlmu"
+    },
+    "projects/roadside-inn/assets/hotel-sectional.glb": {
+      "id": "hotel-sectional",
+      "cid": "bafyreifdssihinafcz342gtqkydth2qbhkg7rejbh5cy65jxzykwoyznfm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeietclouzyuxz6sq6xhn35ir2hxp2cptmq4pea5qolkzjvq45jadpu"
+    },
+    "projects/roadside-inn/assets/hotel-snack-vending-mobile.glb": {
+      "id": "hotel-snack-vending-mobile",
+      "cid": "bafyreibb6junmmectsu3uavhj3kbevc4spc7glae3v5gm3yf6faquwcugy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihpumiqjimmmihe2mulq3nhh2rv3gsrizqyeuwgtkjm36evpjs3ze"
+    },
+    "projects/roadside-inn/assets/hotel-snack-vending.glb": {
+      "id": "hotel-snack-vending",
+      "cid": "bafyreih44vkf3vtgsyhbxgnjsbjoeqnlz3pnj6mfzbyro4brodvotbasvi",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiddc5ixc3fvnlxzh5hq2mcnymgycq5qmnpjen3hjfh2otjuv5vqwq"
+    },
+    "projects/roadside-inn/assets/hotel-stirrer-tumbler.glb": {
+      "id": "hotel-stirrer-tumbler",
+      "cid": "bafyreicd6jhwatmxvcjkozuqao23reof5gmqjphf5jma47jnyv4alva2lq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidxe6loxx77abeynl7httgmmbt63nkogz26dljbuolb632g4kyzqe"
+    },
+    "projects/roadside-inn/assets/hotel-swing-arm-sconce.glb": {
+      "id": "hotel-swing-arm-sconce",
+      "cid": "bafyreidxiu76wraufiqtxunzktaizlyqaxaedvm6xqch7j3lk4qkep6bdu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeid2roa4j6daxixwqqnquneldiwrp42hi3xusx2dpr4ho3e2dzkb2u"
+    },
+    "projects/roadside-inn/assets/hotel-table-lamp.glb": {
+      "id": "hotel-table-lamp",
+      "cid": "bafyreiae2caeewkimk4en5d4xuihtq65pjea4pgczwztlh5ibmjpud2kei",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeihccuccm72glmn3dl53nplgztey4hzjv2nsicgye4gnrlwaanai5u"
+    },
+    "projects/roadside-inn/assets/hotel-task-chair-mobile.glb": {
+      "id": "hotel-task-chair-mobile",
+      "cid": "bafyreibyqoopa2hdrzbaktewlzpt5vgkbokyvtfsn5a3nfxic7n4ye4swu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibp74zml7rcffby2tplkj2bo46ncuiq6efyhpkryvk4tfkglwrrfm"
+    },
+    "projects/roadside-inn/assets/hotel-task-chair.glb": {
+      "id": "hotel-task-chair",
+      "cid": "bafyreih7y6afy67k7wpdtvgexj3k6o54erf6dxdcbqqpgrd65efmuvpvhq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeib7aai6mfoufiadxftahm3662qegibo4avoqxpaldiwz5rsz5t34m"
+    },
+    "projects/roadside-inn/assets/hotel-toilet.glb": {
+      "id": "hotel-toilet",
+      "cid": "bafyreieejizlenuf6pcolfhkppdsacu5fyszd36ijudtihpuaidpi5g6q4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreictqrcsfxyihnmgj3fs4axtlx3lwore7nnkzsofmu63lh5rezgsoy"
+    },
+    "projects/roadside-inn/assets/hotel-towel-bar-towels.glb": {
+      "id": "hotel-towel-bar-towels",
+      "cid": "bafyreihcelbx6kd3i7eidc7nptdlwwi4jez6iqvv75ed7blpmcokfoh7uu",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeidml2cxqbznyzrlgc2f5pkd6rp3w2v5sfcpvorxt7grhvuhh3rbiu"
+    },
+    "projects/roadside-inn/assets/hotel-tp-holder.glb": {
+      "id": "hotel-tp-holder",
+      "cid": "bafyreieo2n7t6rqhmds7ho3p2voffyt6aiywtqtxqpf4yuymfk3yzttukm",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreidil6hr2ngfyhrthpaahtwfdx5pci6dnw245jpybcjq4xxm4ci3xq"
+    },
+    "projects/roadside-inn/assets/hotel-tub-shower.glb": {
+      "id": "hotel-tub-shower",
+      "cid": "bafyreiggzjcj3gwb4s74wx25y4v6aep2des23imel3fw5e2ymld22vcq24",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeiashnetojjxbjgxzyoax7mbz6gz7inofdrniwaxon4vaujdiknnbi"
+    },
+    "projects/roadside-inn/assets/hotel-tv-remote.glb": {
+      "id": "hotel-tv-remote",
+      "cid": "bafyreigovvr3gxoseldiytl2halrs4ew54m5syrnkvyolkzscav4g6wlxe",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreidwnuqthz22qlud43anw4ix5hpsxriknjsbaa25xpgexq2zwn536e"
+    },
+    "projects/roadside-inn/assets/hotel-vanity.glb": {
+      "id": "hotel-vanity",
+      "cid": "bafyreigy6xfaofzmmt4qisotu37ckhnxodtzwqqgybcyspegc4yezamamq",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreiesp5m2ugvzyi5jozobq66pt3pmcfg2vdohadqy52fktjninrzxum"
+    },
+    "projects/roadside-inn/assets/hotel-wall-art.glb": {
+      "id": "hotel-wall-art",
+      "cid": "bafyreihglx4gnudix5aj5fjrnen6s2hu2ewnd5zvymgi3ud5y7gts4f45y",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibrwb77nm4zcmlcwog5aqxclg6dg77zdfntvbdkxualkl7uw4odtu"
+    },
+    "projects/roadside-inn/assets/hotel-waste-bin.glb": {
+      "id": "hotel-waste-bin",
+      "cid": "bafyreiclffaaspwx5v3p5ubl6rdt5unknliw5aqsle57lbrifwr3qsvre4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeibbxikenq7mrjwrissxxpjbxo6vvy5qnsojpp6n4jjxyx3v6fjzky"
+    },
+    "projects/roadside-inn/assets/hotel-waste-cabinet.glb": {
+      "id": "hotel-waste-cabinet",
+      "cid": "bafyreiczm4cvji4rdqyskvt47adzqowz3rqdx7p457mhyepyrhan5aqshy",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeigfzrk3jzkrwke2ksjqwhom5tufd44g7piihvpnwk3aeuy2f5qaiu"
+    },
+    "projects/roadside-inn/assets/impact-foley.json": {
+      "id": "hotel-impact-foley",
+      "cid": "bafyreiepljixb34lmlhmar7xgxrwqaqvu4id5hn67heepruminowafzyv4",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafkreihbiql426b4lak24hgleby76jofuo5ypszzd4oe5cihs2422nmqmq"
+    },
+    "projects/greywater/fog-walk/capture/wet-walk.webp": {
+      "id": "ph-hotel-concrete-color",
+      "cid": "bafyreibiw3iizd7t67icnuqq66edum3zdax5wtax3dndahovfduswfrisa",
+      "publisher": "0x7b16387c5a8c514880e48bcacd52782fcf9da936",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeicrpyw3hlixgezxro2deeqcvg5sn2z6qcvznbyh32ussfqyhn2e4m"
+    },
+    "projects/greywater/fog-walk/capture/bridge-parapet.webp": {
+      "id": "greywater-concrete-slab-wall-color",
+      "cid": "bafyreiawszgp3gjma24qn6d4abhggheaxpqwzsn6fq3waptm26nb52soxy",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeifqdv4ef3zvu3abt7nnwohyezurcmy67khvbcuezhfe3z6kxxuvbe"
+    },
+    "projects/greywater/fog-walk/capture/trail-fence.webp": {
+      "id": "greywater-weathered-plank-siding-color",
+      "cid": "bafyreiew5cznoxkvrz2ixgejfuo5bu6k5efwapudjnjsvrxbvr4fbhfyqi",
+      "publisher": "0x55cf6bd2d2acd9aa7566ef80ac3771816e9f4028",
+      "repo": "internet-slop-warehouse",
+      "type": "asset",
+      "src": "bafybeig2zyevyurv5fskkazgiqswoltsi2goommb3jdlmqi5zgharmtliu"
+    }
+  }
+}

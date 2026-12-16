@@ -1,0 +1,1657 @@
+{
+  "repo": "https://github.com/zalo/LanternTown",
+  "commit": "35caee91a7f8f2bbebe07b7da8265c80dc333ca6",
+  "fetched": "2026-11-25T21:46:23.225Z",
+  "license": "MIT",
+  "author": "Johnathon Selstad (zalo)",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "c8f56fcaabb67585a833b23026b7776221910d5c93e8ae94137ff1f0d6c81e04"
+  },
+  "files": [
+    {
+      "path": "assets/arch/balcony_iron.py",
+      "sha256": "4a39f8ed4655ced0fb222a2e7c158f507fb8efff8a255e5cd6cef4ecbdf70a4e",
+      "bytes": 38266
+    },
+    {
+      "path": "assets/arch/balcony_timber.py",
+      "sha256": "1e7175bc639393c20d09277bd17d902b7c29e004eebf087ab53fc4b8310ce164",
+      "bytes": 36838
+    },
+    {
+      "path": "assets/arch/buttress.py",
+      "sha256": "23ab8985844e8586f445968813fd30080b38afb7d590712a49fbfa43e06eb5dc",
+      "bytes": 50967
+    },
+    {
+      "path": "assets/arch/chimney.py",
+      "sha256": "28522d02a4c5015ee943a8ab25ac02817a788dfab6aa52c88163e7794417eb8b",
+      "bytes": 55065
+    },
+    {
+      "path": "assets/arch/column.py",
+      "sha256": "bcca928c75941ba37ecd6855d0758c8ccf39dd44ec5630398eb779016f282c03",
+      "bytes": 59765
+    },
+    {
+      "path": "assets/arch/corbel_bracket.py",
+      "sha256": "7c1e78e10cd3147fb3c6783791b27727c958f0cbc30579583976ad7ac3fde256",
+      "bytes": 31433
+    },
+    {
+      "path": "assets/arch/door_double_hall.py",
+      "sha256": "17abd921096deb6862a959ba5c409f03b8d20f36a115eb2ce3f0b5068e5e8913",
+      "bytes": 42275
+    },
+    {
+      "path": "assets/arch/door_plank.py",
+      "sha256": "60edc928757c4ee1c1002e5af60adcbf8db477d76bbdfba98fb2f79af8bdb71b",
+      "bytes": 48918
+    },
+    {
+      "path": "assets/arch/door_shop.py",
+      "sha256": "78e2000b7c4937ed8ecae87dd6e1ddabb6e332447a5368e5a965f912bcf1c53e",
+      "bytes": 46331
+    },
+    {
+      "path": "assets/arch/door_steps.py",
+      "sha256": "fbbf0e10db8ba1878abace76830e76972909aeddc2e07571e8deac410b4e1ffb",
+      "bytes": 46345
+    },
+    {
+      "path": "assets/arch/dormer.py",
+      "sha256": "f8a8ad6a7333220167ad36569d75f62819c46ee734865dc092196f692f291040",
+      "bytes": 62874
+    },
+    {
+      "path": "assets/arch/drainpipe.py",
+      "sha256": "05ac535e9c6e4eab431f43381fec123864a17d45d64299d0cb55f1cffe9fce72",
+      "bytes": 54534
+    },
+    {
+      "path": "assets/arch/external_stair.py",
+      "sha256": "db343b665c0fcac72d601093716d9716b60d14e4466b51d296596668f5acb51c",
+      "bytes": 35344
+    },
+    {
+      "path": "assets/arch/porch_canopy.py",
+      "sha256": "898c32a30a4596c814dd66d9608eb2a292903b848dcc95ec4bf75fd1bd22f797",
+      "bytes": 37194
+    },
+    {
+      "path": "assets/arch/roof_finial.py",
+      "sha256": "6b81081ca139a64567a118df8d4958226d2bedb7427439b931bdd5eb31de1b51",
+      "bytes": 32944
+    },
+    {
+      "path": "assets/arch/roof_gable.py",
+      "sha256": "49ef883aff042bd27ccf62e8c0ce840fa08aadca3c80c961227155ef6963ec30",
+      "bytes": 86205
+    },
+    {
+      "path": "assets/arch/shop_window.py",
+      "sha256": "9450aca5eac3d32c81e2c611f56813757c8bebc56f4ae2af66d012262f8c48d5",
+      "bytes": 66702
+    },
+    {
+      "path": "assets/arch/stone_arch.py",
+      "sha256": "c80bbce865e3a6bd7f0af19974f93b19ccd0c31dc8c19e4e1ef1233d78d1ac62",
+      "bytes": 52728
+    },
+    {
+      "path": "assets/arch/timber_frame_bay.py",
+      "sha256": "f68b0a817227ff978cebfbacbec5417d9516a552aaf11de72ae7bafda0991c7a",
+      "bytes": 66371
+    },
+    {
+      "path": "assets/arch/turret_roof.py",
+      "sha256": "8ca5604129c0ac06cb5562d5d8b275c75d1572d99c64ecd84932dab8dc7f440d",
+      "bytes": 52974
+    },
+    {
+      "path": "assets/arch/wall_stone_run.py",
+      "sha256": "68b8bf749cde60ec320d756feee843f07518cbdef0ee010f654e5dc93975ae8a",
+      "bytes": 68900
+    },
+    {
+      "path": "assets/arch/window_casement.py",
+      "sha256": "1859f7b9d19ccee1eda36b65230a66043560f6f331e213ee61dd17a981a2fa80",
+      "bytes": 49730
+    },
+    {
+      "path": "assets/arch/window_oriel.py",
+      "sha256": "55c0eb41c96b0142d7a5460de90448994cf10165b4257006a0807d49f36d888f",
+      "bytes": 43358
+    },
+    {
+      "path": "assets/arch/window_round.py",
+      "sha256": "5311f68d4fd2cd5d9064c98772c49441501642b7f506b10321b8b3930d0a714a",
+      "bytes": 54264
+    },
+    {
+      "path": "assets/arch/window_sash.py",
+      "sha256": "6ed9e4a6c8ac5d4cf5b62450742cb5034d7575bdefef6752d7548d0763f91098",
+      "bytes": 63995
+    },
+    {
+      "path": "assets/arch/window_stained_arch.py",
+      "sha256": "57eab6744e2a8abf306cb979e4f745a37ac4b4505f30fc2e113640a7a5928f5a",
+      "bytes": 67258
+    },
+    {
+      "path": "assets/building/arcade_passage.py",
+      "sha256": "885165483557fa151993a1201de7e97183497b6dc66e486b52a3a4697fd2e65b",
+      "bytes": 173241
+    },
+    {
+      "path": "assets/building/backdrop_row.py",
+      "sha256": "293413d4d5665cf569816c95843fb367023e9bcb2f7f26d9d1702e4862a824f8",
+      "bytes": 131981
+    },
+    {
+      "path": "assets/building/cafe_gallery.py",
+      "sha256": "ec3907c407d911cc83a8c3f20015c9168f5504c72772093433c20eca87b03192",
+      "bytes": 66510
+    },
+    {
+      "path": "assets/building/castle_far.py",
+      "sha256": "1a114689835b14b627293af97fe518cbfa5b0ead6f1430d5a0512b1b22cfed6c",
+      "bytes": 97773
+    },
+    {
+      "path": "assets/building/civic_hall_grand.py",
+      "sha256": "6923f9bb3b4c4e7c90003bd7403709c3c5308052bbaf3f46a85162439ae1747a",
+      "bytes": 55510
+    },
+    {
+      "path": "assets/building/clock_tower_hall.py",
+      "sha256": "558aeadb5424d0f57b278ab2207a2b453b484b5c0a5675d30d7620a2a5adec9b",
+      "bytes": 125313
+    },
+    {
+      "path": "assets/building/gate_arch_town.py",
+      "sha256": "2848c62ad3c5660213725c3f92eb459631a686f2dc297dd505f4d9281f4df15a",
+      "bytes": 79273
+    },
+    {
+      "path": "assets/building/hotel.py",
+      "sha256": "46821a0916d6d214e9937746397e8e6da5757ccaa82db7d291c7c4ff34b2fe8b",
+      "bytes": 99514
+    },
+    {
+      "path": "assets/building/house_stone.py",
+      "sha256": "8dabdc7db5bd5b26b1e1e6eb3343638016e40e4b070bc44e00fd098f417fc5b4",
+      "bytes": 83349
+    },
+    {
+      "path": "assets/building/house_timber.py",
+      "sha256": "da9d5e3c79e1224dbb803900f52b4a95498cffbb6ef6ff4be28be995f3a8801f",
+      "bytes": 99046
+    },
+    {
+      "path": "assets/building/monument_star.py",
+      "sha256": "b90615a32c5d32368e6779cfeba3b90f4e201b2cf0582ca63de42435c93a0df7",
+      "bytes": 94467
+    },
+    {
+      "path": "assets/building/shop_corner.py",
+      "sha256": "e02c1503d8544f95549a72a6831e9c9a733f3aaed246eac8e24e90877ad60f72",
+      "bytes": 57245
+    },
+    {
+      "path": "assets/building/shop_luggage.py",
+      "sha256": "b977eac98337c023b2bafb6e85c3402b5f7ffb0932ee708be9ca0edefa224120",
+      "bytes": 119062
+    },
+    {
+      "path": "assets/building/shop_tailor.py",
+      "sha256": "1a4623bf2c20b0d277f4366ef9aabb8160ea73bc71d91ad905a061dafd085910",
+      "bytes": 64370
+    },
+    {
+      "path": "assets/building/tower_house.py",
+      "sha256": "d960afd5944690013bb70a33a09ccc33059a47bebc341cd7fde202e53e42e3ee",
+      "bytes": 55372
+    },
+    {
+      "path": "assets/building/tower_keep_ornate.py",
+      "sha256": "9fbfaf805caf35091269372f783b0a3852a6c4261098de5dbcdaf2a294773de7",
+      "bytes": 54710
+    },
+    {
+      "path": "assets/building/townhouse_narrow.py",
+      "sha256": "7af0abd57f4f6b8f885307e29836739f7d14107318ff0d4467eede6a35a2f74e",
+      "bytes": 93002
+    },
+    {
+      "path": "assets/building/warehouse.py",
+      "sha256": "b0410970fec177c0b509574fe980a324b1e3b1d3dadee4130237877fa8d31c9a",
+      "bytes": 105212
+    },
+    {
+      "path": "assets/decor/awning.py",
+      "sha256": "0958b26d29a4a28af1b6da196375111cde128e2204955430764dd5a7429c473c",
+      "bytes": 29329
+    },
+    {
+      "path": "assets/decor/banner_crown.py",
+      "sha256": "950b4a6211f6ae8cb61f64b176f1efc2f42b0b3bdf2490dbc3e140929aad8fa4",
+      "bytes": 38332
+    },
+    {
+      "path": "assets/decor/bunting.py",
+      "sha256": "c36c30c9a92528b34f2cb7869418662b733708f807068b710e328a6a791b2f9a",
+      "bytes": 23068
+    },
+    {
+      "path": "assets/decor/crest_cartouche.py",
+      "sha256": "21884f618c77598066b0c94d82b356bcac17197ee9790fd9315cae7a7467576a",
+      "bytes": 50861
+    },
+    {
+      "path": "assets/decor/fascia_sign.py",
+      "sha256": "7df476a87aed2d7ccae63a4c9d454e1e9d296cd7ffc0706c91b665e0b6f49af7",
+      "bytes": 47376
+    },
+    {
+      "path": "assets/decor/flag_wall.py",
+      "sha256": "0c3cad0605039f7ebb052ab4cc63b82a2a1a04bbcfe8e78e05f0b1046a388bc9",
+      "bytes": 33136
+    },
+    {
+      "path": "assets/decor/hanging_basket.py",
+      "sha256": "b259d8909979ecdff7be5acf255f4f51f1c7a702708582506017605fe1bb99fe",
+      "bytes": 55965
+    },
+    {
+      "path": "assets/decor/hanging_sign.py",
+      "sha256": "d7bd9fd4e9baad9f213415658b19e2eb722f54a1bfcef71c3d9bd245fb02e681",
+      "bytes": 78505
+    },
+    {
+      "path": "assets/decor/ivy_patch.py",
+      "sha256": "83fe310efffed9331de1bd0acb0a4611dd0f4a19950354aa0d8f0b219e78b597",
+      "bytes": 36724
+    },
+    {
+      "path": "assets/decor/plaque.py",
+      "sha256": "06044fc520474dd86ed1e3530413a2dec327c9b221233c2f34eca83f22aede44",
+      "bytes": 51634
+    },
+    {
+      "path": "assets/decor/shop_mannequin.py",
+      "sha256": "60e95c7a056339498116cc34964945aaffeef377322ac1573d68a1264d110e5e",
+      "bytes": 56419
+    },
+    {
+      "path": "assets/decor/statue_figure.py",
+      "sha256": "d8398830cff6f57e950beecc2d56156c7eb7e2aec679f2b4950d03b132e9be10",
+      "bytes": 74662
+    },
+    {
+      "path": "assets/decor/wall_clock.py",
+      "sha256": "8b15e0405f2a240aef44fcee3b4442aae8a19a3fd7c7bca184d28f29f7c46abc",
+      "bytes": 33020
+    },
+    {
+      "path": "assets/decor/wall_posters.py",
+      "sha256": "f7451724d3400383ae1637aa3bd6396aa7a33a153c0d6f05c919055dffddb500",
+      "bytes": 74971
+    },
+    {
+      "path": "assets/decor/weathervane.py",
+      "sha256": "0b2cf08302a6af59960b6b62f272190ec1e7c36509e7e47ccb97834c5d88d3ed",
+      "bytes": 43437
+    },
+    {
+      "path": "assets/decor/window_box.py",
+      "sha256": "a9597232b88207fb3f5e3ab167e2d6c6a8ad9d3c5200e3d1a9aa74db56bdc9e6",
+      "bytes": 59473
+    },
+    {
+      "path": "assets/lighting/brazier.py",
+      "sha256": "9f34bda55b4592696679daf519b7b7bc36140ab58d4139a99f1d39f28be63a3b",
+      "bytes": 45221
+    },
+    {
+      "path": "assets/lighting/festoon_lights.py",
+      "sha256": "e5a893e6f956b0be5bf742245d013b208fc357aabba5a636f72c22eb01b968f0",
+      "bytes": 32173
+    },
+    {
+      "path": "assets/lighting/ground_lantern.py",
+      "sha256": "8ea71350181126bc8c868fd87a73aa44238946538db134342e60423788f8f360",
+      "bytes": 50831
+    },
+    {
+      "path": "assets/lighting/hanging_lantern.py",
+      "sha256": "3e5070f70d4ae128b287c08338a9570ee9438335835537549dd132760ba1b2d8",
+      "bytes": 51352
+    },
+    {
+      "path": "assets/lighting/lamp_post_gas.py",
+      "sha256": "baa0725f57ced26eae54eda9bc9e929f22ada46c7cd17ae5d65907e22a5a124a",
+      "bytes": 41735
+    },
+    {
+      "path": "assets/lighting/lamp_post_globe.py",
+      "sha256": "f404e4991a3712f454f9e3658ea027080c81c18aa0ea658f81cc2af9aa8c3830",
+      "bytes": 50666
+    },
+    {
+      "path": "assets/lighting/lantern_head.py",
+      "sha256": "99522bf6456b2d08863cf00a3545d154f835ab7e2881858be540a42746fb70de",
+      "bytes": 48752
+    },
+    {
+      "path": "assets/lighting/marquee_sign.py",
+      "sha256": "d19491aaebabceeba9e2d11dcb92bb5d5000eb2617b538c0f85753436438de04",
+      "bytes": 28424
+    },
+    {
+      "path": "assets/lighting/neon_glyph.py",
+      "sha256": "115a6c052bd6e80360df2415cae86e862299a3318a1d9fa644c01cb1c55d54be",
+      "bytes": 54570
+    },
+    {
+      "path": "assets/lighting/neon_sign_vertical.py",
+      "sha256": "7a213f109fd14bc4b0861fa98d395b0fba813de756f0d1bc7b9d2d83a652e103",
+      "bytes": 40814
+    },
+    {
+      "path": "assets/lighting/paper_lantern.py",
+      "sha256": "0971a626a5a62e1a63f18b622790fa9b69b5bdef87bf509a37fdd213d57da6d1",
+      "bytes": 35355
+    },
+    {
+      "path": "assets/lighting/table_lantern.py",
+      "sha256": "47d4a45c2c6c342ee9893eecbd03f2faf549e8fff67d6167721312b6162d7a4e",
+      "bytes": 38776
+    },
+    {
+      "path": "assets/lighting/wall_lantern.py",
+      "sha256": "84c26f93fc4747a7fe2bd21b33213ae52e955e56c2289e1522e6e632b763c77e",
+      "bytes": 59302
+    },
+    {
+      "path": "assets/lighting/wall_sconce_candle.py",
+      "sha256": "aee020f24fc58bc7f7cd52398830ad7708d718839a67f74d50f0d004ef16a326",
+      "bytes": 20818
+    },
+    {
+      "path": "assets/plaza/balustrade.py",
+      "sha256": "c2b625571da918799ba291430bd980e85ed8016f5dc2f6b1a2ea679858552592",
+      "bytes": 90172
+    },
+    {
+      "path": "assets/plaza/bandstand.py",
+      "sha256": "fc460d9bbd1301394aa2ca2347cf5ad82f090fe6d767e20ae11b3209b4272fc9",
+      "bytes": 50762
+    },
+    {
+      "path": "assets/plaza/bridge_stone.py",
+      "sha256": "98093ff54f7a47cab993dd97a042d400fc0f4b82b2680750da7add1c487811b4",
+      "bytes": 65058
+    },
+    {
+      "path": "assets/plaza/canal_wall.py",
+      "sha256": "0234bb616b6e86fe09ff1813718687ad1ba1d78e6b63b53218f1038cbda746b2",
+      "bytes": 67951
+    },
+    {
+      "path": "assets/plaza/fountain_tiered.py",
+      "sha256": "1d6c09b18c4deaef008b9fab0c183009821972a8539a4afb3ce50715577874c0",
+      "bytes": 127598
+    },
+    {
+      "path": "assets/plaza/gate_pier.py",
+      "sha256": "1dbd418788fb546f903641c4ae58e9ef4b6e85d465203c9d31e18b4743a5b539",
+      "bytes": 39058
+    },
+    {
+      "path": "assets/plaza/iron_gate.py",
+      "sha256": "443d5a47910c18fdfb6e03efe7b2acb3a33342334473ef5a31b84297fc748f7f",
+      "bytes": 37596
+    },
+    {
+      "path": "assets/plaza/iron_railing.py",
+      "sha256": "dc91990d8fe47aee9b7490e3e4cd92f9c31bcab56791444bc2eb1a59fdf74a62",
+      "bytes": 50272
+    },
+    {
+      "path": "assets/plaza/kerb_gutter.py",
+      "sha256": "f3c352ca2490df9f866cb22e18e8a5c5ae852f7116c2c3fd38ad0dab2731987c",
+      "bytes": 46623
+    },
+    {
+      "path": "assets/plaza/paving_patch.py",
+      "sha256": "8a3fbc70c9de3f167038e3e8e8adb738988892a124128be8bb96ad6516804c5e",
+      "bytes": 54809
+    },
+    {
+      "path": "assets/plaza/pergola.py",
+      "sha256": "43cb640b9f3b12e75c1374ab81488c1a0787f3b1c9e2d9fb5e6e7fc2ce45af0f",
+      "bytes": 54251
+    },
+    {
+      "path": "assets/plaza/retaining_wall.py",
+      "sha256": "aee5d28dc90fd2cb5fcc51cfbf61c1168061131842817d70cab05b0e6601e6a3",
+      "bytes": 43247
+    },
+    {
+      "path": "assets/plaza/stairs_plaza.py",
+      "sha256": "2d37811b1eb37ee9bcd98d0d3f3cf1e7a6c5dae28ae45ce8c3953c63ee730e0b",
+      "bytes": 62234
+    },
+    {
+      "path": "assets/plaza/tunnel_mouth.py",
+      "sha256": "0f035b9156064f017333eae8745089ad0f40c6ac9fdae7e8c84ab0425256c838",
+      "bytes": 49377
+    },
+    {
+      "path": "assets/plaza/wall_fountain.py",
+      "sha256": "461af79c4e73aafb65a0160a23ea6117400fc22ec4078f0edd66e959fbe9a47b",
+      "bytes": 70219
+    },
+    {
+      "path": "assets/street/barrel.py",
+      "sha256": "30f4b7f3193ee9d6ed85ec390b150ba7d78f24aba2e659701442411deb1d981d",
+      "bytes": 82354
+    },
+    {
+      "path": "assets/street/bench_park.py",
+      "sha256": "0b334754e9ee043595714f0d870ad516aa575ae8df3ab9f013d8d3fe4aeb37ce",
+      "bytes": 41583
+    },
+    {
+      "path": "assets/street/bench_stone.py",
+      "sha256": "83844e964269abc41517bd654af12dfdd69e5fae7ed1b094217c387f35783a02",
+      "bytes": 55886
+    },
+    {
+      "path": "assets/street/bicycle.py",
+      "sha256": "a163d38220b4389da3861ca463499c825ca794fbc155ae9f9c1301080f75078d",
+      "bytes": 41526
+    },
+    {
+      "path": "assets/street/birdbath_sundial.py",
+      "sha256": "54622d0bd13c70b8b0d05cbe28dd9035094fa46d9cd5291e0ab17eddb72bf1ae",
+      "bytes": 62267
+    },
+    {
+      "path": "assets/street/bollard.py",
+      "sha256": "29b887a5775fc69b1a32515cdc29126de1b672f20411238d71b8d0984fee86a9",
+      "bytes": 39692
+    },
+    {
+      "path": "assets/street/bucket_set.py",
+      "sha256": "d0f8089079554b07b147d693eb67ff1570d92a15a467a22987ab8d45e5548960",
+      "bytes": 51025
+    },
+    {
+      "path": "assets/street/cafe_chair.py",
+      "sha256": "786bc92b59c680bcb364eb47eb7f0b98921b4f4bbf7d143c53d23c8350d8900a",
+      "bytes": 42387
+    },
+    {
+      "path": "assets/street/cafe_table.py",
+      "sha256": "7bb978b26573ab653a64a9d031bcb07eaa2c70d6b9a33471c570c53e18a25cf3",
+      "bytes": 47587
+    },
+    {
+      "path": "assets/street/cat.py",
+      "sha256": "3a6dca495f72c7b61cd7ea5b69215a6b25c07b22b57280f72b1c8459d5af03ca",
+      "bytes": 110024
+    },
+    {
+      "path": "assets/street/cellar_hatch.py",
+      "sha256": "783071413a36c53b137c56509a95d00d894bb74771b1dbd8043aa634e9328606",
+      "bytes": 44897
+    },
+    {
+      "path": "assets/street/chain_barrier.py",
+      "sha256": "43f72ce296e7bc0436d3bf2233333cf6daa1645e6da166057d42b7673068288d",
+      "bytes": 43871
+    },
+    {
+      "path": "assets/street/crate_stack.py",
+      "sha256": "ad407f1d15fe78c82c0b8e96689df1953e33f833e3108c8d431d605cc3e8c7fb",
+      "bytes": 45247
+    },
+    {
+      "path": "assets/street/drain_cover.py",
+      "sha256": "cae3be28b3ac59a66d422580213ba2fa8aaf9818f0f573f3d7e5ee52d4f59311",
+      "bytes": 54591
+    },
+    {
+      "path": "assets/street/fire_hydrant.py",
+      "sha256": "4b356c3ea387ed7c52267f906549bdf5571c07d1d5110e9f43df5bc672f57dc8",
+      "bytes": 25501
+    },
+    {
+      "path": "assets/street/flower_pots.py",
+      "sha256": "7c902b72661ea0b5c62f726d2c33834a557a45ebed5b682e5d6fce6cfda82df0",
+      "bytes": 46743
+    },
+    {
+      "path": "assets/street/hand_cart.py",
+      "sha256": "4c77f4368cffd0e995640858250296c55aca41cfd7cf5805fb4b7ff4377e6f80",
+      "bytes": 66907
+    },
+    {
+      "path": "assets/street/ladder.py",
+      "sha256": "cd1a79b2dbdf1cdc5048db0c5f8d31a800f8702042d6f08e90c48b5f58a9260a",
+      "bytes": 35031
+    },
+    {
+      "path": "assets/street/litter_bin.py",
+      "sha256": "d7a82a6a3fc487346c6248ae1fa465ea013b66ab9d1e2d18ed37c2cdbdd7234f",
+      "bytes": 29046
+    },
+    {
+      "path": "assets/street/luggage_stack.py",
+      "sha256": "60a0089f54363279fc710cb75abf1c0821bdacdc09727aa6dac806f52030c6f0",
+      "bytes": 42615
+    },
+    {
+      "path": "assets/street/market_stall.py",
+      "sha256": "f8fe9921c601e1c5fa272cfcd43fe7ee4a883985ffae544fecadb9cd3b8b2036",
+      "bytes": 65960
+    },
+    {
+      "path": "assets/street/menu_board.py",
+      "sha256": "d297fedd46c57468d9b5af8040aa1dbff7c882bbb994a2670c99a3ccfa368f99",
+      "bytes": 34519
+    },
+    {
+      "path": "assets/street/milk_churns.py",
+      "sha256": "c65f32cef6e858807d57cc465a8856af4d271d8d834b5303a7002f126e08b39d",
+      "bytes": 33290
+    },
+    {
+      "path": "assets/street/mooring_post.py",
+      "sha256": "6cd60a69168244754d5d78c165ae96a617c63f2e0484cddf083db95b07d63e03",
+      "bytes": 56751
+    },
+    {
+      "path": "assets/street/newspaper_kiosk.py",
+      "sha256": "dbc5ab351388dbddcf98b6d5878285560e913872fbe95ae7cfeb4b6e9aa8b64e",
+      "bytes": 64978
+    },
+    {
+      "path": "assets/street/notice_board.py",
+      "sha256": "a137cfb73f13654775023124b9be540b0787cc8dd682a7fc048eff348931e66f",
+      "bytes": 39533
+    },
+    {
+      "path": "assets/street/parasol.py",
+      "sha256": "f32daeab08ee081b5e73ef8c4c0a25da60ab3605058267336299a2921f79e9fd",
+      "bytes": 59454
+    },
+    {
+      "path": "assets/street/pigeons.py",
+      "sha256": "72c6fc5885355bc87b29eb5d4798c4a2d3f7ef3665e35cd8ea1a8d2a9f1d0cd0",
+      "bytes": 40020
+    },
+    {
+      "path": "assets/street/planter_box.py",
+      "sha256": "bd0a44098770c1b994999c473e8bbc73c412db4f8cb1a1c584abee5abcc99c52",
+      "bytes": 52184
+    },
+    {
+      "path": "assets/street/planter_urn.py",
+      "sha256": "d0aebf75bd04c9581af0e739279d9d0d0e0c922e5c34703c5ebbd920e5390bb9",
+      "bytes": 60347
+    },
+    {
+      "path": "assets/street/post_box.py",
+      "sha256": "fda89de5fd42d02653617c45e98f77673ca4a41acf78c665428cdc4f8f400c06",
+      "bytes": 53462
+    },
+    {
+      "path": "assets/street/rowboat.py",
+      "sha256": "4153694a75fea768b6d6348a83b47b83cb5520c67c50629c4733a9dc31907a04",
+      "bytes": 70369
+    },
+    {
+      "path": "assets/street/sack_pile.py",
+      "sha256": "dc0eb93312f15121a56c2673e32f314e8e09f6fe035d4f7c83e029804713c23c",
+      "bytes": 56699
+    },
+    {
+      "path": "assets/street/signpost_finger.py",
+      "sha256": "f0dfe13ec77f1a514a6e0a29a638128354d32fb71af67f814b0de04ed694c62e",
+      "bytes": 23556
+    },
+    {
+      "path": "assets/street/street_clock.py",
+      "sha256": "9017946cbaae4c4c0de155435da8b336d7f9be06d7c867d422b13e5ef5129b4c",
+      "bytes": 44744
+    },
+    {
+      "path": "assets/street/tree_grate.py",
+      "sha256": "b5edb6b3361d7f9d667c1c88722733e8ab19cc3b24594c5afff0202d7676ee8c",
+      "bytes": 39588
+    },
+    {
+      "path": "assets/street/water_pump.py",
+      "sha256": "7fd7b84742e0bb23805936ecab511087770827825c35ad064c3dcc0cdaf719ad",
+      "bytes": 61516
+    },
+    {
+      "path": "assets/street/well_stone.py",
+      "sha256": "2ae54cf8abc2ece6bdcd4f9d4c98953233777a91fce17bfc56a71291d1f7deb7",
+      "bytes": 74844
+    },
+    {
+      "path": "assets/street/wheelbarrow.py",
+      "sha256": "50fcd9c702bf8c526296b7d11b869f73f8b42e442c6cd8ffc8b9dc84be7bc2b8",
+      "bytes": 34883
+    },
+    {
+      "path": "assets/veg/flower_bed.py",
+      "sha256": "82d32c2b4e430131a604a3dd4cf5bad8d2bacbafffa2aca2fe1a0763b5d25f13",
+      "bytes": 93251
+    },
+    {
+      "path": "assets/veg/hedge_run.py",
+      "sha256": "eed08070e6c83f09c6f70103445de6dd41e3683f96b8fa2a4432e4166ef0928a",
+      "bytes": 50473
+    },
+    {
+      "path": "assets/veg/pavement_weeds.py",
+      "sha256": "aa63f88567be014cc6f96e522578ffbf74493af9daced831b88f7555fea70756",
+      "bytes": 65099
+    },
+    {
+      "path": "assets/veg/topiary.py",
+      "sha256": "cf1f4f8105eca73240f89054cfd7571c4c659ed135e4768c7830bbf73273f4ec",
+      "bytes": 42962
+    },
+    {
+      "path": "assets/veg/tree_cypress.py",
+      "sha256": "a3434255daddfc821d0fc9b346de305f9f0018c8d510875685ca1abe6dc295c1",
+      "bytes": 47354
+    },
+    {
+      "path": "assets/veg/tree_ornamental.py",
+      "sha256": "c682f318ca5ec8101102e4dcbe3e1fa357cf3d5dbbea513dcb2a9bb2fa7855d9",
+      "bytes": 60163
+    },
+    {
+      "path": "assets/veg/tree_plane.py",
+      "sha256": "f7f59f5d0f06dba4b43f18b12f7d2a4f5b82a232312ac4bfd04812a7115b935b",
+      "bytes": 113222
+    },
+    {
+      "path": "assets/veg/vine_wisteria.py",
+      "sha256": "5c55148f1d97d71c822c55796b89b6ee7704a327cd346dbe6d7d92211b90fe70",
+      "bytes": 56348
+    },
+    {
+      "path": "docs/API_TEX.md",
+      "sha256": "ef93b461277f93c21a48e49712ecd5e2d148c2abef3267a4355c78812c6f935e",
+      "bytes": 7201
+    },
+    {
+      "path": "docs/API.md",
+      "sha256": "2dd147c5bdc82b2e868a80f2186d433f8bcf5a7ee52c5eeb3c7861efbfb3a572",
+      "bytes": 51124
+    },
+    {
+      "path": "docs/AUTHORING.md",
+      "sha256": "f9a2245bd9547811dd9e22b44526fa84df1a02d4d40bb99be359a8d22da89724",
+      "bytes": 12284
+    },
+    {
+      "path": "docs/catalog.json",
+      "sha256": "885f5adaa170a9f8d1a11298c278baf1e0c7a7f1df77eb117d5fb354a3f71264",
+      "bytes": 102751
+    },
+    {
+      "path": "docs/gltfloader/README.md",
+      "sha256": "38a5be8a2b42a13433928954ce2e7a5933368118688d06e68713147079fb1e09",
+      "bytes": 2393
+    },
+    {
+      "path": "docs/gltfloader/SUBMIT.md",
+      "sha256": "61b37a26e59ed973b22e95a3e3d5e8ee8a23f81fe58e446cb9baebdfc1e84928",
+      "bytes": 4459
+    },
+    {
+      "path": "docs/gltfloader/tier-a-gltfloader-msft-lod.patch",
+      "sha256": "41e19435647a3e33eceabe888535f7d75dee7c770ef1b94bb9e5ad586b7ccca1",
+      "bytes": 17001
+    },
+    {
+      "path": "docs/gltfloader/tier-a-PR.md",
+      "sha256": "6cf0d7dca1b40d1a1ed8d5c745e3844b102a392abdb4f27dcf94c8736f10c002",
+      "bytes": 9827
+    },
+    {
+      "path": "docs/gltfloader/tier-b-gltfloader-lazy-lod-range-requests.patch",
+      "sha256": "9a8cf7440941316cb7f03a4240fcb23be33e22f46f9ff3232821d274a6b7e564",
+      "bytes": 51908
+    },
+    {
+      "path": "docs/gltfloader/tier-b-PR.md",
+      "sha256": "77df923d12ab4227501b5e8b4354b0eec85d62a7588191d245aa3c87a7e3e701",
+      "bytes": 19880
+    },
+    {
+      "path": "docs/img/fountain.jpg",
+      "sha256": "649ea37929cff19ead9bd131569ed0bba90f8e685a020f2cb190019384dc3fdc",
+      "bytes": 170670
+    },
+    {
+      "path": "docs/img/gate.jpg",
+      "sha256": "93ed362e43e95084127e1fa0df23c1fc52546b955aca98d387b1ae4eb5473079",
+      "bytes": 155924
+    },
+    {
+      "path": "docs/LOD.md",
+      "sha256": "3125f96da04e902d3ab716a989fddbbecab55d772a57f85218685e9bd796587f",
+      "bytes": 37219
+    },
+    {
+      "path": "docs/materials.json",
+      "sha256": "e6f2859760096090169d603496aa7e45681e3009b7bb0a3a52c886eb1918d6a7",
+      "bytes": 32377
+    },
+    {
+      "path": "docs/MATERIALS.md",
+      "sha256": "fc474313b47b504776845e41c4afc0001632001ec0af2f12bbc0d832002f45f2",
+      "bytes": 7815
+    },
+    {
+      "path": "docs/QUALITY.md",
+      "sha256": "c39df6996a7d1d5ab330e708fafea1beb9d1a326090c91064d644438c54ccafa",
+      "bytes": 5110
+    },
+    {
+      "path": "docs/TOWN_QUALITY.md",
+      "sha256": "a0f90d55cec04f3db040bfb9c0c5e4a06b944de6998a80704ddc97ff03310c16",
+      "bytes": 6640
+    },
+    {
+      "path": "docs/USER_PROMPTS.md",
+      "sha256": "57e7110b593afaafcdf25eefb7e9ad1aa0d7d11075256b6585ddd36a7cd5a082",
+      "bytes": 29865
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c8f56fcaabb67585a833b23026b7776221910d5c93e8ae94137ff1f0d6c81e04",
+      "bytes": 1074
+    },
+    {
+      "path": "materials/ashlar_limestone.py",
+      "sha256": "202022c6a44f671e834f157060839d1a4f24e593278797b8e25038981bcd380e",
+      "bytes": 15232
+    },
+    {
+      "path": "materials/bark.py",
+      "sha256": "54aa5217979c6feaee1dbd05a056ccc7f0a082a45941401fc27796f9f3e1ccef",
+      "bytes": 15053
+    },
+    {
+      "path": "materials/brass.py",
+      "sha256": "fa51d31213f288c4f12a068dd73ea3bde1421a824febc800f48762b312b3b7b5",
+      "bytes": 9320
+    },
+    {
+      "path": "materials/brick_ochre.py",
+      "sha256": "c1016305f51ae9295e2e7a3f288d6c2de291fca3c5e3a5b4fa7bb121f3b4677e",
+      "bytes": 8846
+    },
+    {
+      "path": "materials/brick_red.py",
+      "sha256": "c8c7f1c717d4226a3204e7af5eb074f7c720fc0eeed206c6a7e2c8e43366a717",
+      "bytes": 8727
+    },
+    {
+      "path": "materials/bronze_aged.py",
+      "sha256": "45cbed65e53b0be3f46a096b0a10b9bca08bf91b59882a23d1ac7220030208c2",
+      "bytes": 7500
+    },
+    {
+      "path": "materials/burlap.py",
+      "sha256": "607c81b10a429adf39b837baa76491d7a7a84e7abf70bc8c629ff48995e25b71",
+      "bytes": 6786
+    },
+    {
+      "path": "materials/canvas.py",
+      "sha256": "00b4363597f2c343ee7dec18cad4173bb19394ae2d084786bc4d8cc5aa68da48",
+      "bytes": 8449
+    },
+    {
+      "path": "materials/ceramic_glazed.py",
+      "sha256": "61bedc81cebaa30a656c0413b8b1857ba703b4422f53f8b45024931fd052bee9",
+      "bytes": 9558
+    },
+    {
+      "path": "materials/chalkboard.py",
+      "sha256": "806d44642f13c911a51d1e49e2a28ac4d37ea2463dc15a8a2200f1ee3153f561",
+      "bytes": 15119
+    },
+    {
+      "path": "materials/cobble_granite.py",
+      "sha256": "ea5ec4f1328baf5c93d9c9f8a352469aeff751b68a24bad4ff5d6e59bab2cdf6",
+      "bytes": 9535
+    },
+    {
+      "path": "materials/copper_patina.py",
+      "sha256": "5c8988f15899327fc574ea5269435fefe9e7763c1c158c3cf98249ac85211779",
+      "bytes": 15261
+    },
+    {
+      "path": "materials/flagstone_york.py",
+      "sha256": "cdfe314e2774ae10f1b773818dfab8c4bcacf5a0fe1362c543fe85da95e12422",
+      "bytes": 17115
+    },
+    {
+      "path": "materials/gravel.py",
+      "sha256": "a39fc2eed85f002293b84dcd5acd5e80e2ff18ddab4d0910ed280476664dc4f2",
+      "bytes": 8890
+    },
+    {
+      "path": "materials/hedge.py",
+      "sha256": "bc23c648337df64cbd19541dba18e04659e76c7d1a26ed65649512f0e443d43d",
+      "bytes": 11401
+    },
+    {
+      "path": "materials/iron_painted.py",
+      "sha256": "0b0461498e94ca16bae69b86a3a55a8bab1f8c186620bad871221c933d6a4895",
+      "bytes": 7146
+    },
+    {
+      "path": "materials/iron_rusty.py",
+      "sha256": "3e6b727112f146042ef34c7c511c927f1a2bf29d57f005ecba19cd1a61f8603e",
+      "bytes": 5467
+    },
+    {
+      "path": "materials/iron_wrought.py",
+      "sha256": "202276edc8fbde22b7604cacefc44b75be0de48805e6f2bb3ca1aedc69bd0064",
+      "bytes": 6554
+    },
+    {
+      "path": "materials/lead.py",
+      "sha256": "fbfe92a0f735212de658308fd341aefeb2e1b32c22f14f843bba8bb504a07953",
+      "bytes": 16781
+    },
+    {
+      "path": "materials/leaf.py",
+      "sha256": "32d1655647755e3ebef72b5d24267cae13a5c9dedd82eb0d25d73fcea82ea395",
+      "bytes": 7422
+    },
+    {
+      "path": "materials/leather.py",
+      "sha256": "ebab33bd87fb82eda8f9ed937d9c2db1ec2cdf5cef59ad2dafbb6a01649f6f8f",
+      "bytes": 8691
+    },
+    {
+      "path": "materials/mortar.py",
+      "sha256": "2fdfb13157f76b186db7a940df1ad31ddc829c02764f59dd81a692fc3e053004",
+      "bytes": 5423
+    },
+    {
+      "path": "materials/moss.py",
+      "sha256": "92ad24c9530a5111c11072f4fc94985fb018b51f007f29b5b9e1f7c34bd8aeec",
+      "bytes": 6286
+    },
+    {
+      "path": "materials/paper.py",
+      "sha256": "de5a88aef3ccb3f7cd7d3b20ca20dca54e372dc941af5a5f9223ac3021f71d5e",
+      "bytes": 12524
+    },
+    {
+      "path": "materials/plaster_lime.py",
+      "sha256": "1f9fd74ddf3629f7f6ec4c4af203b5786507221f4f55434fada6b78a644656df",
+      "bytes": 13440
+    },
+    {
+      "path": "materials/plaster_rough.py",
+      "sha256": "10200f7d675f782ee4d5413810925b7b51fb4cb432cb3631d9782f253ed2851b",
+      "bytes": 7804
+    },
+    {
+      "path": "materials/roof_slate.py",
+      "sha256": "fb10809d5cfe8ff69fc7434789d111bda2004e579d9e44d9e57da454023a6115",
+      "bytes": 14265
+    },
+    {
+      "path": "materials/roof_tile_clay.py",
+      "sha256": "723d604d1a3fffe540bdae8dc362bd097de8614d49e05b54435cfbc9aff11261",
+      "bytes": 11167
+    },
+    {
+      "path": "materials/rope.py",
+      "sha256": "10063c26fed4156823f3ab1b40d4e95165863e518d2a0002e9f71572b0e01778",
+      "bytes": 6559
+    },
+    {
+      "path": "materials/rubble_fieldstone.py",
+      "sha256": "994b88399d726a0d53e99d3b8f97eb3869cd59eb59ca5ee3b6991f94d4be2dab",
+      "bytes": 10780
+    },
+    {
+      "path": "materials/sett_basalt.py",
+      "sha256": "3a6c599128320db46649deab5422543a650d27796133889f38f3bd05dec71ce2",
+      "bytes": 9947
+    },
+    {
+      "path": "materials/slate.py",
+      "sha256": "f1c2ef61fbc00607545bd6747cd27de495d7c8a61d475b1b89d4b2ed9e583f48",
+      "bytes": 5197
+    },
+    {
+      "path": "materials/soil.py",
+      "sha256": "2b5cb12b891deb3503aebb5905ba415e34d3e1f43aa5c45330f1155db83cb07a",
+      "bytes": 11437
+    },
+    {
+      "path": "materials/stone_rough.py",
+      "sha256": "d9c39e055a63128064edb94acb3d0af0876e72a2fd4ec6a4ec9ba29767c391da",
+      "bytes": 22758
+    },
+    {
+      "path": "materials/stone_smooth.py",
+      "sha256": "80d2a0417e23e4a4ba7f7c0c4f16a40e2b5aa08f0f7bcfa31de05af6c72fc411",
+      "bytes": 17742
+    },
+    {
+      "path": "materials/terracotta.py",
+      "sha256": "b86520977471d66c86072d14c086a8566c28e9882871cc54fa6b8146c10a72a0",
+      "bytes": 9560
+    },
+    {
+      "path": "materials/wax.py",
+      "sha256": "0cf5b30317da5d1faf6d7c32b7a80baab1185e7e1f1cf5969cb02a435791b48d",
+      "bytes": 7556
+    },
+    {
+      "path": "materials/wicker.py",
+      "sha256": "32727348fef1d95f4fd637b3f144eb103f074b2e72f668dd4bc0b0c936db6422",
+      "bytes": 7240
+    },
+    {
+      "path": "materials/wood_endgrain.py",
+      "sha256": "5a7a9eec5438060c3abfc52d61fb72334aabbf0caa9847d5342351d599fe5aea",
+      "bytes": 35581
+    },
+    {
+      "path": "materials/wood_oak.py",
+      "sha256": "a7d9460cc57dfe7a4433def6a337419b21d0d53d254791166164bbfe925b0b3f",
+      "bytes": 8609
+    },
+    {
+      "path": "materials/wood_painted.py",
+      "sha256": "be07ba6605265cecc7956d3cc2b325f7c559037974f81d691efcd62d709ca46e",
+      "bytes": 8717
+    },
+    {
+      "path": "materials/wood_planks.py",
+      "sha256": "5a20f0ffa7708bbd17be4bb4565a3c1156e377ca4ba36d9ebb51c585a24ee0a9",
+      "bytes": 18069
+    },
+    {
+      "path": "materials/wood_shingle.py",
+      "sha256": "f5ed2ba5cd5b20512f958eb4a87806db045ebf139c3af19d798760fe3e70c290",
+      "bytes": 10665
+    },
+    {
+      "path": "materials/wood_weathered.py",
+      "sha256": "45f56e8598c62959abdaa8195f944d1f37036674813d8529fd2e17bc2aee0585",
+      "bytes": 8907
+    },
+    {
+      "path": "materials/zinc.py",
+      "sha256": "dcad6658bec101082903462bcd7077f4a0705656bbd3b6f9019dd3a5eaa304f0",
+      "bytes": 5482
+    },
+    {
+      "path": "out/web/_nextglb/town_best.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_best.glb",
+      "sha256": "d825f895f732a18aaff1968474f41fa06834fa28fa64e09381e50d4ebd1ce87c",
+      "bytes": 52663408
+    },
+    {
+      "path": "out/web/_nextglb/town_lo.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_lo.glb",
+      "sha256": "646b51718e616338e0064c85a888649b3e8fdce2bb313969155c34e4fe5b1bef",
+      "bytes": 6439860
+    },
+    {
+      "path": "out/web/_nextglb/town_mid.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_mid.glb",
+      "sha256": "b7fde0f48197ce9b6d82aa1319c37fc85c8cb93128228670af2f54ea7ea6aabc",
+      "bytes": 11759736
+    },
+    {
+      "path": "out/web/_nextglb/town_near.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_near.glb",
+      "sha256": "0a5b38a836fdf02a4af2d8b2b04bf17cd8723eaf1f9a4bd123501fa3e3a9ccc1",
+      "bytes": 31621044
+    },
+    {
+      "path": "package.json",
+      "sha256": "a56e65baf02a99f90e9219a0733f5badced86506cb1c62a31340effd281f74c6",
+      "bytes": 491
+    },
+    {
+      "path": "prompt.md",
+      "sha256": "b08c2137229f08813b78f6312ae1f12535cb5209ce6d8a47b940016189a2e2da",
+      "bytes": 68231
+    },
+    {
+      "path": "README.md",
+      "sha256": "c3b676b99fdd0d6e1b86ebeee11e3fe68a4628e438bad0a84278b1295c179f7c",
+      "bytes": 13189
+    },
+    {
+      "path": "skill/install.py",
+      "sha256": "5e4dd1014a9c0dbfc7f427a7a05fc54b63be367e28d8d77290f04ce249d8b25a",
+      "bytes": 5204
+    },
+    {
+      "path": "skill/references/authoring-lessons.md",
+      "sha256": "4c117be4937bf6e9db733cdab635a5a4d9d8986d37cf0371f117a30af3f4916b",
+      "bytes": 13908
+    },
+    {
+      "path": "skill/references/bake-runtime.md",
+      "sha256": "8753e69ef6fc0dc8f15fbcf6fabdbba735fecd7266260e79cc5ece426f80a098",
+      "bytes": 22245
+    },
+    {
+      "path": "skill/references/composition.md",
+      "sha256": "09aa7ef52bf34a99e27cd0209db102e6fa5ee0777d0bbd63eaa840a50ea26b1d",
+      "bytes": 11174
+    },
+    {
+      "path": "skill/references/delivery.md",
+      "sha256": "a7d7fbb617351501173a493f54c040d09c0cec8cdfa7254b3063f4ed500af7b3",
+      "bytes": 9779
+    },
+    {
+      "path": "skill/references/judging.md",
+      "sha256": "46d16aaf187396945ffa58875b25545a0edbf989deec7ab971ae5688f1a90d5a",
+      "bytes": 8114
+    },
+    {
+      "path": "skill/references/lod.md",
+      "sha256": "41a7cda3bf318aef6c3a411acb75741e7e71c4f51d9d2af814ad3e74c948abe8",
+      "bytes": 9724
+    },
+    {
+      "path": "skill/references/look.md",
+      "sha256": "a80bd30175eca336bda0c73cae465d137666d9931f2dc35802edb38eb262dbf2",
+      "bytes": 12916
+    },
+    {
+      "path": "skill/references/materials-lessons.md",
+      "sha256": "44f5e018499dfa27c4f83370b200dd83a32264f71d42d4cd23051f79811c5003",
+      "bytes": 6093
+    },
+    {
+      "path": "skill/references/process.md",
+      "sha256": "d751c6f046baaf7187733bb5f3a8d50e8242e319a1d11e75b3da3286388607cc",
+      "bytes": 13832
+    },
+    {
+      "path": "skill/references/project-map.md",
+      "sha256": "33653a8eefd648b915a1d40620a7022cf8bfcca331fd957da6b3ad3f843ea5f2",
+      "bytes": 11993
+    },
+    {
+      "path": "skill/references/traps.md",
+      "sha256": "7bb56ad2d6adb2f14fbb4859b95f1dc747d19ab77deccfe02bf4c7db4442aff9",
+      "bytes": 9110
+    },
+    {
+      "path": "skill/SKILL.md",
+      "sha256": "c5ce9f89dd4b49a27f91419750b4e807c4cb450f9e76c4f939400d334c3e0030",
+      "bytes": 12256
+    },
+    {
+      "path": "skill/templates/asset.py",
+      "sha256": "f382429545987c577c903a0fdace4f99216d203e8e862c3383b4bde397cd5cb1",
+      "bytes": 5025
+    },
+    {
+      "path": "skill/templates/authoring-guide.md",
+      "sha256": "475b36de9609edc8c70add1bec6a97323a9ed56913d243272ce13b7e7932fea6",
+      "bytes": 9859
+    },
+    {
+      "path": "skill/templates/brief-author.md",
+      "sha256": "b9082a7af75bf0dc951d6f8947fd3cb5fffe9729d5a498a309c691541319adb6",
+      "bytes": 4108
+    },
+    {
+      "path": "skill/templates/brief-judge.md",
+      "sha256": "10cb69bb9a868ac4692b3ee4b5de5bab7b73c9582f284f5d5b9c0aed33345c5c",
+      "bytes": 2154
+    },
+    {
+      "path": "skill/templates/brief-layout-builder.md",
+      "sha256": "4a6abf40f6f683037fe12a15138efa5af9888b1fb96e00e95a0121f0dfe87d61",
+      "bytes": 4332
+    },
+    {
+      "path": "skill/templates/brief-scene-judge.md",
+      "sha256": "e5081117aa1619a5cfea4fdfe5b6c8990c3d498d5f503382ab81440e3d8a9a16",
+      "bytes": 2044
+    },
+    {
+      "path": "skill/templates/brief-specialist.md",
+      "sha256": "40134d2950b5bec675ebe468d48fc5dd06c945a7fbe16a485fa48e60cbd57640",
+      "bytes": 3874
+    },
+    {
+      "path": "skill/templates/material.py",
+      "sha256": "ffbb2dc256f5b3b6fe95a6c3214fd1b8800278f63dd507f38ab872ac1ac41bff",
+      "bytes": 2741
+    },
+    {
+      "path": "skill/templates/materials-guide.md",
+      "sha256": "a14f1dede512afd44b22fb15e01be2fe645d7b549b29287915adb60446f1cced",
+      "bytes": 5286
+    },
+    {
+      "path": "skill/templates/rubric-asset.md",
+      "sha256": "3051fa39c71e5a9855e26be29f43021209f503d5b4f91cba84092c3f55752c7e",
+      "bytes": 5418
+    },
+    {
+      "path": "skill/templates/rubric-scene.md",
+      "sha256": "3ed1f088cc611649bbe3eafa35e44e4edd6d463fdad4ab3cd7cd0826456ffe44",
+      "bytes": 5763
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "8dadc21c126481ab8ba2e330a9a3d31b69b5e6b6fe0eb63370760f452eb50efc",
+      "bytes": 4320
+    },
+    {
+      "path": "tk/__init__.py",
+      "sha256": "99adc2afff55be12ae0983576f6c5086a1ec0bc6027c65013a823d913c7d3b90",
+      "bytes": 1629
+    },
+    {
+      "path": "tk/asm.py",
+      "sha256": "8bd4f3dc68d1f736bbf26e88533e5a8bced369d98b703f983b77e59ce0b712c1",
+      "bytes": 12069
+    },
+    {
+      "path": "tk/core.py",
+      "sha256": "d60b21e905d4fa9e9682d0cf5dc6f58181642001759b62ff405e3e465fc61fc2",
+      "bytes": 13354
+    },
+    {
+      "path": "tk/final_levels.py",
+      "sha256": "af67a0193b9b3e054393a7b0444a177bc2e1d9d893a48d545ef382f910da626f",
+      "bytes": 35962
+    },
+    {
+      "path": "tk/final.py",
+      "sha256": "341d6803013ee229873cc08ee1e0616bf4b2a9db247bdfd7f7f9155352db74d1",
+      "bytes": 30419
+    },
+    {
+      "path": "tk/geo.py",
+      "sha256": "74711d9b2baf2af02f3b5692d42580edbd3919aede1d861767e3ef557dc66f4b",
+      "bytes": 51469
+    },
+    {
+      "path": "tk/holes.py",
+      "sha256": "16d5a11a04b4daf38d21034e3b2fb848da1b251ab10a4b53efa919ed85bdf5ac",
+      "bytes": 32549
+    },
+    {
+      "path": "tk/levels.py",
+      "sha256": "13579e4f3aafef90e51447082a7d8225b9e3c3a52397d16fbe4866a80b4dc296",
+      "bytes": 29853
+    },
+    {
+      "path": "tk/lodimage.py",
+      "sha256": "257017afb695309b23e699c6df484f6484f4291d2014c40f7b393a921cad4f9b",
+      "bytes": 106657
+    },
+    {
+      "path": "tk/reduce.py",
+      "sha256": "ec92ec5a419c400ec8e8aa60cc4b3a0296d5590bf842be5788f0d6ef64553636",
+      "bytes": 197151
+    },
+    {
+      "path": "tk/surf.py",
+      "sha256": "6a8ebb5d3e3ca93658e3c496d8ff46bde8e1a2c430c5d6578eb4eff26140b9fd",
+      "bytes": 20403
+    },
+    {
+      "path": "tk/tex.py",
+      "sha256": "0d5e4afbd4501a894b4c0ef3cf811721752258bb3f728329115312f97ba40826",
+      "bytes": 32143
+    },
+    {
+      "path": "tools/aomap.py",
+      "sha256": "16345e635da66013e4a6d9a8e356197b61a98cb33aa37922e5a288affa329520",
+      "bytes": 16711
+    },
+    {
+      "path": "tools/bake2glb.mjs",
+      "sha256": "1ae6c49160f8a58e4966812128cc3434318007dbd9ee8d36b42db4a89f77e902",
+      "bytes": 206906
+    },
+    {
+      "path": "tools/bl_build.py",
+      "sha256": "ed2ccb49ce98e78029c7546de117a93bd1c9e74a27597572b76e51e80d20c04f",
+      "bytes": 22300
+    },
+    {
+      "path": "tools/bl_mat.py",
+      "sha256": "6c3b7554cbffeb665bd2e72d75b2f549fd007a9731effbfd9f07f85888cf4f78",
+      "bytes": 2127
+    },
+    {
+      "path": "tools/bl_terrain.py",
+      "sha256": "a49c5d0d25286f417f85e5247726653962b0c1098066ba6d2df96f1da9596b31",
+      "bytes": 4954
+    },
+    {
+      "path": "tools/catalog_src.py",
+      "sha256": "8b29aa321335f4cb248fa79baa4cf62f4f8c14ceaead015b0ad1955d2eab4b9c",
+      "bytes": 73419
+    },
+    {
+      "path": "tools/checks/holes_shoot_glbtown.py",
+      "sha256": "13a4b5a39ff80164e74c2ce8b69efebed62355ca0b1483aa06cf5a39f472451b",
+      "bytes": 1482
+    },
+    {
+      "path": "tools/checks/holes_view.html",
+      "sha256": "1a779697ad747c8a95b826db8eab7536b96f805f7b8f5001f32563097d7587b8",
+      "bytes": 3478
+    },
+    {
+      "path": "tools/checks/holes.py",
+      "sha256": "09c7d8af35acf07890d57b5ac87ca866fd3e3dcb0aa912ef7479fdf54e93ec27",
+      "bytes": 8688
+    },
+    {
+      "path": "tools/checks/zscan.py",
+      "sha256": "77af749a73a74dabc447d83c8fa47fad9a15939428ea990d844244a0978842ac",
+      "bytes": 3054
+    },
+    {
+      "path": "tools/cyclesref/calib.py",
+      "sha256": "601887dadf590e4735d4e2548af1453df02a98ee3409781662e02437e8be891e",
+      "bytes": 3988
+    },
+    {
+      "path": "tools/cyclesref/mats.py",
+      "sha256": "4d85989248d412d0515ea655a98ab85ecc8547348fc588e4557b67e51b66b078",
+      "bytes": 31058
+    },
+    {
+      "path": "tools/cyclesref/post.py",
+      "sha256": "9d873c8c480622c768f3a82548fa98db44bbcab6d8a67cab99bfcef24b4998b5",
+      "bytes": 12843
+    },
+    {
+      "path": "tools/cyclesref/town_cycles.py",
+      "sha256": "0a6b069c90ff7e0874d33e8a98fa6bacb48a72712798af742df5c8650af52e4a",
+      "bytes": 31667
+    },
+    {
+      "path": "tools/fresh.sh",
+      "sha256": "abbb7d3d43c300c19a4f0d40829841edeffc6c86a41d2e50e115a8cdd314dd71",
+      "bytes": 323
+    },
+    {
+      "path": "tools/gen_api.py",
+      "sha256": "1c5b8a2f74cc2b3df24f9273c92303c79a56be3f7f93f4b6254091031c4c7791",
+      "bytes": 4539
+    },
+    {
+      "path": "tools/gen_catalog.py",
+      "sha256": "c42c683b8f1ebdc2e0bec75e920cc23afdf862bfbb3a644a8b0f7502cfc3ea3c",
+      "bytes": 17945
+    },
+    {
+      "path": "tools/glbopt.mjs",
+      "sha256": "a754a93541d63a66714599100eac16ae4b15d3ffc61106ab1aeeb96e25a8606c",
+      "bytes": 47308
+    },
+    {
+      "path": "tools/gpu_chrome.sh",
+      "sha256": "e2bb7ea46b42c8bc06a4db891274acd656c187fad2f1829d845675328956bcdc",
+      "bytes": 2357
+    },
+    {
+      "path": "tools/ktx_layers.py",
+      "sha256": "4dd7df7dc29a9e1585cca8ed1c05da575ad3a4798d1a2c62dd9de5845facd49c",
+      "bytes": 14769
+    },
+    {
+      "path": "tools/lightpop.py",
+      "sha256": "11df25d9401eea5409f5c3856d0a6bfd72c910eee0f23398946d5916a68b9961",
+      "bytes": 33009
+    },
+    {
+      "path": "tools/lod_reduce_eval.py",
+      "sha256": "4a829e345c8c9a36ffcc10b2bd68e505ae26e2716536e38df83cff907cf9bc1f",
+      "bytes": 17385
+    },
+    {
+      "path": "tools/lod_tests/contract.py",
+      "sha256": "7312ae41e747e7f4bfc97710864e6b01e742f92eeb411e5f7607d335f9da4353",
+      "bytes": 13658
+    },
+    {
+      "path": "tools/lod_tests/glbdiff.py",
+      "sha256": "edc57fa758be4b871b9ae8ac37b1d234e7f1817941805514f619866075eeb4cd",
+      "bytes": 3437
+    },
+    {
+      "path": "tools/lsvb_pack.mjs",
+      "sha256": "a3f37da3237bf1d6c5b14ac6d6cf318c503aa4bb0977d57a5af9ec2b3f2e3296",
+      "bytes": 6310
+    },
+    {
+      "path": "tools/lsvb_refit.py",
+      "sha256": "8c01ceca2ad8c7e5e97738308e0b94097868495d339f32af3d35054e36916103",
+      "bytes": 40593
+    },
+    {
+      "path": "tools/manifest.py",
+      "sha256": "eb807a37d3a0d03f28a8b0315271546897280972d96305ac4a009735cb1eab57",
+      "bytes": 8787
+    },
+    {
+      "path": "tools/masterglb.mjs",
+      "sha256": "b8552f7e6b697fae1c923c3531a99a0d3d83842ec5072b9a49a8baedce930ab3",
+      "bytes": 16632
+    },
+    {
+      "path": "tools/measure.py",
+      "sha256": "0ceec670428b7dafd1e44f47c3f1a939fa2e06990f82b3f93d4551613c253b2e",
+      "bytes": 18845
+    },
+    {
+      "path": "tools/perf_bench.py",
+      "sha256": "7632c7ea0f111af558e83810437c635ef90ae123de08711c3b752f2ae2f05f47",
+      "bytes": 11692
+    },
+    {
+      "path": "tools/perf_capture.py",
+      "sha256": "59fa8b22f8c2f4c56ee0bee2fdd4dc5d6a3e1e8627f31d3a217177bb192439ba",
+      "bytes": 3991
+    },
+    {
+      "path": "tools/perf_measure.sh",
+      "sha256": "5269fd58869524f2838a598ba3aa81ef189cf5cc26dcb7800664edac08c1d278",
+      "bytes": 2153
+    },
+    {
+      "path": "tools/perf_sim.py",
+      "sha256": "21bbcc2cb51e68851babb8938f9c66ffb876b8ed3d7a556c0be0c1b64a433291",
+      "bytes": 19386
+    },
+    {
+      "path": "tools/perf_vram.py",
+      "sha256": "61c91cc58c122600f1008118c00fe4a2f6b72814172e9d223290b795b2c81fce",
+      "bytes": 775
+    },
+    {
+      "path": "tools/perf_walk.py",
+      "sha256": "6a2f19260ed0f7c15ac0e2e54c317bcb7df4be7844cc687bad7c2deffa6bfe7e",
+      "bytes": 17002
+    },
+    {
+      "path": "tools/pvs.py",
+      "sha256": "e71b8fe32fe76a49aebcc4676ac98c3e52797bc2925868b2e9035b87be61bc44",
+      "bytes": 12598
+    },
+    {
+      "path": "tools/renderd.py",
+      "sha256": "2bed3e38bdcd36785a9b51219552dc34f1ba356ee05fbcd0b91824621babda68",
+      "bytes": 10285
+    },
+    {
+      "path": "tools/renderd.sh",
+      "sha256": "900e79b7427e3c802046cb664a512aa642b97e9a98669b4a2dd1a4c3df832f7f",
+      "bytes": 1999
+    },
+    {
+      "path": "tools/serve.py",
+      "sha256": "c25cc2204e901357b516da55819f803eb076cc2ccd058571d7c3c050b92f61a1",
+      "bytes": 19277
+    },
+    {
+      "path": "tools/shoot.py",
+      "sha256": "b9128e185a80a3885d2a6c319856b8dd2397b8507e9654d8d8e870d138ee27c4",
+      "bytes": 4734
+    },
+    {
+      "path": "tools/site.py",
+      "sha256": "ac88b723785c4cb3a26071dd6f63419997d2c9e9bb14d8dca8abc300dbd38b57",
+      "bytes": 17867
+    },
+    {
+      "path": "tools/srczip.py",
+      "sha256": "87ee568c0d1a662bac77d2724b54a7168163c6ffeab7c867373db6c941ae920c",
+      "bytes": 10165
+    },
+    {
+      "path": "tools/town.py",
+      "sha256": "79cc16300071578cb0763a155fd50a7141aca43232ff229efc592bb85cfb7551",
+      "bytes": 33334
+    },
+    {
+      "path": "tools/tsq",
+      "sha256": "fb889a4c91d0f7e068315b6790197c3ebe9e0e3fe9b00d7f78c863408064e6e4",
+      "bytes": 19372
+    },
+    {
+      "path": "tools/webbake_bl.py",
+      "sha256": "580dfdd7ca4649291450fbd70f3b0204e9230e8d18b88677e0098406cf87bb09",
+      "bytes": 144642
+    },
+    {
+      "path": "tools/webbake_keep_test.py",
+      "sha256": "dd31a16d972af71794e3e1bb014ece3857e3218a0e60bcd5e910707b25283be5",
+      "bytes": 9015
+    },
+    {
+      "path": "tools/webbake_pack.mjs",
+      "sha256": "2b42a2744a1b0117bb69587f5378e643b8176329410c632dd39f4e89ac3c1304",
+      "bytes": 70122
+    },
+    {
+      "path": "tools/webbake_v1_bl.py",
+      "sha256": "737dece5a27161c081684c51261ef16bfced8c9b3df508133b78f09bb023cbe6",
+      "bytes": 72473
+    },
+    {
+      "path": "tools/webbake_v1_pack.mjs",
+      "sha256": "834df81cc0f89af74d43955f7c0e09d6233b1e118028e6a95e77fc0ee84889e3",
+      "bytes": 35057
+    },
+    {
+      "path": "tools/webbake_v1.py",
+      "sha256": "e65d4f4e3369a08fe0594b1b9fa2ec89c4ad753b2e35f4fd8d4166d8b7d9ba9f",
+      "bytes": 14686
+    },
+    {
+      "path": "tools/webbake.py",
+      "sha256": "277904e3b25e92ff74e6eaf4a793f227799ad6c51b427e6ca2b24cf9b65e7e39",
+      "bytes": 28828
+    },
+    {
+      "path": "town/layout.py",
+      "sha256": "0072d1457811f4dc0ee40ab5371f7da07b256f0664ffa8909c1a447020284d36",
+      "bytes": 204699
+    },
+    {
+      "path": "web/engine/assets.js",
+      "sha256": "be799b7383ed4d3fdd791f3e010aa3ad6ae96adb521dc0ea4833615b9c9a8272",
+      "bytes": 5534
+    },
+    {
+      "path": "web/engine/astc4.js",
+      "sha256": "a9d9e641e2885b062510ff48398a25bfd7b030e60eb15f87a2477529848c1751",
+      "bytes": 22680
+    },
+    {
+      "path": "web/engine/bc7m6.js",
+      "sha256": "4c5a765ee17e83d81df9648be98faa03028b80b1213ead377ccf9da62ba1112a",
+      "bytes": 9714
+    },
+    {
+      "path": "web/engine/ClusteredLighting.js",
+      "sha256": "22fd1eb730e44a4c479adf5cd01b094638eb76abf05559eb3e35f4ce590e07e0",
+      "bytes": 1845
+    },
+    {
+      "path": "web/engine/ClusteredLightsNode.js",
+      "sha256": "a35c6fa50333650a2c5adefeadd9f97c07cb9ddc5e9c1350ac0dec0693f45f34",
+      "bytes": 32276
+    },
+    {
+      "path": "web/engine/engine.js",
+      "sha256": "a5f948dd2fac2f6e64f325346bb08608bc3e1ce6ccd90e318f5c3d72a8334ab9",
+      "bytes": 47579
+    },
+    {
+      "path": "web/engine/glbrelease.js",
+      "sha256": "2ec6440724fc809eff6b057548dc3dc6ae3f6cc66c78e5496050683acebfe2e3",
+      "bytes": 10835
+    },
+    {
+      "path": "web/engine/lite_glb.js",
+      "sha256": "a177e5ac66c85991f979c98a2dc5019a5d4b4382076448413521aaa72406db13",
+      "bytes": 13921
+    },
+    {
+      "path": "web/engine/lite_ktx.js",
+      "sha256": "e468e04a6ef294211b2b745c033d6cfcc7aa70940076a351b3c639ee47098712",
+      "bytes": 20929
+    },
+    {
+      "path": "web/engine/lite_tc_worker.js",
+      "sha256": "8e941ea17cec7b86801561d14a5b1088faeb6fa105ad637b6ef291c50e09d2b5",
+      "bytes": 2576
+    },
+    {
+      "path": "web/engine/lite_tc.js",
+      "sha256": "fec3b53aab8bad8d5034e425ad8a228b76a47363b753f8b25bd897bc492e17a2",
+      "bytes": 23228
+    },
+    {
+      "path": "web/engine/lite_v1.js",
+      "sha256": "5ec78eecca45a2c12ddad9c378e836f697f188432987b3b082649e89b6c9c4d0",
+      "bytes": 61910
+    },
+    {
+      "path": "web/engine/lite.js",
+      "sha256": "2cc48b48c6cefb835f1e9ace978ae6cda6bb11530071572b7f9e56eb6086f4a1",
+      "bytes": 188511
+    },
+    {
+      "path": "web/engine/materials.js",
+      "sha256": "a1bcb43d18065cf85b27ae8bb29db0ae62a44b467d3e181e11f6fb1077f5e854",
+      "bytes": 67293
+    },
+    {
+      "path": "web/engine/natbloom.js",
+      "sha256": "d818f2a1f7dc4bc658afcd1668198d5ae12144249937043b47d1bb7fad0124bb",
+      "bytes": 21624
+    },
+    {
+      "path": "web/engine/net.js",
+      "sha256": "545f286deefa02cfd68ff0e1a3d1e370c6b46706f985e6fd130719a9d8dec221",
+      "bytes": 10619
+    },
+    {
+      "path": "web/engine/pvs.js",
+      "sha256": "efb935570de6606ee066329072c236295c879f9af5e718e9d41d5d7e0db0c18b",
+      "bytes": 33425
+    },
+    {
+      "path": "web/engine/town.js",
+      "sha256": "2db6335b00de2a23b107ecea78fc7c8fad88d963df4829a33794cb9fc98f3333",
+      "bytes": 33144
+    },
+    {
+      "path": "web/glbtown/bvhwalk.js",
+      "sha256": "2a66c0083a3643876d9cb784ed7d071cabc266443526ef5f77d0bcf9f16deab8",
+      "bytes": 14634
+    },
+    {
+      "path": "web/glbtown/index.html",
+      "sha256": "32e193fb972f592d88db4fbbb9167a05ce04e68f410c502bd05749c8d34c942e",
+      "bytes": 3312
+    },
+    {
+      "path": "web/glbtown/main.js",
+      "sha256": "7b9811db59bf23619154348709a5fd99dbb3553e6a025eb42d1a4462809a0b1e",
+      "bytes": 18210
+    },
+    {
+      "path": "web/glbtown/nav.js",
+      "sha256": "4829062b899d5b2f71df9aefd5e6cc242c709ebcbdfc72bc847c35700e9ff3f5",
+      "bytes": 3853
+    },
+    {
+      "path": "web/gltflod/index.html",
+      "sha256": "205ee841040068ef3e80c75b31af5fa74503800ef1cd171419ca9697bc511917",
+      "bytes": 1954
+    },
+    {
+      "path": "web/gltflod/lib/GLTFLoader.tierA.js",
+      "sha256": "6133c706876b8797e04e561b71cd6007aac45184c33eb346b657cd34a1506a38",
+      "bytes": 128662
+    },
+    {
+      "path": "web/gltflod/lib/GLTFLoader.tierB.js",
+      "sha256": "9e12b0fd7280f79e24cb620b99343ed2aa996b940d6ef66ec568d81b91cba286",
+      "bytes": 151925
+    },
+    {
+      "path": "web/gltflod/main.js",
+      "sha256": "d8f4ecba177e3766e7ceac2e397633bb7355244af1eb2428fd750124cda02d89",
+      "bytes": 40615
+    },
+    {
+      "path": "web/render.html",
+      "sha256": "190e127f17d9de2d3f8a065328ef7e5a4b95fca9f3d424f1c81504cb46a9d8dd",
+      "bytes": 1291
+    },
+    {
+      "path": "web/render.js",
+      "sha256": "573bf6145b35b0dbc1294890d9c68619ec72bf9be05d8f7f24a215ce73960f0d",
+      "bytes": 30709
+    },
+    {
+      "path": "web/town/index.html",
+      "sha256": "20c7b2d3052c6d3aca760128362f19e0bb98442f61d4b7048717cbc356e91bfe",
+      "bytes": 5102
+    },
+    {
+      "path": "web/town/main.js",
+      "sha256": "4f2978146e8ccf9cb6d8e7b265f28696112db52b35a15aca22fe1e552b62a449",
+      "bytes": 38397
+    },
+    {
+      "path": "web/viewer.html",
+      "sha256": "b0bfbcf887e6e4b10b61af47f129219bd5aabc05d8e5b9b6cf0bfc51a88aaa78",
+      "bytes": 1820
+    },
+    {
+      "path": "web/viewer.js",
+      "sha256": "80c7b51cc027ee5ef29dbd7319130b457e843006b4639434edfa341ff2c2a50f",
+      "bytes": 6846
+    }
+  ]
+}

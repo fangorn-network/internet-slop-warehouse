@@ -1,0 +1,108 @@
+{
+  "repo": "https://github.com/pengfeiw/rubiks-cube",
+  "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+  "fetched": "2026-11-26T02:21:43.354Z",
+  "license": "MIT",
+  "author": "Pengfei Wang",
+  "licenseText": {
+    "path": "LICENSE",
+    "sha256": "dfa09d4111f3240e1d36ca4d7906a6414c4e685f77d5a35e65e8b3c2563dc452"
+  },
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "8f4ae1bdf212f8e34b38990d838a5485754425a0ad55a79d0cb658f1390c5a87",
+      "bytes": 3055
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "dfa09d4111f3240e1d36ca4d7906a6414c4e685f77d5a35e65e8b3c2563dc452",
+      "bytes": 1088
+    },
+    {
+      "path": "package.json",
+      "sha256": "7de654a080a27ef3f6f9f8e940644c8e25a0104afb7ad3664df1965ce9fd4d1e",
+      "bytes": 971
+    },
+    {
+      "path": "readme.md",
+      "sha256": "d411b63265228be70b739a4617cdd539671a4e82cfd4aa7d7399fdc531373f10",
+      "bytes": 463
+    },
+    {
+      "path": "rollup.config.js",
+      "sha256": "2a0d8f2fcd2120701c6dcb662e5dc29cb905768befa03a0c0b8dedafec42b5e2",
+      "bytes": 353
+    },
+    {
+      "path": "src/index.ts",
+      "sha256": "2337359a68fc94c83e2cf8269b506b12e41c19c05b45637410a645cff96a8920",
+      "bytes": 949
+    },
+    {
+      "path": "src/rubiks/components/camera.ts",
+      "sha256": "4c63f178ebe9cf90a9bf858d4b8be2fce68181b05a622c65a5cad83f9b9c324d",
+      "bytes": 257
+    },
+    {
+      "path": "src/rubiks/components/renderer.ts",
+      "sha256": "7374e0585ed3c9be0d3730a992a145af222ee0707ae291fd156b8d061c9281b3",
+      "bytes": 189
+    },
+    {
+      "path": "src/rubiks/components/scene.ts",
+      "sha256": "0362c14c67bda46fa3858fa1d2b919e03e0e9928dbbdabfa21dd71e0c55142c6",
+      "bytes": 240
+    },
+    {
+      "path": "src/rubiks/core/control.ts",
+      "sha256": "9d7fe6612fc51c1fec5e56fcd3a827f9f2655b0cea3e5ccca85cb145d2f46b86",
+      "bytes": 8794
+    },
+    {
+      "path": "src/rubiks/core/cube.ts",
+      "sha256": "4bc506e533f1ad504087d620f723fde0d0c9d3b3d5d8043bf504eae77147179f",
+      "bytes": 14061
+    },
+    {
+      "path": "src/rubiks/core/cubeData.ts",
+      "sha256": "48a893019083b489a64ce89d23bd5332c5ef5f98cfc35c29efb05eff97c0bc46",
+      "bytes": 4490
+    },
+    {
+      "path": "src/rubiks/core/cubeState.ts",
+      "sha256": "81ec33d33df6423804667b66c22ca37c7c7f453389f61e003abc077be736b01e",
+      "bytes": 2940
+    },
+    {
+      "path": "src/rubiks/core/square.ts",
+      "sha256": "f8c92dbdbbd4e3d074f6df2852af4f309005c59508282b84542d8483a8a425e8",
+      "bytes": 2395
+    },
+    {
+      "path": "src/rubiks/core/statusbar.ts",
+      "sha256": "8f0e11d0210c96534bc4b7fec61f88e02f7a70cc62c4d47807c51e52725f1a73",
+      "bytes": 208
+    },
+    {
+      "path": "src/rubiks/index.ts",
+      "sha256": "a57ead6e42c44792b3f3816880aa7e323790df12e1a7b85deda0fdd717cdb520",
+      "bytes": 3402
+    },
+    {
+      "path": "src/rubiks/util/math.ts",
+      "sha256": "966a104af26e1c68b5a54404f951e753b520d5e14e001cff8e5029d0f76916f6",
+      "bytes": 502
+    },
+    {
+      "path": "src/rubiks/util/transform.ts",
+      "sha256": "673d355f4f530f409dbb6777f31c787bd19cd888440b7cae9bc953f8de2cd978",
+      "bytes": 603
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "da9405c4c5707e39eada39c9eabb705d003d404b644dc548d5894a95551e9609",
+      "bytes": 412
+    }
+  ]
+}

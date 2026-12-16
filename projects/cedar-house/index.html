@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cedar House</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #232923; color: #f9f5e8; font: 15px system-ui,sans-serif; }
+  canvas { position: fixed; inset: 0; display: block; touch-action: none; }
+  header { position: fixed; z-index: 1; top: 22px; left: 24px; pointer-events: none; text-shadow: 0 1px 5px #152618; }
+  h1 { font: 400 36px Georgia,serif; margin: 0 0 5px; }
+  p { margin: 0; }
+  #door { position: fixed; left: 50%; bottom: 52px; transform: translateX(-50%); padding: 9px 15px; color: #f9f5e8; background: #29392f; border: 1px solid #d2d7bd; border-radius: 4px; }
+</style>
+<script type="importmap">
+  {"imports":{"three":"../../node_modules/three/build/three.module.js","three/addons/":"../../node_modules/three/examples/jsm/"}}
+</script>
+<header>
+  <h1>Cedar House</h1>
+  <p id="status" role="status">Loading the house…</p>
+</header>
+<button id="door" type="button" hidden></button>
+<script type="module" src="./walkthrough.js"></script>
+</html>

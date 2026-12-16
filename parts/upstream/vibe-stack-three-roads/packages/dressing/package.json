@@ -1,0 +1,27 @@
+{
+  "name": "@three-roads/dressing",
+  "version": "0.1.0",
+  "description": "Roadside decoration plans, presets, and placement helpers.",
+  "license": "MIT",
+  "publishConfig": { "access": "public" },
+  "engines": { "node": ">=20.19" },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./motorway-sign-textures": { "types": "./dist/motorway-sign-textures.d.ts", "import": "./dist/motorway-sign-textures.js" }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "rm -rf dist && bun build src/index.ts src/motorway-sign-textures.ts --root src --outdir dist --target node --format esm --external @three-roads/core && tsc -p tsconfig.build.json",
+    "prepack": "bun run build",
+    "test": "bun test src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@three-roads/core": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "~6"
+  }
+}

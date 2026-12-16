@@ -1,0 +1,771 @@
+{
+  "lt-backdrop-row": {
+    "generator": "assets/building/backdrop_row.py",
+    "variant": "far_ring",
+    "lod": 2,
+    "libs": [
+      "plaster_lime",
+      "plaster_rough",
+      "stone_smooth",
+      "window_lit",
+      "ceramic_glazed",
+      "wood_oak"
+    ]
+  },
+  "lt-barrel": {
+    "generator": "assets/street/barrel.py",
+    "variant": "old_keg",
+    "lod": 0,
+    "libs": [
+      "wood_oak",
+      "wood_weathered",
+      "wood_endgrain",
+      "iron_rusty"
+    ]
+  },
+  "lt-bench-park": {
+    "generator": "assets/street/bench_park.py",
+    "variant": "plain_weathered",
+    "lod": 1,
+    "libs": [
+      "iron_painted",
+      "wood_weathered",
+      "wood_endgrain",
+      "wood_oak"
+    ]
+  },
+  "lt-brazier": {
+    "generator": "assets/lighting/brazier.py",
+    "variant": "dying_embers",
+    "lod": 1,
+    "libs": [
+      "iron_wrought",
+      "zinc",
+      "emissive",
+      "slate",
+      "mortar"
+    ]
+  },
+  "lt-bucket-set": {
+    "generator": "assets/street/bucket_set.py",
+    "variant": "sweeper",
+    "lod": 0,
+    "libs": [
+      "wood_oak",
+      "iron_painted",
+      "rope"
+    ]
+  },
+  "lt-cafe-chair": {
+    "generator": "assets/street/cafe_chair.py",
+    "variant": "bentwood_black",
+    "lod": 0,
+    "libs": [
+      "wood_painted",
+      "zinc",
+      "brass",
+      "canvas"
+    ]
+  },
+  "lt-cafe-table": {
+    "generator": "assets/street/cafe_table.py",
+    "variant": "bistro_cloth",
+    "lod": 0,
+    "libs": [
+      "iron_painted",
+      "canvas",
+      "ceramic_glazed",
+      "brass",
+      "leaf",
+      "wax"
+    ]
+  },
+  "lt-canal-wall": {
+    "generator": "assets/plaza/canal_wall.py",
+    "variant": "ashlar_ladder",
+    "lod": 1,
+    "libs": [
+      "stone_smooth",
+      "iron_wrought",
+      "glass_lantern",
+      "emissive",
+      "mortar"
+    ]
+  },
+  "lt-crate-stack": {
+    "generator": "assets/street/crate_stack.py",
+    "variant": "dock_six",
+    "lod": 1,
+    "libs": [
+      "wood_painted",
+      "wood_oak",
+      "wood_endgrain",
+      "iron_rusty",
+      "wood_weathered",
+      "rope",
+      "burlap",
+      "glass_clear"
+    ]
+  },
+  "lt-flower-pots": {
+    "generator": "assets/street/flower_pots.py",
+    "variant": "mossy_old",
+    "lod": 1,
+    "libs": [
+      "ceramic_glazed",
+      "terracotta",
+      "soil",
+      "hedge",
+      "bark",
+      "leaf",
+      "wax"
+    ]
+  },
+  "lt-fountain-tiered": {
+    "generator": "assets/plaza/fountain_tiered.py",
+    "variant": "neglected",
+    "lod": 1,
+    "libs": [
+      "stone_rough",
+      "stone_smooth",
+      "brass",
+      "moss",
+      "water",
+      "iron_painted",
+      "glass_lantern",
+      "emissive"
+    ]
+  },
+  "lt-gate-arch-town": {
+    "generator": "assets/building/gate_arch_town.py",
+    "variant": "battlement",
+    "lod": 1,
+    "libs": [
+      "stone_rough",
+      "wood_oak",
+      "canvas",
+      "glass_lantern",
+      "emissive",
+      "plaster_lime",
+      "iron_wrought",
+      "metal_plain",
+      "moss"
+    ]
+  },
+  "lt-ground-lantern": {
+    "generator": "assets/lighting/ground_lantern.py",
+    "variant": "mossy_stone_squat",
+    "lod": 1,
+    "libs": [
+      "stone_smooth",
+      "glass_lantern",
+      "iron_wrought",
+      "emissive",
+      "plaster_rough",
+      "stone_rough",
+      "brass"
+    ]
+  },
+  "lt-hand-cart": {
+    "generator": "assets/street/hand_cart.py",
+    "variant": "coster_open",
+    "lod": 1,
+    "libs": [
+      "iron_wrought",
+      "paper",
+      "glass_frosted",
+      "plain",
+      "leaf",
+      "wood_painted",
+      "wood_oak",
+      "leather"
+    ]
+  },
+  "lt-hanging-lantern": {
+    "generator": "assets/lighting/hanging_lantern.py",
+    "variant": "hex_brass",
+    "lod": 1,
+    "libs": [
+      "brass",
+      "metal_plain",
+      "bronze_aged",
+      "emissive",
+      "glass_lantern"
+    ]
+  },
+  "lt-hanging-sign": {
+    "generator": "assets/decor/hanging_sign.py",
+    "variant": "locksmith_cutout",
+    "lod": 0,
+    "libs": [
+      "iron_rusty",
+      "iron_painted",
+      "brass",
+      "emissive",
+      "rope"
+    ]
+  },
+  "lt-hotel": {
+    "generator": "assets/building/hotel.py",
+    "variant": "grand_four",
+    "lod": 1,
+    "libs": [
+      "stone_smooth",
+      "plaster_rough",
+      "iron_painted",
+      "slate",
+      "wood_painted",
+      "window_dark",
+      "neon",
+      "emissive",
+      "window_lit"
+    ]
+  },
+  "lt-house-stone": {
+    "generator": "assets/building/house_stone.py",
+    "variant": "ochre_front_gable",
+    "lod": 2,
+    "libs": [
+      "window_lit",
+      "window_dark",
+      "stone_smooth",
+      "roof_slate",
+      "iron_painted",
+      "wood_painted",
+      "brick_ochre",
+      "glass_frosted",
+      "stone_rough",
+      "ceramic_glazed",
+      "plain",
+      "glass_lantern"
+    ]
+  },
+  "lt-house-stone-brick": {
+    "generator": "assets/building/house_stone.py",
+    "variant": "brick_hip_wide",
+    "lod": 2,
+    "libs": [
+      "window_dark",
+      "window_lit",
+      "iron_painted",
+      "wood_painted",
+      "stone_smooth",
+      "glass_frosted",
+      "stone_rough",
+      "ceramic_glazed",
+      "plain",
+      "glass_lantern",
+      "roof_tile_clay",
+      "brick_red"
+    ]
+  },
+  "lt-house-timber": {
+    "generator": "assets/building/house_timber.py",
+    "variant": "eaves_inn",
+    "lod": 2,
+    "libs": [
+      "wood_oak",
+      "plaster_lime",
+      "terracotta",
+      "iron_wrought",
+      "stone_smooth",
+      "wood_painted",
+      "window_lit",
+      "rubble_fieldstone",
+      "wax",
+      "leaf",
+      "window_dark"
+    ]
+  },
+  "lt-house-timber-tall": {
+    "generator": "assets/building/house_timber.py",
+    "variant": "tall_shop",
+    "lod": 2,
+    "libs": [
+      "wood_oak",
+      "plaster_lime",
+      "terracotta",
+      "iron_wrought",
+      "stone_smooth",
+      "wood_painted",
+      "window_lit",
+      "window_dark",
+      "canvas",
+      "brick_red"
+    ]
+  },
+  "lt-iron-railing": {
+    "generator": "assets/plaza/iron_railing.py",
+    "variant": "rusty_no_kerb",
+    "lod": 1,
+    "libs": [
+      "iron_painted",
+      "lead",
+      "stone_rough"
+    ]
+  },
+  "lt-lamp-post-gas": {
+    "generator": "assets/lighting/lamp_post_gas.py",
+    "variant": "worn_green",
+    "lod": 1,
+    "libs": [
+      "iron_painted",
+      "brass",
+      "glass_clear",
+      "emissive"
+    ]
+  },
+  "lt-luggage-stack": {
+    "generator": "assets/street/luggage_stack.py",
+    "variant": "worn_pair",
+    "lod": 0,
+    "libs": [
+      "canvas",
+      "leather",
+      "brass",
+      "wood_oak",
+      "paper"
+    ]
+  },
+  "lt-luggage-tower": {
+    "generator": "assets/street/luggage_stack.py",
+    "variant": "oxblood_tower",
+    "lod": 0,
+    "libs": [
+      "canvas",
+      "leather",
+      "brass",
+      "wood_oak",
+      "paper"
+    ]
+  },
+  "lt-market-stall": {
+    "generator": "assets/street/market_stall.py",
+    "variant": "curio_blue",
+    "lod": 1,
+    "libs": [
+      "canvas",
+      "wood_oak",
+      "wood_weathered",
+      "brass",
+      "ceramic_glazed",
+      "rope",
+      "iron_wrought",
+      "glass_lantern",
+      "emissive"
+    ]
+  },
+  "lt-market-stall-small": {
+    "generator": "assets/street/market_stall.py",
+    "variant": "old_plain_small",
+    "lod": 1,
+    "libs": [
+      "canvas",
+      "iron_wrought",
+      "rope",
+      "ceramic_glazed",
+      "wood_oak",
+      "wood_weathered",
+      "glass_lantern",
+      "emissive"
+    ]
+  },
+  "lt-milk-churns": {
+    "generator": "assets/street/milk_churns.py",
+    "variant": "battered_mixed",
+    "lod": 0,
+    "libs": [
+      "iron_painted",
+      "iron_wrought",
+      "lead",
+      "metal_plain",
+      "ceramic_glazed"
+    ]
+  },
+  "lt-mooring-post": {
+    "generator": "assets/street/mooring_post.py",
+    "variant": "bollard",
+    "lod": 0,
+    "libs": [
+      "stone_rough",
+      "iron_painted",
+      "rope"
+    ]
+  },
+  "lt-newspaper-kiosk": {
+    "generator": "assets/street/newspaper_kiosk.py",
+    "variant": "small_worn",
+    "lod": 1,
+    "libs": [
+      "stone_smooth",
+      "wood_painted",
+      "iron_painted",
+      "brass",
+      "glass_clear",
+      "paper",
+      "glass_frosted"
+    ]
+  },
+  "lt-notice-board": {
+    "generator": "assets/street/notice_board.py",
+    "variant": "tattered_wide",
+    "lod": 1,
+    "libs": [
+      "wood_weathered",
+      "wood_painted",
+      "glass_frosted",
+      "iron_wrought",
+      "paper",
+      "stone_rough"
+    ]
+  },
+  "lt-paper-lantern": {
+    "generator": "assets/lighting/paper_lantern.py",
+    "variant": "tall_red_old",
+    "lod": 0,
+    "libs": [
+      "iron_wrought",
+      "emissive",
+      "wood_painted",
+      "paper",
+      "canvas"
+    ]
+  },
+  "lt-pigeons": {
+    "generator": "assets/street/pigeons.py",
+    "variant": "roosting_pair",
+    "lod": 1,
+    "libs": [
+      "paper",
+      "brass"
+    ]
+  },
+  "lt-post-box": {
+    "generator": "assets/street/post_box.py",
+    "variant": "old_rusty",
+    "lod": 0,
+    "libs": [
+      "iron_painted",
+      "brass",
+      "ceramic_glazed"
+    ]
+  },
+  "lt-rowboat": {
+    "generator": "assets/street/rowboat.py",
+    "variant": "tarred_long",
+    "lod": 1,
+    "libs": [
+      "wood_weathered",
+      "wood_oak",
+      "wood_painted",
+      "brass",
+      "rope",
+      "water",
+      "glass_lantern",
+      "emissive"
+    ]
+  },
+  "lt-sack-pile": {
+    "generator": "assets/street/sack_pile.py",
+    "variant": "big_heap",
+    "lod": 1,
+    "libs": [
+      "burlap",
+      "wood_weathered",
+      "rope",
+      "wood_oak",
+      "plaster_lime",
+      "iron_painted",
+      "plaster_rough"
+    ]
+  },
+  "lt-shop-corner": {
+    "generator": "assets/building/shop_corner.py",
+    "variant": "old_dark_three",
+    "lod": 2,
+    "libs": [
+      "window_dark",
+      "wood_painted",
+      "wood_oak",
+      "lead",
+      "iron_wrought",
+      "wood_endgrain",
+      "window_lit",
+      "glass_frosted",
+      "glass_clear",
+      "brass",
+      "leather",
+      "canvas",
+      "stone_smooth",
+      "glass_lantern",
+      "emissive",
+      "plaster_rough",
+      "roof_slate",
+      "zinc",
+      "mortar",
+      "terracotta",
+      "plaster_lime",
+      "slate",
+      "iron_painted",
+      "neon",
+      "wood_weathered",
+      "iron_rusty",
+      "brick_red"
+    ]
+  },
+  "lt-shop-luggage": {
+    "generator": "assets/building/shop_luggage.py",
+    "variant": "timber_gable",
+    "lod": 2,
+    "libs": [
+      "wood_painted",
+      "window_lit",
+      "wood_oak",
+      "glass_clear",
+      "leather",
+      "metal_plain",
+      "stone_smooth",
+      "lead",
+      "iron_wrought",
+      "emissive",
+      "window_dark",
+      "plaster_lime",
+      "brick_red",
+      "roof_tile_clay"
+    ]
+  },
+  "lt-shop-tailor": {
+    "generator": "assets/building/shop_tailor.py",
+    "variant": "dusk_worn",
+    "lod": 2,
+    "libs": [
+      "emissive",
+      "wood_painted",
+      "brass",
+      "iron_wrought",
+      "glass_frosted",
+      "lead",
+      "stone_smooth",
+      "metal_plain",
+      "ceramic_glazed",
+      "plaster_lime",
+      "canvas",
+      "copper_patina",
+      "window_dark",
+      "glass_lantern",
+      "wood_oak",
+      "glass_clear",
+      "ashlar_limestone",
+      "roof_tile_clay",
+      "terracotta",
+      "brick_red",
+      "mortar"
+    ]
+  },
+  "lt-signpost-finger": {
+    "generator": "assets/street/signpost_finger.py",
+    "variant": "red_lantern",
+    "lod": 0,
+    "libs": [
+      "stone_smooth",
+      "iron_painted",
+      "metal_plain",
+      "brass",
+      "iron_wrought",
+      "glass_clear",
+      "emissive",
+      "plaster_lime",
+      "ceramic_glazed",
+      "plain"
+    ]
+  },
+  "lt-statue-figure": {
+    "generator": "assets/decor/statue_figure.py",
+    "variant": "scholar_hooded",
+    "lod": 1,
+    "libs": [
+      "stone_rough",
+      "stone_smooth",
+      "bronze_aged",
+      "wax",
+      "emissive",
+      "plaster_lime"
+    ]
+  },
+  "lt-table-lantern": {
+    "generator": "assets/lighting/table_lantern.py",
+    "variant": "hurricane_iron_stub",
+    "lod": 0,
+    "libs": [
+      "iron_painted",
+      "glass_clear",
+      "wax",
+      "rope",
+      "emissive",
+      "wood_oak"
+    ]
+  },
+  "lt-topiary": {
+    "generator": "assets/veg/topiary.py",
+    "variant": "shaggy_ball",
+    "lod": 1,
+    "libs": [
+      "bark",
+      "hedge",
+      "leaf",
+      "terracotta",
+      "soil",
+      "moss"
+    ]
+  },
+  "lt-tower-house": {
+    "generator": "assets/building/tower_house.py",
+    "variant": "octagon_slate",
+    "lod": 2,
+    "libs": [
+      "iron_wrought",
+      "wood_oak",
+      "mortar",
+      "stone_smooth",
+      "glass_frosted",
+      "stone_rough",
+      "wood_painted",
+      "lead",
+      "window_lit",
+      "iron_painted",
+      "iron_rusty",
+      "brass",
+      "plaster_lime",
+      "ceramic_glazed",
+      "plain",
+      "emissive",
+      "glass_lantern",
+      "wood_endgrain",
+      "plaster_rough",
+      "roof_slate",
+      "zinc",
+      "slate",
+      "window_dark",
+      "rubble_fieldstone",
+      "terracotta",
+      "metal_plain",
+      "moss",
+      "wood_weathered",
+      "wood_planks"
+    ]
+  },
+  "lt-townhouse-narrow": {
+    "generator": "assets/building/townhouse_narrow.py",
+    "variant": "neck_blue",
+    "lod": 2,
+    "libs": [
+      "window_lit",
+      "window_dark",
+      "glass_lantern",
+      "iron_wrought",
+      "plaster_lime",
+      "stone_smooth",
+      "terracotta",
+      "wood_painted"
+    ]
+  },
+  "lt-townhouse-rose": {
+    "generator": "assets/building/townhouse_narrow.py",
+    "variant": "stepped_rose",
+    "lod": 2,
+    "libs": [
+      "window_lit",
+      "window_dark",
+      "glass_lantern",
+      "iron_wrought",
+      "plaster_lime",
+      "stone_smooth",
+      "terracotta",
+      "wood_painted"
+    ]
+  },
+  "lt-tree-cypress": {
+    "generator": "assets/veg/tree_cypress.py",
+    "variant": "old_ragged",
+    "lod": 2,
+    "libs": [
+      "soil",
+      "hedge",
+      "bark",
+      "wood_weathered",
+      "stone_rough"
+    ]
+  },
+  "lt-tree-plane": {
+    "generator": "assets/veg/tree_plane.py",
+    "variant": "leaning_thin",
+    "lod": 2,
+    "libs": [
+      "bark",
+      "gravel",
+      "stone_rough",
+      "hedge"
+    ]
+  },
+  "lt-wall-lantern": {
+    "generator": "assets/lighting/wall_lantern.py",
+    "variant": "gallows_forged",
+    "lod": 1,
+    "libs": [
+      "iron_wrought",
+      "iron_rusty",
+      "brass",
+      "plaster_lime",
+      "ceramic_glazed",
+      "plain",
+      "glass_lantern",
+      "emissive"
+    ]
+  },
+  "lt-warehouse": {
+    "generator": "assets/building/warehouse.py",
+    "variant": "long_quay",
+    "lod": 2,
+    "libs": [
+      "brick_red",
+      "stone_smooth",
+      "window_lit",
+      "iron_painted",
+      "terracotta",
+      "window_dark",
+      "wood_painted",
+      "slate",
+      "glass_lantern"
+    ]
+  },
+  "lt-well-stone": {
+    "generator": "assets/street/well_stone.py",
+    "variant": "open_mossy",
+    "lod": 1,
+    "libs": [
+      "stone_rough",
+      "water",
+      "iron_wrought",
+      "moss",
+      "wood_weathered",
+      "rope",
+      "glass_lantern",
+      "emissive"
+    ]
+  },
+  "lt-wheelbarrow": {
+    "generator": "assets/street/wheelbarrow.py",
+    "variant": "old_weathered",
+    "lod": 1,
+    "libs": [
+      "wood_oak",
+      "iron_wrought",
+      "wood_weathered",
+      "soil",
+      "leaf",
+      "brass",
+      "glass_lantern",
+      "emissive"
+    ]
+  }
+}

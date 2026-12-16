@@ -1,0 +1,10 @@
+{
+  "repo": "https://github.com/apekshik/three-nanite",
+  "commit": "b730aac13ab0ea67b75214613eea56c14151f6e5",
+  "prefix": "three-nanite",
+  "license": "MIT",
+  "author": "three-nanite contributors (apekshik)",
+  "notices": [{ "path": "LICENSE", "role": "license" }],
+  "include": ["README.md", "package.json", "src", "bin", "examples", "docs/REPORT.md", "docs/RESEARCH.md", "docs/research", "docs/images"],
+  "tags": ["threejs", "lod", "virtual-geometry", "meshoptimizer", "webgl"]
+}

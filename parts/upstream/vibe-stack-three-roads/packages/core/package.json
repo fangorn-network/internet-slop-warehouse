@@ -1,0 +1,42 @@
+{
+  "name": "@three-roads/core",
+  "version": "0.1.0",
+  "description": "Framework-independent road-network authoring, compilation, geometry, and validation.",
+  "license": "MIT",
+  "publishConfig": { "access": "public" },
+  "engines": { "node": ">=20.19" },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./authoring": { "types": "./dist/authoring/network-builder.d.ts", "import": "./dist/authoring/network-builder.js" },
+    "./authoring-session": { "types": "./dist/authoring-session/index.d.ts", "import": "./dist/authoring-session/index.js" },
+    "./authoring-worker": { "types": "./dist/authoring-worker/index.d.ts", "import": "./dist/authoring-worker/index.js" },
+    "./automatic-network": { "types": "./dist/automatic-network/resolve-automatic-network.d.ts", "import": "./dist/automatic-network/resolve-automatic-network.js" },
+    "./authoring-document": { "types": "./dist/authoring-document/document.d.ts", "import": "./dist/authoring-document/document.js" },
+    "./compiler": { "types": "./dist/compiler/compile-road-network.d.ts", "import": "./dist/compiler/compile-road-network.js" },
+    "./incremental-compilation": { "types": "./dist/incremental-compilation/index.d.ts", "import": "./dist/incremental-compilation/index.js" },
+    "./geometry": { "types": "./dist/geometry/reference-line.d.ts", "import": "./dist/geometry/reference-line.js" },
+    "./lanes": { "types": "./dist/lanes/lane-geometry.d.ts", "import": "./dist/lanes/lane-geometry.js" },
+    "./scenarios": { "types": "./dist/scenarios/german-road-scenarios.d.ts", "import": "./dist/scenarios/german-road-scenarios.js" },
+    "./svg": { "types": "./dist/svg/svg-renderer.d.ts", "import": "./dist/svg/svg-renderer.js" },
+    "./validation": { "types": "./dist/validation/validation.d.ts", "import": "./dist/validation/validation.js" }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "preview": "bun scripts/render-preview.ts",
+    "preview:canonical": "bun scripts/render-canonical-preview.ts",
+    "snapshot": "bun test src/svg --update-snapshots",
+    "build": "rm -rf dist && bun build src/index.ts src/authoring/network-builder.ts src/authoring-session/index.ts src/authoring-worker/index.ts src/automatic-network/resolve-automatic-network.ts src/authoring-document/document.ts src/compiler/compile-road-network.ts src/incremental-compilation/index.ts src/geometry/reference-line.ts src/lanes/lane-geometry.ts src/scenarios/german-road-scenarios.ts src/svg/svg-renderer.ts src/validation/validation.ts --root src --outdir dist --target node --format esm && tsc -p tsconfig.build.json",
+    "prepack": "bun run build",
+    "test": "bun test src",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.2",
+    "typescript": "~6"
+  },
+  "dependencies": {
+    "polygon-clipping": "0.15.7"
+  }
+}

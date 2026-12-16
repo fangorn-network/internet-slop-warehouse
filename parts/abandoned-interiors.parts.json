@@ -1,0 +1,56 @@
+[
+  {
+    "file":"portable-crt.js",
+    "type":"logic",
+    "id":"portable-crt",
+    "kind":"rule",
+    "title":"Portable CRT television",
+    "description":"Original metre-scale television model with an injection-molded plastic housing, curved glass face, speaker vents and controls. Front faces +Z, origin on the support plane.",
+    "tags":["model","interior","television","crt"],
+    "author":"the internet slop warehouse",
+    "license":"CC0-1.0",
+    "exports":[{"name":"portableCRT","signature":"portableCRT() → THREE.Group"}]
+  },
+  {
+    "file":"abandoned-interior.js",
+    "type":"logic",
+    "id":"abandoned-interior",
+    "kind":"rule",
+    "title":"Abandoned interior planning",
+    "description":"Generate stable fixture identities, compatible neighboring household styles and distinct fire, traffic and damp inputs for a floor covering.",
+    "tags":["interiors","wfc","persistence","decay"],
+    "author":"the internet slop warehouse",
+    "license":"CC0-1.0",
+    "uses":["worldgen"],
+    "exports":[
+      {"name":"carpetHistory","signature":"carpetHistory({ width, depth, seed, breach, fire, traffic }) → history"},
+      {"name":"fixtureIdentity","signature":"fixtureIdentity(lotId, unit, room, slot) → string"},
+      {"name":"roomPersonality","signature":"roomPersonality(seed, unitIndex, households) → household"}
+    ]
+  },
+  {
+    "file":"damaged-carpet.js",
+    "type":"logic",
+    "id":"damaged-carpet",
+    "kind":"rule",
+    "title":"Damaged fitted carpet",
+    "description":"A room-sized carpet generator with fiber, soot, ash, traffic wear, damp and exposed substrate.",
+    "tags":["interiors","procedural","materials","decay"],
+    "author":"the internet slop warehouse",
+    "license":"CC0-1.0",
+    "uses":["worldgen"],
+    "exports":[{"name":"makeDamagedCarpet","signature":"makeDamagedCarpet(history) → THREE.Mesh"}]
+  },
+  {
+    "file":"skills/abandoned-interiors/SKILL.md",
+    "type":"skill",
+    "id":"abandoned-interiors",
+    "kind":"rule",
+    "title":"Abandoned interiors",
+    "description":"A Warehouse recipe for measured room plans, authored damage timelines, physical fixtures and persistence.",
+    "tags":["recipe","interiors","wfc","physics","decay"],
+    "author":"the internet slop warehouse",
+    "license":"CC0-1.0",
+    "uses":["abandoned-interior","damaged-carpet","physics-world"]
+  }
+]

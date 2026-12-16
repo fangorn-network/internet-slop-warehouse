@@ -1,0 +1,18 @@
+{
+  "repo": "https://github.com/vibe-stack/three-roads",
+  "commit": "d0d21b82b68564bf6c1e4675eeb45e7a8ade274d",
+  "prefix": "three-roads",
+  "license": "MIT",
+  "author": "@alightinastorm (vibe-stack)",
+  "notices": [{ "path": "LICENSE", "role": "license" }],
+  "include": ["README.md", "docs", "packages/core", "packages/mesher", "packages/dressing", "packages/cdt", "packages/editor-bridge", "apps/mesher-preview"],
+  "skip": ["\\.test\\.ts$", "\\.d\\.ts(\\.map)?$", "/src/.*\\.js(\\.map)?$", "tsconfig(\\.build)?\\.json$", "/LICENSE$"],
+  "groups": [
+    {
+      "include": ["packages/cdt/src/delaunator_backend.ts"],
+      "author": "@alightinastorm; adapted from Delaunator by Vladimir Agafonkin (ISC)",
+      "notices": [{ "path": "LICENSE", "role": "license" }, { "path": "packages/cdt/NOTICE", "role": "notice" }]
+    }
+  ],
+  "tags": ["threejs", "roads", "procedural", "city", "driving", "typescript"]
+}

@@ -1,0 +1,10 @@
+{
+  "repo": "https://github.com/yunfanye/openhouse-3d",
+  "commit": "b6e5d9b40b9f1d2c12775d8fd5e6a370897cb907",
+  "prefix": "openhouse-3d",
+  "license": "MIT",
+  "author": "Yunfan Ye and contributors",
+  "notices": [{ "path": "LICENSE", "role": "license" }],
+  "include": ["archviz/mesh.py", "archviz/cladding.py", "archviz/fenestration.py", "archviz/roofing.py", "ASSET_LICENSES.md"],
+  "tags": ["architecture", "blender", "procedural-modeling"]
+}

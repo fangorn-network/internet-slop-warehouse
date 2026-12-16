@@ -115,12 +115,16 @@ export function contactShadow(wrap = material => material) {
     polygonOffset:true,polygonOffsetFactor:-2}));
 }
 
-export function houseFinishes(wrap = material => material) {
-  const tiles = Object.fromEntries(['lap','wideLap','brick','block','shingle','board','paint'].map(kind => [kind,surfaceTile(kind)]));
+export function houseFinishes(wrap = material => material, scans = {}) {
+  const tiles = Object.fromEntries(['lap','wideLap','brick','block','shingle','board','paint'].filter(kind=>!scans[kind]).map(kind => [kind,surfaceTile(kind)]));
   function make(color, kind, roughness = 0.83, options = {}) {
-    const texture = tiles[kind];
-    const pbr = texture ? { map:texture.map, ...(kind==='shingle'?{}:{roughnessMap:texture.relief}), bumpMap:texture.relief, bumpScale: kind==='lap' ? 0.033 : 0.016 } : {};
+    const texture = tiles[kind], scan=scans[kind];
+    const pbr = scan?.maps ?? (texture ? { map:texture.map, ...(kind==='shingle'?{}:{roughnessMap:texture.relief}), bumpMap:texture.relief, bumpScale: kind==='lap' ? 0.033 : 0.016 } : {});
     const material = new THREE.MeshStandardMaterial({ color, roughness, ...pbr, ...options });
+    if (scan) {
+      material.userData.tileSize=scan.tileSize;
+      material.userData.facadeScan=true;
+    }
     return wrap(material, `
       vec3 pWeather = vMistWorld;
       float weatherGrain = sin(pWeather.x*2.8+pWeather.z*5.6+pWeather.y*0.7) *
@@ -135,11 +139,13 @@ export function houseFinishes(wrap = material => material) {
       make(0xbba183,'brick'), make(0x9c9891,'wideLap'), make(0xc4c2a8,'lap'),
     ],
     block: make(0xa29a87,'block'), brick: make(0x9e6752,'brick'),
-    roof: [make(0x6a6358,'shingle',0.92,{envMapIntensity:0.14}), make(0x656765,'shingle',0.92,{envMapIntensity:0.14}), make(0x766958,'shingle',0.92,{envMapIntensity:0.14})],
+    roof: [make(scans.shingle?0xb6aea3:0x6a6358,'shingle',0.92,{envMapIntensity:0.75}), make(scans.shingle?0x9ea7a5:0x656765,'shingle',0.92,{envMapIntensity:0.75}), make(scans.shingle?0xb0a398:0x766958,'shingle',0.92,{envMapIntensity:0.75})],
     trim: make(0xd5cbb3,'paint'), darkTrim: make(0x77736a,'paint'),
+    plaster: make(0xaaa698,'stucco',.96),
     gutter: make(0x8b8374,'paint',0.62,{metalness:0.32}), rust: make(0x704832,'paint'),
     plywood: make(0xb09468,'board'), felt: make(0x464239,'board'), dark: make(0x252621,'paint'),
     glass: make(0x343d3d,null,0.27,{metalness:0.22}), shard: make(0x6e7971,null,0.19,{metalness:0.2}),
+    clearGlass: make(0x737d77,null,.31,{transparent:true,opacity:.38,depthWrite:false}),
     stone: make(0xa7a08f,'block'),
     runoff: wrap(new THREE.MeshBasicMaterial({ map:runoffTexture(), transparent:true, depthWrite:false,
       polygonOffset:true, polygonOffsetFactor:-1, side:THREE.DoubleSide })),

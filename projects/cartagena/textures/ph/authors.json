@@ -1,0 +1,47 @@
+{
+ "white_plaster_02": {
+  "name": "White Plaster 02",
+  "authors": [
+   "Rob Tuytel"
+  ]
+ },
+ "rough_plasterbrick_05": {
+  "name": "Rough Plasterbrick 05",
+  "authors": [
+   "Rob Tuytel"
+  ]
+ },
+ "wood_peeling_paint_weathered": {
+  "name": "Wood Peeling Paint Weathered",
+  "authors": [
+   "Rob Tuytel",
+   "Dimitrios Savva"
+  ]
+ },
+ "weathered_planks": {
+  "name": "Weathered Planks",
+  "authors": [
+   "Dario Barresi",
+   "Dimitrios Savva"
+  ]
+ },
+ "clay_roof_tiles_02": {
+  "name": "Clay Roof Tiles 02",
+  "authors": [
+   "Amal Kumar"
+  ]
+ },
+ "cobblestone_floor_04": {
+  "name": "Cobblestone Floor 04",
+  "authors": [
+   "Rob Tuytel"
+  ]
+ },
+ "pavement_02": {
+  "name": "Pavement 02",
+  "authors": [
+   "Dario Barresi",
+   "Charlotte Baglioni"
+  ]
+ }
+}

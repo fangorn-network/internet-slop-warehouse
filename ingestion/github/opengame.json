@@ -1,0 +1,178 @@
+{
+  "repo": "https://github.com/opengamehq/opengame",
+  "commit": "a05190aad45a9f800a5c1bd9103094161af93cb7",
+  "prefix": "opengame",
+  "license": "Apache-2.0",
+  "author": "Vesper Tech, Inc. (OpenGame)",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "role": "license"
+    }
+  ],
+  "include": [
+    "skills/opengame-accessibility",
+    "skills/opengame-assets",
+    "skills/opengame-audio",
+    "skills/opengame-brush-stroke-shader-style",
+    "skills/opengame-capture",
+    "skills/opengame-characters",
+    "skills/opengame-depth",
+    "skills/opengame-enemies",
+    "skills/opengame-front-end",
+    "skills/opengame-game-feel",
+    "skills/opengame-lighting",
+    "skills/opengame-loading",
+    "skills/opengame-look",
+    "skills/opengame-maps",
+    "skills/opengame-mobile",
+    "skills/opengame-montage-make",
+    "skills/opengame-montage-plan",
+    "skills/opengame-montage-review-and-improve",
+    "skills/opengame-multiplayer",
+    "skills/opengame-performance",
+    "skills/opengame-production",
+    "skills/opengame-quality-bar",
+    "skills/opengame-rhythm",
+    "skills/opengame-scene-audit",
+    "skills/opengame-stability",
+    "skills/opengame-trailer-make",
+    "skills/opengame-trailer-plan",
+    "skills/opengame-trailer-review-and-improve",
+    "skills/opengame-verification",
+    "skills/opengame-weapons",
+    "skills/opengame-world-physics"
+  ],
+  "skills": [
+    {
+      "root": "skills/opengame-accessibility",
+      "id": "opengame-accessibility"
+    },
+    {
+      "root": "skills/opengame-assets",
+      "id": "opengame-assets"
+    },
+    {
+      "root": "skills/opengame-audio",
+      "id": "opengame-audio"
+    },
+    {
+      "root": "skills/opengame-brush-stroke-shader-style",
+      "id": "opengame-brush-stroke-shader-style"
+    },
+    {
+      "root": "skills/opengame-capture",
+      "id": "opengame-capture"
+    },
+    {
+      "root": "skills/opengame-characters",
+      "id": "opengame-characters"
+    },
+    {
+      "root": "skills/opengame-depth",
+      "id": "opengame-depth"
+    },
+    {
+      "root": "skills/opengame-enemies",
+      "id": "opengame-enemies"
+    },
+    {
+      "root": "skills/opengame-front-end",
+      "id": "opengame-front-end"
+    },
+    {
+      "root": "skills/opengame-game-feel",
+      "id": "opengame-game-feel"
+    },
+    {
+      "root": "skills/opengame-lighting",
+      "id": "opengame-lighting"
+    },
+    {
+      "root": "skills/opengame-loading",
+      "id": "opengame-loading"
+    },
+    {
+      "root": "skills/opengame-look",
+      "id": "opengame-look"
+    },
+    {
+      "root": "skills/opengame-maps",
+      "id": "opengame-maps"
+    },
+    {
+      "root": "skills/opengame-mobile",
+      "id": "opengame-mobile"
+    },
+    {
+      "root": "skills/opengame-montage-make",
+      "id": "opengame-montage-make"
+    },
+    {
+      "root": "skills/opengame-montage-plan",
+      "id": "opengame-montage-plan"
+    },
+    {
+      "root": "skills/opengame-montage-review-and-improve",
+      "id": "opengame-montage-review-and-improve"
+    },
+    {
+      "root": "skills/opengame-multiplayer",
+      "id": "opengame-multiplayer"
+    },
+    {
+      "root": "skills/opengame-performance",
+      "id": "opengame-performance"
+    },
+    {
+      "root": "skills/opengame-production",
+      "id": "opengame-production"
+    },
+    {
+      "root": "skills/opengame-quality-bar",
+      "id": "opengame-quality-bar"
+    },
+    {
+      "root": "skills/opengame-rhythm",
+      "id": "opengame-rhythm"
+    },
+    {
+      "root": "skills/opengame-scene-audit",
+      "id": "opengame-scene-audit"
+    },
+    {
+      "root": "skills/opengame-stability",
+      "id": "opengame-stability"
+    },
+    {
+      "root": "skills/opengame-trailer-make",
+      "id": "opengame-trailer-make"
+    },
+    {
+      "root": "skills/opengame-trailer-plan",
+      "id": "opengame-trailer-plan"
+    },
+    {
+      "root": "skills/opengame-trailer-review-and-improve",
+      "id": "opengame-trailer-review-and-improve"
+    },
+    {
+      "root": "skills/opengame-verification",
+      "id": "opengame-verification"
+    },
+    {
+      "root": "skills/opengame-weapons",
+      "id": "opengame-weapons"
+    },
+    {
+      "root": "skills/opengame-world-physics",
+      "id": "opengame-world-physics"
+    }
+  ],
+  "tags": [
+    "opengame",
+    "platform",
+    "publishing",
+    "browser-games"
+  ]
+}

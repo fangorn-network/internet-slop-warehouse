@@ -1,0 +1,267 @@
+{
+ "bay": 3.6,
+ "heights": {
+  "ground": 4.6,
+  "upper": 3.8,
+  "top": 1.1
+ },
+ "wall": 0.42,
+ "plinth": 0.95,
+ "edge": {
+  "s": "g",
+  "n": "k"
+ },
+ "tint": [
+  "paint",
+  "plinth",
+  "accent"
+ ],
+ "decos": [
+  "deco_lantern",
+  "deco_bloom",
+  "deco_bal_end"
+ ],
+ "corners": {
+  "t_cornice": "c_cornice",
+  "t_balustrade": "c_balustrade",
+  "t_eave": "c_eave",
+  "u_balcony_wood": "c_balcony_wood",
+  "u_balcony_lattice": "c_balcony_lattice"
+ },
+ "tiles": [
+  {
+   "id": "g_door",
+   "mesh": "g_door",
+   "row": "ground",
+   "kind": "door",
+   "sockets": [
+    "o",
+    "w",
+    "g",
+    "w"
+   ],
+   "weight": 1.2
+  },
+  {
+   "id": "g_door_arch",
+   "mesh": "g_door_arch",
+   "row": "ground",
+   "kind": "door",
+   "sockets": [
+    "o",
+    "w",
+    "g",
+    "w"
+   ],
+   "weight": 1.2
+  },
+  {
+   "id": "g_window",
+   "mesh": "g_window",
+   "row": "ground",
+   "kind": "gwindow",
+   "sockets": [
+    "o",
+    "w",
+    "g",
+    "w"
+   ],
+   "weight": 2.0
+  },
+  {
+   "id": "g_window_iron",
+   "mesh": "g_window_iron",
+   "row": "ground",
+   "kind": "gwindow",
+   "sockets": [
+    "o",
+    "w",
+    "g",
+    "w"
+   ],
+   "weight": 2.0
+  },
+  {
+   "id": "g_shop",
+   "mesh": "g_shop",
+   "row": "ground",
+   "kind": "shop",
+   "sockets": [
+    "o",
+    "w",
+    "g",
+    "w"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "g_wall",
+   "mesh": "g_wall",
+   "row": "ground",
+   "kind": "gwall",
+   "sockets": [
+    "x",
+    "w",
+    "g",
+    "w"
+   ],
+   "weight": 0.3
+  },
+  {
+   "id": "u_window",
+   "mesh": "u_window",
+   "row": "upper",
+   "kind": "uwindow",
+   "sockets": [
+    "o",
+    "w",
+    "o",
+    "w"
+   ],
+   "weight": 2.0
+  },
+  {
+   "id": "u_window_panel",
+   "mesh": "u_window_panel",
+   "row": "upper",
+   "kind": "uwindow",
+   "sockets": [
+    "o",
+    "w",
+    "o",
+    "w"
+   ],
+   "weight": 2.0
+  },
+  {
+   "id": "u_balcony_open",
+   "mesh": "u_balcony_open",
+   "row": "upper",
+   "kind": "balcony_open",
+   "sockets": [
+    "o",
+    "w",
+    "o",
+    "w"
+   ],
+   "weight": 1.2
+  },
+  {
+   "id": "u_balcony_wood",
+   "mesh": "u_balcony_wood",
+   "row": "upper",
+   "kind": "balcony_wood",
+   "sockets": [
+    "o",
+    "w",
+    "o",
+    "w"
+   ],
+   "weight": 1.4
+  },
+  {
+   "id": "u_balcony_lattice",
+   "mesh": "u_balcony_lattice",
+   "row": "upper",
+   "kind": "balcony_wood",
+   "sockets": [
+    "o",
+    "w",
+    "o",
+    "w"
+   ],
+   "weight": 1.4
+  },
+  {
+   "id": "u_wall",
+   "mesh": "u_wall",
+   "row": "upper",
+   "kind": "uwall",
+   "sockets": [
+    "x",
+    "w",
+    "x",
+    "w"
+   ],
+   "weight": 0.4
+  },
+  {
+   "id": "t_cornice@o",
+   "mesh": "t_cornice",
+   "row": "top",
+   "kind": "roof",
+   "sockets": [
+    "k",
+    "w",
+    "o",
+    "w"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "t_cornice@x",
+   "mesh": "t_cornice",
+   "row": "top",
+   "kind": "roof",
+   "sockets": [
+    "k",
+    "w",
+    "x",
+    "w"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "t_balustrade@o",
+   "mesh": "t_balustrade",
+   "row": "top",
+   "kind": "roof",
+   "sockets": [
+    "k",
+    "w",
+    "o",
+    "w"
+   ],
+   "weight": 0.7
+  },
+  {
+   "id": "t_balustrade@x",
+   "mesh": "t_balustrade",
+   "row": "top",
+   "kind": "roof",
+   "sockets": [
+    "k",
+    "w",
+    "x",
+    "w"
+   ],
+   "weight": 0.7
+  },
+  {
+   "id": "t_eave@o",
+   "mesh": "t_eave",
+   "row": "top",
+   "kind": "roof",
+   "sockets": [
+    "k",
+    "w",
+    "o",
+    "w"
+   ],
+   "weight": 0.9
+  },
+  {
+   "id": "t_eave@x",
+   "mesh": "t_eave",
+   "row": "top",
+   "kind": "roof",
+   "sockets": [
+    "k",
+    "w",
+    "x",
+    "w"
+   ],
+   "weight": 0.9
+  }
+ ]
+}

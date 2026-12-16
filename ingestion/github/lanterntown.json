@@ -1,0 +1,194 @@
+{
+  "repo": "https://github.com/zalo/LanternTown",
+  "commit": "35caee91a7f8f2bbebe07b7da8265c80dc333ca6",
+  "prefix": "lanterntown",
+  "license": "MIT",
+  "author": "Johnathon Selstad (zalo)",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "role": "license"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "role": "notice"
+    }
+  ],
+  "include": [
+    "skill",
+    "README.md",
+    "prompt.md",
+    "package.json",
+    "assets",
+    "materials",
+    "tk",
+    "town/layout.py",
+    "tools",
+    "docs",
+    "web/engine",
+    "web/town",
+    "web/glbtown",
+    "web/gltflod",
+    "web/render.html",
+    "web/render.js",
+    "web/viewer.html",
+    "web/viewer.js"
+  ],
+  "exclude": [
+    "assets/_test",
+    "tools/next",
+    "tools/probetest",
+    "tools/telemetry.py",
+    "web/engine/telemetry.js",
+    "web/gltflod/lib/GLTFLoader.tierB.hop.js",
+    "web/gltflod/lib/GLTFLoader.tierB.step.js"
+  ],
+  "skills": [
+    {
+      "root": "skill",
+      "id": "parametric-environment",
+      "title": "Parametric environment pipeline (LanternTown)",
+      "assemble": [
+        {
+          "from": "docs/AUTHORING.md",
+          "to": "references/docs/AUTHORING.md"
+        },
+        {
+          "from": "docs/QUALITY.md",
+          "to": "references/docs/QUALITY.md"
+        },
+        {
+          "from": "docs/TOWN_QUALITY.md",
+          "to": "references/docs/TOWN_QUALITY.md"
+        },
+        {
+          "from": "docs/MATERIALS.md",
+          "to": "references/docs/MATERIALS.md"
+        },
+        {
+          "from": "docs/LOD.md",
+          "to": "references/docs/LOD.md"
+        },
+        {
+          "from": "docs/API.md",
+          "to": "references/docs/API.md"
+        },
+        {
+          "from": "docs/API_TEX.md",
+          "to": "references/docs/API_TEX.md"
+        },
+        {
+          "from": "tk",
+          "to": "project/tk"
+        },
+        {
+          "from": "tools",
+          "to": "project/tools"
+        },
+        {
+          "from": "materials",
+          "to": "project/materials"
+        },
+        {
+          "from": "assets",
+          "to": "project/assets"
+        },
+        {
+          "from": "town",
+          "to": "project/town"
+        },
+        {
+          "from": "web",
+          "to": "project/web"
+        },
+        {
+          "from": "docs",
+          "to": "project/docs"
+        },
+        {
+          "from": "package.json",
+          "to": "project/package.json"
+        },
+        {
+          "from": "README.md",
+          "to": "project/README.md"
+        },
+        {
+          "from": "LICENSE",
+          "to": "project/LICENSE"
+        },
+        {
+          "from": "THIRD_PARTY_NOTICES.md",
+          "to": "project/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "from": "prompt.md",
+          "to": "project/prompt.md"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "include": [
+        "web/engine/ClusteredLighting.js",
+        "web/engine/ClusteredLightsNode.js"
+      ],
+      "author": "three.js authors; vendored by Johnathon Selstad"
+    },
+    {
+      "include": [
+        "web/gltflod/lib",
+        "docs/gltfloader"
+      ],
+      "author": "three.js authors; MSFT_lod work by Johnathon Selstad"
+    },
+    {
+      "include": [
+        "web/engine/natbloom.js"
+      ],
+      "author": "Johnathon Selstad; after SE Natural Bloom by Sonic Ether (MIT)"
+    },
+    {
+      "include": [
+        "web/glbtown/bvhwalk.js"
+      ],
+      "author": "Johnathon Selstad; after a three-mesh-bvh example (MIT)"
+    }
+  ],
+  "tags": [
+    "threejs",
+    "procedural",
+    "blender",
+    "parametric",
+    "town",
+    "environment",
+    "webgpu"
+  ],
+  "built": [
+    {
+      "path": "out/web/_nextglb/town_best.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_best.glb",
+      "title": "LanternTown: the baked town (finest level of detail)",
+      "description": "The whole lantern-lit town at full detail (8 M triangles): unlit, light baked in Cycles into the vertex colours (every lantern lit), WebP textures, Draco geometry, an equirectangular night sky; regions as nodes, the spawn and sky described in the scene's extras. Opens in three.js with the stock GLTFLoader."
+    },
+    {
+      "path": "out/web/_nextglb/town_near.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_near.glb",
+      "title": "LanternTown: the baked town (near level of detail)",
+      "description": "The whole lantern-lit town at its near level of detail (3.2 M triangles): unlit, light baked in Cycles into the vertex colours (every lantern lit), WebP textures, Draco geometry, an equirectangular night sky; regions as nodes, the spawn and sky described in the scene's extras. Opens in three.js with the stock GLTFLoader."
+    },
+    {
+      "path": "out/web/_nextglb/town_mid.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_mid.glb",
+      "title": "LanternTown: the baked town (middle level of detail)",
+      "description": "The whole lantern-lit town as one portable GLB: unlit, light baked in Cycles into the vertex colours (every lantern lit), WebP textures, Draco geometry, an equirectangular night sky; regions as nodes, the spawn and sky described in the scene's extras. Opens in three.js with the stock GLTFLoader."
+    },
+    {
+      "path": "out/web/_nextglb/town_lo.glb",
+      "url": "https://zalo.github.io/LanternTown/out/web/_nextglb/town_lo.glb",
+      "title": "LanternTown: the baked town (lowest level of detail)",
+      "description": "The whole lantern-lit town at its lowest level of detail (0.5 M triangles), the level his walker collides with: unlit, light baked in Cycles into the vertex colours (every lantern lit), WebP textures, Draco geometry, an equirectangular night sky; regions as nodes, the spawn and sky described in the scene's extras. Opens in three.js with the stock GLTFLoader."
+    }
+  ]
+}

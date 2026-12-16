@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#244132">
+  <meta name="description" content="Place roads through a meadow, move traffic, and help a market town grow.">
+  <title>Junction Works</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="scene" aria-label="Live town map">
+      <div class="map-wrap" id="board" tabindex="0" aria-label="Town map. Tap two points or drag to place a road. Pinch or scroll to zoom. On a keyboard, use plus and minus to zoom, Home to fit, arrows to move, and Space to place each road end. Enter connects the first road.">
+        <canvas id="map" aria-hidden="true"></canvas>
+      </div>
+    </section>
+    <section id="town-brief" class="brief" aria-label="Current milestone">
+      <span id="step"></span>
+      <h1 id="task"></h1>
+      <p id="hint"></p>
+      <p id="goal" role="status"></p>
+    </section>
+    <button id="open-objectives" type="button" aria-label="Objectives" hidden>
+      Objectives <span id="objectives-badge" aria-hidden="true"></span>
+    </button>
+    <section class="controls" aria-label="Build and view controls">
+      <p id="feedback" role="status" hidden></p>
+      <div class="tools" id="tools">
+        <button type="button" data-tool="road" aria-pressed="true">Road</button>
+        <button type="button" data-tool="widen" aria-pressed="false" hidden>Widen</button>
+        <button type="button" data-tool="erase" aria-pressed="false">Erase</button>
+        <button type="button" data-tool="move" aria-pressed="false">Move</button>
+        <button type="button" id="undo" disabled>Undo</button>
+      </div>
+      <div class="utility">
+        <button id="town" type="button" aria-label="Open town metrics">Town</button>
+        <select id="tempo" aria-label="Simulation speed">
+          <option value="0">Pause</option>
+          <option value="0.5" selected>0.5×</option>
+          <option value="1">1×</option>
+          <option value="2">2×</option>
+        </select>
+        <div class="zoom" role="group" aria-label="Map zoom">
+          <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+          <button id="fit" type="button" aria-label="Fit map">Fit</button>
+          <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="objectives-dialog" aria-labelledby="objectives-title">
+    <div class="dialog-head">
+      <div><p id="objectives-step"></p><h2 id="objectives-title"></h2></div>
+      <button id="close-objectives" type="button" aria-label="Close objectives">Done</button>
+    </div>
+    <p id="objectives-hint"></p>
+    <ul id="puzzle-rules" aria-label="Puzzle checklist"></ul>
+    <select id="flow-view" aria-label="Which traffic flow to show" hidden>
+      <option value="main">West–East flow</option>
+      <option value="market">Market backups</option>
+      <option value="freight">Freight route</option>
+    </select>
+    <p id="flow-key"></p>
+    <p id="objective-feedback" role="status"></p>
+    <button id="check-plan" type="button">Check plan</button>
+    <button id="next-district" type="button" hidden>Start endless districts</button>
+  </dialog>
+
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head">
+      <h2 id="dialog-title">Town metrics</h2>
+      <button id="close-town" type="button" aria-label="Close town metrics">Done</button>
+    </div>
+    <dl class="stats" aria-label="Traffic and development">
+      <div><dt>On the road</dt><dd id="moving">0</dd></div>
+      <div><dt>Waiting</dt><dd id="waiting">0</dd></div>
+      <div><dt>Trips completed</dt><dd id="trips">0</dd></div>
+      <div><dt>Buildings</dt><dd id="buildings">0</dd></div>
+    </dl>
+    <section class="market" aria-labelledby="market-title">
+      <h3 id="market-title">Market</h3>
+      <p id="market-locked">The market opens after the first homes arrive.</p>
+      <div id="market-details" hidden>
+        <dl class="stats" aria-label="Market activity">
+          <div><dt>Crates in stock</dt><dd id="stock"></dd></div>
+          <div><dt>Sales</dt><dd id="sales"></dd></div>
+          <div><dt>Missed sales</dt><dd id="missed"></dd></div>
+          <div><dt>Supply trucks</dt><dd id="deliveries"></dd></div>
+        </dl>
+        <p id="market-hint"></p>
+      </div>
+    </section>
+    <div class="town-actions">
+      <button id="switch-mode" type="button">Graph puzzles</button>
+      <button id="restart" type="button" class="restart">Start a new town</button>
+    </div>
+  </dialog>
+
+  <dialog id="reset-dialog" aria-labelledby="reset-title">
+    <h2 id="reset-title">Start a new town?</h2>
+    <p id="reset-copy">This clears the current town and its milestones.</p>
+    <div class="dialog-actions">
+      <button id="cancel-reset" type="button">Keep building</button>
+      <button id="confirm-reset" type="button">Start fresh</button>
+    </div>
+  </dialog>
+  <script type="module" src="game.mjs"></script>
+</body>
+</html>
